@@ -1,0 +1,674 @@
+[
+ {
+  "id": "ican-be-m001",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "A",
+  "q": "A business owned by shareholders whose liability is limited to any amount unpaid on their shares is a:",
+  "o": [
+   "Company limited by shares",
+   "Sole proprietorship",
+   "General partnership",
+   "Unlimited company"
+  ],
+  "a": 0,
+  "e": "In a company limited by shares, members are liable only for the unpaid amount on their shares."
+ },
+ {
+  "id": "ican-be-m002",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "A",
+  "q": "Which stakeholder group is most interested in whether the entity can repay its loans?",
+  "o": [
+   "Lenders",
+   "Customers",
+   "Competitors",
+   "Employees only"
+  ],
+  "a": 0,
+  "e": "Lenders and other creditors need to assess the entity's ability to pay interest and repay capital when due."
+ },
+ {
+  "id": "ican-be-m003",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "A",
+  "q": "In a PESTEL analysis, changes in interest rates and inflation fall under which factor?",
+  "o": [
+   "Economic",
+   "Political",
+   "Social",
+   "Legal"
+  ],
+  "a": 0,
+  "e": "Interest rates, inflation, exchange rates and economic growth are economic factors."
+ },
+ {
+  "id": "ican-be-m004",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "B",
+  "q": "Which fundamental ethical principle requires an accountant not to disclose client information without proper authority?",
+  "o": [
+   "Confidentiality",
+   "Integrity",
+   "Objectivity",
+   "Professional competence and due care"
+  ],
+  "a": 0,
+  "e": "Confidentiality requires respecting the confidentiality of information acquired in professional work, unless there is a legal or professional right or duty to disclose."
+ },
+ {
+  "id": "ican-be-m005",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "B",
+  "q": "Which of the following best describes the role of accountancy in society?",
+  "o": [
+   "Providing reliable financial information that supports trust in markets and decision-making",
+   "Setting the prices of goods in the market",
+   "Making all management decisions for businesses",
+   "Replacing the need for audit"
+  ],
+  "a": 0,
+  "e": "Accountancy provides reliable information that helps investors, lenders, regulators and the public make decisions and hold organisations to account."
+ },
+ {
+  "id": "ican-be-m006",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "C",
+  "q": "In Maslow's hierarchy of needs, which need is at the top?",
+  "o": [
+   "Self-actualisation",
+   "Safety",
+   "Social",
+   "Physiological"
+  ],
+  "a": 0,
+  "e": "The hierarchy runs from physiological, safety, social and esteem needs up to self-actualisation."
+ },
+ {
+  "id": "ican-be-m007",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "C",
+  "q": "A leader who makes decisions without consulting the team is using which style?",
+  "o": [
+   "Autocratic",
+   "Democratic",
+   "Laissez-faire",
+   "Participative"
+  ],
+  "a": 0,
+  "e": "An autocratic leader decides alone and instructs others."
+ },
+ {
+  "id": "ican-be-m008",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "C",
+  "q": "In Herzberg's two-factor theory, which of the following is a motivator?",
+  "o": [
+   "Achievement and recognition",
+   "Salary",
+   "Working conditions",
+   "Company policy"
+  ],
+  "a": 0,
+  "e": "Motivators such as achievement, recognition and responsibility increase satisfaction. Salary, working conditions and company policy are hygiene factors.",
+  "trap": "Salary is a hygiene factor in Herzberg's theory, not a motivator."
+ },
+ {
+  "id": "ican-be-m009",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "D",
+  "q": "Other things equal, if the price of a normal good rises, the quantity demanded will:",
+  "o": [
+   "Fall",
+   "Rise",
+   "Stay the same",
+   "Double"
+  ],
+  "a": 0,
+  "e": "The law of demand says that, other things equal, a higher price reduces the quantity demanded."
+ },
+ {
+  "id": "ican-be-m010",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "D",
+  "q": "Inflation is best described as:",
+  "o": [
+   "A sustained general rise in prices",
+   "A fall in the value of one share",
+   "An increase in the price of one product",
+   "A rise in unemployment"
+  ],
+  "a": 0,
+  "e": "Inflation is a sustained increase in the general price level over time."
+ },
+ {
+  "id": "ican-be-m011",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "D",
+  "q": "Gross Domestic Product (GDP) measures:",
+  "o": [
+   "The total value of goods and services produced within a country in a period",
+   "The total money in banks",
+   "The government's budget deficit",
+   "The value of exports only"
+  ],
+  "a": 0,
+  "e": "GDP measures the market value of final goods and services produced in a country in a period."
+ },
+ {
+  "id": "ican-be-m012",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "D",
+  "q": "A 10% rise in price causes quantity demanded to fall by 20%. Ignoring the sign, price elasticity of demand is:",
+  "o": [
+   "2",
+   "0.5",
+   "10",
+   "20"
+  ],
+  "a": 0,
+  "e": "Elasticity = % change in quantity demanded / % change in price = 20 / 10 = 2, so demand is elastic.",
+  "trap": "Divide quantity change by price change, not the other way round."
+ },
+ {
+  "id": "ican-be-m013",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "E",
+  "q": "Which of the following is an example of structured data?",
+  "o": [
+   "A spreadsheet of sales transactions",
+   "The text of customer emails",
+   "Video recordings",
+   "Photographs"
+  ],
+  "a": 0,
+  "e": "Structured data is organised in a defined format, such as rows and columns in a spreadsheet or database."
+ },
+ {
+  "id": "ican-be-m014",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "E",
+  "q": "Cloud computing refers to:",
+  "o": [
+   "Delivery of computing services such as storage and software over the internet",
+   "Storing all data on paper",
+   "Software that works only without internet",
+   "A type of accounting standard"
+  ],
+  "a": 0,
+  "e": "Cloud computing provides services such as storage, processing and software over the internet on demand."
+ },
+ {
+  "id": "ican-be-m015",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "E",
+  "q": "Which of the following is a key risk of storing business data online?",
+  "o": [
+   "Cyber attacks leading to unauthorised access",
+   "Data becomes less accurate when stored",
+   "Data cannot be copied",
+   "Data cannot be deleted"
+  ],
+  "a": 0,
+  "e": "Online storage exposes data to cyber threats such as hacking and data breaches, so security controls are needed."
+ },
+ {
+  "id": "ican-be-m016",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "E",
+  "q": "Descriptive analytics mainly answers which question?",
+  "o": [
+   "What happened?",
+   "What will happen?",
+   "What should we do?",
+   "Why did it happen?"
+  ],
+  "a": 0,
+  "e": "Descriptive analytics summarises past data. Diagnostic analytics asks why, predictive asks what will happen, and prescriptive asks what should be done."
+ },
+ {
+  "id": "ican-be-w001",
+  "type": "written",
+  "paper": "be",
+  "topic": "A",
+  "title": "Choosing a business structure",
+  "marks": 20,
+  "q": "Ife and Dayo want to start a bakery together. They are deciding between running it as a partnership or registering a private company limited by shares. Dayo is worried about losing his personal savings if the business fails.\n\nRequired:\n(a) Explain what is meant by a partnership and a private company limited by shares. (2 marks)\n(b) Compare the two structures in terms of liability, legal personality, regulation and reporting, and raising finance. (12 marks)\n(c) Advise Ife and Dayo on which structure to choose, giving reasons linked to their situation. (4 marks)\n(d) Identify two stakeholders of the bakery and what each is interested in. (2 marks)",
+  "guide": [
+   {
+    "p": "Partnership: two or more people carrying on business together with a view to profit",
+    "m": 1
+   },
+   {
+    "p": "Private company limited by shares: separate legal entity owned by shareholders, shares not offered to the public",
+    "m": 1
+   },
+   {
+    "p": "Liability: partners are personally liable for firm debts; shareholders' liability limited to unpaid share capital",
+    "m": 3
+   },
+   {
+    "p": "Legal personality: partnership has none distinct from partners (in principle); company is a separate legal person that can sue, be sued and own property",
+    "m": 3
+   },
+   {
+    "p": "Regulation and reporting: a company has more registration, filing and reporting duties than a partnership",
+    "m": 3
+   },
+   {
+    "p": "Raising finance and continuity: a company can issue shares and has perpetual succession; a partnership relies on partners' funds and may end when partners leave",
+    "m": 3
+   },
+   {
+    "p": "Recommendation (a private company limited by shares)",
+    "m": 2
+   },
+   {
+    "p": "Reasons linked to Dayo's concern about his savings and the growth plans",
+    "m": 2
+   },
+   {
+    "p": "Stakeholder 1 and its interest, e.g. lenders and repayment",
+    "m": 1
+   },
+   {
+    "p": "Stakeholder 2 and its interest, e.g. customers and continuity of supply",
+    "m": 1
+   }
+  ],
+  "trap": "The scenario names Dayo's worry about his personal savings; the recommendation must link back to limited liability. Candidates lose marks when they list differences but never advise.",
+  "review": true
+ },
+ {
+  "id": "ican-be-w002",
+  "type": "written",
+  "paper": "be",
+  "topic": "D",
+  "title": "Inflation and its effects",
+  "marks": 20,
+  "q": "Prices in the economy have been rising steadily for two years. A small retailer has noticed that her costs are rising faster than her prices, and households are cutting back on spending.\n\nRequired:\n(a) Define inflation. (2 marks)\n(b) Explain two causes of inflation. (6 marks)\n(c) Explain three effects of inflation on a small retailer. (6 marks)\n(d) Describe two monetary policy tools a central bank can use to control inflation. (6 marks)",
+  "guide": [
+   {
+    "p": "Definition: sustained general rise in the price level",
+    "m": 2
+   },
+   {
+    "p": "Demand-pull inflation: too much demand chasing too few goods",
+    "m": 3
+   },
+   {
+    "p": "Cost-push inflation: rising costs of production (wages, imported inputs, energy) passed on to prices",
+    "m": 3
+   },
+   {
+    "p": "Effect 1 on the retailer, e.g. higher purchase costs squeezing margins",
+    "m": 2
+   },
+   {
+    "p": "Effect 2, e.g. lower real demand as customers' purchasing power falls",
+    "m": 2
+   },
+   {
+    "p": "Effect 3, e.g. higher cost of borrowing or difficulty planning and pricing",
+    "m": 2
+   },
+   {
+    "p": "Tool 1: raising the policy interest rate and how it reduces spending",
+    "m": 3
+   },
+   {
+    "p": "Tool 2: e.g. cash reserve requirement or open market operations and how it reduces credit",
+    "m": 3
+   }
+  ],
+  "trap": "Define first, then explain: do not just name demand-pull and cost-push; say how each pushes prices up. Tie effects to a small retailer, not to the economy in general."
+ },
+ {
+  "id": "ican-be-m017",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "A",
+  "q": "Which of the following best describes a public sector entity?",
+  "o": [
+   "Its main purpose is to deliver services to the public, not to make profit",
+   "Its main purpose is to maximise profit for shareholders",
+   "It is always owned by a single person",
+   "It cannot receive any government funding"
+  ],
+  "a": 0,
+  "e": "Public sector entities exist mainly to deliver services such as health, education and security, funded largely through taxation and public funds."
+ },
+ {
+  "id": "ican-be-m018",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "A",
+  "q": "In a SWOT analysis, which two elements are internal to the organisation?",
+  "o": [
+   "Strengths and weaknesses",
+   "Opportunities and threats",
+   "Strengths and opportunities",
+   "Weaknesses and threats"
+  ],
+  "a": 0,
+  "e": "Strengths and weaknesses come from within the organisation. Opportunities and threats come from the external environment.",
+  "trap": "Strengths and weaknesses are internal; opportunities and threats are external."
+ },
+ {
+  "id": "ican-be-m019",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "A",
+  "q": "Corporate governance refers to:",
+  "o": [
+   "The system by which companies are directed and controlled",
+   "The process of preparing financial statements",
+   "The way a company sets its prices",
+   "The rules for paying tax"
+  ],
+  "a": 0,
+  "e": "Corporate governance is the framework of rules, relationships and processes by which a company is directed and held to account."
+ },
+ {
+  "id": "ican-be-m020",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "B",
+  "q": "An accountant who is straightforward and honest in all professional relationships is showing which fundamental principle?",
+  "o": [
+   "Integrity",
+   "Confidentiality",
+   "Professional competence and due care",
+   "Objectivity"
+  ],
+  "a": 0,
+  "e": "Integrity means being straightforward and honest in professional and business relationships."
+ },
+ {
+  "id": "ican-be-m021",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "B",
+  "q": "An accountant owns shares in a client company that he is asked to advise on. Which type of threat does this create?",
+  "o": [
+   "Self-interest threat",
+   "Advocacy threat",
+   "Familiarity threat",
+   "Intimidation threat"
+  ],
+  "a": 0,
+  "e": "A financial interest in a client can influence judgement, which is a self-interest threat."
+ },
+ {
+  "id": "ican-be-m022",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "C",
+  "q": "In Tuckman's model of team development, the stage in which members compete and disagree is called:",
+  "o": [
+   "Storming",
+   "Forming",
+   "Norming",
+   "Performing"
+  ],
+  "a": 0,
+  "e": "The stages are forming, storming, norming and performing. Conflict and competition for roles occur in storming."
+ },
+ {
+  "id": "ican-be-m023",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "D",
+  "q": "A government has a budget deficit when:",
+  "o": [
+   "Its spending is greater than its revenue",
+   "Its revenue is greater than its spending",
+   "It has no debts",
+   "Exports exceed imports"
+  ],
+  "a": 0,
+  "e": "A budget deficit means government spending exceeds the revenue it raises in the period."
+ },
+ {
+  "id": "ican-be-m024",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "D",
+  "q": "A market with only one seller of a product that has no close substitutes is called a:",
+  "o": [
+   "Monopoly",
+   "Perfect competition",
+   "Oligopoly",
+   "Duopoly"
+  ],
+  "a": 0,
+  "e": "A monopoly has a single seller and no close substitutes, giving the seller considerable power over price."
+ },
+ {
+  "id": "ican-be-m025",
+  "type": "mcq",
+  "paper": "be",
+  "topic": "E",
+  "q": "Which of the following describes the \"variety\" of big data?",
+  "o": [
+   "Data comes in many forms, such as numbers, text and images",
+   "Data arrives at very high speed",
+   "Data is stored in very large volumes",
+   "Data is always accurate"
+  ],
+  "a": 0,
+  "e": "Variety refers to the different forms of data. Volume is the amount and velocity is the speed at which data arrives."
+ },
+ {
+  "id": "ican-be-w003",
+  "type": "written",
+  "paper": "be",
+  "topic": "A",
+  "title": "Stakeholders and corporate governance",
+  "marks": 20,
+  "q": "Mainland Foods Plc, a listed company, announces that it will close one of its factories to reduce costs. The decision affects many groups.\n\nRequired:\n(a) Identify and explain the interests of four stakeholder groups affected by the decision. (12 marks)\n(b) Explain what is meant by corporate governance. (2 marks)\n(c) Explain two benefits to the company of good corporate governance. (4 marks)\n(d) State the role of non-executive directors on the board. (2 marks)",
+  "guide": [
+   {
+    "p": "Stakeholder 1 (e.g. employees) with their interest, e.g. job security",
+    "m": 3
+   },
+   {
+    "p": "Stakeholder 2 (e.g. shareholders) with their interest, e.g. returns and share value",
+    "m": 3
+   },
+   {
+    "p": "Stakeholder 3 (e.g. suppliers or customers) with their interest",
+    "m": 3
+   },
+   {
+    "p": "Stakeholder 4 (e.g. the community or government) with their interest",
+    "m": 3
+   },
+   {
+    "p": "Corporate governance: the system by which a company is directed and controlled",
+    "m": 2
+   },
+   {
+    "p": "Benefit 1, e.g. greater investor confidence and easier access to finance",
+    "m": 2
+   },
+   {
+    "p": "Benefit 2, e.g. reduced risk of fraud and mismanagement",
+    "m": 2
+   },
+   {
+    "p": "Non-executive directors give independent oversight and challenge to executives",
+    "m": 2
+   }
+  ],
+  "trap": "Name the group AND say what it wants. A list of stakeholders without their interests earns few marks."
+ },
+ {
+  "id": "ican-be-w004",
+  "type": "written",
+  "paper": "be",
+  "topic": "B",
+  "title": "Ethics: pressure to manipulate profit",
+  "marks": 20,
+  "q": "Tola is an accountant at a manufacturing company. Near the year-end, the finance director tells her to delay recording some supplier invoices until next year so that profit looks higher and a bonus target is met. He says that refusing could harm her career.\n\nRequired:\n(a) State the fundamental ethical principles for professional accountants. (5 marks)\n(b) Identify which principles and threats arise in this situation and explain why. (7 marks)\n(c) Explain the steps Tola should take. (8 marks)",
+  "guide": [
+   {
+    "p": "Integrity",
+    "m": 1
+   },
+   {
+    "p": "Objectivity",
+    "m": 1
+   },
+   {
+    "p": "Professional competence and due care",
+    "m": 1
+   },
+   {
+    "p": "Confidentiality",
+    "m": 1
+   },
+   {
+    "p": "Professional behaviour",
+    "m": 1
+   },
+   {
+    "p": "Integrity is threatened: asked to produce misleading information",
+    "m": 3
+   },
+   {
+    "p": "Professional behaviour is threatened: breach of accounting rules",
+    "m": 2
+   },
+   {
+    "p": "Intimidation threat: pressure from a senior person",
+    "m": 2
+   },
+   {
+    "p": "Step 1, e.g. refuse to take part and explain the reason",
+    "m": 2
+   },
+   {
+    "p": "Step 2, e.g. raise the matter with a higher authority such as the audit committee",
+    "m": 2
+   },
+   {
+    "p": "Step 3, e.g. document the facts and keep a record",
+    "m": 2
+   },
+   {
+    "p": "Step 4, e.g. seek advice from the professional body or legal counsel; resign as a last resort",
+    "m": 2
+   }
+  ],
+  "trap": "The question asks you to apply the principles to the scenario. Listing them without linking to the director's request earns only part (a).",
+  "review": true
+ },
+ {
+  "id": "ican-be-w005",
+  "type": "written",
+  "paper": "be",
+  "topic": "C",
+  "title": "Motivation and leadership",
+  "marks": 20,
+  "q": "Adaeze manages a sales team. Staff turnover is high, morale is low and several staff say they feel unappreciated even though salaries are competitive.\n\nRequired:\n(a) Outline the five levels of Maslow's hierarchy of needs. (5 marks)\n(b) Explain Herzberg's distinction between hygiene factors and motivators. (4 marks)\n(c) Suggest two practical actions Adaeze could take, linking each to a theory. (6 marks)\n(d) Contrast an autocratic and a democratic leadership style. (5 marks)",
+  "guide": [
+   {
+    "p": "Physiological, safety, social, esteem and self-actualisation (one mark for each correctly named, up to 5)",
+    "m": 5
+   },
+   {
+    "p": "Hygiene factors prevent dissatisfaction but do not motivate (e.g. salary, conditions)",
+    "m": 2
+   },
+   {
+    "p": "Motivators create satisfaction (e.g. achievement, recognition, responsibility)",
+    "m": 2
+   },
+   {
+    "p": "Action 1 linked to a theory, e.g. recognition and praise (esteem, Herzberg motivator)",
+    "m": 3
+   },
+   {
+    "p": "Action 2 linked to a theory, e.g. more responsibility and development opportunities",
+    "m": 3
+   },
+   {
+    "p": "Autocratic: leader decides alone; quick but may demotivate",
+    "m": 2
+   },
+   {
+    "p": "Democratic: team consulted; slower but improves commitment",
+    "m": 3
+   }
+  ],
+  "trap": "Since salaries are already competitive, pay is a hygiene factor: the answer should point to recognition and responsibility rather than pay rises."
+ },
+ {
+  "id": "ican-be-w006",
+  "type": "written",
+  "paper": "be",
+  "topic": "E",
+  "title": "Data analytics and cloud technology",
+  "marks": 20,
+  "q": "Prime Retail has 40 stores and collects sales data from every till. The directors plan to move accounting records to a cloud-based system and to use data analytics to plan stock levels.\n\nRequired:\n(a) Explain descriptive, diagnostic, predictive and prescriptive analytics with an example of each in the retail context. (8 marks)\n(b) Explain three benefits of cloud-based accounting. (6 marks)\n(c) Explain three risks of holding customer data online and a control for each. (6 marks)",
+  "guide": [
+   {
+    "p": "Descriptive: what happened, e.g. monthly sales by store",
+    "m": 2
+   },
+   {
+    "p": "Diagnostic: why it happened, e.g. why sales fell in one region",
+    "m": 2
+   },
+   {
+    "p": "Predictive: what will happen, e.g. forecast demand for next month",
+    "m": 2
+   },
+   {
+    "p": "Prescriptive: what to do, e.g. recommend reorder quantities",
+    "m": 2
+   },
+   {
+    "p": "Benefit 1, e.g. access from any location",
+    "m": 2
+   },
+   {
+    "p": "Benefit 2, e.g. automatic updates and backups",
+    "m": 2
+   },
+   {
+    "p": "Benefit 3, e.g. lower cost of hardware and real-time reporting",
+    "m": 2
+   },
+   {
+    "p": "Risk and control 1, e.g. hacking and strong passwords or encryption",
+    "m": 2
+   },
+   {
+    "p": "Risk and control 2, e.g. data loss and regular backups",
+    "m": 2
+   },
+   {
+    "p": "Risk and control 3, e.g. misuse by staff and access rights",
+    "m": 2
+   }
+  ],
+  "trap": "Each part needs an example from retail, not only a definition."
+ }
+]

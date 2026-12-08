@@ -1,0 +1,716 @@
+[
+ {
+  "id": "ican-ma-m001",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "Which of the following is a feature of good management information?",
+  "o": [
+   "It is relevant and timely for the decision it supports",
+   "It is as detailed as possible regardless of cost",
+   "It is produced even if nobody uses it",
+   "It is only available after the period ends"
+  ],
+  "a": 0,
+  "e": "Useful management information is relevant, accurate enough for the purpose, timely, and worth more than it costs to produce."
+ },
+ {
+  "id": "ican-ma-m002",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "Which of the following is most likely to be a fixed cost?",
+  "o": [
+   "Factory rent",
+   "Direct materials",
+   "Piece-rate wages",
+   "Sales commission on units sold"
+  ],
+  "a": 0,
+  "e": "Rent does not change with activity in the short run. The others vary with output or sales."
+ },
+ {
+  "id": "ican-ma-m003",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "Direct materials are ₦40,000, direct labour ₦30,000 and direct expenses ₦5,000. What is the prime cost?",
+  "o": [
+   "₦75,000",
+   "₦70,000",
+   "₦35,000",
+   "₦45,000"
+  ],
+  "a": 0,
+  "e": "Prime cost = direct materials + direct labour + direct expenses = 75,000."
+ },
+ {
+  "id": "ican-ma-m004",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "Under the FIFO method, materials are issued:",
+  "o": [
+   "From the oldest stock first",
+   "From the newest stock first",
+   "At random",
+   "At the highest price"
+  ],
+  "a": 0,
+  "e": "FIFO means first in, first out: the earliest purchases are issued first."
+ },
+ {
+  "id": "ican-ma-m005",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "A store buys 100 units at ₦10 and then 100 units at ₦12. Using the weighted average method, what is the average cost per unit?",
+  "o": [
+   "₦11",
+   "₦10",
+   "₦12",
+   "₦22"
+  ],
+  "a": 0,
+  "e": "Total cost = 1,000 + 1,200 = 2,200 for 200 units; 2,200 / 200 = 11."
+ },
+ {
+  "id": "ican-ma-m006",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "Job costing is most suitable where:",
+  "o": [
+   "Work is done to a customer's specific order",
+   "Identical products are made continuously",
+   "Only one product is made",
+   "Services are free"
+  ],
+  "a": 0,
+  "e": "Job costing collects costs for each separate order or job."
+ },
+ {
+  "id": "ican-ma-m007",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "In process costing, the cost of normal loss is:",
+  "o": [
+   "Absorbed by the good units produced",
+   "Charged as a separate loss",
+   "Ignored completely",
+   "Treated as a non-current asset"
+  ],
+  "a": 0,
+  "e": "Normal loss is expected, so its cost is included in the cost of the good output."
+ },
+ {
+  "id": "ican-ma-m008",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "Budgeted overheads are ₦300,000 and budgeted labour hours are 20,000. What is the overhead absorption rate per labour hour?",
+  "o": [
+   "₦15",
+   "₦20",
+   "₦6.67",
+   "₦1,500"
+  ],
+  "a": 0,
+  "e": "300,000 / 20,000 = 15 per labour hour."
+ },
+ {
+  "id": "ican-ma-m009",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "Actual overheads were ₦310,000 and overheads absorbed were ₦300,000. What is the position?",
+  "o": [
+   "₦10,000 under-absorbed",
+   "₦10,000 over-absorbed",
+   "₦310,000 under-absorbed",
+   "No difference"
+  ],
+  "a": 0,
+  "e": "Absorbed overheads are less than actual overheads, so overheads are under-absorbed by 10,000.",
+  "trap": "If absorbed is LESS than actual, it is under-absorbed."
+ },
+ {
+  "id": "ican-ma-m010",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "A budget that is adjusted to the level of activity actually achieved is called a:",
+  "o": [
+   "Flexible budget",
+   "Master budget",
+   "Capital budget",
+   "Cash budget"
+  ],
+  "a": 0,
+  "e": "A flexible budget recalculates costs for the actual activity level, so that actual costs can be compared fairly."
+ },
+ {
+  "id": "ican-ma-m011",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "The principal budget factor is:",
+  "o": [
+   "The factor that limits the organisation's activity",
+   "The largest cost in the budget",
+   "The budget prepared first by the accountant",
+   "The total of all fixed costs"
+  ],
+  "a": 0,
+  "e": "It is the factor, such as sales demand or a scarce resource, that limits what the organisation can do and so must be identified before other budgets are prepared."
+ },
+ {
+  "id": "ican-ma-m012",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "Actual material cost was ₦48,000 against a flexed budget of ₦50,000. What is the variance?",
+  "o": [
+   "₦2,000 favourable",
+   "₦2,000 adverse",
+   "₦48,000 favourable",
+   "₦50,000 adverse"
+  ],
+  "a": 0,
+  "e": "Actual cost is lower than the flexed budget, so the variance is favourable by 2,000."
+ },
+ {
+  "id": "ican-ma-m013",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "The standard price of a material is ₦10 a kg. The actual price was ₦11 a kg and 500 kg were purchased and used. What is the material price variance?",
+  "o": [
+   "₦500 adverse",
+   "₦500 favourable",
+   "₦550 adverse",
+   "₦5,000 adverse"
+  ],
+  "a": 0,
+  "e": "Price variance = (standard price - actual price) x actual quantity = (10 - 11) x 500 = 500 adverse."
+ },
+ {
+  "id": "ican-ma-m014",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "Fixed costs are ₦120,000, the selling price is ₦50 a unit and the variable cost is ₦30 a unit. What is the break-even point in units?",
+  "o": [
+   "6,000",
+   "2,400",
+   "4,000",
+   "1,500"
+  ],
+  "a": 0,
+  "e": "Contribution = 50 - 30 = 20. Break-even = 120,000 / 20 = 6,000 units."
+ },
+ {
+  "id": "ican-ma-m015",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "Budgeted sales are 8,000 units and break-even is 6,000 units. What is the margin of safety as a percentage of budget?",
+  "o": [
+   "25%",
+   "33%",
+   "75%",
+   "20%"
+  ],
+  "a": 0,
+  "e": "Margin of safety = (8,000 - 6,000) / 8,000 = 25%."
+ },
+ {
+  "id": "ican-ma-w001",
+  "type": "written",
+  "paper": "ma",
+  "topic": "F",
+  "title": "Break-even analysis for a single product",
+  "marks": 20,
+  "q": "Kemi Ltd makes one product. The selling price is ₦500 a unit and the variable cost is ₦300 a unit. Fixed costs are ₦400,000 a year.\n\nRequired:\n(a) Calculate the contribution per unit and the contribution to sales ratio. (4 marks)\n(b) Calculate the break-even point in units and in sales revenue. (5 marks)\n(c) Calculate the number of units to be sold to earn a target profit of ₦200,000. (4 marks)\n(d) If the company sells 3,500 units, calculate the margin of safety in units and as a percentage of actual sales. (4 marks)\n(e) State three limitations of break-even analysis. (3 marks)",
+  "guide": [
+   {
+    "p": "Contribution per unit ₦200",
+    "m": 2
+   },
+   {
+    "p": "Contribution to sales ratio 40%",
+    "m": 2
+   },
+   {
+    "p": "Break-even units 2,000",
+    "m": 3
+   },
+   {
+    "p": "Break-even revenue ₦1,000,000",
+    "m": 2
+   },
+   {
+    "p": "Target profit units 3,000 ((400,000 + 200,000) / 200)",
+    "m": 4
+   },
+   {
+    "p": "Margin of safety 1,500 units",
+    "m": 2
+   },
+   {
+    "p": "Margin of safety 42.86% of actual sales (1,500 / 3,500)",
+    "m": 2
+   },
+   {
+    "p": "Any limitation, e.g. assumes constant selling price and variable cost per unit",
+    "m": 1
+   },
+   {
+    "p": "Any second limitation, e.g. assumes costs are linear and fixed costs stay fixed over the range",
+    "m": 1
+   },
+   {
+    "p": "Any third limitation, e.g. difficult with several products or a changing sales mix",
+    "m": 1
+   }
+  ],
+  "trap": "Contribution = 500 - 300 = 200 per unit (40% of sales). Break-even = 400,000 / 200 = 2,000 units (N1,000,000). Target 600,000 / 200 = 3,000 units. Margin of safety = 3,500 - 2,000 = 1,500 units = 42.86% of actual sales. The percentage is of ACTUAL (or budgeted) sales, not of break-even sales."
+ },
+ {
+  "id": "ican-ma-w002",
+  "type": "written",
+  "paper": "ma",
+  "topic": "E",
+  "title": "Direct material variances",
+  "marks": 20,
+  "q": "Standard cost information for a product is: 2 kg of material at ₦150 a kg per unit.\n\nIn the period, 1,100 units were produced. The company used 2,420 kg of material, which cost ₦375,100.\n\nRequired:\n(a) Calculate the material price variance. (5 marks)\n(b) Calculate the material usage variance. (5 marks)\n(c) Calculate the total material variance and show how it reconciles to your answers in (a) and (b). (2 marks)\n(d) Suggest two possible causes of the adverse price variance and two possible causes of the adverse usage variance. (8 marks)",
+  "guide": [
+   {
+    "p": "Actual cost ₦375,100 compared with actual quantity at standard price (2,420 x 150 = ₦363,000)",
+    "m": 3
+   },
+   {
+    "p": "Price variance ₦12,100 adverse",
+    "m": 2
+   },
+   {
+    "p": "Standard quantity for actual output 2,200 kg (1,100 x 2)",
+    "m": 2
+   },
+   {
+    "p": "Excess usage 220 kg",
+    "m": 1
+   },
+   {
+    "p": "Usage variance 220 x 150 = ₦33,000 adverse",
+    "m": 2
+   },
+   {
+    "p": "Total variance ₦45,100 adverse (standard cost of output ₦330,000 against actual ₦375,100), equal to 12,100 + 33,000",
+    "m": 2
+   },
+   {
+    "p": "Cause of adverse price variance, e.g. supplier price increase or inflation",
+    "m": 2
+   },
+   {
+    "p": "Second cause of adverse price variance, e.g. buying smaller quantities, urgent purchases or lost discounts",
+    "m": 2
+   },
+   {
+    "p": "Cause of adverse usage variance, e.g. wastage, theft or poor quality materials",
+    "m": 2
+   },
+   {
+    "p": "Second cause of adverse usage variance, e.g. inexperienced labour or faulty machinery",
+    "m": 2
+   }
+  ],
+  "trap": "Standard cost of 1,100 units = 2,200 kg x 150 = 330,000. Price variance = 363,000 - 375,100 = 12,100 adverse. Usage variance = (2,200 - 2,420) x 150 = 33,000 adverse. Total = 330,000 - 375,100 = 45,100 adverse. The usual error is using actual quantity for the usage variance instead of the standard quantity for actual output."
+ },
+ {
+  "id": "ican-ma-m016",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "Which of the following is a difference between management accounting and financial accounting?",
+  "o": [
+   "Management accounts are prepared mainly for internal users and need not follow accounting standards",
+   "Management accounts must be published and audited",
+   "Financial accounts are prepared only for managers",
+   "Management accounts only report the past"
+  ],
+  "a": 0,
+  "e": "Financial accounts are prepared mainly for external users under reporting standards. Management accounts serve internal decision-making and can take any useful format."
+ },
+ {
+  "id": "ican-ma-m017",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "A cost centre is:",
+  "o": [
+   "A location, function or activity for which costs are collected",
+   "A department that earns profit",
+   "A fixed asset used in production",
+   "A type of overhead"
+  ],
+  "a": 0,
+  "e": "A cost centre is a unit for which costs are accumulated, such as a department or machine."
+ },
+ {
+  "id": "ican-ma-m018",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "Annual demand for an item is 4,000 units, the ordering cost is ₦50 an order and the holding cost is ₦10 per unit a year. What is the economic order quantity?",
+  "o": [
+   "200 units",
+   "400 units",
+   "100 units",
+   "2,000 units"
+  ],
+  "a": 0,
+  "e": "EOQ = square root of (2 x 4,000 x 50 / 10) = square root of 40,000 = 200 units.",
+  "trap": "Use 2 x demand x ordering cost divided by holding cost, then take the square root."
+ },
+ {
+  "id": "ican-ma-m019",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "A business starts the month with cash of ₦20,000, receives ₦150,000 and pays out ₦130,000. What is the closing cash balance in the cash budget?",
+  "o": [
+   "₦40,000",
+   "₦0",
+   "₦300,000",
+   "₦20,000"
+  ],
+  "a": 0,
+  "e": "Closing cash = opening cash + receipts - payments = 20,000 + 150,000 - 130,000 = 40,000."
+ },
+ {
+  "id": "ican-ma-m020",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "Zero-based budgeting means that:",
+  "o": [
+   "Every activity must be justified afresh each period",
+   "The budget is based on last year's figures plus inflation",
+   "No budget is prepared",
+   "Costs are set to zero"
+  ],
+  "a": 0,
+  "e": "In zero-based budgeting each activity starts from nothing and must be justified, rather than being carried forward from last year."
+ },
+ {
+  "id": "ican-ma-m021",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "The standard labour rate is ₦200 an hour. The company paid ₦220,000 for 1,000 hours actually worked. What is the labour rate variance?",
+  "o": [
+   "₦20,000 adverse",
+   "₦20,000 favourable",
+   "₦200,000 adverse",
+   "₦2,000 adverse"
+  ],
+  "a": 0,
+  "e": "Actual rate = 220,000 / 1,000 = 220 an hour. (200 - 220) x 1,000 = 20,000 adverse."
+ },
+ {
+  "id": "ican-ma-m022",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "Which of the following is a possible cause of an adverse material usage variance?",
+  "o": [
+   "Poor-quality materials causing extra waste",
+   "Buying materials at a discount",
+   "Using a cheaper supplier",
+   "A fall in material prices"
+  ],
+  "a": 0,
+  "e": "Poor-quality materials or careless handling can increase the quantity used. The other options affect price, not usage."
+ },
+ {
+  "id": "ican-ma-m023",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A company has already spent ₦100,000 on a machine and is deciding whether to use it for a new order. How should the ₦100,000 be treated in the decision?",
+  "o": [
+   "Ignored, because it is a sunk cost",
+   "Included, because it is a past cost",
+   "Included at half its value",
+   "Treated as a future cash flow"
+  ],
+  "a": 0,
+  "e": "A sunk cost has already been incurred and cannot be changed by the decision, so it is not relevant."
+ },
+ {
+  "id": "ican-ma-m024",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "Machine hours are limited. Product X earns ₦20 contribution per unit and uses 2 machine hours. Product Y earns ₦24 per unit and uses 4 machine hours. Which should be made first?",
+  "o": [
+   "X, with ₦10 contribution per hour",
+   "Y, with ₦24 contribution per unit",
+   "Y, with ₦6 contribution per hour",
+   "Both are equal"
+  ],
+  "a": 0,
+  "e": "Rank by contribution per scarce hour: X = 20 / 2 = 10; Y = 24 / 4 = 6. X is produced first.",
+  "trap": "Rank by contribution per unit of the limiting factor, not per unit of product."
+ },
+ {
+  "id": "ican-ma-m025",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "Fixed costs are ₦200,000 and the contribution to sales ratio is 40%. What is the break-even sales revenue?",
+  "o": [
+   "₦500,000",
+   "₦80,000",
+   "₦200,000",
+   "₦800,000"
+  ],
+  "a": 0,
+  "e": "Break-even revenue = fixed costs / contribution to sales ratio = 200,000 / 0.40 = 500,000."
+ },
+ {
+  "id": "ican-ma-w003",
+  "type": "written",
+  "paper": "ma",
+  "topic": "C",
+  "title": "Job costing and overhead absorption",
+  "marks": 20,
+  "q": "Okafor Fabricators uses job costing. Budgeted production overheads for the year are ₦1,800,000 and budgeted direct labour hours are 6,000. Overheads are absorbed on direct labour hours.\n\nJob 101 used direct materials of ₦150,000 and 40 direct labour hours at ₦600 an hour. Non-production overheads are added at 20% of production cost. The company adds a mark-up of 25% on total cost to find the selling price.\n\nDuring the year actual overheads were ₦1,950,000 and actual direct labour hours were 6,300.\n\nRequired:\n(a) Calculate the overhead absorption rate. (3 marks)\n(b) Prepare the cost and selling price of Job 101. (10 marks)\n(c) Calculate the overhead absorbed in the year and the under- or over-absorption, and state how it is treated. (5 marks)\n(d) State one reason why overheads may be under-absorbed. (2 marks)",
+  "guide": [
+   {
+    "p": "Overhead absorption rate ₦300 per labour hour (1,800,000 / 6,000)",
+    "m": 3
+   },
+   {
+    "p": "Direct materials ₦150,000",
+    "m": 1
+   },
+   {
+    "p": "Direct labour ₦24,000 (40 x 600)",
+    "m": 1
+   },
+   {
+    "p": "Overhead absorbed ₦12,000 (40 x 300)",
+    "m": 1
+   },
+   {
+    "p": "Production cost ₦186,000",
+    "m": 1
+   },
+   {
+    "p": "Non-production overheads ₦37,200 (20% x 186,000)",
+    "m": 2
+   },
+   {
+    "p": "Total cost ₦223,200",
+    "m": 1
+   },
+   {
+    "p": "Mark-up ₦55,800 (25% x 223,200)",
+    "m": 2
+   },
+   {
+    "p": "Selling price ₦279,000",
+    "m": 1
+   },
+   {
+    "p": "Overhead absorbed in the year ₦1,890,000 (6,300 x 300)",
+    "m": 2
+   },
+   {
+    "p": "Under-absorbed by ₦60,000 (1,950,000 - 1,890,000)",
+    "m": 2
+   },
+   {
+    "p": "Under-absorption charged to profit or loss as an extra expense",
+    "m": 1
+   },
+   {
+    "p": "Reason, e.g. actual overheads higher than budget or actual hours lower than budget",
+    "m": 2
+   }
+  ],
+  "trap": "Absorb on ACTUAL hours (6,300), not budgeted hours (6,000), when finding the amount absorbed."
+ },
+ {
+  "id": "ican-ma-w004",
+  "type": "written",
+  "paper": "ma",
+  "topic": "D",
+  "title": "Preparing a cash budget",
+  "marks": 20,
+  "q": "Delta Supplies has this forecast information. Cash at 1 January is ₦80,000.\n\nSales: December ₦300,000 (actual); January ₦400,000; February ₦500,000; March ₦600,000. 60% of sales are received in the month of sale and 40% in the following month.\nPurchases: December ₦200,000; January ₦250,000; February ₦300,000; March ₦350,000. Purchases are paid for in the month after purchase.\nWages: ₦100,000 a month. Overheads: ₦60,000 a month, which includes depreciation of ₦10,000.\nEquipment costing ₦150,000 will be bought and paid for in February.\n\nRequired:\n(a) Prepare a cash budget for January to March showing the closing cash balance each month. (15 marks)\n(b) Explain why depreciation is excluded. (2 marks)\n(c) State two benefits of preparing a cash budget. (3 marks)",
+  "guide": [
+   {
+    "p": "January receipts ₦360,000",
+    "m": 2
+   },
+   {
+    "p": "February receipts ₦460,000",
+    "m": 2
+   },
+   {
+    "p": "March receipts ₦560,000",
+    "m": 2
+   },
+   {
+    "p": "January payments ₦350,000",
+    "m": 2
+   },
+   {
+    "p": "February payments ₦550,000 (including equipment)",
+    "m": 2
+   },
+   {
+    "p": "March payments ₦450,000",
+    "m": 2
+   },
+   {
+    "p": "Closing cash: January ₦90,000",
+    "m": 1
+   },
+   {
+    "p": "Closing cash: February ₦0",
+    "m": 1
+   },
+   {
+    "p": "Closing cash: March ₦110,000",
+    "m": 1
+   },
+   {
+    "p": "Depreciation is not a cash flow; it is an accounting entry only",
+    "m": 2
+   },
+   {
+    "p": "Benefit 1, e.g. shows shortfalls early so finance can be arranged",
+    "m": 2
+   },
+   {
+    "p": "Benefit 2, e.g. helps plan surpluses and supports control against actual results",
+    "m": 1
+   }
+  ],
+  "trap": "Cash is received and paid in different months from the sale or purchase. Using the month of sale or purchase is the usual mistake."
+ },
+ {
+  "id": "ican-ma-w005",
+  "type": "written",
+  "paper": "ma",
+  "topic": "F",
+  "title": "Limiting factor: product mix",
+  "marks": 20,
+  "q": "Quest Ltd makes three products. Machine hours are limited to 1,000 a month. Fixed costs are ₦15,000 a month.\n\nProduct A: selling price ₦100, variable cost ₦60, 2 machine hours a unit, maximum demand 200 units.\nProduct B: selling price ₦150, variable cost ₦90, 4 machine hours a unit, maximum demand 150 units.\nProduct C: selling price ₦90, variable cost ₦55, 1 machine hour a unit, maximum demand 300 units.\n\nRequired:\n(a) Calculate the contribution per unit of each product. (3 marks)\n(b) Calculate the contribution per machine hour and rank the products. (5 marks)\n(c) Prepare the production plan that maximises profit and find the total contribution and the profit. (8 marks)\n(d) Explain what is meant by a limiting factor and state one assumption of this analysis. (4 marks)",
+  "guide": [
+   {
+    "p": "Contribution per unit: A ₦40",
+    "m": 1
+   },
+   {
+    "p": "Contribution per unit: B ₦60",
+    "m": 1
+   },
+   {
+    "p": "Contribution per unit: C ₦35",
+    "m": 1
+   },
+   {
+    "p": "Contribution per hour: A ₦20, B ₦15, C ₦35",
+    "m": 3
+   },
+   {
+    "p": "Ranking C, then A, then B",
+    "m": 2
+   },
+   {
+    "p": "Make 300 units of C (300 hours)",
+    "m": 1
+   },
+   {
+    "p": "Make 200 units of A (400 hours)",
+    "m": 1
+   },
+   {
+    "p": "Make 75 units of B with the remaining 300 hours",
+    "m": 2
+   },
+   {
+    "p": "Total contribution ₦23,000",
+    "m": 2
+   },
+   {
+    "p": "Profit ₦8,000 after fixed costs of ₦15,000",
+    "m": 2
+   },
+   {
+    "p": "Limiting factor: a scarce resource that restricts output",
+    "m": 2
+   },
+   {
+    "p": "Assumption, e.g. contribution per unit and hours per unit are constant, fixed costs unchanged",
+    "m": 2
+   }
+  ],
+  "trap": "Rank by contribution per machine hour, not per unit. Product B has the highest contribution per unit but the lowest per hour."
+ },
+ {
+  "id": "ican-ma-w006",
+  "type": "written",
+  "paper": "ma",
+  "topic": "B",
+  "title": "Inventory valuation: FIFO and weighted average",
+  "marks": 20,
+  "q": "A store records these movements of one material.\n\n1 Jan: opening inventory 100 units at ₦20 a unit.\n5 Jan: bought 200 units at ₦23 a unit.\n8 Jan: issued 150 units.\n12 Jan: bought 300 units at ₦26 a unit.\n15 Jan: issued 250 units.\n\nRequired:\n(a) Using FIFO, calculate the cost of each issue and the value of closing inventory. (8 marks)\n(b) Using the weighted average cost of all units available in the month, calculate the cost of issues and the value of closing inventory. (7 marks)\n(c) State which method gives the higher profit when prices are rising, and why. (3 marks)\n(d) State one advantage of FIFO and one of weighted average. (2 marks)",
+  "guide": [
+   {
+    "p": "FIFO: 8 January issue ₦3,150 (100 x 20 + 50 x 23)",
+    "m": 3
+   },
+   {
+    "p": "FIFO: 15 January issue ₦6,050 (150 x 23 + 100 x 26)",
+    "m": 3
+   },
+   {
+    "p": "FIFO: closing inventory ₦5,200 (200 x 26)",
+    "m": 2
+   },
+   {
+    "p": "Average cost ₦24 (14,400 / 600 units)",
+    "m": 3
+   },
+   {
+    "p": "Cost of issues ₦9,600 (400 x 24)",
+    "m": 2
+   },
+   {
+    "p": "Closing inventory ₦4,800 (200 x 24)",
+    "m": 2
+   },
+   {
+    "p": "FIFO gives the higher profit: cost of issues ₦9,200 against ₦9,600",
+    "m": 3
+   },
+   {
+    "p": "Advantage of FIFO, e.g. closing inventory reflects recent prices",
+    "m": 1
+   },
+   {
+    "p": "Advantage of weighted average, e.g. smooths price changes and is simple",
+    "m": 1
+   }
+  ],
+  "trap": "FIFO issues the oldest, cheapest units first, so in rising prices the cost of sales is lower and profit is higher."
+ }
+]

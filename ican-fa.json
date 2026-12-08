@@ -1,0 +1,782 @@
+[
+ {
+  "id": "ican-fa-m001",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Which accounting assumption says a business will continue in operation for the foreseeable future?",
+  "o": [
+   "Going concern",
+   "Prudence",
+   "Materiality",
+   "Accruals"
+  ],
+  "a": 0,
+  "e": "The going concern assumption underlies the preparation of financial statements: the entity is expected to keep operating and not be liquidated.",
+  "trap": "Do not confuse going concern (continuity) with prudence (caution in estimates)."
+ },
+ {
+  "id": "ican-fa-m002",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Under the IFRS Conceptual Framework, the two fundamental qualitative characteristics of useful financial information are:",
+  "o": [
+   "Relevance and faithful representation",
+   "Comparability and timeliness",
+   "Understandability and verifiability",
+   "Prudence and materiality"
+  ],
+  "a": 0,
+  "e": "Relevance and faithful representation are fundamental. Comparability, verifiability, timeliness and understandability only enhance usefulness."
+ },
+ {
+  "id": "ican-fa-m003",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "A business buys equipment for cash. Which entry is correct?",
+  "o": [
+   "Dr Equipment, Cr Cash",
+   "Dr Cash, Cr Equipment",
+   "Dr Purchases, Cr Cash",
+   "Dr Equipment, Cr Capital"
+  ],
+  "a": 0,
+  "e": "Equipment (an asset) increases, so it is debited. Cash (an asset) decreases, so it is credited.",
+  "trap": "Equipment is a non-current asset, not \"purchases\", which is for goods for resale."
+ },
+ {
+  "id": "ican-fa-m004",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "A credit customer pays an invoice in cash. Which entry is correct?",
+  "o": [
+   "Dr Cash, Cr Receivables",
+   "Dr Receivables, Cr Cash",
+   "Dr Sales, Cr Cash",
+   "Dr Cash, Cr Sales"
+  ],
+  "a": 0,
+  "e": "Cash increases (debit) and receivables decrease (credit). The sale was already recorded when the goods were supplied on credit.",
+  "trap": "Recording the receipt as a new sale double counts revenue."
+ },
+ {
+  "id": "ican-fa-m005",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "The owner takes goods from the business for personal use. Which entry is correct?",
+  "o": [
+   "Dr Drawings, Cr Purchases",
+   "Dr Purchases, Cr Drawings",
+   "Dr Capital, Cr Drawings",
+   "Dr Sales, Cr Drawings"
+  ],
+  "a": 0,
+  "e": "Drawings increase (debit) and the goods taken reduce purchases (credit)."
+ },
+ {
+  "id": "ican-fa-m006",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "The cash book shows a balance of ₦150,000. Bank charges of ₦5,000 on the bank statement are not yet in the cash book, and cheques of ₦30,000 issued have not yet been presented. What balance does the bank statement show?",
+  "o": [
+   "₦175,000",
+   "₦115,000",
+   "₦180,000",
+   "₦185,000"
+  ],
+  "a": 0,
+  "e": "Adjusted cash book = 150,000 - 5,000 = 145,000. Unpresented cheques have reduced the cash book but not yet the bank, so the bank statement shows 145,000 + 30,000 = 175,000.",
+  "trap": "Adjust the cash book for items the bank knows about first; then reconcile timing differences."
+ },
+ {
+  "id": "ican-fa-m007",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "Which item is recorded on the CREDIT side of the receivables ledger control account?",
+  "o": [
+   "Credit sales to customers",
+   "Cash received from customers",
+   "Dishonoured cheques from customers",
+   "Interest charged on overdue accounts"
+  ],
+  "a": 1,
+  "e": "Cash received reduces receivables, so it is a credit. The other items increase receivables (debits)."
+ },
+ {
+  "id": "ican-fa-m008",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A machine costs ₦1,200,000, has an estimated residual value of ₦200,000 and a useful life of 5 years. What is the annual straight-line depreciation charge?",
+  "o": [
+   "₦240,000",
+   "₦200,000",
+   "₦1,000,000",
+   "₦166,667"
+  ],
+  "a": 1,
+  "e": "Straight-line depreciation = (cost - residual value) / useful life = (1,200,000 - 200,000) / 5 = 200,000.",
+  "trap": "Forgetting to deduct the residual value gives 240,000."
+ },
+ {
+  "id": "ican-fa-m009",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "An asset costing ₦500,000 is depreciated at 20% a year on the reducing balance method. What is the depreciation charge for the second year?",
+  "o": [
+   "₦100,000",
+   "₦80,000",
+   "₦90,000",
+   "₦400,000"
+  ],
+  "a": 1,
+  "e": "Year 1: 20% x 500,000 = 100,000, leaving a carrying amount of 400,000. Year 2: 20% x 400,000 = 80,000."
+ },
+ {
+  "id": "ican-fa-m010",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "Trade receivables at the year-end are ₦800,000 and the allowance for receivables is to be 5% of this. The existing allowance is ₦25,000. What is the charge to profit or loss for the year?",
+  "o": [
+   "₦40,000",
+   "₦15,000",
+   "₦25,000",
+   "₦65,000"
+  ],
+  "a": 1,
+  "e": "Required allowance = 5% x 800,000 = 40,000. The existing allowance is 25,000, so the increase of 15,000 is charged to profit or loss.",
+  "trap": "Only the change in the allowance is charged, not the whole closing allowance."
+ },
+ {
+  "id": "ican-fa-m011",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "An item of inventory cost ₦500. It can be sold for ₦650, but selling costs of ₦200 would be incurred. At what value should it be included in inventory under IAS 2?",
+  "o": [
+   "₦500",
+   "₦650",
+   "₦450",
+   "₦200"
+  ],
+  "a": 2,
+  "e": "IAS 2 requires inventory at the lower of cost and net realisable value (NRV). NRV = 650 - 200 = 450, which is lower than cost of 500, so the item is valued at 450.",
+  "trap": "NRV is selling price less costs to sell, not the selling price."
+ },
+ {
+  "id": "ican-fa-m012",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "On 1 October a company paid ₦120,000 for insurance covering the next 12 months. Its year-end is 31 December. What is the prepayment at the year-end?",
+  "o": [
+   "₦30,000",
+   "₦90,000",
+   "₦120,000",
+   "₦40,000"
+  ],
+  "a": 1,
+  "e": "Three months (October to December) have been used. Nine months remain: 9/12 x 120,000 = 90,000."
+ },
+ {
+  "id": "ican-fa-m013",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "Opening inventory was ₦200,000, purchases ₦1,300,000 and closing inventory ₦300,000. All sales are made at a mark-up of 25% on cost. What were the sales?",
+  "o": [
+   "₦1,500,000",
+   "₦1,560,000",
+   "₦1,600,000",
+   "₦1,200,000"
+  ],
+  "a": 0,
+  "e": "Cost of sales = 200,000 + 1,300,000 - 300,000 = 1,200,000. With a 25% mark-up on cost, sales = 1,200,000 x 125% = 1,500,000.",
+  "trap": "Mark-up is on cost; margin is on sales. Dividing by 75% (the margin approach) gives 1,600,000, which is wrong here."
+ },
+ {
+  "id": "ican-fa-m014",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "Partners A and B share profits 3:2. Profit for the year is ₦500,000. What is A's share?",
+  "o": [
+   "₦300,000",
+   "₦200,000",
+   "₦250,000",
+   "₦150,000"
+  ],
+  "a": 0,
+  "e": "A receives 3/5 x 500,000 = 300,000."
+ },
+ {
+  "id": "ican-fa-m015",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "In the financial statements of a not-for-profit entity such as a club, the accumulated fund corresponds to which item in a trading business?",
+  "o": [
+   "Capital (owners' equity)",
+   "Drawings",
+   "Receivables",
+   "Revenue"
+  ],
+  "a": 0,
+  "e": "The accumulated fund represents the net assets built up by the entity, in the same way that capital represents the owner's equity in a business."
+ },
+ {
+  "id": "ican-fa-m016",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Sales were ₦900,000. Opening inventory was ₦100,000, purchases ₦600,000 and closing inventory ₦150,000. What is the gross profit?",
+  "o": [
+   "₦350,000",
+   "₦300,000",
+   "₦450,000",
+   "₦400,000"
+  ],
+  "a": 0,
+  "e": "Cost of sales = 100,000 + 600,000 - 150,000 = 550,000. Gross profit = 900,000 - 550,000 = 350,000."
+ },
+ {
+  "id": "ican-fa-m017",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Proceeds from issuing new shares appear in the statement of cash flows under:",
+  "o": [
+   "Operating activities",
+   "Investing activities",
+   "Financing activities",
+   "They are not shown"
+  ],
+  "a": 2,
+  "e": "Raising finance from owners is a financing activity."
+ },
+ {
+  "id": "ican-fa-m018",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "G",
+  "q": "Which of the following is an advantage of a computerised accounting system?",
+  "o": [
+   "Automatic posting reduces posting errors and speeds up reporting",
+   "It removes the need for any internal controls",
+   "It makes fraud impossible",
+   "Staff need no training to use it"
+  ],
+  "a": 0,
+  "e": "Automatic posting and report generation save time and reduce clerical errors. Computerised systems still need controls and trained staff, and do not remove fraud risk."
+ },
+ {
+  "id": "ican-fa-m019",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "G",
+  "q": "Which control best protects an accounting system against unauthorised access?",
+  "o": [
+   "User passwords and role-based access rights",
+   "Printing all reports each day",
+   "Using a larger monitor",
+   "Entering transactions twice"
+  ],
+  "a": 0,
+  "e": "Passwords and access rights limit who can view or change data. Backups protect against loss, not against unauthorised access."
+ },
+ {
+  "id": "ican-fa-w001",
+  "type": "written",
+  "paper": "fa",
+  "topic": "F",
+  "title": "Ngozi Trading: preparing the profit or loss account",
+  "marks": 20,
+  "q": "Ngozi Trading is a sole trader. The following balances were extracted for the year ended 31 December:\n\nSales ₦2,400,000; Purchases ₦1,500,000; Opening inventory ₦200,000; Carriage inwards ₦20,000; Rent ₦120,000; Salaries ₦300,000; Insurance ₦60,000.\n\nAdditional information:\n1. Closing inventory was ₦250,000.\n2. Rent of ₦20,000 was paid in advance.\n3. Salaries of ₦40,000 were owing at the year-end.\n4. Depreciation of equipment for the year is ₦50,000.\n\nRequired:\n(a) Prepare the statement of profit or loss of Ngozi Trading for the year ended 31 December. (15 marks)\n(b) Explain how accrued expenses and prepaid expenses are treated in financial statements, and the accounting concept behind them. (5 marks)",
+  "guide": [
+   {
+    "p": "Sales ₦2,400,000 shown as revenue",
+    "m": 1
+   },
+   {
+    "p": "Opening inventory ₦200,000 and purchases ₦1,500,000 included in cost of sales",
+    "m": 1
+   },
+   {
+    "p": "Carriage inwards ₦20,000 treated as part of cost of purchases",
+    "m": 1
+   },
+   {
+    "p": "Closing inventory ₦250,000 deducted",
+    "m": 1
+   },
+   {
+    "p": "Cost of sales ₦1,470,000",
+    "m": 1
+   },
+   {
+    "p": "Gross profit ₦930,000",
+    "m": 1
+   },
+   {
+    "p": "Rent adjusted for prepayment: ₦100,000",
+    "m": 2
+   },
+   {
+    "p": "Salaries adjusted for accrual: ₦340,000",
+    "m": 2
+   },
+   {
+    "p": "Insurance ₦60,000",
+    "m": 1
+   },
+   {
+    "p": "Depreciation ₦50,000 as an expense",
+    "m": 1
+   },
+   {
+    "p": "Total expenses ₦550,000",
+    "m": 1
+   },
+   {
+    "p": "Net profit ₦380,000",
+    "m": 1
+   },
+   {
+    "p": "Statement properly headed and set out (trading section, then expenses)",
+    "m": 1
+   },
+   {
+    "p": "Accrued expense: incurred but unpaid, added to the expense and shown as a current liability",
+    "m": 2
+   },
+   {
+    "p": "Prepaid expense: paid in advance, deducted from the expense and shown as a current asset",
+    "m": 2
+   },
+   {
+    "p": "Linked to the accruals concept (match expenses to the period in which they are incurred)",
+    "m": 1
+   }
+  ],
+  "trap": "Cost of sales: 200,000 + 1,500,000 + 20,000 - 250,000 = 1,470,000. Gross profit = 2,400,000 - 1,470,000 = 930,000. Expenses: rent 100,000 + salaries 340,000 + insurance 60,000 + depreciation 50,000 = 550,000. Net profit = 380,000. A common slip is to forget carriage inwards belongs in cost of sales, not in expenses."
+ },
+ {
+  "id": "ican-fa-w002",
+  "type": "written",
+  "paper": "fa",
+  "topic": "E",
+  "title": "Ade and Bola: partnership appropriation",
+  "marks": 20,
+  "q": "Ade and Bola are in partnership. Their capital balances are ₦1,000,000 (Ade) and ₦500,000 (Bola). The partnership agreement provides that:\n- interest on capital is allowed at 10% a year;\n- Bola is entitled to a salary of ₦100,000 a year; and\n- any remaining profit is shared between Ade and Bola in the ratio 3:2.\n\nThe profit for the year was ₦900,000.\n\nRequired:\n(a) Prepare the appropriation account for the year, showing the total share of each partner. (14 marks)\n(b) State three matters that a partnership agreement should normally cover. (6 marks)",
+  "guide": [
+   {
+    "p": "Interest on capital: Ade ₦100,000",
+    "m": 2
+   },
+   {
+    "p": "Interest on capital: Bola ₦50,000",
+    "m": 2
+   },
+   {
+    "p": "Salary to Bola ₦100,000",
+    "m": 2
+   },
+   {
+    "p": "Residual profit ₦650,000 (900,000 - 250,000)",
+    "m": 2
+   },
+   {
+    "p": "Ade's share of residual ₦390,000",
+    "m": 2
+   },
+   {
+    "p": "Bola's share of residual ₦260,000",
+    "m": 2
+   },
+   {
+    "p": "Total to Ade ₦490,000",
+    "m": 1
+   },
+   {
+    "p": "Total to Bola ₦410,000",
+    "m": 1
+   },
+   {
+    "p": "Any first matter, e.g. profit-sharing ratio",
+    "m": 2
+   },
+   {
+    "p": "Any second matter, e.g. interest on capital and drawings, partners' salaries",
+    "m": 2
+   },
+   {
+    "p": "Any third matter, e.g. admission, retirement or dissolution procedures; capital contributions; roles and decision-making",
+    "m": 2
+   }
+  ],
+  "trap": "Interest and salary come first; only the remainder is shared in the ratio 3:2. Sharing the whole 900,000 in 3:2 is the usual mistake."
+ },
+ {
+  "id": "ican-fa-m020",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "Goods bought on credit are returned to the supplier. Which entry is correct?",
+  "o": [
+   "Dr Payables, Cr Purchase returns",
+   "Dr Purchase returns, Cr Payables",
+   "Dr Receivables, Cr Sales returns",
+   "Dr Cash, Cr Purchases"
+  ],
+  "a": 0,
+  "e": "The business owes the supplier less, so payables are debited. The goods returned are recorded as purchase returns (credit)."
+ },
+ {
+  "id": "ican-fa-m021",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "A bank statement shows a credit balance of ₦200,000. Cheques issued of ₦40,000 have not been presented and lodgements of ₦25,000 have not yet been credited by the bank. What is the adjusted cash book balance?",
+  "o": [
+   "₦185,000",
+   "₦265,000",
+   "₦235,000",
+   "₦165,000"
+  ],
+  "a": 0,
+  "e": "Start with the bank balance, deduct unpresented cheques and add uncredited lodgements: 200,000 - 40,000 + 25,000 = 185,000.",
+  "trap": "Unpresented cheques are deducted from the bank statement balance; uncredited lodgements are added."
+ },
+ {
+  "id": "ican-fa-m022",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A customer who owes ₦30,000 is declared bankrupt and the debt is to be written off as irrecoverable. Which entry is correct?",
+  "o": [
+   "Dr Irrecoverable debts expense, Cr Receivables",
+   "Dr Receivables, Cr Irrecoverable debts expense",
+   "Dr Cash, Cr Receivables",
+   "Dr Allowance for receivables, Cr Sales"
+  ],
+  "a": 0,
+  "e": "The loss is an expense (debit) and the receivable no longer exists, so receivables are credited."
+ },
+ {
+  "id": "ican-fa-m023",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A machine cost ₦800,000 and has accumulated depreciation of ₦500,000. It is sold for ₦350,000. What is the profit or loss on disposal?",
+  "o": [
+   "₦50,000 profit",
+   "₦50,000 loss",
+   "₦300,000 profit",
+   "₦450,000 loss"
+  ],
+  "a": 0,
+  "e": "Net book value = 800,000 - 500,000 = 300,000. Proceeds of 350,000 exceed this by 50,000, which is a profit.",
+  "trap": "Compare proceeds with net book value, not with original cost."
+ },
+ {
+  "id": "ican-fa-m024",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "A sole trader had net assets of ₦500,000 at the start of the year and ₦800,000 at the end. During the year he took drawings of ₦100,000 and introduced new capital of ₦50,000. What was the profit for the year?",
+  "o": [
+   "₦350,000",
+   "₦300,000",
+   "₦250,000",
+   "₦450,000"
+  ],
+  "a": 0,
+  "e": "Profit = closing net assets - opening net assets + drawings - capital introduced = 800,000 - 500,000 + 100,000 - 50,000 = 350,000."
+ },
+ {
+  "id": "ican-fa-m025",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Which of the following is a current liability in the statement of financial position?",
+  "o": [
+   "Bank overdraft",
+   "Plant and machinery",
+   "Closing inventory",
+   "Share capital"
+  ],
+  "a": 0,
+  "e": "A bank overdraft is repayable on demand, so it is a current liability. Plant is a non-current asset, inventory is a current asset and share capital is equity."
+ },
+ {
+  "id": "ican-fa-m026",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "G",
+  "q": "Which of the following is a benefit of cloud-based accounting software?",
+  "o": [
+   "Records can be accessed from any location with an internet connection",
+   "It removes the need for any security measures",
+   "It never needs updating or backing up by the provider",
+   "It guarantees that every entry is correct"
+  ],
+  "a": 0,
+  "e": "Cloud software lets authorised users reach the records from anywhere. Security and accuracy of input still need controls."
+ },
+ {
+  "id": "ican-fa-w003",
+  "type": "written",
+  "paper": "fa",
+  "topic": "C",
+  "title": "Bank reconciliation",
+  "marks": 20,
+  "q": "Zuma Stores' cash book shows a debit (favourable) balance of ₦312,000 at 31 March. The bank statement shows a credit balance of ₦377,000. On comparing the two, you find that:\n1. Cheques issued of ₦130,000 have not yet been presented.\n2. Lodgements of ₦60,000 have not yet been credited by the bank.\n3. Bank charges of ₦8,000 appear only on the statement.\n4. A standing order of ₦15,000 for insurance appears only on the statement.\n5. A direct credit of ₦40,000 from a customer appears only on the statement.\n6. A customer's cheque for ₦22,000, lodged earlier, was dishonoured and appears only on the statement.\n\nRequired:\n(a) Update the cash book and state the adjusted balance. (6 marks)\n(b) Prepare a bank reconciliation statement as at 31 March. (7 marks)\n(c) Explain two reasons for preparing a bank reconciliation statement. (4 marks)\n(d) State the effect of the dishonoured cheque on the customer's account in the receivables ledger. (3 marks)",
+  "guide": [
+   {
+    "p": "Bank charges ₦8,000 deducted in the cash book",
+    "m": 1
+   },
+   {
+    "p": "Standing order ₦15,000 deducted in the cash book",
+    "m": 1
+   },
+   {
+    "p": "Direct credit ₦40,000 added in the cash book",
+    "m": 1
+   },
+   {
+    "p": "Dishonoured cheque ₦22,000 deducted in the cash book",
+    "m": 1
+   },
+   {
+    "p": "Adjusted cash book balance ₦307,000 (312,000 - 8,000 - 15,000 + 40,000 - 22,000)",
+    "m": 2
+   },
+   {
+    "p": "Reconciliation starts from the bank statement balance ₦377,000",
+    "m": 1
+   },
+   {
+    "p": "Unpresented cheques ₦130,000 deducted",
+    "m": 2
+   },
+   {
+    "p": "Uncredited lodgements ₦60,000 added",
+    "m": 2
+   },
+   {
+    "p": "Reconciled balance ₦307,000 agrees with the adjusted cash book",
+    "m": 2
+   },
+   {
+    "p": "Reason 1, e.g. detects errors or omissions in either record",
+    "m": 2
+   },
+   {
+    "p": "Reason 2, e.g. helps detect fraud and shows the true cash position",
+    "m": 2
+   },
+   {
+    "p": "Customer's account is debited again with ₦22,000 because the debt is still owed",
+    "m": 3
+   }
+  ],
+  "trap": "Items already in the cash book (unpresented cheques, uncredited lodgements) go in the reconciliation. Items only on the statement go in the cash book update. Mixing the two is the usual mistake."
+ },
+ {
+  "id": "ican-fa-w004",
+  "type": "written",
+  "paper": "fa",
+  "topic": "D",
+  "title": "Depreciation and disposal of a machine",
+  "marks": 20,
+  "q": "Bisi Ltd bought a machine on 1 January 2022 for ₦1,200,000. It has an estimated useful life of five years and a residual value of ₦200,000. The company uses the straight-line method and has a 31 December year-end. On 31 December 2024 the machine was sold for ₦500,000.\n\nRequired:\n(a) Calculate the annual depreciation charge and show the entry to record it. (5 marks)\n(b) Calculate the accumulated depreciation and net book value at 31 December 2024 before the sale. (4 marks)\n(c) Prepare the machine disposal account. (8 marks)\n(d) Explain why depreciation is charged. (3 marks)",
+  "guide": [
+   {
+    "p": "Annual depreciation ₦200,000",
+    "m": 2
+   },
+   {
+    "p": "Formula: (cost - residual value) / useful life",
+    "m": 1
+   },
+   {
+    "p": "Dr Depreciation expense, Cr Accumulated depreciation",
+    "m": 2
+   },
+   {
+    "p": "Accumulated depreciation ₦600,000 (3 years x 200,000)",
+    "m": 2
+   },
+   {
+    "p": "Net book value ₦600,000",
+    "m": 2
+   },
+   {
+    "p": "Cost ₦1,200,000 transferred to the disposal account (debit)",
+    "m": 2
+   },
+   {
+    "p": "Accumulated depreciation ₦600,000 transferred (credit)",
+    "m": 2
+   },
+   {
+    "p": "Proceeds ₦500,000 (credit)",
+    "m": 2
+   },
+   {
+    "p": "Loss on disposal ₦100,000, taken to profit or loss",
+    "m": 2
+   },
+   {
+    "p": "Depreciation allocates the cost of the asset over its useful life",
+    "m": 2
+   },
+   {
+    "p": "Matches the cost of using the asset with the revenue it helps earn (accruals)",
+    "m": 1
+   }
+  ],
+  "trap": "The loss is NBV 600,000 minus proceeds 500,000. Comparing proceeds with the original cost of 1,200,000 gives the wrong answer."
+ },
+ {
+  "id": "ican-fa-w005",
+  "type": "written",
+  "paper": "fa",
+  "topic": "E",
+  "title": "Sunrise Sports Club: income and expenditure",
+  "marks": 20,
+  "q": "Sunrise Sports Club had the following information for the year ended 31 December.\n\nSubscriptions: cash received during the year ₦640,000. Arrears at 1 January ₦40,000 and at 31 December ₦60,000. Subscriptions paid in advance at 1 January ₦20,000 and at 31 December ₦30,000.\n\nBar: takings ₦300,000; purchases ₦180,000; bar inventory ₦20,000 at 1 January and ₦30,000 at 31 December.\n\nOther items: groundsman's wages ₦250,000; electricity paid ₦90,000, with ₦10,000 owing at 31 December; depreciation ₦60,000.\n\nRequired:\n(a) Calculate the subscriptions income for the year. (5 marks)\n(b) Calculate the profit on the bar. (3 marks)\n(c) Prepare the income and expenditure account for the year. (9 marks)\n(d) State three differences between a receipts and payments account and an income and expenditure account. (3 marks)",
+  "guide": [
+   {
+    "p": "Opening arrears ₦40,000 deducted (relates to last year)",
+    "m": 1
+   },
+   {
+    "p": "Opening advance ₦20,000 added (relates to this year)",
+    "m": 1
+   },
+   {
+    "p": "Closing advance ₦30,000 deducted (relates to next year)",
+    "m": 1
+   },
+   {
+    "p": "Closing arrears ₦60,000 added (earned but not received)",
+    "m": 1
+   },
+   {
+    "p": "Subscriptions income ₦650,000",
+    "m": 1
+   },
+   {
+    "p": "Cost of bar sales ₦170,000 (20,000 + 180,000 - 30,000)",
+    "m": 2
+   },
+   {
+    "p": "Bar profit ₦130,000",
+    "m": 1
+   },
+   {
+    "p": "Account properly headed (\"for the year ended\")",
+    "m": 1
+   },
+   {
+    "p": "Total income ₦780,000 (650,000 + 130,000)",
+    "m": 2
+   },
+   {
+    "p": "Wages ₦250,000",
+    "m": 1
+   },
+   {
+    "p": "Electricity ₦100,000 (90,000 + 10,000)",
+    "m": 1
+   },
+   {
+    "p": "Depreciation ₦60,000",
+    "m": 1
+   },
+   {
+    "p": "Total expenditure ₦410,000",
+    "m": 1
+   },
+   {
+    "p": "Surplus ₦370,000",
+    "m": 2
+   },
+   {
+    "p": "Differences: one point each, e.g. cash basis versus accruals basis; capital items included or excluded; ends in a balance versus a surplus or deficit",
+    "m": 3
+   }
+  ],
+  "trap": "Each subscription adjustment has a direction. Adding opening arrears instead of deducting them is the most common slip."
+ },
+ {
+  "id": "ican-fa-w006",
+  "type": "written",
+  "paper": "fa",
+  "topic": "B",
+  "title": "Receivables control account",
+  "marks": 20,
+  "q": "The following information relates to the credit sales of Rapid Traders for the year ended 30 June:\n\nReceivables at 1 July ₦450,000 (debit); credit sales ₦2,100,000; cash received from customers ₦1,850,000; discounts allowed ₦30,000; goods returned by customers ₦70,000; irrecoverable debts written off ₦25,000; cheques dishonoured ₦15,000.\n\nRequired:\n(a) Prepare the receivables ledger control account and find the closing balance. (11 marks)\n(b) Explain two purposes of a control account. (4 marks)\n(c) Explain why the total of the individual receivables accounts may differ from the control account balance. (3 marks)\n(d) State one error that would not be revealed by a trial balance. (2 marks)",
+  "guide": [
+   {
+    "p": "Opening balance ₦450,000 on the debit side",
+    "m": 1
+   },
+   {
+    "p": "Credit sales ₦2,100,000 debited",
+    "m": 1
+   },
+   {
+    "p": "Dishonoured cheques ₦15,000 debited (the debt is owed again)",
+    "m": 2
+   },
+   {
+    "p": "Cash received ₦1,850,000 credited",
+    "m": 1
+   },
+   {
+    "p": "Discounts allowed ₦30,000 credited",
+    "m": 1
+   },
+   {
+    "p": "Sales returns ₦70,000 credited",
+    "m": 1
+   },
+   {
+    "p": "Irrecoverable debts ₦25,000 credited",
+    "m": 1
+   },
+   {
+    "p": "Closing balance ₦590,000",
+    "m": 3
+   },
+   {
+    "p": "Purpose 1, e.g. checks the arithmetical accuracy of the individual receivables accounts",
+    "m": 2
+   },
+   {
+    "p": "Purpose 2, e.g. gives management the total owed quickly and helps control against fraud",
+    "m": 2
+   },
+   {
+    "p": "Differences arise from errors in posting or totalling the individual accounts or the control account",
+    "m": 3
+   },
+   {
+    "p": "Any valid error, e.g. error of omission, commission, principle or compensating errors",
+    "m": 2
+   }
+  ],
+  "trap": "Dishonoured cheques increase what customers owe, so they are DEBITED to receivables. Crediting them is a common slip."
+ }
+]

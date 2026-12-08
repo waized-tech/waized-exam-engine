@@ -1,0 +1,708 @@
+[
+ {
+  "id": "ican-cbl-m001",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "A",
+  "q": "Which court is at the top of the court hierarchy in Nigeria?",
+  "o": [
+   "The Supreme Court",
+   "The Court of Appeal",
+   "The Federal High Court",
+   "The Magistrates' Court"
+  ],
+  "a": 0,
+  "e": "The Supreme Court is the highest court in Nigeria; the Court of Appeal is below it.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m002",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "A",
+  "q": "Statute law is law made by:",
+  "o": [
+   "The legislature",
+   "Judges alone",
+   "Arbitrators",
+   "Private companies"
+  ],
+  "a": 0,
+  "e": "Statutes (Acts) are made by the legislature. Judicial precedent comes from court decisions.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m003",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "B",
+  "q": "A registered company is, in principle, a legal person separate from its shareholders. This principle is called:",
+  "o": [
+   "Separate legal personality",
+   "Joint liability",
+   "Vicarious liability",
+   "Doctrine of ultra vires"
+  ],
+  "a": 0,
+  "e": "Separate legal personality (from Salomon v Salomon) means the company, not its members, owns its assets and owes its debts.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m004",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "B",
+  "q": "In a company limited by shares, a shareholder's liability is generally limited to:",
+  "o": [
+   "Any amount unpaid on the shares held",
+   "The whole of the company's debts",
+   "The value of the directors' assets",
+   "Nothing at all"
+  ],
+  "a": 0,
+  "e": "Members of a company limited by shares are liable only for any unpaid amount on their shares.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m005",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "B",
+  "q": "Partners in an ordinary (general) partnership generally have:",
+  "o": [
+   "Unlimited personal liability for the firm's debts",
+   "Liability limited to their capital",
+   "No liability at all",
+   "Liability only for their own acts"
+  ],
+  "a": 0,
+  "e": "In a general partnership, partners are personally liable for the debts of the firm without limit.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m006",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "B",
+  "q": "A company that cannot pay its debts as they fall due is said to be:",
+  "o": [
+   "Insolvent",
+   "Dormant",
+   "Incorporated",
+   "Ultra vires"
+  ],
+  "a": 0,
+  "e": "Inability to pay debts as they fall due indicates insolvency.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m007",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "C",
+  "q": "The \"guilty mind\" element of a crime is known as:",
+  "o": [
+   "Mens rea",
+   "Actus reus",
+   "Res ipsa loquitur",
+   "Novus actus"
+  ],
+  "a": 0,
+  "e": "Mens rea is the mental element; actus reus is the guilty act.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m008",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "C",
+  "q": "In criminal trials, the prosecution must generally prove its case:",
+  "o": [
+   "Beyond reasonable doubt",
+   "On a balance of probabilities",
+   "By a simple majority",
+   "To the judge's satisfaction only"
+  ],
+  "a": 0,
+  "e": "The criminal standard of proof is beyond reasonable doubt; the civil standard is the balance of probabilities.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m009",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "D",
+  "q": "Which of the following is NOT required for a valid simple contract?",
+  "o": [
+   "Registration with a court",
+   "Offer and acceptance",
+   "Consideration",
+   "Intention to create legal relations"
+  ],
+  "a": 0,
+  "e": "A simple contract needs agreement (offer and acceptance), consideration, intention to create legal relations and capacity. Registration with a court is not required.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m010",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "D",
+  "q": "Goods displayed in a shop window with a price tag are generally:",
+  "o": [
+   "An invitation to treat, not an offer",
+   "A binding offer that the buyer accepts by taking the goods",
+   "A guarantee of sale",
+   "A completed sale"
+  ],
+  "a": 0,
+  "e": "Displays are generally an invitation to treat: the customer makes the offer at the till and the shopkeeper may accept or refuse.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m011",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "D",
+  "q": "Consideration in the law of contract means:",
+  "o": [
+   "Something of value given or promised by each party",
+   "A written document",
+   "A deposit paid to a bank",
+   "A court order"
+  ],
+  "a": 0,
+  "e": "Consideration is the price or value that each party gives or promises in exchange.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m012",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "D",
+  "q": "A principal is generally bound by a contract made by an agent who acts:",
+  "o": [
+   "Within the agent's actual or apparent authority",
+   "Without the principal knowing anything about the agent",
+   "Only with a written power of attorney",
+   "For the agent's own purposes"
+  ],
+  "a": 0,
+  "e": "A principal is bound where the agent acts within actual or apparent authority.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m013",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "E",
+  "q": "A person who works under the employer's control and direction is generally working under:",
+  "o": [
+   "A contract of service (employment)",
+   "A contract for services (independent contractor)",
+   "A partnership agreement",
+   "A trust deed"
+  ],
+  "a": 0,
+  "e": "Control by the employer is a key test of a contract of service.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m014",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "F",
+  "q": "In a trust, the person who holds legal title to property for the benefit of others is the:",
+  "o": [
+   "Trustee",
+   "Beneficiary",
+   "Settlor",
+   "Guarantor"
+  ],
+  "a": 0,
+  "e": "The trustee holds the property for the beneficiaries; the settlor creates the trust.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m015",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "G",
+  "q": "Which alternative dispute resolution method ends in a binding decision made by a neutral third party?",
+  "o": [
+   "Arbitration",
+   "Negotiation",
+   "Mediation",
+   "Informal discussion"
+  ],
+  "a": 0,
+  "e": "An arbitrator makes a binding award. Negotiation and mediation depend on the parties agreeing.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-w001",
+  "type": "written",
+  "paper": "cbl",
+  "topic": "D",
+  "title": "Offer, counter-offer and acceptance",
+  "marks": 20,
+  "q": "On Monday, Tunde emailed Amaka offering to sell his generator for ₦450,000, with the offer open until Friday. On Thursday, Amaka replied: \"I will buy it for ₦400,000.\" Tunde refused. On Friday morning, Amaka emailed: \"I accept your offer to sell the generator for ₦450,000.\" Tunde replied that he had sold it to someone else.\n\nRequired:\n(a) State and explain the essential elements of a valid simple contract. (10 marks)\n(b) Advise whether a binding contract exists between Tunde and Amaka. (10 marks)",
+  "guide": [
+   {
+    "p": "Offer",
+    "m": 2
+   },
+   {
+    "p": "Acceptance",
+    "m": 2
+   },
+   {
+    "p": "Consideration",
+    "m": 2
+   },
+   {
+    "p": "Intention to create legal relations",
+    "m": 2
+   },
+   {
+    "p": "Capacity (and, where relevant, legality of purpose)",
+    "m": 2
+   },
+   {
+    "p": "Tunde's email as an offer, as distinct from an invitation to treat",
+    "m": 2
+   },
+   {
+    "p": "Amaka's Thursday reply as a counter-offer that rejects and so terminates the original offer",
+    "m": 3
+   },
+   {
+    "p": "Friday message therefore cannot accept an offer that no longer exists; it is a fresh offer that Tunde may refuse",
+    "m": 3
+   },
+   {
+    "p": "Conclusion: no binding contract between Tunde and Amaka",
+    "m": 2
+   }
+  ],
+  "trap": "The key move is spotting that Thursday's reply is a counter-offer, not a mere enquiry. Candidates lose marks by treating Friday's acceptance as valid because the offer was \"open until Friday\".",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-w002",
+  "type": "written",
+  "paper": "cbl",
+  "topic": "B",
+  "title": "Partnership and company compared",
+  "marks": 20,
+  "q": "Chioma and Bayo run a catering business together as partners. A friend suggests that they register a company instead.\n\nRequired:\n(a) Explain five differences between a partnership and a registered company. (15 marks)\n(b) Explain the effect of separate legal personality on a company's relationship with its shareholders and creditors. (5 marks)",
+  "guide": [
+   {
+    "p": "Difference 1 (e.g. legal personality: company is separate, partnership generally is not)",
+    "m": 3
+   },
+   {
+    "p": "Difference 2 (e.g. liability of owners: limited versus unlimited)",
+    "m": 3
+   },
+   {
+    "p": "Difference 3 (e.g. formation, registration and regulatory requirements)",
+    "m": 3
+   },
+   {
+    "p": "Difference 4 (e.g. management and agency: partners as agents; directors manage a company)",
+    "m": 3
+   },
+   {
+    "p": "Difference 5 (e.g. continuity, transfer of interest and raising capital)",
+    "m": 3
+   },
+   {
+    "p": "Company owns its assets and can sue or be sued in its own name",
+    "m": 2
+   },
+   {
+    "p": "Creditors generally look to the company's assets, not shareholders' personal assets",
+    "m": 2
+   },
+   {
+    "p": "Shareholders risk only the unpaid amount on their shares; link to limited liability",
+    "m": 1
+   }
+  ],
+  "trap": "Each difference needs both sides (partnership and company) to earn full marks; naming a topic alone earns little.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m016",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "A",
+  "q": "The principle that lower courts must follow the decisions of higher courts is known as:",
+  "o": [
+   "Judicial precedent",
+   "Statutory interpretation",
+   "Natural justice",
+   "Equity"
+  ],
+  "a": 0,
+  "e": "Under judicial precedent (stare decisis), decisions of higher courts bind lower courts in similar cases.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m017",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "B",
+  "q": "A person who is not a partner but allows others to believe that he is a partner may become liable as a partner. This is called:",
+  "o": [
+   "Holding out",
+   "Dissolution",
+   "Subrogation",
+   "Novation"
+  ],
+  "a": 0,
+  "e": "A person who represents himself, or knowingly lets himself be represented, as a partner may be liable to third parties who rely on that representation.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m018",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "B",
+  "q": "The company's memorandum and articles of association together form its:",
+  "o": [
+   "Constitution",
+   "Prospectus",
+   "Annual return",
+   "Debenture"
+  ],
+  "a": 0,
+  "e": "The memorandum and articles set out the company's constitution and its internal rules.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m019",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "B",
+  "q": "In a winding up, the main role of a liquidator is to:",
+  "o": [
+   "Collect the assets, pay the creditors and distribute any surplus",
+   "Continue the business indefinitely",
+   "Appoint new directors",
+   "Issue new shares"
+  ],
+  "a": 0,
+  "e": "A liquidator realises the company's assets, pays debts in the order set by law and distributes any surplus to members.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m020",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "C",
+  "q": "Which of the following can be a general defence to criminal liability?",
+  "o": [
+   "Insanity",
+   "Having a good reputation",
+   "Being unaware of the court's location",
+   "Being a company director"
+  ],
+  "a": 0,
+  "e": "Insanity is a recognised general defence where the accused did not understand the nature of the act or that it was wrong.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m021",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "D",
+  "q": "When goods are sold by description by a seller in the course of business, the goods must:",
+  "o": [
+   "Correspond with the description and be of satisfactory quality",
+   "Be the cheapest on the market",
+   "Be sold only for cash",
+   "Be delivered by the buyer"
+  ],
+  "a": 0,
+  "e": "Sale of goods law implies terms that goods match their description and are of satisfactory (merchantable) quality.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m022",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "D",
+  "q": "A false statement of fact made by one party that induces the other to enter a contract is called a:",
+  "o": [
+   "Misrepresentation",
+   "Counter-offer",
+   "Invitation to treat",
+   "Novation"
+  ],
+  "a": 0,
+  "e": "A misrepresentation is a false statement of fact which induces a contract and may give the other party a remedy such as rescission or damages.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m023",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "D",
+  "q": "A contract made by a minor for something that is not a necessity is generally:",
+  "o": [
+   "Not enforceable against the minor",
+   "Fully enforceable against the minor",
+   "Enforceable only against the other party",
+   "Void for both parties"
+  ],
+  "a": 0,
+  "e": "The general rule protects minors: contracts for non-necessaries are not enforceable against them, subject to the particular rules that apply.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m024",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "E",
+  "q": "One duty owed by an employer to an employee is to:",
+  "o": [
+   "Provide a safe system of work",
+   "Allow the employee to set their own pay",
+   "Guarantee promotion",
+   "Share profits"
+  ],
+  "a": 0,
+  "e": "Employers owe duties including providing a safe place and system of work, paying agreed wages and not breaching the contract.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-m025",
+  "type": "mcq",
+  "paper": "cbl",
+  "topic": "F",
+  "q": "The person who creates a trust by transferring property to trustees is the:",
+  "o": [
+   "Settlor",
+   "Beneficiary",
+   "Liquidator",
+   "Guarantor"
+  ],
+  "a": 0,
+  "e": "The settlor creates the trust and transfers property to the trustees to hold for the beneficiaries.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-w003",
+  "type": "written",
+  "paper": "cbl",
+  "topic": "B",
+  "title": "Insolvency and winding up",
+  "marks": 20,
+  "q": "Bright Star Ltd cannot pay its debts as they fall due. The directors ask what will happen to the company and its creditors.\n\nRequired:\n(a) Explain what is meant by insolvency. (3 marks)\n(b) Distinguish between a compulsory (court) winding up and a voluntary winding up. (6 marks)\n(c) Explain the role of a liquidator. (5 marks)\n(d) Describe the general order in which the proceeds of a winding up are distributed. (6 marks)",
+  "guide": [
+   {
+    "p": "Insolvency: inability to pay debts as they fall due",
+    "m": 2
+   },
+   {
+    "p": "Alternative test: liabilities exceed assets",
+    "m": 1
+   },
+   {
+    "p": "Compulsory winding up: ordered by the court on a petition",
+    "m": 3
+   },
+   {
+    "p": "Voluntary winding up: begun by the members or the creditors through a resolution",
+    "m": 3
+   },
+   {
+    "p": "Liquidator collects and sells the company's assets",
+    "m": 2
+   },
+   {
+    "p": "Liquidator pays debts and settles claims in the proper order",
+    "m": 2
+   },
+   {
+    "p": "Liquidator distributes any surplus and reports on the winding up",
+    "m": 1
+   },
+   {
+    "p": "Costs of the winding up and secured creditors dealt with first",
+    "m": 2
+   },
+   {
+    "p": "Then preferential creditors, e.g. certain employee claims and taxes",
+    "m": 2
+   },
+   {
+    "p": "Then unsecured creditors; any surplus to the members last",
+    "m": 2
+   }
+  ],
+  "trap": "Check the exact statutory order and the current Companies and Allied Matters Act provisions before use.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-w004",
+  "type": "written",
+  "paper": "cbl",
+  "topic": "D",
+  "title": "Sale of goods: defective laptop",
+  "marks": 20,
+  "q": "Mrs Okoro bought a laptop from Techmart, described in its advertisement as \"brand new\". After one week the screen failed and she found that the laptop was refurbished. Techmart refused to refund her, saying the goods were sold \"as seen\".\n\nRequired:\n(a) Explain four terms that sale of goods law implies into a contract of sale by a business seller. (8 marks)\n(b) Advise Mrs Okoro on the remedies available to her. (6 marks)\n(c) Distinguish between a condition and a warranty. (6 marks)",
+  "guide": [
+   {
+    "p": "Implied term 1, e.g. the seller has the right to sell (title)",
+    "m": 2
+   },
+   {
+    "p": "Implied term 2, e.g. goods correspond with the description",
+    "m": 2
+   },
+   {
+    "p": "Implied term 3, e.g. goods are of satisfactory quality",
+    "m": 2
+   },
+   {
+    "p": "Implied term 4, e.g. goods are fit for the purpose made known",
+    "m": 2
+   },
+   {
+    "p": "Remedy 1, e.g. reject the goods and recover the price for breach of condition",
+    "m": 2
+   },
+   {
+    "p": "Remedy 2, e.g. claim damages for loss suffered",
+    "m": 2
+   },
+   {
+    "p": "Application: the laptop does not match the description \"brand new\", so there is a breach of an implied condition; \"as seen\" does not defeat this",
+    "m": 2
+   },
+   {
+    "p": "Condition: a major term; breach allows rejection and damages",
+    "m": 3
+   },
+   {
+    "p": "Warranty: a minor term; breach allows damages only",
+    "m": 3
+   }
+  ],
+  "trap": "Tie the answer to the facts: the description \"brand new\" and the refurbished goods. A general list of implied terms without applying them loses the advice marks.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-w005",
+  "type": "written",
+  "paper": "cbl",
+  "topic": "C",
+  "title": "Criminal law compared with civil law",
+  "marks": 20,
+  "q": "Mr Eze deliberately sets fire to a neighbour's shop and the shop is destroyed. The state prosecutes him, and the neighbour separately sues him for compensation.\n\nRequired:\n(a) Explain five differences between a crime and a civil wrong. (10 marks)\n(b) Explain the meaning of actus reus and mens rea and show how each applies here. (8 marks)\n(c) State the standard of proof in the criminal case and in the civil case. (2 marks)",
+  "guide": [
+   {
+    "p": "Difference 1, e.g. the state prosecutes in crime; the injured party sues in civil law",
+    "m": 2
+   },
+   {
+    "p": "Difference 2, e.g. purpose: punishment versus compensation",
+    "m": 2
+   },
+   {
+    "p": "Difference 3, e.g. the parties: prosecutor and accused versus claimant and defendant",
+    "m": 2
+   },
+   {
+    "p": "Difference 4, e.g. the outcome: conviction and sentence versus judgment and remedy",
+    "m": 2
+   },
+   {
+    "p": "Difference 5, e.g. the standard of proof",
+    "m": 2
+   },
+   {
+    "p": "Actus reus: the guilty act, here setting fire to the shop",
+    "m": 2
+   },
+   {
+    "p": "Actus reus linked to the facts: the shop was destroyed",
+    "m": 2
+   },
+   {
+    "p": "Mens rea: the guilty mind or intention",
+    "m": 2
+   },
+   {
+    "p": "Mens rea linked to the facts: the fire was set deliberately",
+    "m": 2
+   },
+   {
+    "p": "Criminal standard: beyond reasonable doubt",
+    "m": 1
+   },
+   {
+    "p": "Civil standard: balance of probabilities",
+    "m": 1
+   }
+  ],
+  "trap": "Each difference needs both sides. Say what happens in criminal law AND in civil law.",
+  "review": true
+ },
+ {
+  "id": "ican-cbl-w006",
+  "type": "written",
+  "paper": "cbl",
+  "topic": "E",
+  "title": "Employment law and dispute resolution",
+  "marks": 20,
+  "q": "Seun worked for Delta Logistics for six years and was dismissed without notice. The company says he was an independent contractor, not an employee. Seun and the company want to avoid a long court case.\n\nRequired:\n(a) Explain the difference between a contract of service and a contract for services and the tests used to tell them apart. (8 marks)\n(b) State three rights of an employee that an independent contractor does not usually have. (6 marks)\n(c) Explain arbitration and mediation and give two advantages of alternative dispute resolution over court action. (6 marks)",
+  "guide": [
+   {
+    "p": "Contract of service: employer and employee; contract for services: independent contractor",
+    "m": 2
+   },
+   {
+    "p": "Control test: how much the employer controls how, when and where the work is done",
+    "m": 2
+   },
+   {
+    "p": "Integration or economic reality test: whether the worker is part of the business or in business on their own account",
+    "m": 2
+   },
+   {
+    "p": "Application: the long period of work and company control point towards employment",
+    "m": 2
+   },
+   {
+    "p": "Right 1, e.g. notice or pay in lieu of notice",
+    "m": 2
+   },
+   {
+    "p": "Right 2, e.g. protection against unfair dismissal and statutory benefits",
+    "m": 2
+   },
+   {
+    "p": "Right 3, e.g. a safe system of work from the employer",
+    "m": 2
+   },
+   {
+    "p": "Arbitration: a neutral third party makes a binding decision",
+    "m": 2
+   },
+   {
+    "p": "Mediation: a neutral third party helps the parties reach their own agreement",
+    "m": 2
+   },
+   {
+    "p": "Advantages, e.g. faster, cheaper, private and keeps relationships (any two)",
+    "m": 2
+   }
+  ],
+  "trap": "Apply the tests to the facts; a bare definition of each test does not answer whether Seun was an employee.",
+  "review": true
+ }
+]

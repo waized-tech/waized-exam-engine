@@ -1,0 +1,590 @@
+[
+ {
+  "id": "ican-sfm-w001",
+  "type": "written",
+  "paper": "sfm",
+  "topic": "E",
+  "title": "Kano Plc APV with subsidised loan",
+  "marks": 30,
+  "q": "Kano Plc is a listed Nigerian packaging manufacturer. The board is considering a four-year project to produce biodegradable food containers. Details:\n- Initial outlay at time 0: ₦920 million (plant and equipment ₦820 million plus launch costs ₦100 million, all treated as time 0 cash flows).\n- After-tax operating cash flows (end of year): Year 1 ₦260m; Year 2 ₦300m; Year 3 ₦320m; Year 4 ₦280m. In addition ₦100m of working capital and plant scrap value is recovered at the end of Year 4 (no tax effect).\n- Kano's ungeared cost of equity (the rate that reflects the business risk of the project) is 14%. Discount factors at 14%: Year 1 0.877; Year 2 0.769; Year 3 0.675; Year 4 0.592.\n- Financing: ₦500 million is raised from the Bank of Industry under a government support scheme, at 6% per year interest paid annually, with the principal repaid at the end of Year 4. The normal market rate for a loan of this risk is 11% per year. At 11%, the 4-year annuity factor is 3.102 and the Year 4 discount factor is 0.659. The balance of funding comes from retained cash. Arrangement costs are 2% of the loan, paid at time 0, and are not tax-deductible.\n- Corporate tax rate is 30%, paid in the year the interest is incurred. Interest tax shields are discounted at the market borrowing rate of 11%. The benefit of the subsidised loan is measured as the loan amount less the present value of interest and principal payments discounted at 11% (ignore tax on the subsidy).\n- Kano has a long-term strategy of moving into sustainable products. The board believes the project will give it a foothold in a growing market and that it could be abandoned at the end of Year 2 for an estimated ₦450 million (the board has not valued this).\nRequired:\n(a) Calculate the base-case net present value of the project, as if it were all equity financed. (6 marks)\n(b) Calculate the adjusted present value (APV) of the project, showing the financing side-effects separately, and advise the board. Work to one decimal place in ₦ million. (12 marks)\n(c) Explain how the abandonment option affects the value of the project and why it is not captured in the APV above. (5 marks)\n(d) Explain to the board why APV may be preferred to the weighted average cost of capital (WACC) method for this project, and discuss how this project fits the strategic aims of the company. (7 marks)",
+  "guide": [
+   {
+    "p": "PV of operating cash flows: 260x0.877=228.0; 300x0.769=230.7; 320x0.675=216.0; 280x0.592=165.8; total 840.5 (840.48 unrounded)",
+    "m": 3
+   },
+   {
+    "p": "PV of Year 4 recovery 100x0.592 = 59.2",
+    "m": 1
+   },
+   {
+    "p": "Base-case NPV = 840.5+59.2-920 = -20.3 (negative): rejected if viewed as all-equity project",
+    "m": 2
+   },
+   {
+    "p": "Annual interest = 500x6% = 30; tax shield = 30x30% = 9 per year",
+    "m": 2
+   },
+   {
+    "p": "PV of tax shield = 9 x 3.102 = 27.9",
+    "m": 2
+   },
+   {
+    "p": "Subsidy: PV of payments at 11% = 30x3.102 = 93.1 plus 500x0.659 = 329.5; total 422.6; subsidy benefit = 500-422.6 = 77.4",
+    "m": 3
+   },
+   {
+    "p": "Issue (arrangement) costs = 2% x 500 = 10.0, a negative item, no tax relief",
+    "m": 1
+   },
+   {
+    "p": "APV = -20.3 + 27.9 + 77.4 - 10.0 = 75.0 (75.04 unrounded); positive, so accept on financial grounds",
+    "m": 2
+   },
+   {
+    "p": "Caution: without the subsidy the APV is -20.3+27.9-10.0 = -2.4 (negative); the value comes from the government subsidy, so confirm the scheme conditions and availability of the loan before relying on the result",
+    "m": 2
+   },
+   {
+    "p": "Abandonment option is a real put option: right to sell for N450m at end of Year 2, so it puts a floor on downside and adds value if the project performs badly",
+    "m": 2
+   },
+   {
+    "p": "Not captured as the NPV/APV is a static single-scenario DCF using expected cash flows; the option has value due to flexibility and uncertainty (volatility), to be valued by option pricing (Black-Scholes or binomial), and added to the APV; value rises with volatility and the closeness of the exercise price to the project value",
+    "m": 3
+   },
+   {
+    "p": "APV values the project in parts: base NPV at the ungeared rate plus financing side-effects; suitable where the financing is project specific and does not keep a constant debt ratio, as here with a fixed subsidised loan and issue costs",
+    "m": 3
+   },
+   {
+    "p": "WACC would assume a constant capital structure and a single blended cost; cannot capture a subsidy or one-off issue costs cleanly",
+    "m": 1
+   },
+   {
+    "p": "Strategic fit: entry to sustainable packaging, growth market and potential competitive advantage (Porter differentiation); supports ESG expectations and customer demand; non-financial benefits and learning/real option to expand which should be considered qualitatively; risks: technology, regulation, dependence on subsidy",
+    "m": 3
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: many candidates discount the tax shield at the cost of equity or forget that issue costs are deducted without tax relief, and measure the subsidy using the cheap interest rate rather than the market rate.",
+  "review": true
+ },
+ {
+  "id": "ican-sfm-w002",
+  "type": "written",
+  "paper": "sfm",
+  "topic": "F",
+  "title": "Sahel Plc bid for Delta Foods",
+  "marks": 30,
+  "q": "You are the financial adviser to the board of Sahel Plc, a listed beverage group, which proposes to acquire 100% of Delta Foods Ltd, a food processor whose shares are traded on the NGX Growth Board, by a share-for-share exchange.\nSahel: annual earnings ₦6,000m; 2,000m shares in issue; market price ₦36 per share (P/E ratio 12.0).\nDelta Foods: annual earnings ₦1,200m; 500m shares in issue; market price ₦30 per share (P/E ratio 12.5).\nProposed terms: one new Sahel share for each Delta share (a 20% premium to Delta's current market price).\nSynergies: management estimates recurring pre-tax cost savings of ₦400m per year from the end of the first year, to continue indefinitely. Corporate tax is 25%. One-off integration costs are ₦600m after tax, paid immediately. The cost of capital applicable to the synergies is 12% per year. Assume that, apart from the synergies, there is no change in the market-based values of the two companies, and the market would capitalise the synergies at the time of the announcement.\nSome Delta directors have said they will resist the bid and have asked a rival firm to consider a counter-offer.\nRequired:\n(a) Calculate the EPS of Sahel before and after the merger, (i) before any synergies and (ii) including the after-tax annual synergies, and comment on the result. (6 marks)\n(b) Calculate the present value of the net synergies and the premium paid, and show how the gain or loss is shared between the shareholders of Sahel and the shareholders of Delta. Compare with the position if Sahel had paid ₦36 per Delta share in cash. (10 marks)\n(c) Calculate the maximum price per share that Sahel could pay without destroying value for its own shareholders, and advise the board on its bidding strategy. (4 marks)\n(d) Discuss the defensive tactics which the directors of Delta might use, and the governance and ethical issues which arise for them in doing so. (10 marks)",
+  "guide": [
+   {
+    "p": "Sahel EPS before = 6,000/2,000 = N3.00; Delta EPS = 1,200/500 = N2.40",
+    "m": 1
+   },
+   {
+    "p": "New shares issued = 500m (1:1); total shares 2,500m",
+    "m": 1
+   },
+   {
+    "p": "(i) No synergies: combined earnings 7,200 / 2,500 = N2.88 EPS, a 4% dilution for Sahel shareholders",
+    "m": 2
+   },
+   {
+    "p": "(ii) After-tax synergies = 400x(1-0.25) = 300; earnings 7,500/2,500 = N3.00, no dilution",
+    "m": 1
+   },
+   {
+    "p": "Comment: EPS accretion is not the same as value creation; the bid is at a P/E below that of the bidder only if it pays less than 12 times, here the target is on 12.5 times so dilution arises unless synergies are delivered",
+    "m": 1
+   },
+   {
+    "p": "PV of synergies = 300/0.12 = 2,500; less integration costs 600 = net synergy value 1,900",
+    "m": 2
+   },
+   {
+    "p": "Premium paid = 500m x (36-30) = N3,000m, which exceeds net synergies of 1,900",
+    "m": 2
+   },
+   {
+    "p": "Post-merger value = 72,000 + 15,000 + 1,900 = 88,900; per share = 88,900/2,500 = N35.56 (below N36)",
+    "m": 2
+   },
+   {
+    "p": "Sahel holders: 80% x 88,900 = 71,120 versus 72,000: loss of 880; Delta holders: 500 x 35.56 = 17,780 vs 15,000: gain of 2,780; net 1,900 shared (check)",
+    "m": 2
+   },
+   {
+    "p": "Cash offer at N36: premium 3,000; Sahel NPV = 1,900 - 3,000 = -1,100 (all synergies and more go to Delta shareholders); share exchange shares the risk and cost of overpaying",
+    "m": 2
+   },
+   {
+    "p": "Maximum price: 30 + 1,900/500 = 30 + 3.80 = N33.80 per Delta share (a premium of 12.7%); any higher price transfers value from Sahel holders",
+    "m": 2
+   },
+   {
+    "p": "Advice: the 1:1 offer overpays; reduce the ratio (about 0.94 Sahel share per Delta share, 33.80/36) or demonstrate larger synergies; recheck synergy estimates; consider that a rival bid may push the price up and Sahel should walk away rather than win at any price (winner curse)",
+    "m": 2
+   },
+   {
+    "p": "Defences: pre-bid (poison pill, staggered board, golden parachutes, dual-class/cross shareholdings, increase gearing); post-bid (rejecting terms as inadequate, publishing profit forecasts and a revaluation, a white knight, Pac-Man defence, seeking competition authority review, share buy-back, asset sale of the crown jewels)",
+    "m": 4
+   },
+   {
+    "p": "Agency problem: directors may resist to protect their own jobs rather than shareholder value; the duty is to act in the best interests of the company and its shareholders, including recommending a fair offer",
+    "m": 2
+   },
+   {
+    "p": "Regulatory and governance constraints: takeover rules (SEC Rules, ISA 2025) limit frustrating action without shareholder approval; need for independent directors/advice, disclosure; conflict of interest and fairness to all shareholders",
+    "m": 2
+   },
+   {
+    "p": "Ethical issues: equal information and no insider dealing or selective disclosure; proper use of company funds on defence costs; honesty in documents; consider stakeholders (employees, creditors) but not as a cover for entrenchment",
+    "m": 2
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates stop at EPS and ignore that the premium has to be paid for out of the synergies; always compare premium with the present value of synergies.",
+  "review": true
+ },
+ {
+  "id": "ican-sfm-w003",
+  "type": "written",
+  "paper": "sfm",
+  "topic": "E",
+  "title": "Real option to expand a fintech platform",
+  "marks": 20,
+  "q": "Lagos Digital Plc is evaluating a project to launch a mobile payments platform in Ghana. The project requires an outlay of ₦100 million now, and the present value of the expected cash flows, discounted at an appropriate risk-adjusted rate, is ₦92 million.\nThe project gives the company the right, but not the obligation, to expand into Cote d'Ivoire two years from now by spending a further ₦60 million. The present value (today) of the additional cash flows from the expansion is estimated at ₦50 million. Management accepts that the expansion option can be valued as a European call option using the Black-Scholes model, with the following data:\n- Annual standard deviation of the value of the expansion cash flows: 40%\n- Risk-free rate: 7% per year, continuously compounded (e^-0.14 = 0.8694)\n- Time to exercise: 2 years\n- Normal distribution values: N(0.21) = 0.5832; N(-0.36) = 0.3594\nRequired:\n(a) Calculate the base NPV of the project without the expansion option. (2 marks)\n(b) Calculate d1 and d2, and the value of the expansion option. Give your answer to the nearest ₦0.1 million, and state the total value of the project including the option. (8 marks)\n(c) Management is also considering an option to abandon the expansion and sell the assets for ₦60 million at the same date. Using put-call parity, calculate the value of the equivalent European put option. (3 marks)\n(d) Discuss the types of real options available to managers and the limitations of applying option pricing to real investment decisions. (7 marks)",
+  "guide": [
+   {
+    "p": "Base NPV = 92 - 100 = -8 (negative)",
+    "m": 2
+   },
+   {
+    "p": "d1 = [ln(50/60) + (0.07 + 0.40^2/2) x 2] / (0.40 x sqrt2) = (-0.1823 + 0.30)/0.5657 = 0.21",
+    "m": 3
+   },
+   {
+    "p": "d2 = 0.208 - 0.5657 = -0.36",
+    "m": 1
+   },
+   {
+    "p": "PV of exercise price = 60 x e^-0.14 = 52.16",
+    "m": 1
+   },
+   {
+    "p": "Call value = 50 x 0.5832 - 52.16 x 0.3594 = 29.16 - 18.75 = N10.4m",
+    "m": 2
+   },
+   {
+    "p": "Total value = -8 + 10.4 = +2.4m (2.41): the project is worth undertaking because of the option (rounded figures)",
+    "m": 1
+   },
+   {
+    "p": "Put-call parity: p = c - S + PV(X) = 10.41 - 50 + 52.16 = N12.6m",
+    "m": 3
+   },
+   {
+    "p": "Types: option to delay/defer, to expand, to abandon/contract, to switch inputs or outputs, growth options in follow-on projects; flexibility valued separately from static NPV",
+    "m": 2
+   },
+   {
+    "p": "Link with option inputs: value of underlying asset (S), cost to exercise (X), time, volatility, risk-free rate, plus dividend-like cash leakage (cost of waiting); higher volatility and longer time raise value",
+    "m": 2
+   },
+   {
+    "p": "Limitations: volatility is hard to estimate for a non-traded project; underlying asset is not traded so no replicating portfolio; option may not be exclusive (competitors can exercise); exercise may be at any time (American) not at one date; model assumes constant volatility and risk-free rate; risk of double-counting flexibility in cash flows or using too high a volatility",
+    "m": 3
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates add the option value without checking the base NPV, or discount the exercise price at the project rate instead of the risk-free rate.",
+  "review": true
+ },
+ {
+  "id": "ican-sfm-w004",
+  "type": "written",
+  "paper": "sfm",
+  "topic": "F",
+  "title": "Oyo Manufacturing scheme of reconstruction",
+  "marks": 20,
+  "q": "Oyo Manufacturing Plc has suffered three years of losses and cannot meet its debts. The directors have asked you to compare the position on liquidation with a proposed scheme of reconstruction. All figures are in ₦million.\nEstimated realisable values on a liquidation: fixed assets ₦5,000m (all subject to a fixed charge in favour of the 12% debenture holders, owed ₦4,000m); current assets ₦2,000m. Costs of liquidation are ₦300m. Preferential creditors (employees, taxes) are ₦200m. Unsecured creditors (trade creditors ₦2,800m and a bank overdraft ₦1,000m) total ₦3,800m. The ordinary shareholders would receive nothing.\nProposed scheme: the going-concern value of the operating business is estimated at ₦9,000m, including the ₦800m of new cash raised under the scheme. The scheme proposes that (1) the debenture holders retain their debentures of ₦4,000m; (2) the preferential creditors are paid in full (₦200m); (3) the unsecured creditors accept new 8% loan notes of ₦1,520m (40% of their claims) plus 40% of the ordinary shares of the reconstructed company in settlement; (4) a new investor subscribes ₦800m for 25% of the new ordinary shares; and (5) existing shareholders retain 35% of the new shares.\nRequired:\n(a) Calculate how much each class of creditor would receive on a liquidation, and the percentage recovery of the unsecured creditors. (7 marks)\n(b) Calculate the value of the equity of the reconstructed company and show whether each of the unsecured creditors, the new investor and the existing shareholders is better off under the scheme than under liquidation. Assume the value of equity equals the going-concern value less debentures, loan notes and preferential creditors. (8 marks)\n(c) Discuss why creditors and shareholders may agree to a scheme of reconstruction, the legal process required, and the alternatives available to the company. (5 marks)",
+  "guide": [
+   {
+    "p": "Debenture holders: fixed-charge assets 5,000 cover the 4,000 claim in full; surplus of 1,000 goes to the general pool",
+    "m": 2
+   },
+   {
+    "p": "Pool = current assets 2,000 + surplus 1,000 = 3,000; less liquidation costs 300 = 2,700",
+    "m": 2
+   },
+   {
+    "p": "Preferential creditors paid 200 in full; balance 2,500 for the unsecured creditors",
+    "m": 1
+   },
+   {
+    "p": "Unsecured creditors recover 2,500 / 3,800 = 65.8k per N1 (65.8%); trade creditors 2,800 x 65.8% = 1,842 and bank 658; ordinary shareholders nil",
+    "m": 2
+   },
+   {
+    "p": "Equity value after scheme = 9,000 - 4,000 - 1,520 - 200 = 3,280",
+    "m": 2
+   },
+   {
+    "p": "Unsecured creditors: loan notes 1,520 + 40% x 3,280 = 1,312, total 2,832 (74.5% of claims), better than 65.8% on liquidation (2,500)",
+    "m": 2
+   },
+   {
+    "p": "New investor: 25% x 3,280 = 820 versus 800 paid: a small gain of 20; reasonable",
+    "m": 2
+   },
+   {
+    "p": "Existing shareholders: 35% x 3,280 = 1,148 versus nil on liquidation: better off; debenture holders unchanged at 4,000 (no worse off)",
+    "m": 2
+   },
+   {
+    "p": "Why agree: each class gets at least its liquidation value, going-concern value exceeds break-up value; avoids liquidation costs and delay; shareholders keep an equity stake; creditors keep trading relationship; new finance injected and debt serviceable (loan notes 8%)",
+    "m": 2
+   },
+   {
+    "p": "Process: needs the approval of each class by a required majority (75% in value / majority in number for a scheme of arrangement) and sanction of the court; also protect dissenting minorities; regulatory notices and independent expert report on valuation (check specific CAMA 2020 provisions)",
+    "m": 2
+   },
+   {
+    "p": "Alternatives: administration/company voluntary arrangement, receivership, sale of assets or business to a buyer, debt for equity swap, refinancing by banks; compare each against liquidation",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates forget that the fixed-charge surplus flows back to unsecured creditors and that liquidation costs rank before preferential creditors.",
+  "review": true
+ },
+ {
+  "id": "ican-sfm-w005",
+  "type": "written",
+  "paper": "sfm",
+  "topic": "G",
+  "title": "Hedging a US dollar payable",
+  "marks": 20,
+  "q": "Ariyo Plc, a Nigerian pharmaceutical importer, must pay US$2,400,000 to a supplier in three months' time. The treasurer has collected the following quotes (naira per US dollar unless stated):\n- Spot: N1,540 - N1,548 (the bank buys dollars at 1,540 and sells at 1,548)\n- Three-month forward: N1,575 - N1,590\n- Interest rates per year: Nigerian naira deposit 22%, borrowing 28%; US dollar deposit 4%, borrowing 6%. Quarterly interest is one quarter of the annual rate.\n- Over-the-counter three-month call option on US$ (European style): strike N1,570 per US$; premium N25 per US$, payable now. Ariyo would finance the premium by borrowing naira at 28% per year.\nRound to N0.1 million.\nRequired:\n(a) Calculate the naira cost in three months' time of hedging with (i) a forward contract and (ii) a money market hedge, and state which is cheaper. (8 marks)\n(b) Calculate the effective naira cost if the option is used when the spot rate in three months is (i) N1,520 and (ii) N1,620, and the spot rate at which the option and the forward give the same cost. (7 marks)\n(c) Advise the board on which method you would recommend, and discuss the other techniques the company could use to manage this transaction exposure, and how it differs from economic and translation exposure. (5 marks)",
+  "guide": [
+   {
+    "p": "Forward: buy US$ at the offer rate 1,590: 2,400,000 x 1,590 = N3,816.0m",
+    "m": 2
+   },
+   {
+    "p": "Money market: dollars needed now = 2,400,000/(1+0.04/4) = US$2,376,238 (deposit rate 1%)",
+    "m": 2
+   },
+   {
+    "p": "Naira needed now = 2,376,238 x 1,548 = N3,678.4m",
+    "m": 1
+   },
+   {
+    "p": "Borrow naira at 28%/4 = 7% for the quarter: 3,678.4 x 1.07 = N3,935.9m",
+    "m": 2
+   },
+   {
+    "p": "Forward (3,816.0m) is cheaper than money market (3,935.9m) by N119.9m, so forward preferred of the two",
+    "m": 1
+   },
+   {
+    "p": "Premium = 25 x 2,400,000 = N60.0m; with finance cost 60.0 x 1.07 = N64.2m",
+    "m": 2
+   },
+   {
+    "p": "Spot 1,520: option lapses; buy at 1,520 (assumed same rate as spot offer): 2.4m x 1,520 = 3,648.0 + 64.2 = N3,712.2m",
+    "m": 2
+   },
+   {
+    "p": "Spot 1,620: exercise at 1,570: 3,768.0 + 64.2 = N3,832.2m",
+    "m": 2
+   },
+   {
+    "p": "Break-even: S + 25 x 1.07 = 1,590 so S = 1,590 - 26.75 = N1,563.25; option cheaper than forward if the spot at expiry is below this",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: forward gives certainty at N3,816.0m; option has a maximum cost of 3,832.2m and benefit if naira strengthens; given naira volatility and the budget, choose forward unless the treasurer expects naira appreciation; the money market hedge is dominated here",
+    "m": 2
+   },
+   {
+    "p": "Other techniques: invoicing in naira, leading and lagging, netting and matching of dollar receipts, currency swaps, currency futures, negotiating with the supplier; decision depends on cost, and on the board hedging policy and authority limits",
+    "m": 2
+   },
+   {
+    "p": "Exposure types: transaction (this case, cash flow), translation (consolidating foreign subsidiaries, accounting only) and economic exposure (long-term competitiveness changes), which need strategic not just financial hedges",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: using the wrong side of the bank quote (bid for offer) and forgetting to finance the option premium to the date of settlement.",
+  "review": true
+ },
+ {
+  "id": "ican-sfm-w006",
+  "type": "written",
+  "paper": "sfm",
+  "topic": "G",
+  "title": "Hedging floating interest with FRA and swap",
+  "marks": 20,
+  "q": "Bankole Plc, a Nigerian construction company, will need to borrow ₦10,000 million for six months starting in three months' time. It will pay interest at the NIBOR-linked rate prevailing at the start of the loan period, paid at the end of the six months. The current expected rate is 23%. The treasurer is worried that rates will increase.\nThe bank offers a 3 x 9 forward rate agreement (FRA) at a fixed rate of 23.0% per year on ₦10,000 million. The FRA is settled at the start of the loan period using the formula: settlement = notional x (R - F) x (6/12) / (1 + R x 6/12), where R is the actual rate and F the FRA rate. Positive settlements are received by Bankole.\nSeparately, the company has a long-term ₦4,000 million floating-rate loan at NIBOR + 2.0% per year and would like fixed-rate funding. Valkyrie Plc has a ₦4,000 million fixed-rate loan at 21.5% per year and would like floating. In the market:\nBankole could borrow fixed at 24.0% or floating at NIBOR + 2.0%.\nValkyrie could borrow fixed at 21.5% or floating at NIBOR + 0.5%.\nThe two companies agree to swap interest payments directly, with no bank intermediary, and to share the total gain equally.\nRequired:\n(a) Calculate the net interest cost, in ₦m, of the six-month loan with the FRA hedge when the actual rate is (i) 26% and (ii) 20%, and show the effective rate. (8 marks)\n(b) Explain how a swap between Bankole and Valkyrie could be structured, calculating the saving for each company per year in ₦m and the net rate each would pay. (8 marks)\n(c) Compare FRAs with interest rate options (caps and collars) as hedging methods for the six-month loan. (4 marks)",
+  "guide": [
+   {
+    "p": "Unhedged interest = 10,000 x R x 6/12: 26% gives N1,300m; 20% gives N1,000m",
+    "m": 1
+   },
+   {
+    "p": "(i) R=26%: FRA settlement = 10,000 x 0.03 x 0.5 / 1.13 = N132.7m received at start; value at end of period 132.74 x 1.13 = 150",
+    "m": 2
+   },
+   {
+    "p": "Net cost = 1,300 - 150 = N1,150m, effective rate 1,150/10,000 x 2 = 23.0%",
+    "m": 2
+   },
+   {
+    "p": "(ii) R=20%: FRA settlement = -10,000 x 0.03 x 0.5 / 1.10 = -N136.4m paid; value at end 136.36 x 1.10 = 150",
+    "m": 1
+   },
+   {
+    "p": "Net cost = 1,000 + 150 = N1,150m, effective rate 23.0%: FRA locks in 23% but gives up gains if rates fall",
+    "m": 2
+   },
+   {
+    "p": "Comparative advantage: fixed differential 24.0-21.5 = 2.5%; floating differential (NIBOR+2.0)-(NIBOR+0.5) = 1.5%; total swap gain = 2.5-1.5 = 1.0% per year",
+    "m": 2
+   },
+   {
+    "p": "Each gets 0.5%: Bankole pays net fixed 24.0-0.5 = 23.5% (saving 0.5% on 4,000 = N20m per year); Valkyrie pays net floating NIBOR+0.5-0.5 = NIBOR flat (saving N20m)",
+    "m": 2
+   },
+   {
+    "p": "Structure: Bankole keeps its floating loan at NIBOR+2.0%; Bankole pays Valkyrie 21.5% fixed and Valkyrie pays Bankole NIBOR; Bankole net = NIBOR+2.0+21.5-NIBOR = 23.5%; Valkyrie net = 21.5+NIBOR-21.5 = NIBOR flat",
+    "m": 2
+   },
+   {
+    "p": "Swap risks: counterparty default (credit risk), basis risk, need for each company to remain liable to its own lender; a bank intermediary would take a fee from the gain",
+    "m": 2
+   },
+   {
+    "p": "FRA: binding, no upfront premium, locks rate but no benefit from favourable movement; options (caps) require a premium but allow benefit when rates fall; collar reduces the premium by selling a floor, limiting upside",
+    "m": 2
+   },
+   {
+    "p": "Choice depends on the board view on rates, risk appetite, cost; hedging policy; accounting treatment of derivatives (IFRS 9 hedge accounting)",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates forget to discount the FRA settlement (paid at the start) and forget to divide the swap gain between the parties.",
+  "review": true
+ },
+ {
+  "id": "ican-sfm-w007",
+  "type": "written",
+  "paper": "sfm",
+  "topic": "B",
+  "title": "Evaluating strategic options for Zaria Stores",
+  "marks": 15,
+  "q": "Zaria Stores Plc is a Nigerian supermarket chain. The board has shortlisted two mutually exclusive strategic options. Management estimates the NPV of each option (₦million) under three possible economic scenarios:\nOption X (expand by acquiring stores in other ECOWAS countries): NPV of ₦120m (probability 0.3); ₦40m (probability 0.5); -₦60m (probability 0.2).\nOption Y (build online ordering and home delivery in Nigeria): NPV of ₦90m (probability 0.5); ₦50m (probability 0.4); ₦10m (probability 0.1).\nRequired:\n(a) Calculate the expected NPV, the standard deviation and the coefficient of variation of each option, and comment on which the board should prefer. (6 marks)\n(b) Explain how the board should evaluate strategic options using the criteria of suitability, acceptability and feasibility, with reference to Zaria Stores and Ansoff's growth matrix. (9 marks)",
+  "guide": [
+   {
+    "p": "Option X expected NPV = 0.3x120 + 0.5x40 + 0.2x(-60) = 36 + 20 - 12 = N44m",
+    "m": 1
+   },
+   {
+    "p": "Option Y expected NPV = 0.5x90 + 0.4x50 + 0.1x10 = 45 + 20 + 1 = N66m",
+    "m": 1
+   },
+   {
+    "p": "Standard deviation X = sqrt(0.3x76^2 + 0.5x4^2 + 0.2x104^2) = sqrt(1,732.8+8+2,163.2) = N62.5m",
+    "m": 1
+   },
+   {
+    "p": "Standard deviation Y = sqrt(0.5x24^2 + 0.4x16^2 + 0.1x56^2) = sqrt(288+102.4+313.6) = N26.5m",
+    "m": 1
+   },
+   {
+    "p": "Coefficient of variation X = 62.5/44 = 1.42; Y = 26.5/66 = 0.40",
+    "m": 1
+   },
+   {
+    "p": "Y has higher expected NPV and lower risk (dominates X); X has a possible loss; prefer Y on numbers, but figures depend on the probabilities, and ignore the strategic effects",
+    "m": 1
+   },
+   {
+    "p": "Suitability: fit with the strategic position, the mission and the external environment; X is market development and diversification across countries (high Ansoff risk); Y is closer to market penetration/product development in the existing market",
+    "m": 3
+   },
+   {
+    "p": "Acceptability: expected return (NPV, ROCE), risk and sensitivity, and stakeholder reaction (shareholders, regulators, employees, lenders); consider the exchange rates and political risk of ECOWAS",
+    "m": 2
+   },
+   {
+    "p": "Feasibility: funding capacity (gearing, rights issue), skills and management capacity, technology and logistics for delivery, legal and regulatory approvals, timing",
+    "m": 2
+   },
+   {
+    "p": "Conclusion: the options are screened on the three tests together, with real options and scenario analysis; recommend Y unless X is supported by non-financial strategic gains",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates stop at the expected value and fail to link risk measures and the qualitative strategic criteria to the specific company.",
+  "review": true
+ },
+ {
+  "id": "ican-sfm-w008",
+  "type": "written",
+  "paper": "sfm",
+  "topic": "C",
+  "title": "Value at risk for a treasury portfolio",
+  "marks": 15,
+  "q": "Arewa Bank Plc holds a ₦20,000 million portfolio of government bonds and treasury bills. Daily returns on the portfolio are approximately normally distributed with a standard deviation of 1.2% per day. Assume 10 trading days in a two-week holding period, that returns are independent from day to day, and square root of 10 = 3.162. The z-values are 1.645 for 95% and 2.33 for 99% confidence.\nRequired:\n(a) Calculate the one-day 99% value at risk (VaR) and the 10-day VaR at the 99% and 95% confidence levels (to the nearest ₦0.1 million), and interpret the 10-day 99% figure. (6 marks)\n(b) Discuss the limitations of VaR as a risk measure. (4 marks)\n(c) Explain how the board should organise enterprise risk management, including risk appetite, the types of financial risk faced by the bank, and the role of the risk committee. (5 marks)",
+  "guide": [
+   {
+    "p": "One-day 99% VaR = 20,000 x 0.012 x 2.33 = N559.2m",
+    "m": 2
+   },
+   {
+    "p": "10-day 99% VaR = 559.2 x 3.162 = N1,768.2m (accept N1,768m)",
+    "m": 2
+   },
+   {
+    "p": "10-day 95% VaR = 20,000 x 0.012 x 1.645 x 3.162 = N1,248.4m",
+    "m": 1
+   },
+   {
+    "p": "Interpretation: with 99% confidence, loss over the 10 days should not exceed N1,768m; losses will exceed this level on 1 in 100 two-week periods on average",
+    "m": 1
+   },
+   {
+    "p": "Limitations: assumes normal distribution (ignores fat tails); gives no information on the size of loss beyond the VaR; depends on historical data and volatility estimates, which change; assumes independence and ignores liquidity; correlation breakdowns in crises",
+    "m": 2
+   },
+   {
+    "p": "Other points: not additive across portfolios; can be manipulated; use stress testing, scenario analysis and expected shortfall alongside",
+    "m": 2
+   },
+   {
+    "p": "ERM: board sets risk appetite and tolerance; identifies and assesses risks; uses risk limits and reporting; a risk committee oversees; clear responsibility (three lines of defence)",
+    "m": 2
+   },
+   {
+    "p": "Risk types for a bank: market risk (interest, FX), credit and counterparty risk, liquidity risk, operational risk; links to strategy",
+    "m": 2
+   },
+   {
+    "p": "Risk management policy: risk avoidance, transfer (derivatives and insurance), reduction and acceptance; regular review",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: scaling the one-day VaR by 10 instead of by the square root of 10.",
+  "review": true
+ },
+ {
+  "id": "ican-sfm-w009",
+  "type": "written",
+  "paper": "sfm",
+  "topic": "A",
+  "title": "Shareholder value and EVA at Niger Cement",
+  "marks": 15,
+  "q": "Niger Cement Plc reports to the board using return on investment (ROI), and divisional managers' bonuses depend on ROI. The board wishes to assess whether the company is creating shareholder value and is considering economic value added (EVA). Extracts for the year:\n- Operating profit (after charging research and development of ₦200m which is to be treated as an investment): ₦1,800m; corporate tax rate 30%.\n- Book capital employed: ₦9,000m, to which accumulated research and development of ₦600m should be added (ignore amortisation).\n- Market value of equity ₦12,000m; cost of equity 16%. Market value of debt ₦4,000m; pre-tax cost of debt 12%.\nRequired:\n(a) Calculate the weighted average cost of capital using market values. (3 marks)\n(b) Calculate the adjusted net operating profit after tax (NOPAT), the adjusted capital employed, EVA and market value added (MVA). (7 marks)\n(c) Discuss the objectives that the company should pursue and how EVA, compared with ROI, can help align managers' behaviour with shareholder wealth maximisation. State the limitations of EVA. (5 marks)",
+  "guide": [
+   {
+    "p": "After-tax cost of debt = 12% x (1-0.30) = 8.4%",
+    "m": 1
+   },
+   {
+    "p": "Total value = 12,000 + 4,000 = 16,000",
+    "m": 1
+   },
+   {
+    "p": "WACC = (12,000x16% + 4,000x8.4%)/16,000 = (1,920 + 336)/16,000 = 14.1%",
+    "m": 1
+   },
+   {
+    "p": "NOPAT = 1,800 x 0.70 = 1,260; add back R&D after tax 200 x 0.70 = 140; adjusted NOPAT = 1,400",
+    "m": 2
+   },
+   {
+    "p": "Adjusted capital employed = 9,000 + 600 = 9,600",
+    "m": 1
+   },
+   {
+    "p": "Capital charge = 14.1% x 9,600 = 1,353.6; EVA = 1,400 - 1,353.6 = N46.4m (positive)",
+    "m": 2
+   },
+   {
+    "p": "MVA = market value of capital 16,000 - capital employed 9,600 = N6,400m (ROI = 1,400/9,600 = 14.6% for comparison)",
+    "m": 2
+   },
+   {
+    "p": "Objectives: shareholder wealth maximisation as the primary financial objective, subject to stakeholder and ESG constraints; agency issues; Nigerian context of dividends and growth",
+    "m": 2
+   },
+   {
+    "p": "EVA vs ROI: ROI may discourage managers from accepting projects with returns above the cost of capital but below the current ROI; EVA charges for capital used, adjusts for R&D, and links to value; MVA is the cumulative market reflection",
+    "m": 2
+   },
+   {
+    "p": "Limitations: depends on accounting adjustments and WACC estimate; short-termism; backward looking; difficult to apply to divisions (cost of capital by division) and to new businesses",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: forgetting that the capital charge uses the adjusted capital and that interest tax relief is in the cost of capital, not deducted again from NOPAT.",
+  "review": true
+ },
+ {
+  "id": "ican-sfm-w010",
+  "type": "written",
+  "paper": "sfm",
+  "topic": "D",
+  "title": "Governance failures at Kwara Foods",
+  "marks": 15,
+  "q": "Kwara Foods Plc is listed on the NGX. The founder, Mr Salami, is both Chairman and Chief Executive Officer. The board has 5 members, 4 of whom are executive directors. The remaining non-executive is his brother-in-law. There is no audit committee: the finance director reports directly to Mr Salami. Executive directors' pay is set by Mr Salami, and includes large annual bonuses tied to reported revenue growth. Last year an investigation found that revenue had been overstated through early recognition of sales, and the company's share price fell by 40%. Institutional shareholders have called for change.\nRequired:\n(a) Advise the board on the weaknesses in the corporate governance of Kwara Foods and the changes it should make, with reference to the Nigerian Code of Corporate Governance and good practice. (10 marks)\n(b) Explain how agency theory explains the behaviour of the directors and how executive remuneration should be designed to align interests with shareholders. (5 marks)",
+  "guide": [
+   {
+    "p": "Combined Chairman and CEO: concentration of power; separate the roles",
+    "m": 2
+   },
+   {
+    "p": "Board composition: too few non-executives and no independent directors; board should have a majority of non-executive directors, with independence (family tie not independent) and a senior independent director",
+    "m": 2
+   },
+   {
+    "p": "No audit committee: set up one chaired by an independent non-executive with financial expertise; oversee financial reporting, internal control and external audit; the finance director should report to it",
+    "m": 2
+   },
+   {
+    "p": "Remuneration committee of independent directors to set pay, instead of the CEO; no director sets own pay",
+    "m": 1
+   },
+   {
+    "p": "Internal control, internal audit and a whistleblowing system; external auditor independence and rotation",
+    "m": 1
+   },
+   {
+    "p": "Disclosure, shareholder engagement and board evaluation; consider regulator (SEC, FRC) sanctions; apply or explain / comply; check the specific provisions of the Nigerian Code of Corporate Governance 2018 for compliance",
+    "m": 2
+   },
+   {
+    "p": "Agency theory: owners (principals) and directors (agents) have conflicts of interest; directors seek bonuses and control, here with bonuses based on revenue the manipulated measure; information asymmetry",
+    "m": 2
+   },
+   {
+    "p": "Remuneration design: link to long-term value, not revenue alone (EVA, TSR, EPS and profit); shares and options with vesting periods, clawback, a mix of fixed and variable pay, a remuneration committee, and disclosure",
+    "m": 2
+   },
+   {
+    "p": "Costs of monitoring, bonding and residual loss; balancing incentives against excessive risk-taking",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: listing every governance rule without applying it to the facts of the case; tie each weakness to a specific recommendation.",
+  "review": true
+ }
+]

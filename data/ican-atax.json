@@ -1,0 +1,686 @@
+[
+ {
+  "id": "ican-atax-w001",
+  "type": "written",
+  "paper": "atax",
+  "topic": "B",
+  "title": "Large manufacturer: tax computation, planning and dispute",
+  "marks": 30,
+  "q": "Zaria Polymers Limited (ZPL) manufactures plastic containers in Kaduna and is a large company for tax purposes. You are the Tax Manager and the Finance Director has asked for a report before the 2025 returns are filed.\n\nExtract from the financial statements for the year ended 31 December 2025 (₦'million):\nGross turnover 1,240\nNet profit before tax as per accounts 186, after charging or crediting:\n- Depreciation 64\n- Provision for income tax 30\n- Political party donation 3\n- Regulatory fine for late environmental filing 1.5\n- Provision for doubtful debts: specific 5, general 8\n- Unrealised exchange loss on a dollar creditor 6\n- Dividend income received (net of 10% withholding tax, quoted Nigerian company) 12 (credited)\n- Profit on disposal of an old motor vehicle 4 (credited)\n\nOther information:\n(i) Unrelieved trading loss brought forward from 2023: ₦45m.\n(ii) Additions in the year: manufacturing plant ₦150m (March 2025) and motor vehicles ₦40m (June 2025), all in use before year end. Annual allowances on assets acquired in earlier years were agreed at ₦22m.\n(iii) Withholding tax credit notes held on contract income: ₦4.2m.\n(iv) Rates: CIT 30%; tertiary education tax (TET) 3% of assessable profit (take this as adjusted profit before loss relief and capital allowances); minimum tax is 0.5% of gross turnover and applies where higher than the CIT. Capital allowances: manufacturing plant IA 50% AA 25%; motor vehicles IA 50% AA 25% (both on cost, claimable in the year of acquisition). Ignore investment allowance. Capital allowances of a manufacturing company are not restricted.\n(v) The Board plans to buy new plant costing ₦60m and is deciding between buying in December 2025 or January 2026.\n(vi) In October 2025 FIRS issued a notice of additional assessment of ₦14m for the 2023 year on expenses it says were not wholly and exclusively incurred. The Board believes the assessment is wrong.\n\nRequired:\n(a) Compute the adjusted profit for 2025 after loss relief. (9 marks)\n(b) Compute the capital allowances and total profit. (5 marks)\n(c) Compute the CIT, TET and total tax payable after tax credits, including the minimum tax test. (6 marks)\n(d) Advise the Board, with reasons, on the timing and other legitimate tax planning points on the new plant purchase. (5 marks)\n(e) Advise on the procedure the company should follow to dispute the additional assessment. (5 marks)\n(Total 30 marks)",
+  "guide": [
+   {
+    "p": "Start with net profit 186 and add back depreciation 64 and income tax provision 30 (not deductible, capital/tax in nature)",
+    "m": 2
+   },
+   {
+    "p": "Add back political donation 3 and regulatory fine 1.5 (not wholly and exclusively incurred for the business)",
+    "m": 1
+   },
+   {
+    "p": "Add back general provision 8 and unrealised exchange loss 6; specific provision 5 stays allowed as it is already charged",
+    "m": 2
+   },
+   {
+    "p": "Deduct franked dividend income 12 (exempt, WHT is final) and profit on disposal of vehicle 4 (dealt with via capital allowances)",
+    "m": 2
+   },
+   {
+    "p": "Adjusted profit = 186 + 112.5 - 16 = 282.5",
+    "m": 1
+   },
+   {
+    "p": "Loss b/f 45 relieved: 282.5 - 45 = 237.5",
+    "m": 1
+   },
+   {
+    "p": "Plant 150: IA 75 + AA 37.5",
+    "m": 2
+   },
+   {
+    "p": "Motor vehicles 40: IA 20 + AA 10",
+    "m": 1
+   },
+   {
+    "p": "Add AA on earlier assets 22: total capital allowances 164.5",
+    "m": 1
+   },
+   {
+    "p": "Total profit = 237.5 - 164.5 = 73",
+    "m": 1
+   },
+   {
+    "p": "CIT at 30% of 73 = 21.9",
+    "m": 1
+   },
+   {
+    "p": "Minimum tax test: 0.5% x 1,240 = 6.2, lower than 21.9 so CIT of 21.9 applies",
+    "m": 2
+   },
+   {
+    "p": "TET 3% x 282.5 = 8.475",
+    "m": 1
+   },
+   {
+    "p": "Deduct WHT credit notes 4.2 from CIT: CIT payable 17.7",
+    "m": 1
+   },
+   {
+    "p": "Total payable = 17.7 + 8.475 = 26.175",
+    "m": 1
+   },
+   {
+    "p": "Timing: buying in December 2025 gives IA 30 and AA 15 = 45 in 2025 instead of a year later, a 13.5 timing saving at 30%; asset must be in use by year end",
+    "m": 2
+   },
+   {
+    "p": "Other planning: keep documentation, claim all allowances, obtain WHT credit notes, use available incentives (e.g. gas utilisation, rural investment), within the law; must be tax avoidance not evasion",
+    "m": 3
+   },
+   {
+    "p": "Within 30 days of service file written notice of objection stating grounds with FIRS; FIRS may amend or confirm",
+    "m": 2
+   },
+   {
+    "p": "If unresolved or refused, appeal to the Tax Appeal Tribunal within 30 days of the refusal, then to the Federal High Court on points of law",
+    "m": 2
+   },
+   {
+    "p": "Pay or arrange to pay the undisputed portion and keep records; penalties and interest accrue on tax finally held due",
+    "m": 1
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates deduct the unrealised exchange loss and general provision, forget that dividends are franked, and compute TET after capital allowances instead of on adjusted profit as the examiners do.",
+  "review": true
+ },
+ {
+  "id": "ican-atax-w002",
+  "type": "written",
+  "paper": "atax",
+  "topic": "C",
+  "title": "Nigerian company with Ghana branch and related-party dealings",
+  "marks": 30,
+  "q": "Sahel Brands Nigeria Limited, a large company, sells packaged foods in Nigeria and through a Ghana branch (Ghana has no double taxation agreement with Nigeria, so Section 44 CITA Commonwealth relief applies). You are the Senior Tax Consultant and the Managing Director wants a report for the year ended 31 December 2025.\n\nNigerian operations:\n- Net profit per accounts ₦410m, after charging depreciation ₦38m.\n- During the year the company sold goods to Sahel Brands Ghana Limited, a related company, for ₦180m. An independent comparable price would have been ₦210m. The accounts record the actual price.\n- Capital allowances agreed for Nigeria: ₦52m.\n\nGhana branch (GH cedis, average rate ₦115 = GH1):\n- Net profit GH 2,400,000 after charging depreciation GH 300,000 and Ghana income tax GH 780,000.\n- Capital allowances for the branch, agreed at ₦24m.\n\nOther information:\n- Rates: CIT 30%; TET 3% of assessable profit (take as total of the adjusted profits before capital allowances); Section 44: where the Commonwealth rate exceeds half the Nigerian rate, relief is given at half the Nigerian rate.\n- In 2025 the company also paid a UK affiliate ₦60m for technical services rendered outside Nigeria. Domestic withholding tax on such fees is 10%; the Nigeria-UK treaty rate is 7.5%.\n- The Board is also considering whether the Ghana business should remain a branch or become a subsidiary.\n\nRequired:\n(a) Compute the total tax payable for the year ended 31 December 2025, after double taxation relief, showing the Ghana workings. (15 marks)\n(b) Explain the transfer pricing issues arising and what the company must do to comply. (5 marks)\n(c) Compute the withholding tax on the technical fee and explain the company's obligations. (5 marks)\n(d) Advise on the tax implications of a branch compared with a subsidiary in Ghana. (5 marks)\n(Total 30 marks)",
+  "guide": [
+   {
+    "p": "Transfer pricing adjustment: arm's length 210 - actual 180 = 30 added to Nigerian profit",
+    "m": 1
+   },
+   {
+    "p": "Nigerian adjusted profit = 410 + 38 + 30 = 478",
+    "m": 1
+   },
+   {
+    "p": "Ghana net profit GH 2.4m x 115 = 276",
+    "m": 1
+   },
+   {
+    "p": "Add back depreciation 34.5 and Ghana tax 89.7 (foreign tax is not deductible)",
+    "m": 2
+   },
+   {
+    "p": "Ghana adjusted profit 400.2; total adjusted profits 878.2",
+    "m": 1
+   },
+   {
+    "p": "Capital allowances 52 + 24 = 76; total profit 802.2 (Ghana total profit 400.2 - 24 = 376.2)",
+    "m": 2
+   },
+   {
+    "p": "CIT at 30% of 802.2 = 240.66",
+    "m": 1
+   },
+   {
+    "p": "Commonwealth rate = 89.7 / 376.2 = 23.84%, which exceeds half the Nigerian rate (15%)",
+    "m": 2
+   },
+   {
+    "p": "DTR at 15% of 376.2 = 56.43",
+    "m": 2
+   },
+   {
+    "p": "CIT payable after DTR = 184.23",
+    "m": 1
+   },
+   {
+    "p": "TET 3% x 878.2 = 26.346; total tax 210.576",
+    "m": 1
+   },
+   {
+    "p": "The Ghana company is a related party: the sale below arm's length is adjusted under the transfer pricing regulations",
+    "m": 1
+   },
+   {
+    "p": "Methods: comparable uncontrolled price, resale price, cost plus, transactional net margin, profit split; CUP is appropriate for goods",
+    "m": 2
+   },
+   {
+    "p": "Maintain contemporaneous TP documentation and file the TP declaration/return with the annual return",
+    "m": 2
+   },
+   {
+    "p": "WHT at 7.5% treaty rate x 60 = 4.5; net payment 55.5",
+    "m": 2
+   },
+   {
+    "p": "Domestic rate 10% would be 6.0; treaty relief saves 1.5 if the UK affiliate is the beneficial owner and residence is evidenced",
+    "m": 1
+   },
+   {
+    "p": "Deduct at source and remit to FIRS by the 21st of the following month",
+    "m": 1
+   },
+   {
+    "p": "Issue WHT credit note to the UK affiliate; failure attracts penalty of 10% and interest, and the company bears the tax",
+    "m": 1
+   },
+   {
+    "p": "Branch: profits aggregated with Nigerian profits and taxed at once; losses of the branch can be relieved against Nigerian profits",
+    "m": 1
+   },
+   {
+    "p": "Subsidiary: separate taxpayer in Ghana, Nigeria taxes only dividends brought home; losses trapped locally",
+    "m": 1
+   },
+   {
+    "p": "Subsidiary limits legal liability of the Nigerian parent; branch exposes the parent to Ghana liabilities",
+    "m": 1
+   },
+   {
+    "p": "Subsidiary brings more TP, compliance and thin-capitalisation issues; branch gets Section 44 relief on Ghana tax",
+    "m": 2
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates deduct the foreign tax, give relief at the full Commonwealth rate instead of half the Nigerian rate, or forget the transfer pricing adjustment.",
+  "review": true
+ },
+ {
+  "id": "ican-atax-w003",
+  "type": "written",
+  "paper": "atax",
+  "topic": "F",
+  "title": "Hydrocarbon tax of a PML company",
+  "marks": 20,
+  "q": "Delta Ridge Energy Limited holds a petroleum mining lease (PML) onshore. Production and fiscal data for the year ended 31 December 2025 are below. Assume ₦1,500 = US$1 and tax is payable in naira.\n\nSales (fiscal prices apply):\n- Amenam blend crude: 6.4 million barrels at fiscal price US$70 (actual US$69)\n- Qua Iboe crude: 4.0 million barrels at fiscal price US$72 (actual US$71)\n- Condensate: 1.5 million barrels at fiscal price US$55\n- Natural gas: 18 million MMBtu at fiscal price US$3.2\n\nExpenses (₦'million):\n- Royalty 190,000; production cost 820,000; host community cost 18,500; NDDC levy 4,200; environmental remediation fund 3,000; concession rentals 1,100\n- Terminalling 2,600; repairs of plant 1,900; intangible drilling cost 26,000; tangible drilling cost 30,000 (capitalised; qualifies for capital allowance)\n- Gas flaring penalty 900; signature bonus 1,500; donations 40\n\nOther information:\n(i) Cost price ratio (CPR) limit: 65% of gross revenue. Costs subject to the limit are operating costs and capital allowances, excluding royalty, host community cost, NDDC levy, remediation fund and concession rentals, which are exempt. Excess cost not utilised is carried forward.\n(ii) Excess cost brought forward from 2024: ₦5,000m. Unrelieved capital allowance brought forward ₦3,200m. Unrelieved loss brought forward ₦12,000m.\n(iii) Capital allowance for the year is ₦8,800m (all assets, after the 2025 tangible drilling cost). Hydrocarbon tax rate for a PML is 30%.\n\nRequired:\nAs the Tax Manager, prepare a computation of the hydrocarbon tax payable for the year, showing the CPR workings. (Total 20 marks)",
+  "guide": [
+   {
+    "p": "Amenam: 6.4m x 70 x 1,500 = 672,000; Qua Iboe: 4.0m x 72 x 1,500 = 432,000 (fiscal, not actual, prices)",
+    "m": 2
+   },
+   {
+    "p": "Condensate 1.5m x 55 x 1,500 = 123,750; gas 18m x 3.2 x 1,500 = 86,400",
+    "m": 1
+   },
+   {
+    "p": "Gross revenue 1,314,150",
+    "m": 1
+   },
+   {
+    "p": "Disallow gas flaring penalty, signature bonus and donations; tangible drilling is capitalised not deducted",
+    "m": 2
+   },
+   {
+    "p": "Allowable operating cost 1,067,300 including intangible drilling 26,000",
+    "m": 2
+   },
+   {
+    "p": "Exempt costs: royalty, host community, NDDC, remediation, rentals = 216,800",
+    "m": 2
+   },
+   {
+    "p": "Capital allowances 8,800 + b/f 3,200 = 12,000 included in CPR pool",
+    "m": 2
+   },
+   {
+    "p": "CPR limit 65% x 1,314,150 = 854,197.5",
+    "m": 1
+   },
+   {
+    "p": "Costs subject to CPR: 850,500 + excess b/f 5,000 + 12,000 = 867,500",
+    "m": 2
+   },
+   {
+    "p": "Excess over limit 13,302.5 carried forward",
+    "m": 1
+   },
+   {
+    "p": "Total allowable costs = 216,800 + 854,197.5 = 1,070,997.5",
+    "m": 1
+   },
+   {
+    "p": "Profit 1,314,150 - 1,070,997.5 = 243,152.5; loss b/f 12,000 gives chargeable profit 231,152.5",
+    "m": 2
+   },
+   {
+    "p": "Hydrocarbon tax at 30% = 69,345.75",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: the commonest error is using actual instead of fiscal prices, or putting royalty and other exempt costs through the CPR limit.",
+  "review": true
+ },
+ {
+  "id": "ican-atax-w004",
+  "type": "written",
+  "paper": "atax",
+  "topic": "B",
+  "title": "Medium-sized company with investment income and a land disposal",
+  "marks": 20,
+  "q": "Yola Estates and Trading Limited carries on trading and holds investments. For the year ended 31 December 2025 its gross turnover was ₦72m and the net profit per accounts was ₦28m, after the following items:\n- Depreciation ₦6m\n- Donation to a political party ₦0.5m\n- Legal fees on a new lease ₦0.8m (capital)\n- Rent received (gross) ₦9m; interest received (gross) ₦3.5m; both after 10% withholding tax was deducted at source and credited to the accounts at gross\n- Dividend received from a quoted Nigerian company ₦4.5m (net of 10% withholding tax)\n\nCapital allowances agreed for the year: ₦7.2m.\n\nDuring the year the company sold land used in its business for ₦45m. The land cost ₦28m; legal and agency fees on sale were ₦1.5m.\n\nRates: CIT 30% large, 20% medium (turnover above ₦25m up to ₦100m), 0% small; TET 3% of assessable profit (adjusted profit before capital allowances); CGT 10%.\n\nRequired:\n(a) Determine the company's size classification and compute its CIT, TET and CIT payable after withholding tax credits. (12 marks)\n(b) Compute the capital gains tax on the land. (3 marks)\n(c) Explain the treatment of the dividend and withholding tax credits, and the effect if turnover rises above ₦100m next year. (5 marks)\n(Total 20 marks)",
+  "guide": [
+   {
+    "p": "Turnover 72m is above 25m and not above 100m: a medium-sized company, so CIT at 20%",
+    "m": 1
+   },
+   {
+    "p": "Add back depreciation 6 and net other disallowed items: donation 0.5 and capital legal fees 0.8 (1.3)",
+    "m": 2
+   },
+   {
+    "p": "Deduct dividend 4.5 (franked investment income, WHT is final tax)",
+    "m": 1
+   },
+   {
+    "p": "Adjusted profit = 28 + 6 + 1.3 - 4.5 = 30.8",
+    "m": 1
+   },
+   {
+    "p": "Deduct capital allowances 7.2: total profit 23.6",
+    "m": 2
+   },
+   {
+    "p": "CIT 20% x 23.6 = 4.72",
+    "m": 1
+   },
+   {
+    "p": "TET 3% x 30.8 = 0.924",
+    "m": 1
+   },
+   {
+    "p": "WHT credit on rent 10% x 9 = 0.9 and on interest 10% x 3.5 = 0.35 (total 1.25)",
+    "m": 2
+   },
+   {
+    "p": "CIT payable = 4.72 - 1.25 = 3.47",
+    "m": 1
+   },
+   {
+    "p": "Gain = 45 - 28 - 1.5 = 15.5",
+    "m": 2
+   },
+   {
+    "p": "CGT at 10% = 1.55",
+    "m": 1
+   },
+   {
+    "p": "Dividend is franked and exempt in the company's hands; the 10% WHT is a final tax with no credit",
+    "m": 2
+   },
+   {
+    "p": "WHT credit notes must be obtained from the payers and are credited against CIT; unused credit can be refunded or carried forward",
+    "m": 1
+   },
+   {
+    "p": "If turnover exceeds 100m the company becomes large and CIT is 30%; TET rate stays 3%",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates leave the dividend in the profit, or claim WHT credit on dividends, or apply 30% CIT without checking the turnover bands.",
+  "review": true
+ },
+ {
+  "id": "ican-atax-w005",
+  "type": "written",
+  "paper": "atax",
+  "topic": "C",
+  "title": "Transfer pricing and interest limitation for a group subsidiary",
+  "marks": 20,
+  "q": "Lagelu Distribution Nigeria Limited is a wholly owned subsidiary of a Dutch group. For the year ended 31 December 2025:\n- Profit before tax per accounts ₦95m, after charging interest of ₦80m on a loan from the Dutch parent, depreciation of ₦30m and purchases of ₦240m from a fellow subsidiary in Kenya.\n- Independent comparable price for those purchases (comparable uncontrolled price method): ₦200m.\n- Capital allowances agreed: ₦36m.\n\nRules for the exercise: CIT 30%; TET 3% of adjusted profit before capital allowances. Interest on loans from foreign related parties is deductible only up to 30% of EBITDA, computed after the transfer pricing adjustment (EBITDA = profit before interest, tax, depreciation and amortisation); disallowed interest may be carried forward for five years.\n\nRequired:\n(a) Compute the CIT and TET payable for 2025, showing the transfer pricing and interest limitation adjustments. (12 marks)\n(b) Advise the directors on the transfer pricing methods, documentation and related reporting requirements, including country-by-country reporting. (8 marks)\n(Total 20 marks)",
+  "guide": [
+   {
+    "p": "Transfer pricing adjustment: purchases 240 - 200 = 40 disallowed, added back",
+    "m": 2
+   },
+   {
+    "p": "EBITDA = 95 + 80 + 30 + 40 = 245",
+    "m": 3
+   },
+   {
+    "p": "Interest limit 30% x 245 = 73.5",
+    "m": 1
+   },
+   {
+    "p": "Disallowed interest 80 - 73.5 = 6.5",
+    "m": 1
+   },
+   {
+    "p": "Disallowed interest 6.5 carried forward for five years",
+    "m": 1
+   },
+   {
+    "p": "Adjusted profit = 95 + 30 + 40 + 6.5 = 171.5",
+    "m": 1
+   },
+   {
+    "p": "Total profit = 171.5 - 36 = 135.5",
+    "m": 1
+   },
+   {
+    "p": "CIT 30% x 135.5 = 40.65",
+    "m": 1
+   },
+   {
+    "p": "TET 3% x 171.5 = 5.145",
+    "m": 1
+   },
+   {
+    "p": "Methods: CUP, resale price, cost plus, TNMM, profit split; choose the most appropriate to the facts",
+    "m": 3
+   },
+   {
+    "p": "Contemporaneous documentation (master/local file) and TP return with the tax return; keep for the required period",
+    "m": 2
+   },
+   {
+    "p": "Country-by-country reporting (BEPS Action 13) for groups above the EUR 750m threshold; the Nigerian entity may need to file notification",
+    "m": 2
+   },
+   {
+    "p": "Advance pricing agreement can give certainty; non-compliance attracts penalties and adjustment",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates compute EBITDA from the unadjusted profit before the transfer pricing adjustment and so apply the 30% limit to the wrong base.",
+  "review": true
+ },
+ {
+  "id": "ican-atax-w006",
+  "type": "written",
+  "paper": "atax",
+  "topic": "E",
+  "title": "Tax planning versus avoidance: timing of capital expenditure",
+  "marks": 20,
+  "q": "Kachia Foods Limited is a large manufacturing company. Its profit before capital allowances is expected to be ₦80m in each of 2025 and 2026. The Board intends to buy new manufacturing plant costing ₦48m and is choosing between taking delivery and putting it into use on 20 December 2025 (Option 1) or 5 January 2026 (Option 2). CIT is 30% (ignore TET). Plant: IA 50% and AA 25% on cost, both claimable in the year the plant is first used. No investment allowance is available.\n\nA director has also suggested splitting the business into three companies, each with turnover below ₦25m, to pay tax at 0%.\n\nRequired:\n(a) Compute the CIT payable for 2025 and 2026 under each option, and the benefit of Option 1. (8 marks)\n(b) Explain the difference between tax planning, tax avoidance and tax evasion, and advise on the director's suggestion with reference to the anti-avoidance provisions. (6 marks)\n(c) Discuss other legitimate tax planning measures available to the company. (6 marks)\n(Total 20 marks)",
+  "guide": [
+   {
+    "p": "Option 1: 2025 allowances IA 24 + AA 12 = 36; 2026 AA 12",
+    "m": 2
+   },
+   {
+    "p": "Option 1 tax: 2025 (80 - 36) x 30% = 13.2; 2026 (80 - 12) x 30% = 20.4; total 33.6",
+    "m": 2
+   },
+   {
+    "p": "Option 2: 2025 allowance nil, tax 24; 2026 allowance 36, tax 13.2; total 37.2",
+    "m": 2
+   },
+   {
+    "p": "Benefit of Option 1 over two years 3.6 (12 extra allowances x 30%), a timing benefit",
+    "m": 2
+   },
+   {
+    "p": "Tax planning is arranging affairs lawfully to reduce tax within the intention of the law; avoidance exploits loopholes; evasion is deliberate concealment and is an offence",
+    "m": 2
+   },
+   {
+    "p": "Splitting to obtain the 0% small company rate is artificial: Section 22 CITA allows the tax authority to disregard artificial or fictitious transactions",
+    "m": 2
+   },
+   {
+    "p": "Advise against: commercial substance test fails; risk of penalties, interest and loss of reputation; groups are assessed on turnover of connected businesses",
+    "m": 2
+   },
+   {
+    "p": "Use pioneer status, gas utilisation and rural investment incentives and apply for them timely",
+    "m": 2
+   },
+   {
+    "p": "Invest in tax-exempt instruments, claim all allowances, set up loss carry-forward planning",
+    "m": 2
+   },
+   {
+    "p": "Careful financing, documentation and ensuring WHT credits are collected; keep records",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates mix up avoidance with evasion and forget to say the plan must have commercial substance.",
+  "review": true
+ },
+ {
+  "id": "ican-atax-w007",
+  "type": "written",
+  "paper": "atax",
+  "topic": "A",
+  "title": "Late filing, penalties and objection procedure",
+  "marks": 15,
+  "q": "Abuja Logistics Limited was required to file its 2024 CIT return by 30 June 2025 but filed it on 30 November 2025 (five months late). The tax due of ₦12m was paid on 28 February 2026, eight months after the due date of 30 June 2025. Assume: late filing penalty ₦25,000 for the first month and ₦5,000 for each subsequent month; penalty on late payment of 10% of the tax; interest at the CBN minimum rediscount rate of 25% per annum, simple, on the unpaid tax.\n\nRequired:\n(a) Compute the penalties and interest payable. (6 marks)\n(b) Explain the procedure for objecting to an assessment and appealing against FIRS' decision. (5 marks)\n(c) Discuss FOUR ways technology (e-filing, TIN and tax clearance) support tax administration. (4 marks)\n(Total 15 marks)",
+  "guide": [
+   {
+    "p": "Late filing penalty: 25,000 + 4 x 5,000 = 45,000",
+    "m": 2
+   },
+   {
+    "p": "Late payment penalty: 10% x 12,000,000 = 1,200,000",
+    "m": 1
+   },
+   {
+    "p": "Interest: 12,000,000 x 25% x 8/12 = 2,000,000",
+    "m": 2
+   },
+   {
+    "p": "Total = 3,245,000",
+    "m": 1
+   },
+   {
+    "p": "Written notice of objection within 30 days of the notice of assessment stating the grounds",
+    "m": 1
+   },
+   {
+    "p": "FIRS reviews and issues notice of refusal to amend or amends the assessment",
+    "m": 1
+   },
+   {
+    "p": "Appeal to the Tax Appeal Tribunal within 30 days of the refusal",
+    "m": 1
+   },
+   {
+    "p": "Further appeal to the Federal High Court, Court of Appeal and Supreme Court on points of law",
+    "m": 1
+   },
+   {
+    "p": "Tax may not be withheld except undisputed portion paid; interest runs on tax finally due",
+    "m": 1
+   },
+   {
+    "p": "E-filing portal: returns and payment made online with confirmation",
+    "m": 1
+   },
+   {
+    "p": "TIN and integrated databases improve identification of taxpayers",
+    "m": 1
+   },
+   {
+    "p": "Tax clearance certificate evidences compliance for contracts and licences",
+    "m": 1
+   },
+   {
+    "p": "Data analytics and e-invoicing improve compliance and audit selection",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates count the first late month twice or compute interest for the whole year, and forget the 30-day time limit.",
+  "review": true
+ },
+ {
+  "id": "ican-atax-w008",
+  "type": "written",
+  "paper": "atax",
+  "topic": "D",
+  "title": "Digital economy and global minimum tax",
+  "marks": 15,
+  "q": "Nigeria and other countries are changing how multinational enterprises are taxed. A multinational group with Nigerian operations has GloBE income of ₦8,000m in Nigeria and covered taxes of ₦720m for 2025. The global minimum rate is 15%.\n\nRequired:\n(a) Explain how Nigeria taxes non-resident digital service providers, referring to significant economic presence. (5 marks)\n(b) Explain the Pillar Two global minimum tax rules and compute the top-up tax for the Nigerian operations. (6 marks)\n(c) Discuss the effect of tax technology and transparency on tax compliance. (4 marks)\n(Total 15 marks)",
+  "guide": [
+   {
+    "p": "Finance Act 2019 amended CITA to tax non-resident companies with significant economic presence (SEP) in Nigeria",
+    "m": 1
+   },
+   {
+    "p": "SEP Order 2020: digital services with gross turnover of N25m or more, or use of a Nigerian domain, or targeted advertising/ contracts",
+    "m": 2
+   },
+   {
+    "p": "Tax at 30% on the profit attributable to Nigeria, with a fixed-base or deemed profit basis if no accounts",
+    "m": 1
+   },
+   {
+    "p": "VAT of 7.5% applies to digital services and the provider must register and remit",
+    "m": 1
+   },
+   {
+    "p": "Pillar Two: applies to groups with consolidated revenue of at least EUR 750m; 15% minimum effective rate",
+    "m": 2
+   },
+   {
+    "p": "Mechanism: income inclusion rule, undertaxed profits rule and qualified domestic minimum top-up tax",
+    "m": 2
+   },
+   {
+    "p": "Effective rate = 720 / 8,000 = 9%; top-up (15% - 9%) x 8,000 = 480",
+    "m": 2
+   },
+   {
+    "p": "E-filing, e-invoicing and data analytics widen the tax net and improve detection",
+    "m": 2
+   },
+   {
+    "p": "Transparency and exchange of information reduce evasion; public reporting increases accountability",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates apply the 15% rate to the whole profit instead of the difference between 15% and the effective rate.",
+  "review": true
+ },
+ {
+  "id": "ican-atax-w009",
+  "type": "written",
+  "paper": "atax",
+  "topic": "F",
+  "title": "Gold mining company and the petroleum fiscal regime",
+  "marks": 15,
+  "q": "Kogi Gold Mining Limited ended its three-year tax holiday in 2024 and is now fully taxable. For the year ended 31 December 2025 (all ₦'million): sales of gold 640; operating costs 250; royalty at 3% of sales 19.2; depreciation 45; contribution to mine rehabilitation fund 8 (allowable); donations 2. Net profit per accounts was 315.8. Mining expenditure incurred in 2025 was 150 (initial allowance 95%, no annual allowance) and unrelieved capital allowance brought forward was 20. CIT 30%; TET 3% of adjusted profit.\n\nRequired:\n(a) Compute the CIT and TET payable for 2025. (9 marks)\n(b) Distinguish petroleum profits tax from hydrocarbon tax under the Petroleum Industry Act 2021 and explain the tax treatment of production sharing contracts. (6 marks)\n(Total 15 marks)",
+  "guide": [
+   {
+    "p": "Royalty check 3% x 640 = 19.2 deductible",
+    "m": 1
+   },
+   {
+    "p": "Add back depreciation 45 and donations 2",
+    "m": 2
+   },
+   {
+    "p": "Adjusted profit = 315.8 + 47 = 362.8",
+    "m": 1
+   },
+   {
+    "p": "Initial allowance 95% x 150 = 142.5",
+    "m": 1
+   },
+   {
+    "p": "Add allowance b/f 20: total capital allowances 162.5",
+    "m": 1
+   },
+   {
+    "p": "Total profit = 362.8 - 162.5 = 200.3",
+    "m": 1
+   },
+   {
+    "p": "CIT 30% x 200.3 = 60.09",
+    "m": 1
+   },
+   {
+    "p": "TET 3% x 362.8 = 10.884",
+    "m": 1
+   },
+   {
+    "p": "PPT was levied on petroleum operations; the PIA 2021 replaced it with hydrocarbon tax on upstream operations",
+    "m": 2
+   },
+   {
+    "p": "Hydrocarbon tax rates: 30% for PML and 15% for petroleum prospecting licences and marginal fields; CIT applies to non-hydrocarbon income",
+    "m": 2
+   },
+   {
+    "p": "PSC: contractor recovers costs from cost oil and shares profit oil; hydrocarbon tax applies to its share; royalty applies as in other terms",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates give mining expenditure an annual allowance as well as the 95% initial allowance.",
+  "review": true
+ },
+ {
+  "id": "ican-atax-w010",
+  "type": "written",
+  "paper": "atax",
+  "topic": "B",
+  "title": "Rollover relief on disposal of business land",
+  "marks": 15,
+  "q": "Bida Cement Limited sold land used in its business for ₦180m in 2025. The land cost ₦90m, enhancement expenditure was ₦6m and the cost of sale was ₦4m. Within the following 12 months the company bought replacement business land for ₦150m. Under the rollover relief rules, where only part of the proceeds is reinvested, the gain is chargeable to the extent of the proceeds not reinvested (up to the gain), and the balance is deducted from the cost of the new asset. In the same year the company sold quoted shares at a loss of ₦5m. CGT is 10%.\n\nRequired:\n(a) Compute the chargeable gain, the capital gains tax and the base cost of the new land. (9 marks)\n(b) Advise the directors on the conditions for rollover relief and the treatment of the share loss. (6 marks)\n(Total 15 marks)",
+  "guide": [
+   {
+    "p": "Gain = 180 - 90 - 6 - 4 = 80",
+    "m": 2
+   },
+   {
+    "p": "Proceeds not reinvested = 180 - 150 = 30",
+    "m": 2
+   },
+   {
+    "p": "Chargeable gain is lower of 80 and 30 = 30",
+    "m": 1
+   },
+   {
+    "p": "CGT at 10% x 30 = 3",
+    "m": 1
+   },
+   {
+    "p": "Deferred gain = 80 - 30 = 50",
+    "m": 1
+   },
+   {
+    "p": "Base cost of new land = 150 - 50 = 100",
+    "m": 1
+   },
+   {
+    "p": "Share loss of 5 cannot be set against the land gain; chargeable losses carry forward only against gains of the same class (Finance Act 2023, with effect from September 2023)",
+    "m": 2
+   },
+   {
+    "p": "Old asset must be used and the new asset acquired for trade purposes",
+    "m": 1
+   },
+   {
+    "p": "Replacement must be bought within the time limit (12 months here) and claim made",
+    "m": 1
+   },
+   {
+    "p": "Full relief only where all proceeds reinvested; relief is a deferral, not an exemption",
+    "m": 2
+   },
+   {
+    "p": "Records and valuation should be kept; clawback if the new asset is disposed of",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates apply the relief to the whole gain without checking that only 150 of 180 was reinvested.",
+  "review": true
+ }
+]

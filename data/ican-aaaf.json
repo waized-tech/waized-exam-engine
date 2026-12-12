@@ -1,0 +1,602 @@
+[
+ {
+  "id": "ican-aaaf-w001",
+  "type": "written",
+  "paper": "aaaf",
+  "topic": "B",
+  "title": "Quality management, ethics and EQR at Okoro Balogun & Co",
+  "marks": 30,
+  "q": "Okoro Balogun & Co (Chartered Accountants) is a mid-tier firm with 9 partners and 140 staff. It has just implemented ISQM 1. The firm's internal inspection of 12 completed audit files found significant deficiencies on 4 of them: late partner review, weak documentation of going concern work and inadequate supervision of juniors. The managing partner says the deficiencies were 'one-offs' caused by busy season and that no further action is needed.\n\nThe firm also has the following matters in hand:\n1. Sahel Brewing Plc (listed) paid the firm fees of ₦84 million in the year out of total firm fees of ₦520 million. Fees from the client were also more than 15% of firm fees in the previous year. The engagement partner has been in charge of the audit for 8 consecutive years.\n2. The firm's advisory team designed the tax planning model that produced a material deferred tax balance in Sahel Brewing's financial statements. The audit team now has to audit that balance.\n3. An audit senior accepted a hamper and a holiday voucher worth ₦450,000 from the finance director of another audit client.\n4. The firm has been asked to act as component auditor for a Nigerian subsidiary of an overseas group. The group engagement partner has sent group instructions and an independent-reviewer requirement.\n\nRequired:\n(a) Explain the components of a system of quality management under ISQM 1 and how the firm should respond to the inspection results, including root cause analysis. (9 marks)\n(b) Compute Sahel Brewing's fee dependence and evaluate each of the ethical threats in items 1 to 3, recommending safeguards. (11 marks)\n(c) Explain the requirements for an engagement quality review under ISQM 2, including the eligibility of the reviewer and the work to be performed. (6 marks)\n(d) Describe the responsibilities of the firm as component auditor in item 4 and the contents of the group audit instructions it should expect. (4 marks)",
+  "guide": [
+   {
+    "p": "ISQM 1 components: governance and leadership; the firm risk assessment process; relevant ethical requirements; acceptance and continuance; engagement performance; resources; information and communication; monitoring and remediation",
+    "m": 3
+   },
+   {
+    "p": "Firm sets quality objectives, identifies and assesses quality risks, and designs and implements responses (risk based approach); leadership is ultimately responsible and accountable",
+    "m": 2
+   },
+   {
+    "p": "Deficiencies on 4 of 12 files = 33%; this is a pattern and cannot be dismissed as one-off; must be evaluated as findings",
+    "m": 1
+   },
+   {
+    "p": "Perform root cause analysis: busy-season staffing, partner time and workload, training, supervision systems and budgets",
+    "m": 2
+   },
+   {
+    "p": "Evaluate severity and pervasiveness of deficiencies; design and implement remedial actions (resources, training, review timetable) and monitor their effectiveness",
+    "m": 1
+   },
+   {
+    "p": "Annual evaluation of the system and conclusion by the person with ultimate responsibility; consider whether reports already issued need to be revisited",
+    "m": 1
+   },
+   {
+    "p": "Fee dependence: 84/520 = 16.2% of firm fees, above the 15% IESBA level for a public interest entity and persisting for two years",
+    "m": 2
+   },
+   {
+    "p": "Self-interest threat from fee dependence: disclose to those charged with governance (audit committee) and apply safeguards such as a pre-issuance review by an external professional accountant or an engagement quality review",
+    "m": 2
+   },
+   {
+    "p": "Familiarity threat from 8 years of partner tenure: rotate the engagement partner at the required period for a listed entity (typically 7 years with cooling-off) and use fresh perspective on the team",
+    "m": 2
+   },
+   {
+    "p": "Self-review threat from the tax model: the advisory team designed the balance; use a separate team, apply additional review, or decline the audit of the balance if it cannot be managed; consider FRC and IESBA restrictions on non-assurance services for PIEs",
+    "m": 2
+   },
+   {
+    "p": "Gift of ₦450,000 is not clearly trivial and inconsequential; intimidation or self-interest threat; refuse or return the gift, report to the ethics partner, update the firm gifts policy and consider disciplinary action",
+    "m": 2
+   },
+   {
+    "p": "Engagement quality review under ISQM 2 is required for listed entity audits and for engagements where the firm determines one is needed because of risk",
+    "m": 1
+   },
+   {
+    "p": "Reviewer must be objective, competent and have appropriate authority; not part of the engagement team; cooling-off before a former engagement partner can serve (typically 2 years)",
+    "m": 2
+   },
+   {
+    "p": "EQR work: discuss significant matters and judgements with the engagement partner; review selected documentation; evaluate conclusions on significant judgements and going concern; assess the draft report and communications; completed before report date",
+    "m": 2
+   },
+   {
+    "p": "EQR documentation and the reviewer must be free from influence; the engagement partner cannot date the report until the EQR is complete",
+    "m": 1
+   },
+   {
+    "p": "Component auditor must confirm it understands and will comply with ethical requirements and instructions, including independence, and cooperate with the group team",
+    "m": 1
+   },
+   {
+    "p": "Group instructions: work to be performed, component materiality and threshold for clearly trivial items, risks and areas of focus, reporting deadlines, related parties, and communications required (for example subsequent events, fraud and non-compliance)",
+    "m": 2
+   },
+   {
+    "p": "Component auditor must report significant findings, uncorrected misstatements and deficiencies in internal control to the group team and allow access to its working papers",
+    "m": 1
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates list the ISQM 1 components from memory but never link the inspection findings to root cause analysis and remediation. Also do not just say fees are too high: give the percentage and the PIE safeguards.",
+  "review": true
+ },
+ {
+  "id": "ican-aaaf-w002",
+  "type": "written",
+  "paper": "aaaf",
+  "topic": "C",
+  "title": "Harmattan Agro-Allied Group: group audit, materiality and going concern",
+  "marks": 30,
+  "q": "You are the group engagement partner for Harmattan Agro-Allied Plc, a listed group with year-end 31 December 2025. Group revenue is ₦48,000 million and group profit before tax (PBT) is ₦2,400 million. The group has three components:\n- Sahel Foods Ltd (Nigeria), audited by your firm: revenue ₦30,000 million.\n- Kano Cold Chain Ltd (Nigeria), audited by your firm: revenue ₦10,000 million. At year end it had current assets of ₦7.2 billion and current liabilities of ₦9.6 billion, including a ₦4.1 billion bank term loan in breach of a debt service cover covenant. The bank has not yet agreed a waiver. Its two largest customers (45% of revenue) have given notice that contracts will not be renewed in 2026.\n- Accra Packaging Ltd (Ghana), audited by a firm outside your network that you have not worked with before: revenue ₦8,000 million.\n\nThe group chief financial officer has asked you to use 5% of PBT as materiality, performance materiality at 75% of that, and a clearly trivial threshold of 5% of materiality. Uncorrected misstatements identified so far across the group total ₦105 million. Management says Kano Cold Chain's going concern is not a group issue because the parent will 'always support it'. There is no written support letter.\n\nRequired:\n(a) Explain how you would plan and direct the group audit, including how you would assess and involve the Accra component auditor (ISA 600 (Revised)). (10 marks)\n(b) Compute group materiality, performance materiality and the clearly trivial threshold, and evaluate the uncorrected misstatements against them. Explain why component materiality must be lower than group materiality. (6 marks)\n(c) Evaluate the going concern position of Kano Cold Chain, set out the audit procedures to perform and explain the effect on the group audit opinion in alternative outcomes. (8 marks)\n(d) State what should be communicated to those charged with governance (the audit committee) in respect of these matters. (6 marks)",
+  "guide": [
+   {
+    "p": "Obtain an understanding of the group, its components and environment; identify and assess risks of material misstatement at group level; identify significant components (Sahel 62.5% and Kano 20.8% of revenue; Accra 16.7%)",
+    "m": 2
+   },
+   {
+    "p": "Assess the component auditor: independence, professional competence, regulatory environment and oversight in Ghana, use of the same framework, and whether the group team can be sufficiently involved in its work",
+    "m": 2
+   },
+   {
+    "p": "Determine scope of work by component: full audit for Sahel and Kano; audit or specified procedures at Accra based on significance and risks",
+    "m": 2
+   },
+   {
+    "p": "Issue clear group instructions: component materiality, risks, reporting format, deadlines, related party and intragroup transactions, communication of fraud and subsequent events",
+    "m": 1
+   },
+   {
+    "p": "Direct, supervise and review the component auditor: meet to discuss risks, review working papers and conclusions, and evaluate the sufficiency and appropriateness of evidence",
+    "m": 1
+   },
+   {
+    "p": "Consolidation process: test consolidation adjustments, intragroup eliminations, uniform accounting policies and foreign currency translation of Accra",
+    "m": 1
+   },
+   {
+    "p": "Group engagement partner remains responsible for the group opinion and cannot refer to the component auditor in the opinion; consider an EQR as the group is listed",
+    "m": 1
+   },
+   {
+    "p": "Group materiality = 5% x 2,400 = ₦120 million",
+    "m": 1
+   },
+   {
+    "p": "Performance materiality = 75% x 120 = ₦90 million",
+    "m": 1
+   },
+   {
+    "p": "Clearly trivial threshold = 5% x 120 = ₦6 million",
+    "m": 1
+   },
+   {
+    "p": "Uncorrected misstatements of ₦105 million are below group materiality (87.5%) but exceed performance materiality (₦90 million); this is close to materiality, risk of undetected misstatements is high, and management should be asked to correct them; assess qualitatively too",
+    "m": 1
+   },
+   {
+    "p": "Component materiality is set lower than group materiality so that the aggregate of uncorrected and undetected misstatements across components does not exceed group materiality; it must not be an allocation that sums to group materiality",
+    "m": 2
+   },
+   {
+    "p": "Current ratio 7.2/9.6 = 0.75 and a working capital deficit of ₦2.4 billion; covenant breach on the ₦4.1 billion loan makes it repayable on demand without a waiver; loss of customers worth 45% of revenue",
+    "m": 2
+   },
+   {
+    "p": "Procedures: obtain and evaluate management cash flow forecasts and test assumptions; inspect the loan agreement and bank correspondence and obtain the waiver; review post year end trading and order books; obtain written representations and consider the parent support position; evaluate the ability of the parent to support (written, enforceable letter plus its own financials)",
+    "m": 3
+   },
+   {
+    "p": "If the group relies on parent support with no written evidence, evidence is insufficient: modified opinion for a limitation of scope on the component or material uncertainty paragraph where adequately disclosed",
+    "m": 1
+   },
+   {
+    "p": "If a material uncertainty is adequately disclosed, unmodified opinion with a Material Uncertainty Related to Going Concern section (ISA 570 (Revised)); if not adequately disclosed, qualified or adverse opinion; if going concern basis is inappropriate, adverse",
+    "m": 2
+   },
+   {
+    "p": "Communicate to TCWG: the scope and timing of the group audit and the work of component auditors, including the Accra auditor assessment and any limitation on access",
+    "m": 1
+   },
+   {
+    "p": "Communicate the significant risk areas and materiality levels, and the uncorrected misstatements of ₦105 million and management refusal or reluctance to correct them",
+    "m": 2
+   },
+   {
+    "p": "Communicate events and conditions casting doubt on going concern, whether the estimates are reasonable, adequacy of disclosure and the effect on the audit report",
+    "m": 2
+   },
+   {
+    "p": "Communicate independence confirmation and significant deficiencies in internal control, including at consolidation (ISA 260 and ISA 265)",
+    "m": 1
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates apply group materiality to every component and call parent support a solution. Component materiality must be lower, and a verbal promise is not audit evidence. Also remember that the group partner cannot blame the component auditor.",
+  "review": true
+ },
+ {
+  "id": "ican-aaaf-w003",
+  "type": "written",
+  "paper": "aaaf",
+  "topic": "A",
+  "title": "Auditor appointment, tenure and audit committee at Niger Delta Cement Plc",
+  "marks": 20,
+  "q": "Niger Delta Cement Plc is listed on the Nigerian Exchange. Its auditors, Adeyemi Okafor & Co, have audited it for 11 years. In the year, audit fees were ₦25 million and the firm also earned ₦10 million for non-audit services (tax advisory and an internal control review). The board proposes to give the firm a further ₦12 million assignment to implement a new payroll system. At the forthcoming annual general meeting (AGM), a group of minority shareholders intends to propose the removal of the auditors and their replacement by another firm. The audit committee has 6 members: 3 shareholder representatives and 3 non-executive directors. Its chairman, a former finance director of the company who left 18 months ago, is a non-executive director.\n\nThe audit partner has also been refused access to some minutes of the board's risk committee by the company secretary.\n\nRequired:\n(a) Explain the requirements of the Companies and Allied Matters Act (CAMA) 2020 on the appointment, removal and resignation of auditors of a public company and the procedure for the proposed removal. (6 marks)\n(b) Explain the rights and duties of the auditor under CAMA 2020, and advise the audit partner on the refusal of access to the minutes. (6 marks)\n(c) Evaluate the composition of the audit committee and its role in relation to the external auditor under CAMA 2020 and the Nigerian Code of Corporate Governance. (5 marks)\n(d) Advise on the independence and tenure issues arising, including the proposed payroll assignment. (3 marks)",
+  "guide": [
+   {
+    "p": "Auditors of a public company are appointed at each AGM by the shareholders by ordinary resolution and hold office until the next AGM; directors can fill a casual vacancy; a person must be a qualified chartered accountant with a practising licence (FRC and ICAN registered)",
+    "m": 2
+   },
+   {
+    "p": "Removal by ordinary resolution of the shareholders with special notice; the company must send a copy of the notice to the auditor, who may make written representations for circulation to members and may speak at the meeting",
+    "m": 2
+   },
+   {
+    "p": "Auditor may resign by notice to the company; for a PIE the resignation or removal should be communicated with reasons to the regulators and a statement of circumstances should be given; consider the ICAN requirement to communicate with the proposed successor (professional clearance)",
+    "m": 2
+   },
+   {
+    "p": "Auditor has the right of access at all times to books, accounts and vouchers and to require information and explanations from officers, and to attend and be heard at general meetings and receive notices",
+    "m": 2
+   },
+   {
+    "p": "Duty to report to members on whether proper books are kept, the statements agree with the books and give a true and fair view; duty to report on the effectiveness of internal control and related matters for a public company where required",
+    "m": 2
+   },
+   {
+    "p": "Refusal of the risk committee minutes is a limitation: ask the audit committee and the board in writing; if unresolved, evaluate as a scope limitation (ISA 705), consider a modified opinion and consider reporting to the FRC; also assess a management integrity concern",
+    "m": 2
+   },
+   {
+    "p": "Audit committee under CAMA 2020: 5 members, comprising 3 shareholders and 2 non-executive directors; this committee has 6 members (3 and 3), which does not comply",
+    "m": 2
+   },
+   {
+    "p": "The chairman is a former finance director who left 18 months ago: independence and objectivity concerns (a cooling-off period is expected under the Code of Corporate Governance); at least one member must have financial literacy",
+    "m": 1
+   },
+   {
+    "p": "Role: reviews scope and planning of the audit, the auditor independence and fees, nominates the auditor for appointment and removal, reviews the management letter and the auditor report, and meets the auditor without management",
+    "m": 2
+   },
+   {
+    "p": "Non-audit fees of ₦10 million vs audit fees of ₦25 million = 40% of audit fees, a high ratio and a self-interest threat; adding ₦12 million raises it to ₦22 million = 88%",
+    "m": 1
+   },
+   {
+    "p": "Implementing a payroll system is a self-review and management responsibility threat and is likely prohibited for a listed entity; 11 years of tenure raises familiarity: recommend rotation of the audit partner and, for a PIE, tender or rotation of the firm as required by the FRC rules",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates recite generic independence threats and ignore the specific statutory powers. Quote the company law mechanics (special notice, representations, right to be heard) and show the 40% and 88% ratios.",
+  "review": true
+ },
+ {
+  "id": "ican-aaaf-w004",
+  "type": "written",
+  "paper": "aaaf",
+  "topic": "E",
+  "title": "ERP migration, ransomware and data analytics at Ibadan Retail Stores Plc",
+  "marks": 20,
+  "q": "Ibadan Retail Stores Plc migrated from a legacy accounting system to a new cloud ERP in October 2025 (year end 31 December 2025). The migration was led by an outsourced IT provider and the internal audit department was not consulted. Only a 60% sample of master data was reconciled before go-live. Two weeks after go-live, a ransomware attack encrypted the inventory module for four days. Management restored from backup but has not performed a full reconciliation of stock-take data. The ERP posts sales automatically, calculates discounts and approves payments below ₦5 million without human review. Management also uses an AI tool to estimate inventory provisions and the tool provides summary outputs only.\n\nYour team obtained the journal entry file for the year: 48,200 manual journals. Preliminary filters identified: 1,120 journals posted on weekends, 310 journals posted by the IT support user, 95 round-sum journals above ₦10 million and 40 journals posted after the year end with a December effective date. Total value of the 95 round-sum journals is ₦1,900 million. Materiality is ₦150 million.\n\nRequired:\n(a) Explain the risks arising from the ERP migration and the general IT controls (GITCs) you would test, including how you would respond to the 60% reconciliation. (7 marks)\n(b) Evaluate the journal entry testing results, compute the percentages and design further data analytics. (6 marks)\n(c) Explain the effect of the ransomware incident on the audit, including going concern and disclosure considerations. (4 marks)\n(d) Explain how you would obtain evidence on automated controls and on the AI generated provision (ISA 500 and ISA 540 (Revised)). (3 marks)",
+  "guide": [
+   {
+    "p": "Migration risks: incomplete or inaccurate data conversion, loss of audit trail and opening balances, unauthorised changes, inadequate user testing and parallel run, access to production by the IT provider",
+    "m": 2
+   },
+   {
+    "p": "Only 60% of master data reconciled means 40% unvalidated; the opening balances and the cut-off are at risk of material misstatement; extend data migration testing to 100% of significant balances by reconciling the old and new systems total at the cut-over date",
+    "m": 2
+   },
+   {
+    "p": "GITCs to test: access security and segregation of duties (including privileged IT users), program change management, program development and implementation, IT operations (back-up, job scheduling and incident management)",
+    "m": 2
+   },
+   {
+    "p": "Consider the outsourced provider: obtain a SOC 1 Type 2 or equivalent report or test the controls at the service organisation (ISA 402) and assess the lack of internal audit involvement",
+    "m": 1
+   },
+   {
+    "p": "Weekend journals 1,120 / 48,200 = 2.3%; IT support user 310 / 48,200 = 0.6%; round-sum 95 / 48,200 = 0.2%; post year end 40 / 48,200 = 0.08%; percentages are low but the nature of the postings (IT user, round sums) is high risk",
+    "m": 2
+   },
+   {
+    "p": "The round-sum journals of ₦1,900 million are 12.7 times materiality (₦150 million), average ₦20 million each; vouch all 95 and 40 post-year-end items to support and approval, as management override risk (ISA 240) must be addressed",
+    "m": 2
+   },
+   {
+    "p": "Further analytics: journals posted by users without a finance role, journals debiting revenue and crediting cash or reserves, unusual account combinations, duplicates, sequence gaps, and entries made at unusual times, followed up on the full population",
+    "m": 2
+   },
+   {
+    "p": "Ransomware: assess its effect on the completeness of inventory and sales records and the reliability of stock-take data; extend the count and the existence procedures and the cut-off tests, and consider whether data integrity can be relied upon",
+    "m": 2
+   },
+   {
+    "p": "Evaluate the effect on going concern (customer data, fines, remediation costs), the adequacy of disclosure of the event, and consider possible non-compliance with data protection laws (ISA 250) and reporting to the audit committee",
+    "m": 2
+   },
+   {
+    "p": "Automated controls: test a sample of the controls once (such as discount calculation and the ₦5 million payment threshold) if GITCs are effective; otherwise substantive procedures only",
+    "m": 1
+   },
+   {
+    "p": "AI provision: understand the model, data, assumptions and governance; test input data, re-perform on a sample and challenge management bias; a summary output alone is not reliable evidence",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates list analytics tools without evaluating the results. Compute the percentages, say why the round-sum and IT-user journals matter and respond to management override. Do not forget the service organisation.",
+  "review": true
+ },
+ {
+  "id": "ican-aaaf-w005",
+  "type": "written",
+  "paper": "aaaf",
+  "topic": "D",
+  "title": "Modified opinion, KAM and subsequent events at Bonny Marine Services Plc",
+  "marks": 20,
+  "q": "You are the engagement partner for Bonny Marine Services Plc (BMS), a listed company with year end 30 September 2025. Profit before tax is ₦1,500 million and materiality is ₦75 million. You are finalising the audit and have the following issues:\n1. Inventory of spare parts was overstated by ₦180 million because management refused to write down slow-moving items. The balance sheet total is ₦9,000 million.\n2. BMS has goodwill of ₦2,400 million (27% of total assets) relating to a 2022 acquisition. The impairment test uses a five-year cash flow forecast with a growth rate of 9% which is double the industry average of 4.5%. Management has made adequate disclosure.\n3. On 20 November 2025, before the financial statements were approved on 28 November 2025, a major customer representing 22% of receivables went into administration. Management has not adjusted the receivable of ₦640 million or disclosed the event.\n4. The directors' report states that 'profits rose by 15%' but the financial statements show profits rose by 8%.\n5. The audit committee has asked you to explain the basis of your opinion and the impact on the report.\n\nRequired:\n(a) Determine the type of audit opinion for items 1 and 3 with calculations and reasoning, and state the effect on the audit report structure. (8 marks)\n(b) Explain how you would determine and communicate the key audit matters (ISA 701) and draft the KAM for item 2. (6 marks)\n(c) Explain the auditor's responsibilities for subsequent events (ISA 560) and for the inconsistency in other information (ISA 720 (Revised)), including actions if management does not correct. (6 marks)",
+  "guide": [
+   {
+    "p": "Item 1: ₦180 million = 2.4 times materiality (₦75 million) and 12% of PBT but only 2% of total assets, so material but not pervasive; qualified opinion (except for) under ISA 705",
+    "m": 2
+   },
+   {
+    "p": "Item 3: the customer went into administration before approval, which is an adjusting event as it gives evidence of conditions at the year end (IAS 10); ₦640 million = 8.5 times materiality, and 42.7% of PBT",
+    "m": 2
+   },
+   {
+    "p": "Management refuses to adjust: material misstatement; combined with item 1, the total of ₦820 million (₦180m + ₦640m) is 10.9 times materiality, which may be pervasive, so consider an adverse opinion; if not pervasive, qualified",
+    "m": 2
+   },
+   {
+    "p": "Report effect: Basis for Qualified (or Adverse) Opinion section before the opinion paragraph, describing the matter and quantifying the effect; opinion headed Qualified or Adverse Opinion; KAMs are still reported for other matters",
+    "m": 2
+   },
+   {
+    "p": "KAM determination: start from matters communicated with those charged with governance, then select those requiring significant auditor attention (areas of higher assessed risk, significant judgement and significant events), and then those of most significance in the audit",
+    "m": 2
+   },
+   {
+    "p": "Do not use a KAM as a substitute for a modification of the opinion or for a material uncertainty on going concern",
+    "m": 1
+   },
+   {
+    "p": "KAM for goodwill: describe why it was a KAM (27% of assets, high estimation uncertainty on growth rate of 9% vs 4.5% industry); how it was addressed (tested the model, challenged the growth rate against market data, sensitivity analysis, involved a valuation expert, checked disclosures)",
+    "m": 2
+   },
+   {
+    "p": "Communicate KAMs to those charged with governance, and document the decision; the legal or regulatory prohibition on disclosure is rare",
+    "m": 1
+   },
+   {
+    "p": "ISA 560: events up to the report date: perform procedures (enquiries, minutes, latest management accounts) to identify events requiring adjustment or disclosure; obtain written representations",
+    "m": 2
+   },
+   {
+    "p": "Facts discovered after the report date: discuss with management; if financial statements are amended, issue a new report; if management does not act, consider action to prevent reliance on the report and take legal advice",
+    "m": 2
+   },
+   {
+    "p": "ISA 720: read other information and consider consistency; 15% vs 8% is a material inconsistency; request management to correct, and if refused, communicate with those charged with governance and consider reporting in an Other Information section, withdrawing or modifying the opinion",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates jump to qualified without computing the size against materiality and the pervasiveness test. Do not use KAM as a substitute for qualifying the opinion.",
+  "review": true
+ },
+ {
+  "id": "ican-aaaf-w006",
+  "type": "written",
+  "paper": "aaaf",
+  "topic": "C",
+  "title": "Procurement fraud investigation at Federal Rail Components Ltd",
+  "marks": 20,
+  "q": "Federal Rail Components Ltd, a supplier of rail parts, purchases goods and services worth ₦3,550 million a year. A whistleblower has reported to the audit committee that the procurement manager, Mr Ade, has been approving purchases from three new vendors with no tender and with addresses matching the home address of his relatives. Payments to the three vendors in the year total ₦142 million. Mr Ade has refused to take his annual leave for four years and was recently seen living beyond his means. The accounts payable clerk also has the right to create vendors and approve payments in the system.\n\nThe audit committee has asked your firm, the external auditors, for advice and the forensic team has been asked to investigate. Procurement transaction data has been exported: first-digit analysis of the 12,400 invoice amounts shows digit 1 on 12% of invoices and digit 9 on 11%.\n\nRequired:\n(a) Identify the fraud risk factors using the fraud triangle and explain the internal control weaknesses. (5 marks)\n(b) Explain the auditor's responsibilities and the procedures to respond to the risk of fraud in the financial statements under ISA 240 (Revised). (5 marks)\n(c) Develop a plan for the forensic investigation, including evidence preservation, interviews and reporting. (6 marks)\n(d) Explain how Benford's law applies to the invoice data and compute the expected frequency and the difference for the digit 1. State follow-up analytics. (4 marks)",
+  "guide": [
+   {
+    "p": "Pressure/incentive: lifestyle beyond means and personal financial pressure; opportunity: sole control of vendor approval with no tender, weak segregation of duties; rationalisation: long tenure, no leave taken",
+    "m": 2
+   },
+   {
+    "p": "Control weaknesses: no competitive tendering, no independent vendor onboarding or verification of vendor address, same person able to create vendors and approve payments, no mandatory leave or rotation",
+    "m": 2
+   },
+   {
+    "p": "Payments of ₦142 million = 4.0% of purchases; may be small against overall materiality but qualitative factors (fraud, management override, related parties) make it significant, so size alone must not drive the response",
+    "m": 2
+   },
+   {
+    "p": "ISA 240: auditor is responsible for obtaining reasonable assurance that the statements are free from material misstatement due to fraud; primary responsibility for prevention lies with management and those charged with governance; maintain professional scepticism",
+    "m": 2
+   },
+   {
+    "p": "Procedures: discuss with the audit committee, assess risk and presume risk in revenue and management override, test journals, vendor master file changes, and unusual and related party transactions, and confirm vendors independently; communicate on suspected fraud to the right level",
+    "m": 2
+   },
+   {
+    "p": "Forensic plan: define scope and objectives and obtain written terms; preserve evidence (secure systems, forensic image of the laptop and emails, chain of custody) and avoid tipping off the suspect",
+    "m": 2
+   },
+   {
+    "p": "Gather evidence: vendor files, bank details, company registry searches, site visits to vendors, lifestyle audit and tracing of payments to the beneficiary bank accounts; data analytics on the full population",
+    "m": 2
+   },
+   {
+    "p": "Interview witnesses first, the suspect last; use structured interviews with documentation; legal advice on employment and privacy; report to the audit committee and consider reporting to the regulators and the police (EFCC, ICPC) and recovery of loss",
+    "m": 2
+   },
+   {
+    "p": "Benford: digit 1 is expected at log10(1 + 1/1) = log10(2) = 30.1% of invoices; the observed 12% is 18.1 percentage points below the expectation, and digit 9 expected at 4.6% vs the observed 11%; strong indication of manipulated or fabricated numbers",
+    "m": 2
+   },
+   {
+    "p": "Follow-up: test first two digits, duplicates, invoices just below approval limits, vendor concentration and the vendors sharing addresses or bank accounts with employees; fuzzy matching of the vendor master data and the staff records",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates describe fraud generally and do not link to facts. Always compute the Benford expectation (30.1%) and keep the investigator separate from the audit opinion work. Do not alert the suspect.",
+  "review": true
+ },
+ {
+  "id": "ican-aaaf-w007",
+  "type": "written",
+  "paper": "aaaf",
+  "topic": "F",
+  "title": "Sustainability assurance and AI at Lekki Power and Gas Plc",
+  "marks": 15,
+  "q": "Lekki Power and Gas Plc has asked your firm to provide assurance over the sustainability information in its first integrated report, prepared using IFRS S1 and S2. The report states that Scope 1 greenhouse gas emissions fell by 10% from 13,100 tCO2e in 2024 to 11,790 tCO2e in 2025 and that the company is 'on track for net zero by 2035'. Your preliminary work shows that emissions data from two of the six plants were estimated using the prior year figures and that the 2025 figure in the report excludes a plant acquired in July 2025. Emissions data were compiled by an AI tool that cleans the raw meter data. The board wants a reasonable assurance opinion for the first year.\n\nRequired:\n(a) Distinguish between limited and reasonable assurance under ISSA 5000 and advise on the board's request. Explain the risk of greenwashing in the report. (6 marks)\n(b) Evaluate the emissions claim by recalculating the actual reduction, and set out the procedures you would perform on the emissions data and the net zero statement. (6 marks)\n(c) Explain the ethical and assurance concerns on the use of AI by management and by the assurance practitioner. (3 marks)",
+  "guide": [
+   {
+    "p": "Reasonable assurance: positive form conclusion with a high but not absolute level of assurance, requires a detailed understanding of the entity and its controls and extensive evidence; limited assurance: negative form, lower level, mainly enquiry and analytical procedures",
+    "m": 2
+   },
+   {
+    "p": "Advise: for a first year, with immature controls and estimated data, reasonable assurance may not be achievable; suitable criteria and the scope must be agreed; consider limited assurance on all and reasonable on selected indicators, and agree it in the engagement letter",
+    "m": 2
+   },
+   {
+    "p": "Greenwashing: overstated or unsupported claims (net zero, 10% cut) that mislead users; risk of misleading stakeholder, regulatory and legal exposure and reputational risk; the practitioner must consider whether the information is materially misstated and the criteria suitable",
+    "m": 2
+   },
+   {
+    "p": "Actual reduction: 13,100 - 11,790 = 1,310 tCO2e, which is 10.0% on the numbers reported; but excluding the acquired plant and using estimates for two of the six plants (33% of plants) makes the comparison inconsistent (boundary not like for like)",
+    "m": 2
+   },
+   {
+    "p": "Procedures: confirm organisational boundary and operational control; recompute emissions from activity data and emission factors; test meter data and calibration; obtain actual data for the two estimated plants",
+    "m": 2
+   },
+   {
+    "p": "Net zero: evaluate whether there is a documented transition plan, board approval and capex, and whether the statement is forward looking and supported by reasonable assumptions; obtain management representations; consider a disclosure or removal if unsupported",
+    "m": 2
+   },
+   {
+    "p": "AI: bias, errors and lack of transparency (black box), data privacy and accountability remain with management and the practitioner; the practitioner must test the AI tool controls and the inputs and outputs and not rely blindly",
+    "m": 2
+   },
+   {
+    "p": "Practitioner using AI must keep professional scepticism, competence, confidentiality of client data and ethical responsibility for the conclusion (ICAN Code and IESBA technology provisions)",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates define greenwashing but do not test a number. Recompute the reduction and challenge the boundary. Do not treat net zero as a historical fact.",
+  "review": true
+ },
+ {
+  "id": "ican-aaaf-w008",
+  "type": "written",
+  "paper": "aaaf",
+  "topic": "C",
+  "title": "Monetary unit sampling and analytical review at Aba Textile Mills Ltd",
+  "marks": 15,
+  "q": "You are auditing trade receivables of Aba Textile Mills Ltd. The population is ₦640 million. Tolerable misstatement is ₦16 million and expected misstatement is ₦4 million. You intend to use monetary unit sampling at a confidence level where the reliability factor is 3.0. In testing, one item (book value ₦1.6 million, below the sampling interval) was found with an audited value of ₦1.2 million because of an unrecorded credit note.\n\nSeparately, you have performed an analytical review of gross margin. Last year gross margin was 32%. This year revenue is ₦5,000 million and cost of sales is ₦3,650 million. Management says there was no change in pricing or product mix. Performance materiality is ₦60 million.\n\nRequired:\n(a) Compute the sampling interval and the sample size. (4 marks)\n(b) Compute the projected misstatement from the error found and evaluate it against tolerable misstatement. Explain the wider implications of the finding. (4 marks)\n(c) Compute the gross margin and the difference from your expectation, evaluate it against performance materiality and explain the audit procedures to follow up (ISA 520). (7 marks)",
+  "guide": [
+   {
+    "p": "Interval = (tolerable misstatement - expected misstatement) / reliability factor = (16 - 4) / 3.0 = ₦4 million",
+    "m": 2
+   },
+   {
+    "p": "Sample size = population / interval = 640 / 4 = 160 items; all items above ₦4 million are individually selected",
+    "m": 2
+   },
+   {
+    "p": "Tainting = (1.6 - 1.2) / 1.6 = 25%; projected misstatement for an item below the interval = 25% x 4 = ₦1.0 million",
+    "m": 2
+   },
+   {
+    "p": "Projected ₦1.0 million is well below tolerable misstatement of ₦16 million (and below expected ₦4 million), but the error is a missing credit note: consider whether it is a systematic control failure (cut-off, credit note processing), extend testing, and add it to the summary of uncorrected misstatements",
+    "m": 2
+   },
+   {
+    "p": "Gross margin = (5,000 - 3,650) / 5,000 = 1,350 / 5,000 = 27.0%, against 32% last year, a fall of 5 percentage points",
+    "m": 2
+   },
+   {
+    "p": "Expected gross profit at 32% = ₦1,600 million, expected cost of sales ₦3,400 million; difference = ₦250 million, which is 4.2 times performance materiality of ₦60 million, so it is too large to accept without explanation",
+    "m": 2
+   },
+   {
+    "p": "Do not accept the management explanation without evidence; corroborate with documents; investigate cost of sales cut-off, inventory valuation and count differences, unrecorded or overstated costs, revenue understatement, price lists and cost build up, and inventory movements by product",
+    "m": 2
+   },
+   {
+    "p": "If not explained, treat as a possible misstatement or fraud risk; consider extended substantive testing and communicate with those charged with governance",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates take the wrong base for tainting or forget that a sample below the interval is projected using the interval. Always show the formula and compare the gap with performance materiality, not total materiality.",
+  "review": true
+ },
+ {
+  "id": "ican-aaaf-w009",
+  "type": "written",
+  "paper": "aaaf",
+  "topic": "A",
+  "title": "NOCLAR and money laundering suspicion at Prime Estate Brokers Ltd",
+  "marks": 15,
+  "q": "You are the auditor of Prime Estate Brokers Ltd, a real estate agency. During the audit you noticed that 19 cash deposits of ₦4.9 million each were made into the company's account within three weeks by a single unidentified customer, shortly before the sale of a property. The finance director says the customer is a 'politically connected friend' and asks you not to mention it. He also says that an agent has been paying small gifts to a local government officer to speed up land title approval.\n\nRequired:\n(a) Explain the auditor's responsibilities and the steps to take when non-compliance with laws and regulations (NOCLAR) is identified or suspected (ISA 250 (Revised)). (6 marks)\n(b) Explain the auditor's duties on reporting suspected money laundering under Nigerian law, tipping off and the conflict with confidentiality. (5 marks)\n(c) Evaluate the effect on the audit report and on the decision to continue the engagement. (4 marks)",
+  "guide": [
+   {
+    "p": "Compute: 19 x ₦4.9 million = ₦93.1 million, structured just under a possible reporting threshold; a red flag for structuring and money laundering, a fact to be followed up",
+    "m": 1
+   },
+   {
+    "p": "Auditor is not responsible for preventing NOCLAR and cannot be expected to detect all, but must obtain an understanding of the legal framework and perform procedures to identify NOCLAR with a direct effect on the financial statements (tax, company law) and enquire about others",
+    "m": 2
+   },
+   {
+    "p": "When suspected: obtain an understanding of the nature and circumstances, discuss with management and, where appropriate, those charged with governance, obtain further information, and consider legal advice",
+    "m": 1
+   },
+   {
+    "p": "Evaluate the implications for the audit: management integrity, reliability of representations, effect on risk assessment and on the financial statements (fines, penalties, contingent liabilities, disclosure)",
+    "m": 1
+   },
+   {
+    "p": "Bribery to the officer is a possible breach of anti-corruption law; assess the effect on revenue and the cost of sales, and the possible effect on the licence and the going concern",
+    "m": 1
+   },
+   {
+    "p": "Report to the audit committee or board; if management does not take remedial action, consider the duty or right to disclose to the relevant authority (NFIU, the regulator) in the public interest even when this would otherwise breach confidentiality",
+    "m": 2
+   },
+   {
+    "p": "Under the Money Laundering (Prevention and Prohibition) Act 2022, designated non-financial businesses and their professionals must report suspicious transactions to NFIU within the prescribed time; consider whether the auditor is within the scope as well as the client",
+    "m": 1
+   },
+   {
+    "p": "Tipping off: the auditor must not disclose to the customer or the director that a report has been or will be made; the director request to keep quiet cannot be followed; the ICAN Code allows disclosure of confidential information where required by law, and legal advice should be sought",
+    "m": 2
+   },
+   {
+    "p": "Effect on the report: if the NOCLAR has a material effect and is not properly accounted for or disclosed, a qualified or adverse opinion; if the auditor is prevented from obtaining evidence about it, a limitation of scope (disclaimer if pervasive)",
+    "m": 2
+   },
+   {
+    "p": "Consider withdrawing if management integrity is in doubt or the entity refuses to cooperate; communicate with the proposed successor as permitted by law; document all decisions",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates either ignore the report and tipping off or forget to compute the deposits. Say what you must not do (tip off) as well as what you must do.",
+  "review": true
+ },
+ {
+  "id": "ican-aaaf-w010",
+  "type": "written",
+  "paper": "aaaf",
+  "topic": "B",
+  "title": "Engagement quality review and monitoring at Ngozi Kalu & Partners",
+  "marks": 15,
+  "q": "Ngozi Kalu & Partners audits 6 listed entities, 20 large private companies and 120 small companies. The firm has no formal policy on which engagements need an engagement quality review (EQR). For its largest listed client, the partner asked a retired partner, who left the firm last year and still has an office there, to act as EQR reviewer. The reviewer signed off the EQR within one hour of reading the draft report. The firm's annual monitoring programme inspected 10 of its 146 engagements, reviewing only completed files by one person, and concluded that the system of quality management 'operates effectively' despite 3 of the 10 files not having documented risk assessments.\n\nRequired:\n(a) Explain which engagements require an EQR under ISQM 1 and ISQM 2. (5 marks)\n(b) Evaluate the appointment and the work of the EQR reviewer and state the expected procedures. (5 marks)\n(c) Evaluate the firm's monitoring process and explain how the firm should evaluate findings, perform root cause analysis and remediate. (5 marks)",
+  "guide": [
+   {
+    "p": "ISQM 1 requires the firm to set policies defining the engagements requiring an EQR: audits of listed entities, engagements where law or regulation requires, and engagements with higher risk as determined by the firm",
+    "m": 2
+   },
+   {
+    "p": "The firm has no policy: a deficiency in the firm quality objectives and the design of response; 6 listed audits must have an EQR (and some large private companies if public interest)",
+    "m": 1
+   },
+   {
+    "p": "Reviewer eligibility: objectivity, competence, sufficient time and authority; a recently retired partner (cooling-off typically 2 years) is a self-review and familiarity threat, and the reviewer must not be part of the engagement team",
+    "m": 2
+   },
+   {
+    "p": "A one-hour review is inadequate: ISQM 2 requires the reviewer to discuss with the partner, review selected documents on significant judgements, risks, the conclusions, and the financial statements and the auditor report, and the review must be completed before the report date",
+    "m": 2
+   },
+   {
+    "p": "The reviewer must also evaluate the engagement partner conclusions on independence, consultation and going concern and must be documented; the engagement partner cannot date the report until the EQR is complete",
+    "m": 2
+   },
+   {
+    "p": "Monitoring: inspecting 10 of 146 engagements = 6.8%, with a single reviewer and only completed files; the cycle must cover each engagement partner over a period; use independent reviewers and a risk-based selection and include ongoing monitoring",
+    "m": 2
+   },
+   {
+    "p": "Deficiencies: 3 of 10 files = 30% lacking documented risk assessments, a significant finding, which contradicts the conclusion that the system operates effectively",
+    "m": 2
+   },
+   {
+    "p": "Evaluate severity and pervasiveness, perform root cause analysis (training, workload, templates) and design remedial actions, and monitor them; the person ultimately responsible performs the annual evaluation and concludes",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates repeat that EQR is for listed entities and never test the reviewer. Judge the independence, the time and the work done, and state the cooling-off period.",
+  "review": true
+ }
+]

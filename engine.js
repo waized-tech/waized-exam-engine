@@ -17,6 +17,7 @@ const CHUNK = 25;
 const FMT_FOUNDATION = { mcq: 20, written: 6, choose: 4, wmarks: 20, minutes: 180, reading: 15 };
 const FMT_SKILLS = { kind: "skills", written: 7, minutes: 180, reading: 15,
   secs: [{ s: "A", n: 1, choose: 1, marks: 30 }, { s: "B", n: 3, choose: 2, marks: 20 }, { s: "C", n: 3, choose: 2, marks: 15 }] };
+const FMT_CASE = { kind: "case", minutes: 240, reading: 0 };
 const BODIES = {
   ican: {
     name: "ICAN", full: "Institute of Chartered Accountants of Nigeria", pass: 50,
@@ -53,7 +54,8 @@ const BODIES = {
         { id: "sbr", name: "Strategic Business Reporting", fmt: FMT_SKILLS, topics: [{ k: "A", n: "Ethical Issues in, and Regulatory Framework of, Strategic Business Reporting", w: 5 }, { k: "B", n: "Reporting of Entity's Performance to Stakeholders", w: 25 }, { k: "C", n: "Group Financial Statements", w: 30 }, { k: "D", n: "Interpreting Financial Statements, Sustainability Disclosures and Other Reports", w: 20 }, { k: "E", n: "Sustainability and Integrated Reporting", w: 10 }, { k: "F", n: "Impact of Changes in Accounting Regulations", w: 5 }, { k: "G", n: "Other Current Developments in and Beyond Financial Reporting", w: 5 }] },
         { id: "aaaf", name: "Advanced Audit, Assurance and Forensics", fmt: FMT_SKILLS, topics: [{ k: "A", n: "Laws and Regulations on Audit and Assurance Engagements", w: 20 }, { k: "B", n: "Quality Management for Professional Firms and Engagements", w: 15 }, { k: "C", n: "Planning and Undertaking Audit Work", w: 30 }, { k: "D", n: "Drawing Conclusions and Reporting", w: 20 }, { k: "E", n: "Application of Information Technology in Auditing", w: 10 }, { k: "F", n: "Current Issues and Development in Audit and Assurance", w: 5 }] },
         { id: "sfm", name: "Strategic Financial Management", fmt: FMT_SKILLS, topics: [{ k: "A", n: "Introduction to Business Strategy and Financial Management", w: 10 }, { k: "B", n: "Strategic Management", w: 10 }, { k: "C", n: "Risk Management", w: 5 }, { k: "D", n: "Governance", w: 5 }, { k: "E", n: "Advanced Investment Appraisal", w: 30 }, { k: "F", n: "Acquisitions, Mergers, Corporate Reconstruction and Re-organisation", w: 25 }, { k: "G", n: "Advanced Risk Management Techniques", w: 15 }] },
-        { id: "atax", name: "Advanced Taxation", fmt: FMT_SKILLS, topics: [{ k: "A", n: "Tax Administration", w: 5 }, { k: "B", n: "Taxation of Companies and Investment Income", w: 35 }, { k: "C", n: "International Taxation", w: 20 }, { k: "D", n: "Current Issues and Emerging Trends", w: 10 }, { k: "E", n: "Tax Management and Planning", w: 10 }, { k: "F", n: "Taxation of Incomes of Extractive Industries", w: 20 }] }
+        { id: "atax", name: "Advanced Taxation", fmt: FMT_SKILLS, topics: [{ k: "A", n: "Tax Administration", w: 5 }, { k: "B", n: "Taxation of Companies and Investment Income", w: 35 }, { k: "C", n: "International Taxation", w: 20 }, { k: "D", n: "Current Issues and Emerging Trends", w: 10 }, { k: "E", n: "Tax Management and Planning", w: 10 }, { k: "F", n: "Taxation of Incomes of Extractive Industries", w: 20 }] },
+        { id: "cs", name: "Case Study", fmt: FMT_CASE, topics: [{ k: "A", n: "Professional skills: analysis, judgement, report writing", w: 100 }] }
       ] },
     ]
   },
@@ -381,7 +383,7 @@ function boot() {
       const g = el("div", "grid");
       lv.papers.forEach((p) => {
         if (lv.live) {
-          const c = el("button", "card"); c.type = "button"; c.appendChild(el("span", "cn", p.name)); c.appendChild(el("span", "cm", p.fmt.kind === "skills" ? "7 written questions: 1 compulsory + 4 chosen" : p.fmt.mcq + " MCQs + " + p.fmt.written + " written questions (answer " + p.fmt.choose + ")")); c.onclick = () => paperScreen(p.id); g.appendChild(c);
+          const c = el("button", "card"); c.type = "button"; c.appendChild(el("span", "cn", p.name)); c.appendChild(el("span", "cm", p.fmt.kind === "case" ? "Pre-seen case study: one report, 4 hours" : p.fmt.kind === "skills" ? "7 written questions: 1 compulsory + 4 chosen" : p.fmt.mcq + " MCQs + " + p.fmt.written + " written questions (answer " + p.fmt.choose + ")")); c.onclick = () => paperScreen(p.id); g.appendChild(c);
         } else { const c = el("div", "card off"); c.appendChild(el("span", "cn", p.name)); c.appendChild(el("span", "cm", "Coming soon")); g.appendChild(c); }
       });
       root.appendChild(g);
@@ -403,6 +405,7 @@ function boot() {
     ld.remove();
     const M = mcqs(bank.items), W = writs(bank.items), f = P.fmt;
     if (f.kind === "skills") { skillsScreen(pid, P, bank, W); return; }
+    if (f.kind === "case") { caseScreen(pid, P, bank, W); return; }
     if (bank.source === "sample") root.appendChild(msg("You are seeing the starter sample set. The full question bank loads once it is published."));
     if (bank.source === "none") root.appendChild(msg("Questions could not be loaded. Check your connection and try again."));
     root.appendChild(el("p", null, "Real exam format: Section A has " + f.mcq + " multiple-choice questions (" + f.mcq + " marks). Section B has " + f.written + " questions of " + f.wmarks + " marks each; you answer " + f.choose + ". Time: " + Math.floor(f.minutes / 60) + " hours plus " + f.reading + " minutes' reading time. Pass mark " + B.pass + "%."));
@@ -657,6 +660,60 @@ function boot() {
     top();
   }
 
+  /* ---------- Case Study: pre-seen case, one report ---------- */
+  function caseScreen(pid, P, bank, W) {
+    if (bank.source === "sample") root.appendChild(msg("You are seeing the starter sample set. The full question bank loads once it is published."));
+    if (bank.source === "none") root.appendChild(msg("Questions could not be loaded. Check your connection and try again."));
+    root.appendChild(el("p", null, "Real exam format: you study a pre-seen case beforehand, then at the start of the exam you receive the unseen requirements and write one report in 4 hours. Marks reward professional skills: using the information, structuring problems, judgement, conclusions and recommendations, integration, and good appendices. About 20% of the marks go to the executive summary and about 10% to ethical issues. Suggested timing: 1 hour reading and planning, 1 hour calculations, 2 hours drafting."));
+    root.appendChild(el("p", "note", "Practice cases are original and invented. They follow the style of the exam but are not ICAN cases."));
+    if (!W.length) root.appendChild(el("p", "note", "No cases yet."));
+    W.forEach((q) => {
+      const c = el("div", "wq"); c.appendChild(el("b", null, q.title));
+      c.appendChild(el("div", "cm", q.marks + " marks · 4 hours" + (prog.written[q.id] ? " · best " + prog.written[q.id].s + "/" + prog.written[q.id].m : "")));
+      const a = el("div", "acts"); a.appendChild(btn("Read the pre-seen", "b4", () => openPreseen(pid, q))); a.appendChild(btn("Start the exam", "b3", () => openCase(pid, q))); c.appendChild(a); root.appendChild(c);
+    });
+    top();
+  }
+  function exhibits(q, openAll) {
+    const wrap = el("div");
+    q.exhibits.forEach((x, i) => { const d = document.createElement("details"); if (openAll || i === 0) d.open = true; d.appendChild(el("summary", null, "Exhibit " + (i + 1) + ": " + x.t)); const p = el("p", "qtext", x.x); p.style.whiteSpace = "pre-wrap"; d.appendChild(p); wrap.appendChild(d); });
+    return wrap;
+  }
+  function openPreseen(pid, q) {
+    view = { name: "written", pid: pid }; stop(); clear(root);
+    root.appendChild(btn("← Back", "b4", () => paperScreen(pid)));
+    root.appendChild(hd("h2", q.title + ": pre-seen material"));
+    root.appendChild(el("p", "note", "Read this before the exam and do your own analysis. In the real exam the pre-seen material is given back to you together with the unseen requirements."));
+    root.appendChild(exhibits(q, false));
+    const a = el("div", "acts"); a.appendChild(btn("Start the exam (4 hours)", "b3", () => openCase(pid, q))); root.appendChild(a); top();
+  }
+  function openCase(pid, q) {
+    view = { name: "written", pid: pid }; stop(); clear(root);
+    root.appendChild(btn("← Back", "b4", () => { if (window.confirm("Leave the exam? Your draft stays saved on this device.")) paperScreen(pid); }));
+    root.appendChild(hd("h2", q.title + ": exam"));
+    q.review && root.appendChild(msg("This case is awaiting review by a subject tutor."));
+    const tm = el("div", "timer"); let used = 0; const total = 240 * 60;
+    function upd() { const left = total - used; tm.textContent = "Time left " + fmt(left); tm.className = "timer" + (left <= 600 ? " low" : ""); }
+    upd(); root.appendChild(tm);
+    timer = setInterval(() => { used++; upd(); if (used >= total) { stop(); window.alert("Time is up. Mark your report against the guide."); finish(); } }, 1000);
+    root.appendChild(el("p", "note", "Suggested: 1 hour reading and planning, 1 hour analysis and appendices, 2 hours drafting the report. Include an executive summary, your analysis, conclusions and recommendations, ethical issues, and appendices with workings."));
+    root.appendChild(hd("h3", "Pre-seen material", 3)); root.appendChild(exhibits(q, false));
+    root.appendChild(hd("h3", "Unseen requirements", 3)); const rq = el("p", "qtext", q.q); rq.style.whiteSpace = "pre-wrap"; root.appendChild(rq);
+    const lab = el("label", null, "Your report (saved on this device as you type)"); lab.style.fontWeight = "600"; lab.style.display = "block"; root.appendChild(lab);
+    const ta = el("textarea"); ta.style.minHeight = "420px"; ta.value = lsGet("wz_draft_" + q.id) || ""; ta.oninput = () => lsSet("wz_draft_" + q.id, ta.value); root.appendChild(ta);
+    const area = el("div"); root.appendChild(area); const acts = el("div", "acts"); root.appendChild(acts);
+    function finish() {
+      stop(); clear(area); area.appendChild(hd("h3", "Marking guide", 3));
+      area.appendChild(el("p", "note", "Tick each point your report covered. Marks are for professional skills and reasoned judgement, not for restating the case, so tick a point only if you analysed it and reached a conclusion."));
+      const m = markUI(q); area.appendChild(m.node);
+      if (q.trap) area.appendChild(el("p", "ex", "Watch out: " + q.trap));
+      area.appendChild(btn("Save my score", "b3", () => { const s = m.total(); prog.written[q.id] = { s: s, m: q.marks, t: Date.now(), p: pid }; record({ paper: pid, mode: "written", type: "written", n: 1, correct: s, max: q.marks }); notice = "Saved: " + s + "/" + q.marks + " on “" + q.title + "”."; paperScreen(pid); }));
+      acts.style.display = "none"; area.scrollIntoView();
+    }
+    acts.appendChild(btn("Finish and mark my report", "b3", () => { if (window.confirm("Finish and see the marking guide?")) finish(); }));
+    top();
+  }
+
   /* ---------- written practice ---------- */
   function markUI(q, onChange) {
     const wrap = el("div", "guide"), boxes = [];
@@ -671,7 +728,7 @@ function boot() {
     view = { name: "written", pid: pid }; stop(); clear(root); const P = paperById(pid);
     root.appendChild(btn("← Back", "b4", () => paperScreen(pid)));
     root.appendChild(hd("h2", q.title || "Written question"));
-    root.appendChild(el("div", "qmeta", "Topic " + q.topic + ". " + topicName(P, q.topic) + " · " + q.marks + " marks · guide time " + Math.round(q.marks * 1.8) + " minutes"));
+    root.appendChild(el("div", "qmeta", "Topic " + q.topic + ". " + topicName(P, q.topic) + " · " + q.marks + " marks · guide time " + (q.minutes || Math.round(q.marks * 1.8)) + " minutes"));
     if (q.review) root.appendChild(msg("This question is awaiting review by a subject tutor."));
     const tm = el("div", "timer"); let used = 0; tm.textContent = "Time " + fmt(0); root.appendChild(tm);
     timer = setInterval(() => { used++; tm.textContent = "Time " + fmt(used); }, 1000);
@@ -760,6 +817,10 @@ function boot() {
       if (ids[q.id]) errs.push(w + "duplicate id"); ids[q.id] = 1;
       if (q.paper !== P.id) errs.push(w + "paper should be " + P.id);
       if (!P.topics.some((t) => t.k === q.topic)) errs.push(w + "unknown topic " + q.topic);
+      if (P.fmt && P.fmt.kind === "case") {
+        if (q.type !== "written") errs.push(w + "Case Study papers have written cases only");
+        else { if (q.marks !== 100) errs.push(w + "a case carries 100 marks"); if (!Array.isArray(q.exhibits) || !q.exhibits.length) errs.push(w + "needs a list of exhibits"); else if (q.exhibits.some((x) => !x || typeof x.t !== "string" || typeof x.x !== "string")) errs.push(w + "each exhibit needs t (title) and x (text)"); }
+      }
       if (P.fmt && P.fmt.kind === "skills") {
         if (q.type !== "written") errs.push(w + "Skills papers have written questions only");
         else { const S = P.fmt.secs.find((z) => z.s === q.sect); if (!S) errs.push(w + "sect must be A, B or C"); else if (q.marks !== S.marks) errs.push(w + "Section " + q.sect + " questions carry " + S.marks + " marks"); }

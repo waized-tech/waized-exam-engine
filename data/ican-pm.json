@@ -1,0 +1,710 @@
+[
+ {
+  "id": "ican-pm-w001",
+  "type": "written",
+  "paper": "pm",
+  "topic": "C",
+  "title": "Adaeze Plastics linear programming",
+  "marks": 30,
+  "q": "Adaeze Plastics Limited makes two moulded products, the Alpha tank (A) and the Beta drum (B), in a single factory. Each product passes through the machine shop and then the finishing department. Data per unit are:\n\n                           Alpha (A)     Beta (B)\nSelling price                ₦10,000     ₦10,000\nVariable cost                ₦5,000      ₦6,000\nMachine hours                2             1\nFinishing labour hours       1             2\n\nMachine hours available per month are 800 and finishing labour hours available are 700. Market research shows that no more than 300 units of Beta can be sold per month. There is no limit on demand for Alpha.\n\nThe company can hire extra machine hours at a premium of ₦1,500 per hour over the normal variable cost already included above. A local subcontractor has also offered to supply finished Beta drums, to the same specification, at ₦7,500 per drum.\n\nRequired:\n(a) Formulate the monthly production problem as a linear programme. (5 marks)\n(b) Using a graph or corner-point analysis, determine the optimal production plan and the maximum monthly contribution. (7 marks)\n(c) Calculate and explain the shadow prices of machine hours and finishing labour hours, and state the slack on any non-binding constraint. Advise whether hiring extra machine hours at the premium is worthwhile and for how many hours the advice holds. (9 marks)\n(d) Ignoring the hiring of extra machine hours, determine the optimal plan if Beta may be bought from the subcontractor, and the increase in contribution compared with part (b). (5 marks)\n(e) Discuss the limitations of linear programming and the non-financial factors to consider before subcontracting Beta. (4 marks)\n(Total 30 marks)",
+  "guide": [
+   {
+    "p": "(a) Objective: maximise contribution C = 5,000A + 4,000B (contribution A = 10,000-5,000; B = 10,000-6,000)",
+    "m": 1
+   },
+   {
+    "p": "Machine constraint: 2A + B <= 800",
+    "m": 1
+   },
+   {
+    "p": "Labour constraint: A + 2B <= 700",
+    "m": 1
+   },
+   {
+    "p": "Demand constraint: B <= 300",
+    "m": 1
+   },
+   {
+    "p": "Non-negativity: A, B >= 0",
+    "m": 1
+   },
+   {
+    "p": "(b) Plot lines / feasible region: machine intercepts A=400, B=800; labour intercepts A=700, B=350; demand B=300; the feasible region is bounded by the binding lines",
+    "m": 2
+   },
+   {
+    "p": "Corner points: (0,0), (400,0), (300,200) from solving the machine and labour lines together, (100,300) and (0,300)",
+    "m": 2
+   },
+   {
+    "p": "Contributions: (400,0) = ₦2,000,000; (300,200) = ₦2,300,000; (100,300) = ₦1,700,000; (0,300) = ₦1,200,000",
+    "m": 2
+   },
+   {
+    "p": "Optimum: 300 Alpha and 200 Beta giving maximum contribution of ₦2,300,000 per month",
+    "m": 1
+   },
+   {
+    "p": "(c) Shadow prices are found by solving the binding constraints as equations: 2x + y = 5,000 and x + 2y = 4,000",
+    "m": 2
+   },
+   {
+    "p": "Machine hour shadow price = ₦2,000 per hour; labour hour shadow price = ₦1,000 per hour",
+    "m": 2
+   },
+   {
+    "p": "Meaning: the extra contribution from one more unit of the scarce resource (or the maximum premium worth paying for it)",
+    "m": 1
+   },
+   {
+    "p": "Demand constraint is not binding: slack = 300 - 200 = 100 units of Beta; no value in extra demand",
+    "m": 2
+   },
+   {
+    "p": "Hire extra machine hours: shadow price ₦2,000 exceeds the premium of ₦1,500, so worth it, net gain ₦500 per hour",
+    "m": 1
+   },
+   {
+    "p": "Shadow price valid for machine hours from 500 up to 1,400 (extra 600 hours): net gain up to ₦300,000",
+    "m": 1
+   },
+   {
+    "p": "(d) Contribution per bought-in Beta = 10,000 - 7,500 = ₦2,500; per made Beta ₦4,000 but it uses scarce hours",
+    "m": 1
+   },
+   {
+    "p": "Best plan: make 400 Alpha using all machine hours, buy all 300 Beta",
+    "m": 2
+   },
+   {
+    "p": "Contribution = 2,000,000 + 750,000 = ₦2,750,000",
+    "m": 1
+   },
+   {
+    "p": "Increase over part (b) = ₦450,000 per month",
+    "m": 1
+   },
+   {
+    "p": "(e) Limitations of LP: assumes linearity, certainty, divisibility, single objective; data may be unreliable; static model (any two)",
+    "m": 2
+   },
+   {
+    "p": "Non-financial subcontracting issues: quality control, reliability of supply, loss of control and confidentiality, dependence on one supplier, staff morale (any two)",
+    "m": 2
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates stop at the corner-point answer and forget that shadow prices and slack are asked for, or they treat the demand limit as a binding constraint. Always test every corner point and state which constraints bind.",
+  "review": true
+ },
+ {
+  "id": "ican-pm-w002",
+  "type": "written",
+  "paper": "pm",
+  "topic": "D",
+  "title": "Ogbonna Feeds variance analysis",
+  "marks": 30,
+  "q": "Ogbonna Feeds Limited produces a poultry feed using three ingredients. The standard mix and price for a batch of 100 kg of input are:\n\n               Kg      Price per kg     Cost\nMaize          60      ₦300           ₦18,000\nSoya           30      ₦500           ₦15,000\nFishmeal       10      ₦1,000         ₦10,000\nInput         100                       ₦43,000\n\nThe standard process loss is 10% of input, so 100 kg of input yields 90 kg of feed. The standard labour requirement is 0.04 hours per kg of output at ₦1,500 per hour.\n\nActual results for November were:\nOutput: 4,500 kg of feed\nMaize used and bought: 3,500 kg at ₦330 per kg\nSoya used and bought: 1,400 kg at ₦520 per kg\nFishmeal used and bought: 600 kg at ₦980 per kg\nLabour: 210 hours paid at ₦1,600 per hour, of which 12 hours were idle due to a power failure.\n\nWhen the budget was prepared, the standard maize price of ₦300 had been set. By the time of purchase, a market survey showed the realistic price of maize had risen to ₦320 per kg. Management accepts that this rise was outside its control.\n\nRequired:\n(a) Calculate the material price, usage, mix and yield variances. (10 marks)\n(b) Calculate the labour rate, idle time and efficiency variances. (6 marks)\n(c) Analyse the maize price variance into planning and operational components. (4 marks)\n(d) Explain the wider issues management should consider before changing the material mix to obtain a favourable mix variance. (5 marks)\n(e) Discuss the behavioural effects of variances on staff, and why some variances can be dysfunctional in a JIT or TQM environment. (5 marks)\n(Total 30 marks)",
+  "guide": [
+   {
+    "p": "(a) Standard input for 4,500 kg output = 4,500/0.9 = 5,000 kg: maize 3,000, soya 1,500, fishmeal 500; standard cost ₦2,150,000",
+    "m": 0
+   },
+   {
+    "p": "Price variances: maize (300-330) x 3,500 = ₦105,000 A; soya (500-520) x 1,400 = ₦28,000 A; fishmeal (1,000-980) x 600 = ₦12,000 F",
+    "m": 2
+   },
+   {
+    "p": "Total material price variance = ₦121,000 adverse",
+    "m": 1
+   },
+   {
+    "p": "Usage variance: standard cost ₦2,150,000 less actual quantity at standard price ₦2,350,000 = ₦200,000 adverse",
+    "m": 2
+   },
+   {
+    "p": "Mix variance: actual input 5,500 kg in standard mix costs ₦2,365,000 vs actual mix ₦2,350,000 = ₦15,000 favourable",
+    "m": 2
+   },
+   {
+    "p": "Yield variance: standard cost of 5,000 kg (₦2,150,000) less standard mix cost of 5,500 kg (₦2,365,000) = ₦215,000 adverse",
+    "m": 3
+   },
+   {
+    "p": "Check: mix 15,000 F + yield 215,000 A = usage 200,000 A",
+    "m": 0
+   },
+   {
+    "p": "(b) Standard hours = 4,500 x 0.04 = 180; hours worked 210 - 12 = 198",
+    "m": 0
+   },
+   {
+    "p": "Rate variance: (1,500 - 1,600) x 210 = ₦21,000 adverse",
+    "m": 2
+   },
+   {
+    "p": "Idle time variance: 12 x 1,500 = ₦18,000 adverse",
+    "m": 2
+   },
+   {
+    "p": "Efficiency variance: (180 - 198) x 1,500 = ₦27,000 adverse; total ₦66,000 adverse (actual 336,000 vs standard 270,000)",
+    "m": 2
+   },
+   {
+    "p": "(c) Planning variance: (300 - 320) x 3,500 = ₦70,000 adverse (uncontrollable, standard outdated)",
+    "m": 2
+   },
+   {
+    "p": "Operational variance: (320 - 330) x 3,500 = ₦35,000 adverse (purchasing responsibility); total 105,000 A",
+    "m": 2
+   },
+   {
+    "p": "(d) Cost versus quality: cheaper mix may reduce feed quality, nutrition, brand or customer complaints",
+    "m": 2
+   },
+   {
+    "p": "Yield may fall (mix change can raise wastage); the favourable mix variance may be offset by adverse yield",
+    "m": 1
+   },
+   {
+    "p": "Performance measurement: managers may be pushed to chase mix variance at the expense of quality; consider supplier availability and technical limits of the recipe",
+    "m": 2
+   },
+   {
+    "p": "(e) Motivation: adverse variances may demotivate or provoke blame; unrealistic standards, lack of participation and uncontrollable items cause resentment (any two)",
+    "m": 2
+   },
+   {
+    "p": "Dysfunctional in JIT/TQM: price variances encourage bulk buying and stock build-up; efficiency variances encourage overproduction and ignore quality; standards inflexible when continuous improvement is expected",
+    "m": 3
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: students compute the mix variance but forget that yield and mix must add up to the usage variance, and they attribute the whole maize price variance to purchasing instead of splitting off the planning element.",
+  "review": true
+ },
+ {
+  "id": "ican-pm-w003",
+  "type": "written",
+  "paper": "pm",
+  "topic": "B",
+  "title": "Kemi Furniture ABC and target costing",
+  "marks": 20,
+  "q": "Kemi Furniture Limited makes a Standard chair and a Special chair. Overheads are currently absorbed on direct labour hours, but the new management accountant proposes activity based costing. Annual data:\n\n                              Standard     Special\nUnits produced                30,000       5,000\nSelling price per unit        ₦1,000     ₦2,500\nPrime cost per unit           ₦500       ₦900\nDirect labour hours per unit  1            2\nMachine hours per unit        1            3\nMachine set-ups               40           160\nMaterial movements            100          300\nInspections                   60           140\n\nOverhead cost pools:\nSet-up costs ₦3,600,000 (driver: number of set-ups)\nMaterial handling ₦2,400,000 (driver: number of movements)\nInspection ₦1,500,000 (driver: number of inspections)\nMachine running ₦4,500,000 (driver: machine hours)\n\nCompetitors sell a similar Special chair at ₦2,200. Kemi requires a margin of 20% on selling price.\n\nRequired:\n(a) Calculate the cost driver rate for each overhead pool. (4 marks)\n(b) Calculate the overhead cost per unit of each chair under ABC. (4 marks)\n(c) Calculate the overhead per unit under the traditional direct labour hour method and compare the profit per unit of each product under the two methods. (3 marks)\n(d) Comment on the differences. (2 marks)\n(e) Calculate the target cost of the Special chair and the target cost gap using ABC costs. (4 marks)\n(f) Suggest ways in which the target cost gap may be closed. (3 marks)\n(Total 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Set-up rate = 3,600,000/200 = ₦18,000 per set-up",
+    "m": 1
+   },
+   {
+    "p": "Material handling = 2,400,000/400 = ₦6,000 per movement",
+    "m": 1
+   },
+   {
+    "p": "Inspection = 1,500,000/200 = ₦7,500 per inspection",
+    "m": 1
+   },
+   {
+    "p": "Machine running = 4,500,000/45,000 = ₦100 per machine hour",
+    "m": 1
+   },
+   {
+    "p": "(b) Standard total overhead: 720,000 + 600,000 + 450,000 + 3,000,000 = ₦4,770,000; per unit ₦159",
+    "m": 2
+   },
+   {
+    "p": "Special total overhead: 2,880,000 + 1,800,000 + 1,050,000 + 1,500,000 = ₦7,230,000; per unit ₦1,446 (total 12,000,000 agrees)",
+    "m": 2
+   },
+   {
+    "p": "(c) Traditional rate = 12,000,000/40,000 DLH = ₦300 per DLH: Standard ₦300, Special ₦600 per unit",
+    "m": 1
+   },
+   {
+    "p": "Profit per unit traditional: Standard 1,000-500-300 = ₦200; Special 2,500-900-600 = ₦1,000",
+    "m": 1
+   },
+   {
+    "p": "Profit per unit ABC: Standard 1,000-500-159 = ₦341; Special 2,500-900-1,446 = ₦154",
+    "m": 1
+   },
+   {
+    "p": "(d) Traditional costing over-costs the high-volume Standard chair and under-costs the low-volume, complex Special chair, which is barely profitable under ABC; pricing and mix decisions based on old figures are misleading",
+    "m": 2
+   },
+   {
+    "p": "(e) Target selling price ₦2,200; target margin 20% = ₦440; target cost = ₦1,760",
+    "m": 2
+   },
+   {
+    "p": "Current ABC cost of Special = 900 + 1,446 = ₦2,346; target cost gap = ₦586 per unit",
+    "m": 2
+   },
+   {
+    "p": "(f) Reduce set-ups through batching, redesign for fewer parts or cheaper materials, cut inspections via supplier quality, value engineering (any two)",
+    "m": 2
+   },
+   {
+    "p": "Negotiate with suppliers, accept lower margin or drop/reprice product if gap cannot be closed",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: many candidates use machine hours as the driver for every pool. Match each pool to its own driver, and remember the target cost is price less required margin, not cost plus margin.",
+  "review": true
+ },
+ {
+  "id": "ican-pm-w004",
+  "type": "written",
+  "paper": "pm",
+  "topic": "C",
+  "title": "Zuma Gadgets pricing decision",
+  "marks": 20,
+  "q": "Zuma Gadgets Limited sells a solar lantern. Market research shows that at a price of ₦20,000 the company can sell 1,000 lanterns a month, and that every ₦500 reduction in price increases monthly demand by 100 lanterns. The relationship is linear. The variable cost is ₦9,000 per lantern at all levels of output and fixed costs are ₦6,000,000 per month.\n\nThe company currently prices on cost-plus: a 40% mark-up on full cost per unit, with fixed costs absorbed over a budgeted volume of 1,200 lanterns.\n\nRequired:\n(a) Derive the demand function (price in terms of quantity). (3 marks)\n(b) Derive the marginal revenue function. (2 marks)\n(c) Determine the profit-maximising price, quantity and monthly profit. (5 marks)\n(d) Calculate the price elasticity of demand at a price of ₦20,000 and at the optimum price, and comment. (3 marks)\n(e) Calculate the current cost-plus price, the demand at that price and the resulting profit, and compare with part (c). (4 marks)\n(f) Briefly explain penetration and skimming pricing and when each suits a new product. (3 marks)\n(Total 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Gradient: price falls ₦500 per 100 units, so b = ₦5 per unit",
+    "m": 1
+   },
+   {
+    "p": "Intercept: 20,000 + 5 x 1,000 = 25,000",
+    "m": 1
+   },
+   {
+    "p": "Demand function P = 25,000 - 5Q",
+    "m": 1
+   },
+   {
+    "p": "(b) Total revenue = 25,000Q - 5Q^2",
+    "m": 1
+   },
+   {
+    "p": "Marginal revenue MR = 25,000 - 10Q",
+    "m": 1
+   },
+   {
+    "p": "(c) Marginal cost = ₦9,000; equate MR = MC: 25,000 - 10Q = 9,000",
+    "m": 1
+   },
+   {
+    "p": "Optimal Q = 1,600 lanterns",
+    "m": 1
+   },
+   {
+    "p": "Optimal price P = 25,000 - 5(1,600) = ₦17,000",
+    "m": 1
+   },
+   {
+    "p": "Contribution = (17,000-9,000) x 1,600 = ₦12,800,000",
+    "m": 1
+   },
+   {
+    "p": "Profit = 12,800,000 - 6,000,000 = ₦6,800,000",
+    "m": 1
+   },
+   {
+    "p": "(d) PED = (1/5) x (P/Q): at ₦20,000 = 0.2 x 20 = -4.0 (elastic)",
+    "m": 1
+   },
+   {
+    "p": "At ₦17,000: 0.2 x 17,000/1,600 = -2.125 (still elastic, so price cut raises revenue; MR positive)",
+    "m": 1
+   },
+   {
+    "p": "Comment: demand is elastic, so profit is maximised where MR (positive) equals MC; check MR = 17,000 x (1 - 1/2.125) = 9,000",
+    "m": 1
+   },
+   {
+    "p": "(e) Full cost per unit = 9,000 + 6,000,000/1,200 = ₦14,000; price = 14,000 x 1.4 = ₦19,600",
+    "m": 1
+   },
+   {
+    "p": "Demand at ₦19,600 = (25,000 - 19,600)/5 = 1,080 lanterns",
+    "m": 1
+   },
+   {
+    "p": "Profit = (19,600 - 9,000) x 1,080 - 6,000,000 = ₦5,448,000",
+    "m": 1
+   },
+   {
+    "p": "Optimal pricing earns ₦1,352,000 more per month; cost-plus ignores demand and uses a budgeted volume not achieved",
+    "m": 1
+   },
+   {
+    "p": "(f) Penetration: low initial price to gain market share quickly; suits price-sensitive markets, economies of scale, threat of entry",
+    "m": 1
+   },
+   {
+    "p": "Skimming: high initial price then reductions; suits unique/innovative products, inelastic early demand, to recover R&D costs quickly",
+    "m": 1
+   },
+   {
+    "p": "Risks: skimming attracts competitors; penetration may create low-quality image and thin margins",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: the common error is to differentiate the price equation wrongly: MR has twice the slope of the demand line. Also, quote elasticity as a negative number and say what it implies for pricing.",
+  "review": true
+ },
+ {
+  "id": "ican-pm-w005",
+  "type": "written",
+  "paper": "pm",
+  "topic": "D",
+  "title": "Nkechi Boats learning curve budget",
+  "marks": 20,
+  "q": "Nkechi Boats Limited has won a contract to build 12 identical fibreglass boats in successive batches of one boat. The first boat is expected to need 200 labour hours. The workforce is expected to experience an 80% learning curve, but learning is expected to cease after the 8th boat; thereafter each boat will take the same time as the 8th boat (steady state). Labour costs ₦2,000 per hour. The cumulative average time model is Y = a x^b, where b = log 0.8 / log 2 = -0.32193.\n\nThe sales director had originally budgeted labour at 200 hours per boat for all 12 boats.\n\nRequired:\n(a) Explain the learning curve effect and state the assumptions of the cumulative average time model. (3 marks)\n(b) Calculate the total labour hours for the first 8 boats. (3 marks)\n(c) Calculate the time taken for the 8th boat. (3 marks)\n(d) Calculate the total labour hours and cost for all 12 boats. (3 marks)\n(e) Calculate the difference between the original budget and the learning-adjusted budget. (2 marks)\n(f) Discuss the limitations of the learning curve model for budgeting. (3 marks)\n(g) Explain the beyond budgeting model and one benefit and one problem of adopting it. (3 marks)\n(Total 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Learning effect: as workers repeat a task the time per unit falls at a predictable rate until a steady state is reached",
+    "m": 1
+   },
+   {
+    "p": "80% means cumulative average time falls to 80% each time cumulative output doubles",
+    "m": 1
+   },
+   {
+    "p": "Assumptions: repetitive manual task, stable workforce and methods, no interruptions, no forgetting",
+    "m": 1
+   },
+   {
+    "p": "(b) Cumulative average for 8 boats = 200 x 0.8^3 = 102.4 hours",
+    "m": 2
+   },
+   {
+    "p": "Total hours for 8 boats = 8 x 102.4 = 819.2 hours",
+    "m": 1
+   },
+   {
+    "p": "(c) Cumulative total for 7 boats = 7 x 200 x 7^-0.32193 = 748.29 hours",
+    "m": 2
+   },
+   {
+    "p": "Time for the 8th boat = 819.2 - 748.29 = 70.91 hours",
+    "m": 1
+   },
+   {
+    "p": "(d) Steady state: 4 boats x 70.91 = 283.66 hours",
+    "m": 1
+   },
+   {
+    "p": "Total hours = 819.2 + 283.66 = 1,102.86 hours",
+    "m": 1
+   },
+   {
+    "p": "Total cost = 1,102.86 x ₦2,000 = ₦2,205,717 (approx ₦2.2 million)",
+    "m": 1
+   },
+   {
+    "p": "(e) Original budget = 12 x 200 = 2,400 hours = ₦4,800,000",
+    "m": 1
+   },
+   {
+    "p": "Difference = ₦2,594,283 lower (favourable) after allowing for learning",
+    "m": 1
+   },
+   {
+    "p": "(f) Limitations: assumes constant rate and uniform workforce; not valid for machine-paced work; rate and steady-state point hard to estimate; staff turnover, breaks and new methods disrupt",
+    "m": 3
+   },
+   {
+    "p": "(g) Beyond budgeting: replace fixed annual budgets with relative targets, rolling forecasts and decentralised decision-making",
+    "m": 1
+   },
+   {
+    "p": "Benefit: more adaptable and motivating to staff; problem: loss of control, difficult culture change and difficult to link rewards",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates apply the 80% rate to every boat instead of only up to the steady state, and forget that the time of the 8th boat is the difference of two cumulative totals.",
+  "review": true
+ },
+ {
+  "id": "ican-pm-w006",
+  "type": "written",
+  "paper": "pm",
+  "topic": "E",
+  "title": "Ibadan Carton transfer pricing",
+  "marks": 20,
+  "q": "Ibadan Packaging Division (IPD) and Kaduna Foods Division (KFD) are investment centres of Atlas Group Limited. IPD makes cartons with a variable cost of ₦300 per carton and sells to external customers at ₦450. KFD needs 10,000 cartons a month and can buy them from an external supplier at ₦440 each. IPD has capacity of 40,000 cartons a month.\n\nDivisional data for the year (cost of capital 18%):\n                      IPD            KFD\nOperating profit      ₦96m         ₦60m\nCapital employed      ₦480m        ₦250m\n\nIPD is considering a project requiring ₦100m investment which will earn an annual operating profit of ₦19m.\n\nRequired:\n(a) State the general rule for the optimal transfer price and explain why a market price is often suitable. (3 marks)\n(b) Determine the range of acceptable transfer prices if IPD has spare capacity (external demand is below capacity so internal supply displaces no sales). (4 marks)\n(c) Determine the range if IPD's external demand is 35,000 cartons a month, so supplying KFD 10,000 cartons displaces 5,000 external sales. (6 marks)\n(d) Calculate ROI and residual income for each division, and advise whether IPD should accept the project under each measure. (7 marks)\n(Total 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Optimal transfer price lies between the minimum acceptable to the seller (marginal cost plus opportunity cost) and the maximum the buyer will pay (net marginal revenue or external buying price)",
+    "m": 2
+   },
+   {
+    "p": "Market price suits where a perfect market exists as it reflects the opportunity cost and promotes goal congruence and autonomy",
+    "m": 1
+   },
+   {
+    "p": "(b) With spare capacity, opportunity cost is nil so minimum price = variable cost ₦300",
+    "m": 2
+   },
+   {
+    "p": "Maximum = external buying price ₦440",
+    "m": 1
+   },
+   {
+    "p": "Range ₦300 - ₦440 per carton; any price within it benefits the group; a transfer at 300 gains the group 140 per carton",
+    "m": 1
+   },
+   {
+    "p": "(c) Spare capacity = 40,000 - 35,000 = 5,000 cartons; 5,000 of the 10,000 required displace external sales",
+    "m": 1
+   },
+   {
+    "p": "Lost contribution = 450 - 300 = ₦150 per displaced carton",
+    "m": 1
+   },
+   {
+    "p": "Minimum total transfer revenue = 10,000 x 300 + 5,000 x 150 = ₦3,750,000",
+    "m": 2
+   },
+   {
+    "p": "Minimum price per carton = ₦375",
+    "m": 1
+   },
+   {
+    "p": "Maximum ₦440; range ₦375 - ₦440; internal supply still saves the group money",
+    "m": 1
+   },
+   {
+    "p": "(d) ROI: IPD 96/480 = 20%; KFD 60/250 = 24%",
+    "m": 2
+   },
+   {
+    "p": "RI: IPD 96 - (480 x 18%) = 96 - 86.4 = ₦9.6m; KFD 60 - 45 = ₦15m",
+    "m": 2
+   },
+   {
+    "p": "Project ROI = 19/100 = 19%, below 20% so IPD ROI falls to 115/580 = 19.8%: reject under ROI",
+    "m": 1
+   },
+   {
+    "p": "Project RI = 19 - 18 = +₦1m (19% exceeds cost of capital 18%): accept under RI; RI is goal congruent, ROI encourages rejection of value-adding projects",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: many candidates quote only the market price as the answer. State the range, show the opportunity cost explicitly when capacity is limited, and note ROI can reject projects that RI would accept.",
+  "review": true
+ },
+ {
+  "id": "ican-pm-w007",
+  "type": "written",
+  "paper": "pm",
+  "topic": "A",
+  "title": "Eko Retail information systems",
+  "marks": 15,
+  "q": "Eko Retail Stores Limited operates 120 supermarkets across Nigeria. Each store has electronic point of sale tills, loyalty cards and an app. The board is considering an enterprise resource planning (ERP) system and a big data analytics platform to improve decision making and monitor performance. The finance director has asked the management accountant for a briefing.\n\nRequired:\n(a) Distinguish between a transaction processing system, a management information system and an executive information system, giving one example of each in the context of Eko Retail. (6 marks)\n(b) Explain the characteristics (the three Vs) of big data and how Eko Retail could use data analytics to improve performance. (5 marks)\n(c) Discuss the challenges, risks and ethical issues of using big data, including customer data protection. (4 marks)\n(Total 15 marks)",
+  "guide": [
+   {
+    "p": "(a) TPS: records and processes routine day-to-day transactions accurately and quickly; example till sales/stock receipts",
+    "m": 2
+   },
+   {
+    "p": "MIS: summarises TPS data into regular reports for middle managers to plan and control; example weekly store sales vs budget by category",
+    "m": 2
+   },
+   {
+    "p": "EIS: gives senior managers drill-down, exception and external information for strategic decisions; example dashboard of KPIs, competitor prices and trends",
+    "m": 2
+   },
+   {
+    "p": "(b) Volume (very large data from tills and app), velocity (real-time streams), variety (structured sales plus unstructured social media/loyalty data); veracity/value may be added",
+    "m": 3
+   },
+   {
+    "p": "Uses: targeted promotions, demand forecasting and inventory optimisation, store location, pricing, fraud and wastage detection",
+    "m": 2
+   },
+   {
+    "p": "(c) Challenges: data quality, cost of investment, skills shortage, integration with legacy systems, information overload, cyber security",
+    "m": 2
+   },
+   {
+    "p": "Ethics and legal: privacy and consent under the Nigeria Data Protection Act 2023, profiling bias, transparency and secure storage of customer data; reputational risk if misused",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates define systems generally without relating them to the scenario. Always give a retail example and tie big data risks to data protection law.",
+  "review": true
+ },
+ {
+  "id": "ican-pm-w008",
+  "type": "written",
+  "paper": "pm",
+  "topic": "F",
+  "title": "Yewa Textiles Z-score",
+  "marks": 15,
+  "q": "Yewa Textiles Plc is a quoted company. Its auditors have raised going-concern doubts. Extracts (₦ million):\n\n                              Year 1      Year 2\nCurrent assets                3,600       3,300\nCurrent liabilities           2,400       3,300\nTotal assets                  9,000       9,600\nRetained earnings             2,700       2,400\nEarnings before interest and tax  1,350    480\nMarket value of equity        6,300       3,200\nTotal liabilities             4,500       6,200\nSales                         10,800      9,000\n\nAltman Z-score: Z = 1.2X1 + 1.4X2 + 3.3X3 + 0.6X4 + 1.0X5\nwhere X1 = working capital/total assets; X2 = retained earnings/total assets; X3 = EBIT/total assets; X4 = market value of equity/total liabilities; X5 = sales/total assets.\nZ above 2.99 = safe zone; below 1.81 = distress zone; between = grey area.\n\nRequired:\n(a) Calculate the Z-score for each year. (6 marks)\n(b) Interpret the results and identify the main drivers of the change. (3 marks)\n(c) Discuss the advantages and limitations of the Z-score model. (3 marks)\n(d) Explain Argenti's A-score model of corporate failure. (3 marks)\n(Total 15 marks)",
+  "guide": [
+   {
+    "p": "(a) Year 1 ratios: X1 = 1,200/9,000 = 0.133; X2 = 0.300; X3 = 0.150; X4 = 1.400; X5 = 1.200",
+    "m": 2
+   },
+   {
+    "p": "Year 1 Z = 0.160 + 0.420 + 0.495 + 0.840 + 1.200 = 3.115 (safe zone)",
+    "m": 1
+   },
+   {
+    "p": "Year 2 ratios: X1 = 0; X2 = 2,400/9,600 = 0.250; X3 = 0.050; X4 = 3,200/6,200 = 0.516; X5 = 9,000/9,600 = 0.9375",
+    "m": 2
+   },
+   {
+    "p": "Year 2 Z = 0 + 0.350 + 0.165 + 0.310 + 0.9375 = 1.762",
+    "m": 1
+   },
+   {
+    "p": "(b) Z fell from 3.115 (safe) to 1.762 (distress zone, below 1.81): significant likelihood of failure",
+    "m": 1
+   },
+   {
+    "p": "Main drivers: collapse in EBIT/assets (X3), fall in market value relative to debt (X4) and zero working capital (X1); retained earnings fell (loss-making)",
+    "m": 2
+   },
+   {
+    "p": "(c) Advantages: objective, simple, uses published data, combines several ratios, good short-term predictor",
+    "m": 1
+   },
+   {
+    "p": "Limitations: historical accounts; developed from US manufacturers; ignores qualitative factors; accounting manipulation; grey zone; not industry specific",
+    "m": 2
+   },
+   {
+    "p": "(d) Argenti: failure is a process; scores defects in management (autocratic, weak board), accounting systems (poor controls, no budgets) and responses to change",
+    "m": 1
+   },
+   {
+    "p": "Mistakes: overtrading, high gearing, big projects; a score above a threshold (25 for the defect score, 10 mistakes) suggests failure risk",
+    "m": 1
+   },
+   {
+    "p": "Final symptoms (creative accounting, falling morale, financial signs) appear last; model is qualitative and subjective but gives early warning",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates calculate Z correctly but stop; the examiner wants interpretation against the 1.81 and 2.99 zones and the drivers of the change.",
+  "review": true
+ },
+ {
+  "id": "ican-pm-w009",
+  "type": "written",
+  "paper": "pm",
+  "topic": "G",
+  "title": "State Ministry league tables",
+  "marks": 15,
+  "q": "The Ministry of Education of a Nigerian state plans to publish annual league tables ranking its 300 public secondary schools on examination pass rates, and to set a target of 80% pass rate in five credits including English and Mathematics for each school. Head teachers are concerned. Separately, the Commissioner has asked the ministry's finance officer to explain how his role is changing as the ministry adopts digital reporting.\n\nRequired:\n(a) Discuss the benefits and problems of using league tables and benchmarking in public sector organisations such as this ministry. (6 marks)\n(b) Explain the challenges of setting targets in public sector organisations, with reference to the 80% target. (5 marks)\n(c) Discuss how the role of the management accountant is changing in the modern business environment. (4 marks)\n(Total 15 marks)",
+  "guide": [
+   {
+    "p": "(a) Benefits: transparency and accountability to parents, stakeholders; identifies best practice; encourages improvement and competition; supports resource allocation",
+    "m": 3
+   },
+   {
+    "p": "Problems: ignores differing intake and context (urban vs rural, resources) so unfair comparisons; focus on measured outcomes only; gaming (excluding weak students, teaching to exam); demoralises low-ranked schools; reputation effects on client choice",
+    "m": 3
+   },
+   {
+    "p": "(b) Multiple and conflicting objectives (access, quality, equity) are hard to reduce to one number; outcomes are partly outside head teachers control",
+    "m": 2
+   },
+   {
+    "p": "Targets may be non-quantifiable or measure inputs rather than outcomes; one uniform 80% target ignores starting points (unrealistic for poor schools), encourages manipulation and short-termism",
+    "m": 2
+   },
+   {
+    "p": "Need participation of head teachers, value-for-money measures (economy, efficiency, effectiveness) and adjusted/value-added targets",
+    "m": 1
+   },
+   {
+    "p": "(c) Move from historic scorekeeping to business partner: advising on strategy, forecasting and decision support",
+    "m": 1
+   },
+   {
+    "p": "Use of technology: automation, data analytics, real-time dashboards free time for analysis",
+    "m": 1
+   },
+   {
+    "p": "Wider reporting: sustainability, ESG and non-financial measures; risk management",
+    "m": 1
+   },
+   {
+    "p": "Ethics, professional scepticism and communication skills increasingly important",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: answers list the advantages of league tables and ignore the distortions (gaming, unfair comparison). Apply points to the school example given, not generic theory.",
+  "review": true
+ },
+ {
+  "id": "ican-pm-w010",
+  "type": "written",
+  "paper": "pm",
+  "topic": "C",
+  "title": "Harmattan Wear risk decision",
+  "marks": 15,
+  "q": "Harmattan Wear Limited must decide in July how many thermal jackets to produce for the cold season. Three production runs are possible: Small, Medium or Large. Profits (in ₦'000) depend on demand, which may be Low, Medium or High with probabilities of 0.3, 0.5 and 0.2 respectively.\n\n               Low demand    Medium demand    High demand\nSmall run         2,000          2,600            2,800\nMedium run          600          3,800            4,400\nLarge run        (1,400)         3,000            6,200\n\nRequired:\n(a) Determine which run maximises expected value. (4 marks)\n(b) Determine the choice under the maximax and maximin criteria. (3 marks)\n(c) Prepare a regret table and determine the minimax regret choice. (4 marks)\n(d) Calculate the expected value of perfect information, and advise whether the company should pay ₦500,000 for a perfectly reliable market survey. (3 marks)\n(e) State one weakness of the expected value criterion. (1 mark)\n(Total 15 marks)",
+  "guide": [
+   {
+    "p": "(a) EV Small = 0.3(2,000) + 0.5(2,600) + 0.2(2,800) = ₦2,460,000",
+    "m": 1
+   },
+   {
+    "p": "EV Medium = 180 + 1,900 + 880 = ₦2,960,000",
+    "m": 1
+   },
+   {
+    "p": "EV Large = -420 + 1,500 + 1,240 = ₦2,320,000",
+    "m": 1
+   },
+   {
+    "p": "Choose Medium run (highest EV of ₦2,960,000)",
+    "m": 1
+   },
+   {
+    "p": "(b) Maximax: best outcomes 2,800; 4,400; 6,200, so choose Large run",
+    "m": 1
+   },
+   {
+    "p": "Maximin: worst outcomes 2,000; 600; (1,400), so choose Small run",
+    "m": 2
+   },
+   {
+    "p": "(c) Regret table: Low (best 2,000): S 0, M 1,400, L 3,400; Medium (best 3,800): S 1,200, M 0, L 800; High (best 6,200): S 3,400, M 1,800, L 0",
+    "m": 2
+   },
+   {
+    "p": "Maximum regrets: Small 3,400; Medium 1,800; Large 3,400",
+    "m": 1
+   },
+   {
+    "p": "Minimax regret choice: Medium run",
+    "m": 1
+   },
+   {
+    "p": "(d) EV with perfect information = 0.3(2,000) + 0.5(3,800) + 0.2(6,200) = ₦3,740,000",
+    "m": 1
+   },
+   {
+    "p": "EVPI = 3,740,000 - 2,960,000 = ₦780,000",
+    "m": 1
+   },
+   {
+    "p": "Survey costing ₦500,000 is below EVPI so worth buying if truly reliable (net gain up to ₦280,000)",
+    "m": 1
+   },
+   {
+    "p": "(e) EV is a long-run average; it ignores attitude to risk and is a one-off decision; probabilities are subjective",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: the usual mistake is to compute regret from column minimums rather than the best payoff in each demand state, and to forget that EVPI is the maximum price worth paying for perfect information.",
+  "review": true
+ }
+]

@@ -1,0 +1,718 @@
+[
+ {
+  "id": "ican-tax-w001",
+  "type": "written",
+  "paper": "tax",
+  "topic": "D",
+  "title": "Kachi Polymers company tax computation",
+  "marks": 30,
+  "q": "Kachi Polymers Nigeria Limited, a manufacturer incorporated in 2015, provided the following for the year ended 31 December 2024 (assessment year 2025).\n\nSummary of profit or loss (₦):\nTurnover 240,000,000\nCost of sales (132,000,000)\nGross profit 108,000,000\nOther income 21,600,000\nAdministrative, selling and other expenses (71,200,000)\nProfit before tax 58,400,000\n\nOther income comprised: interest on FGN bonds 4,500,000; dividend from a Nigerian company (net of withholding tax) 3,150,000; warehouse rent (net of 10% withholding tax) 2,700,000; unrealised exchange gain on translating a domiciliary account 1,200,000; sale of factory scrap 10,050,000.\n\nExpenses included: depreciation 9,600,000; staff costs 22,100,000 (all allowable); repairs and maintenance 6,000,000, of which 2,000,000 was for the extension of a production hall; bad debts, being specific debts proved bad 650,000 and a general provision 1,800,000; FRSC fine 400,000 and late-filing penalty 250,000; donations of 500,000 to a political party and 300,000 to a private foundation; legal fees of 1,200,000 on the purchase of land and 400,000 on debt recovery; income tax paid for the prior year 850,000; and other allowable expenses 27,150,000.\n\nQualifying capital expenditure: factory building (industrial) ₦40,000,000 acquired in 2022 (allowances claimed in 2022 and 2023); manufacturing plant ₦16,000,000 acquired March 2024; motor vehicle ₦9,000,000 acquired 2023 (allowances claimed in 2023); furniture ₦4,000,000 acquired 2024.\n\nAssume: capital allowance rates building 15% initial and 10% annual, plant and motor vehicle 50% and 25%, furniture 25% and 20% (annual allowance on cost, initial and annual both due in the year of purchase); CIT 30% for a large company; tertiary education tax 3% of adjusted profit; minimum tax 0.5% of gross turnover (turnover plus other income).\n\nRequired:\n(a) Compute the adjusted profit for the year. (16 marks)\n(b) Compute the capital allowances for the year. (6 marks)\n(c) Compute the CIT payable (after comparing with minimum tax) and the tertiary education tax. (6 marks)\n(d) State the filing deadline for the return and the penalty for late filing. (2 marks)",
+  "guide": [
+   {
+    "p": "Profit before tax 58,400,000",
+    "m": 1
+   },
+   {
+    "p": "Add back depreciation 9,600,000",
+    "m": 1
+   },
+   {
+    "p": "Add back capital repairs (production hall extension) 2,000,000",
+    "m": 1
+   },
+   {
+    "p": "Add back general provision 1,800,000 (specific bad debts 650,000 stay allowable)",
+    "m": 2
+   },
+   {
+    "p": "Add back FRSC fine and late-filing penalty 650,000",
+    "m": 1
+   },
+   {
+    "p": "Add back donations 800,000",
+    "m": 1
+   },
+   {
+    "p": "Add back capital legal fees on land 1,200,000 (debt-recovery fees 400,000 allowable)",
+    "m": 1
+   },
+   {
+    "p": "Add back prior-year income tax 850,000",
+    "m": 1
+   },
+   {
+    "p": "Gross up rent: 2,700,000 x 100/90 = 3,000,000, add omitted WHT 300,000",
+    "m": 1
+   },
+   {
+    "p": "Deduct franked dividend 3,150,000",
+    "m": 1
+   },
+   {
+    "p": "Deduct FGN bond interest 4,500,000 (exempt)",
+    "m": 1
+   },
+   {
+    "p": "Deduct unrealised exchange gain 1,200,000",
+    "m": 1
+   },
+   {
+    "p": "Adjusted profit 66,750,000 (58,400,000 + 16,900,000 + 300,000 - 8,850,000)",
+    "m": 1
+   },
+   {
+    "p": "Staff costs, specific bad debts and debt-recovery fees recognised as allowable",
+    "m": 2
+   },
+   {
+    "p": "Plant: IA 8,000,000 + AA 4,000,000 = 12,000,000",
+    "m": 2
+   },
+   {
+    "p": "Motor vehicle AA 25% x 9,000,000 = 2,250,000 (residue)",
+    "m": 1
+   },
+   {
+    "p": "Furniture: IA 1,000,000 + AA 800,000 = 1,800,000",
+    "m": 1
+   },
+   {
+    "p": "Building AA 10% x 40,000,000 = 4,000,000",
+    "m": 1
+   },
+   {
+    "p": "Total capital allowances 20,050,000",
+    "m": 1
+   },
+   {
+    "p": "Total profit 66,750,000 - 20,050,000 = 46,700,000",
+    "m": 1
+   },
+   {
+    "p": "CIT at 30% (large company) = 14,010,000",
+    "m": 1
+   },
+   {
+    "p": "Less WHT credit on rent 300,000 = 13,710,000",
+    "m": 1
+   },
+   {
+    "p": "Minimum tax 0.5% x (240,000,000 + 21,600,000) = 1,308,000, lower than CIT so CIT applies",
+    "m": 1
+   },
+   {
+    "p": "Tertiary education tax 3% x 66,750,000 = 2,002,500",
+    "m": 1
+   },
+   {
+    "p": "Total payable 15,712,500",
+    "m": 1
+   },
+   {
+    "p": "Return due within six months of year end (30 June 2025); late filing penalty ₦25,000 first month plus ₦5,000 each following month",
+    "m": 2
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates start from gross profit or forget to gross up net rent and strip out exempt and franked income; they also deduct the general provision and capital repairs, and compute minimum tax on turnover alone.",
+  "review": true
+ },
+ {
+  "id": "ican-tax-w002",
+  "type": "written",
+  "paper": "tax",
+  "topic": "B",
+  "title": "Delta Crest VAT return and ethical pressure",
+  "marks": 30,
+  "q": "Delta Crest Distribution Limited is a VAT-registered trader. You are its Tax Manager and a member of ICAN. For November 2025 the records show (VAT-exclusive, ₦):\n\nSales of taxable goods 42,000,000\nExport sales (zero-rated) 9,000,000\nSales of unprocessed basic food items (exempt) 6,500,000\n\nPurchases with VAT invoices: taxable goods for resale 28,000,000; goods bought for the export sales 6,000,000; goods bought for the exempt food sales 4,200,000. VAT is at 7.5% on each purchase invoice.\n\nIn November the company also paid annual warehouse rent of ₦4,500,000 to an individual landlord and consultancy fees of ₦2,000,000 to a firm. Assume withholding tax of 10% on each.\n\nThe Finance Director, Mr Salako, has instructed you to hold back sales invoices of ₦12,000,000 (taxable) until December so that November VAT looks smaller, saying it only concerns timing and nobody will notice.\n\nRequired:\n(a) Compute the VAT payable for November 2025, explaining the treatment of each category. (10 marks)\n(b) Distinguish between exempt and zero-rated supplies and the effect on input VAT. (4 marks)\n(c) State the due date for the return and the penalties for late filing and late payment. (3 marks)\n(d) Discuss the ethical and tax issues raised by the Finance Director's instruction and what you should do. (7 marks)\n(e) Compute the WHT to be deducted, state when it must be remitted and explain the payee's entitlement. (6 marks)",
+  "guide": [
+   {
+    "p": "Output VAT on taxable sales 42,000,000 x 7.5% = 3,150,000",
+    "m": 2
+   },
+   {
+    "p": "Export sales zero-rated: no output VAT charged",
+    "m": 1
+   },
+   {
+    "p": "Input VAT on goods for resale 2,100,000 recoverable",
+    "m": 1
+   },
+   {
+    "p": "Input VAT on goods for export 450,000 recoverable (zero-rated supplies)",
+    "m": 2
+   },
+   {
+    "p": "Input VAT on goods for exempt sales 315,000 not recoverable (becomes a cost)",
+    "m": 2
+   },
+   {
+    "p": "Net VAT payable 3,150,000 - 2,550,000 = 600,000",
+    "m": 2
+   },
+   {
+    "p": "Exempt supplies: no VAT charged and related input VAT cannot be claimed",
+    "m": 2
+   },
+   {
+    "p": "Zero-rated supplies: taxable at 0%, so related input VAT is recoverable or refundable",
+    "m": 2
+   },
+   {
+    "p": "Return and payment due by the 21st of the following month: 21 December 2025",
+    "m": 1
+   },
+   {
+    "p": "Late payment: 10% of tax due plus interest at CBN monetary policy rate",
+    "m": 1
+   },
+   {
+    "p": "Failure to file: ₦50,000 first month and ₦25,000 each following month",
+    "m": 1
+   },
+   {
+    "p": "Breach of integrity and professional behaviour (compliance with law)",
+    "m": 2
+   },
+   {
+    "p": "Self-interest/intimidation threat to objectivity from the Finance Director",
+    "m": 1
+   },
+   {
+    "p": "Deferring invoices to understate VAT is evasion, not legitimate avoidance (VAT due on supply or invoice date)",
+    "m": 2
+   },
+   {
+    "p": "Decline, document the instruction and escalate to the MD or audit committee; consider withdrawing/disclosure under the ICAN code",
+    "m": 2
+   },
+   {
+    "p": "WHT on rent 10% x 4,500,000 = 450,000",
+    "m": 1
+   },
+   {
+    "p": "WHT on consultancy 10% x 2,000,000 = 200,000; total 650,000",
+    "m": 2
+   },
+   {
+    "p": "Remit by 21 December 2025 (the 21st of the month after deduction)",
+    "m": 1
+   },
+   {
+    "p": "Issue WHT credit notes to payees, who use them as credit against their income tax",
+    "m": 2
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: students claim input VAT on exempt purchases and charge output VAT on exports; in ethics parts, name the principle breached and the action, not just the word \"fraud\".",
+  "review": true
+ },
+ {
+  "id": "ican-tax-w003",
+  "type": "written",
+  "paper": "tax",
+  "topic": "C",
+  "title": "Employee with rental income tax liability",
+  "marks": 20,
+  "q": "Mr Ikenna Obi is employed by a manufacturing company. For 2025 his annual emoluments were: basic salary ₦6,000,000; housing allowance ₦3,000,000; transport allowance ₦1,500,000; other allowances ₦1,500,000. He also let a flat to a company for ₦2,400,000 a year; the tenant deducted 10% WHT. He incurred agency fees of ₦240,000 and repairs of ₦160,000 on the flat. Other facts: pension contribution at 8% of basic, housing and transport; National Housing Fund at 2.5% of basic salary; life assurance premium paid ₦300,000.\n\nRequired:\n(a) Compute Mr Obi's tax payable for 2025 after WHT credit, using the PITA bands and consolidated relief allowance. (15 marks)\n(b) State the tax authority for assessment, the return deadline and the employer's PAYE remittance date. (3 marks)\n(c) Explain the minimum tax rule for individuals. (2 marks)",
+  "guide": [
+   {
+    "p": "Gross emoluments 12,000,000",
+    "m": 1
+   },
+   {
+    "p": "Rental income assessable 2,400,000 - 400,000 = 2,000,000",
+    "m": 2
+   },
+   {
+    "p": "Gross income 14,000,000",
+    "m": 1
+   },
+   {
+    "p": "CRA: higher of 200,000 and 1% x 14,000,000 = 140,000, so 200,000",
+    "m": 1
+   },
+   {
+    "p": "Plus 20% x 14,000,000 = 2,800,000; CRA 3,000,000",
+    "m": 1
+   },
+   {
+    "p": "Pension 8% x 10,500,000 = 840,000",
+    "m": 1
+   },
+   {
+    "p": "NHF 2.5% x 6,000,000 = 150,000",
+    "m": 1
+   },
+   {
+    "p": "Life assurance premium 300,000",
+    "m": 1
+   },
+   {
+    "p": "Chargeable income 14,000,000 - 3,000,000 - 840,000 - 150,000 - 300,000 = 9,710,000",
+    "m": 1
+   },
+   {
+    "p": "Tax on first 3,200,000 = 21,000 + 33,000 + 75,000 + 95,000 + 336,000 = 560,000",
+    "m": 2
+   },
+   {
+    "p": "Balance 6,510,000 x 24% = 1,562,400",
+    "m": 1
+   },
+   {
+    "p": "Total tax 2,122,400",
+    "m": 1
+   },
+   {
+    "p": "Less WHT credit 240,000; net payable 1,882,400",
+    "m": 1
+   },
+   {
+    "p": "State Internal Revenue Service of his state of residence assesses him",
+    "m": 1
+   },
+   {
+    "p": "Return within 90 days of the start of the year (31 March); employer remits PAYE by the 10th of the following month",
+    "m": 2
+   },
+   {
+    "p": "Minimum tax is 1% of gross income where there is no taxable income or tax is less than that (here 140,000, not applicable)",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates compute CRA on income after pension and NHF, forget the 20% element, or ignore the WHT credit on rent.",
+  "review": true
+ },
+ {
+  "id": "ican-tax-w004",
+  "type": "written",
+  "paper": "tax",
+  "topic": "D",
+  "title": "Capital allowances schedule for a bakery group",
+  "marks": 20,
+  "q": "Ebenezer Foods Limited, a manufacturer, prepares accounts to 31 December. Its fixed assets at 1 January 2024 were:\n\n- Manufacturing plant bought February 2023 at ₦28,000,000 (initial and annual allowances claimed in 2023)\n- Delivery van bought 2023 at ₦8,000,000 (initial and annual allowances claimed in 2023)\n- Office furniture bought 2023 at ₦3,000,000 (initial and annual allowances claimed in 2023)\n- Factory building bought 2023 at ₦50,000,000 (initial and annual allowances claimed in 2023)\n\nTransactions in 2024: the delivery van was sold in October for ₦1,200,000; new manufacturing plant costing ₦24,000,000, a new motor vehicle costing ₦9,000,000 and office equipment (plant) costing ₦2,000,000 were all bought in the year.\n\nAssume rates: building 15% initial and 10% annual; plant and motor vehicle 50% and 25%; furniture 25% and 20%. Annual allowance is computed on cost, and both allowances are due in the year of purchase. No annual allowance is given in the year of disposal.\n\nRequired:\n(a) Prepare the capital allowances schedule for the year ended 31 December 2024 and state the total. (14 marks)\n(b) Explain initial and annual allowances. (3 marks)\n(c) Explain balancing allowance and balancing charge. (3 marks)",
+  "guide": [
+   {
+    "p": "Plant 2023: AA 25% x 28,000,000 = 7,000,000 (residue 7,000,000 exhausted)",
+    "m": 2
+   },
+   {
+    "p": "Van: residue 8,000,000 - 4,000,000 - 2,000,000 = 2,000,000; less proceeds 1,200,000 = balancing allowance 800,000",
+    "m": 2
+   },
+   {
+    "p": "Furniture AA 20% x 3,000,000 = 600,000",
+    "m": 1
+   },
+   {
+    "p": "Building AA 10% x 50,000,000 = 5,000,000",
+    "m": 2
+   },
+   {
+    "p": "New plant IA 12,000,000 + AA 6,000,000 = 18,000,000",
+    "m": 2
+   },
+   {
+    "p": "New vehicle IA 4,500,000 + AA 2,250,000 = 6,750,000",
+    "m": 2
+   },
+   {
+    "p": "Office equipment IA 1,000,000 + AA 500,000 = 1,500,000",
+    "m": 2
+   },
+   {
+    "p": "Total allowances 39,650,000",
+    "m": 1
+   },
+   {
+    "p": "Initial allowance: one-off percentage of cost in the year of expenditure",
+    "m": 1
+   },
+   {
+    "p": "Annual allowance: yearly percentage of cost until the qualifying expenditure is exhausted",
+    "m": 1
+   },
+   {
+    "p": "Both are deducted from assessable profit; unused allowance is carried forward",
+    "m": 1
+   },
+   {
+    "p": "Balancing allowance: proceeds below residue on disposal, given as a deduction",
+    "m": 1
+   },
+   {
+    "p": "Balancing charge: proceeds above residue, taxable, limited to allowances previously given",
+    "m": 1
+   },
+   {
+    "p": "No annual allowance in the year of disposal; allowances computed asset by asset",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: students give annual allowance in the year of disposal, compute it on the reducing balance instead of cost, and treat a balancing allowance as a negative initial allowance.",
+  "review": true
+ },
+ {
+  "id": "ican-tax-w005",
+  "type": "written",
+  "paper": "tax",
+  "topic": "B",
+  "title": "Capital gains tax and roll-over relief",
+  "marks": 20,
+  "q": "Mr Femi Adeyemi, a trader, sold a commercial plot with a shop on it (used in his business) in 2025 for ₦95,000,000. He bought it in 2016 for ₦18,000,000 and paid ₦500,000 legal fees on acquisition. In 2020 he spent ₦4,500,000 on a new roof and extension. He paid an agent 3% of the sale price and ₦650,000 legal fees on the sale. Within 12 months he bought a replacement shop for ₦80,000,000 for use in the same business. Capital gains tax is 10%.\n\nRequired:\n(a) Compute the chargeable gain and the CGT payable ignoring roll-over relief. (7 marks)\n(b) Compute the CGT payable after roll-over relief and the base cost of the new shop. (6 marks)\n(c) State THREE gains or disposals exempt from CGT. (3 marks)\n(d) State the conditions for roll-over relief. (4 marks)",
+  "guide": [
+   {
+    "p": "Disposal proceeds 95,000,000",
+    "m": 1
+   },
+   {
+    "p": "Cost 18,000,000",
+    "m": 1
+   },
+   {
+    "p": "Acquisition legal fees 500,000 and improvement 4,500,000 (allowable cost 23,000,000)",
+    "m": 2
+   },
+   {
+    "p": "Disposal expenses: agent 2,850,000 + legal 650,000 = 3,500,000",
+    "m": 1
+   },
+   {
+    "p": "Chargeable gain 95,000,000 - 23,000,000 - 3,500,000 = 68,500,000",
+    "m": 1
+   },
+   {
+    "p": "CGT at 10% = 6,850,000",
+    "m": 1
+   },
+   {
+    "p": "Proceeds not reinvested 95,000,000 - 80,000,000 = 15,000,000 (gain taxable only up to this, being lower than 68,500,000)",
+    "m": 2
+   },
+   {
+    "p": "CGT 10% x 15,000,000 = 1,500,000",
+    "m": 1
+   },
+   {
+    "p": "Gain rolled over 68,500,000 - 15,000,000 = 53,500,000",
+    "m": 1
+   },
+   {
+    "p": "Base cost of new shop 80,000,000 - 53,500,000 = 26,500,000",
+    "m": 2
+   },
+   {
+    "p": "Exempt: gains on FGN securities, sale of main private residence, private motor vehicles, gains of approved bodies (any three)",
+    "m": 3
+   },
+   {
+    "p": "Old and new assets used and replaced for the trade or business",
+    "m": 1
+   },
+   {
+    "p": "Replacement within the same class of assets",
+    "m": 1
+   },
+   {
+    "p": "Replacement made within the statutory period (12 months)",
+    "m": 1
+   },
+   {
+    "p": "Taxpayer must claim the relief; rolled-over gain reduces the new asset cost",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates tax the whole gain despite reinvestment, or forget to reduce the new asset base cost by the rolled-over gain.",
+  "review": true
+ },
+ {
+  "id": "ican-tax-w006",
+  "type": "written",
+  "paper": "tax",
+  "topic": "A",
+  "title": "Additional assessment, objection and appeal",
+  "marks": 20,
+  "q": "Rosewood Logistics Limited filed its return showing CIT payable of ₦12,000,000. Four years later the tax authority discovered unreported income of ₦15,000,000 and issued an additional assessment. The directors dispute that the income is taxable. The company is also unsure of the other types of assessment and of its rights.\n\nRequired:\n(a) Explain THREE types of assessment. (6 marks)\n(b) State the time limit for an additional assessment and compute the additional CIT at 30%. (4 marks)\n(c) Explain the process of objection and appeal available to the company. (8 marks)\n(d) State when an assessment becomes final and conclusive. (2 marks)",
+  "guide": [
+   {
+    "p": "Self-assessment: taxpayer computes tax and files the return",
+    "m": 2
+   },
+   {
+    "p": "Additional (back duty) assessment: raised where a return was incomplete or income omitted",
+    "m": 2
+   },
+   {
+    "p": "Best of judgement/administrative assessment: raised on estimate where no return or the return is unreliable",
+    "m": 2
+   },
+   {
+    "p": "Additional assessment within six years of the end of the year of assessment; no limit for fraud or wilful default",
+    "m": 2
+   },
+   {
+    "p": "Additional CIT 30% x 15,000,000 = 4,500,000",
+    "m": 2
+   },
+   {
+    "p": "Written notice of objection to the tax authority within 30 days of service of the assessment, giving grounds",
+    "m": 2
+   },
+   {
+    "p": "The authority may revise or confirm; if confirmed, the notice of refusal is issued",
+    "m": 2
+   },
+   {
+    "p": "Appeal to the Tax Appeal Tribunal within 30 days of that notice",
+    "m": 2
+   },
+   {
+    "p": "Further appeal to the Federal High Court (within 30 days of the Tribunal decision)",
+    "m": 2
+   },
+   {
+    "p": "Final and conclusive where no valid objection is lodged within 30 days",
+    "m": 1
+   },
+   {
+    "p": "Or after the objection or appeal has been determined and the time to appeal has passed",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates miss the 30-day time limits and the sequence authority, Tribunal, Federal High Court, and confuse additional assessment with BOJ.",
+  "review": true
+ },
+ {
+  "id": "ican-tax-w007",
+  "type": "written",
+  "paper": "tax",
+  "topic": "C",
+  "title": "Monthly PAYE for an employee",
+  "marks": 15,
+  "q": "Miss Amaka Eze earns annual basic salary of ₦3,600,000, housing allowance ₦1,800,000, transport allowance ₦1,200,000 and utility allowance ₦600,000. Pension contribution is 8% of basic, housing and transport; National Housing Fund contribution is 2.5% of basic salary. She has no other relief.\n\nRequired:\n(a) Compute her annual and monthly PAYE. (10 marks)\n(b) Explain the employer's PAYE obligations. (5 marks)",
+  "guide": [
+   {
+    "p": "Gross income 7,200,000",
+    "m": 1
+   },
+   {
+    "p": "Pension 8% x 6,600,000 = 528,000",
+    "m": 1
+   },
+   {
+    "p": "NHF 2.5% x 3,600,000 = 90,000",
+    "m": 1
+   },
+   {
+    "p": "CRA: higher of 200,000 and 72,000 = 200,000, plus 20% x 7,200,000 = 1,440,000; CRA 1,640,000",
+    "m": 2
+   },
+   {
+    "p": "Chargeable income 4,942,000",
+    "m": 1
+   },
+   {
+    "p": "Tax on first 3,200,000 = 560,000",
+    "m": 1
+   },
+   {
+    "p": "24% x 1,742,000 = 418,080",
+    "m": 1
+   },
+   {
+    "p": "Annual PAYE 978,080",
+    "m": 1
+   },
+   {
+    "p": "Monthly PAYE 978,080 / 12 = 81,506.67",
+    "m": 1
+   },
+   {
+    "p": "Deduct PAYE monthly from emoluments and remit to the State IRS of the employee residence",
+    "m": 1
+   },
+   {
+    "p": "Remit by the 10th day of the following month",
+    "m": 1
+   },
+   {
+    "p": "File annual return of employees and tax deducted by 31 January",
+    "m": 1
+   },
+   {
+    "p": "Failure to deduct or remit: employer liable for the tax, 10% penalty and interest at CBN rate",
+    "m": 1
+   },
+   {
+    "p": "Keep records and issue employee with evidence of deduction",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: the 20% element of CRA is often omitted, and candidates forget that pension and NHF are deducted separately from CRA.",
+  "review": true
+ },
+ {
+  "id": "ican-tax-w008",
+  "type": "written",
+  "paper": "tax",
+  "topic": "D",
+  "title": "Company size, rates and minimum tax",
+  "marks": 15,
+  "q": "Three companies had the following results for a year: Alpha Limited, turnover ₦22,000,000, assessable profit ₦5,000,000; Beta Limited, turnover ₦80,000,000, assessable profit ₦12,000,000; Gamma Limited, turnover ₦260,000,000, assessable profit ₦40,000,000. Delta Limited had turnover ₦120,000,000, other income ₦10,000,000 and a tax loss for the year.\n\nRequired:\n(a) Classify each of Alpha, Beta and Gamma and compute CIT, adding tertiary education tax at 3% of assessable profit for Gamma. (9 marks)\n(b) Compute the minimum tax for Delta at 0.5% of gross turnover. (3 marks)\n(c) State THREE types of company excluded from minimum tax. (3 marks)",
+  "guide": [
+   {
+    "p": "Alpha small (turnover up to 25m); Beta medium (above 25m up to 100m); Gamma large (above 100m)",
+    "m": 3
+   },
+   {
+    "p": "Alpha CIT nil (0%)",
+    "m": 1
+   },
+   {
+    "p": "Beta CIT 20% x 12,000,000 = 2,400,000",
+    "m": 2
+   },
+   {
+    "p": "Gamma CIT 30% x 40,000,000 = 12,000,000",
+    "m": 2
+   },
+   {
+    "p": "Gamma TET 3% x 40,000,000 = 1,200,000",
+    "m": 1
+   },
+   {
+    "p": "Gross turnover 120,000,000 + 10,000,000 = 130,000,000",
+    "m": 1
+   },
+   {
+    "p": "0.5% rate applied",
+    "m": 1
+   },
+   {
+    "p": "Minimum tax 650,000 payable despite the tax loss",
+    "m": 1
+   },
+   {
+    "p": "Excluded: companies in their first four calendar years of business",
+    "m": 1
+   },
+   {
+    "p": "Excluded: companies engaged in agricultural trade or business, and small companies",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: students use profit instead of turnover to classify companies, and apply 30% to every company.",
+  "review": true
+ },
+ {
+  "id": "ican-tax-w009",
+  "type": "written",
+  "paper": "tax",
+  "topic": "E",
+  "title": "E-filing and tax technology",
+  "marks": 15,
+  "q": "Sunrise Retail Limited has just been told by its tax authority that all returns, payments and invoices must now be handled electronically. The Finance Manager asks you to explain the use of technology in tax administration.\n\nRequired:\n(a) Explain FOUR taxpayer services available on the tax authority's electronic portal. (8 marks)\n(b) Explain TWO risks of electronic tax compliance and a control for each. (4 marks)\n(c) Explain the power of a tax authority to deploy technology to automate tax administration. (3 marks)",
+  "guide": [
+   {
+    "p": "Registration for TIN and updating taxpayer records online",
+    "m": 2
+   },
+   {
+    "p": "Electronic filing of returns (VAT, CIT, WHT, PAYE) with an acknowledgement",
+    "m": 2
+   },
+   {
+    "p": "Electronic payment of assessed taxes through authorised channels with a receipt",
+    "m": 2
+   },
+   {
+    "p": "Online request for tax clearance certificates, refunds or objections, and viewing tax records",
+    "m": 2
+   },
+   {
+    "p": "Risk of data breach or theft of taxpayer credentials; control: restricted access, strong passwords and two-factor authentication",
+    "m": 2
+   },
+   {
+    "p": "Risk of errors or missed deadlines through system downtime; control: early filing, backups and reconciliation",
+    "m": 2
+   },
+   {
+    "p": "Authority may adopt electronic systems for registration, assessment, filing and payment",
+    "m": 1
+   },
+   {
+    "p": "Includes e-invoicing, data matching and a national single window portal; taxpayers must comply",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: answers list software names without explaining what the taxpayer can actually do on the portal or the controls over the risks.",
+  "review": true
+ },
+ {
+  "id": "ican-tax-w010",
+  "type": "written",
+  "paper": "tax",
+  "topic": "A",
+  "title": "Ethics, avoidance and evasion for tax advisers",
+  "marks": 15,
+  "q": "Mr Bello, a tax practitioner, was approached by a client who wants him to backdate contracts so that an expense falls in an earlier year, and who also wants him to share the details of another client's tax affairs to help negotiate a deal. Bello also acts for two competing companies.\n\nRequired:\n(a) Explain the FIVE fundamental ethical principles and relate each to the facts. (5 marks)\n(b) Explain what a practitioner should do on a conflict of interest and when taxpayer information may be disclosed. (5 marks)\n(c) Distinguish tax avoidance from tax evasion with an example of each. (5 marks)",
+  "guide": [
+   {
+    "p": "Integrity: backdating contracts is dishonest and must be refused",
+    "m": 1
+   },
+   {
+    "p": "Objectivity: pressure and conflicting loyalties impair judgement",
+    "m": 1
+   },
+   {
+    "p": "Professional competence and due care: apply the law correctly",
+    "m": 1
+   },
+   {
+    "p": "Confidentiality: another client's affairs cannot be revealed",
+    "m": 1
+   },
+   {
+    "p": "Professional behaviour: comply with laws and avoid discrediting the profession",
+    "m": 1
+   },
+   {
+    "p": "Conflict of interest: identify, disclose and obtain consent, or apply safeguards such as separate teams",
+    "m": 2
+   },
+   {
+    "p": "Decline the engagement if the conflict cannot be managed",
+    "m": 1
+   },
+   {
+    "p": "Disclosure permitted with client consent, or where required by law or in court, or for professional duty",
+    "m": 2
+   },
+   {
+    "p": "Avoidance: lawful arrangement to reduce tax (example: claiming capital allowances or using tax incentives)",
+    "m": 2
+   },
+   {
+    "p": "Evasion: illegal concealment of income or false documents (example: backdating invoices); a criminal offence",
+    "m": 2
+   },
+   {
+    "p": "Evasion attracts penalties and prosecution",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates list the five principles without applying them to the facts, and describe avoidance as \"legal\" without a concrete example.",
+  "review": true
+ }
+]

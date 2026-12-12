@@ -1,0 +1,598 @@
+[
+ {
+  "id": "ican-psaf-w001",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "C",
+  "title": "Ogbadibo State: cash flow, budget comparison and cash-basis IPSAS",
+  "marks": 30,
+  "q": "The following information was extracted from the treasury records of Ogbadibo State Government for the year ended 31 December 2025:\n\n₦'000\nShare of FAAC statutory allocation received 84,600,000\nValue added tax allocation received 21,300,000\nInternally generated revenue collected (PAYE, fees, fines and licences) 42,600,000\nRecurrent grants received from development partners 6,500,000\nPersonnel costs paid 52,800,000\nOverhead costs paid 18,900,000\nPension and gratuity paid 9,600,000\nInterest on loans paid 4,800,000\nSubventions paid to parastatals 11,200,000\nDepreciation charge for the year 6,400,000\nPersonnel costs accrued but unpaid at year end 2,100,000\nCapital expenditure on roads and bridges paid 46,500,000\nPurchase of equipment paid 7,300,000\nProceeds of sale of government residential houses 5,900,000\nProceeds of sale of shares held in a state-owned company 3,000,000\nProceeds of bond issue 25,000,000\nRepayment of bank loans 12,500,000\nCash and cash equivalents at 1 January 2025 9,800,000\n\nThe Budget Office also supplied the following extract for comparison (the final approved budget was published and the financial statements are to be prepared in line with IPSAS 24):\n\n₦'000 | Final budget | Actual\nShare of FAAC statutory allocation | 96,000,000 | 84,600,000\nInternally generated revenue | 45,000,000 | 42,600,000\nPersonnel costs | 50,000,000 | 52,800,000\nCapital expenditure | 70,000,000 | 53,800,000\n\nThe Commissioner for Finance has told the State Executive Council that the state should continue to report on the cash basis of IPSAS because it is simpler and cheaper.\n\nRequired:\n(a) Prepare the statement of cash flows of Ogbadibo State Government for the year ended 31 December 2025 using the direct method, and state the closing cash and cash equivalents. (14 marks)\n(b) Compute the variance (final budget less actual) and the percentage variance, as a percentage of the final budget, for each of the four lines in the budget extract, stating whether each is favourable or adverse; and explain FOUR requirements of IPSAS 24 on the presentation of budget information. (8 marks)\n(c) Advise the Executive Council by (i) explaining TWO components that a statement prepared under the Financial Reporting Under the Cash Basis of Accounting IPSAS must contain, and (ii) explaining TWO reasons why a state may nonetheless decide to move to accrual-basis IPSAS. (8 marks)",
+  "guide": [
+   {
+    "p": "Heading: Ogbadibo State Government, statement of cash flows (direct method) for the year ended 31 December 2025",
+    "m": 1
+   },
+   {
+    "p": "Operating receipts: FAAC 84,600,000; VAT 21,300,000; IGR 42,600,000; grants 6,500,000, totalling 155,000,000 (₦'000)",
+    "m": 3
+   },
+   {
+    "p": "Operating payments: personnel 52,800,000; overheads 18,900,000; pension and gratuity 9,600,000; interest 4,800,000; subventions 11,200,000 (any 4 correct lines 1 mark, all five 2 marks)",
+    "m": 2
+   },
+   {
+    "p": "Total operating payments 97,300,000",
+    "m": 1
+   },
+   {
+    "p": "Net cash from operating activities 57,700,000",
+    "m": 1
+   },
+   {
+    "p": "Investing: inflows 5,900,000 and 3,000,000 (8,900,000); outflows 46,500,000 and 7,300,000 (53,800,000)",
+    "m": 2
+   },
+   {
+    "p": "Net cash used in investing activities (44,900,000)",
+    "m": 1
+   },
+   {
+    "p": "Financing: bond proceeds 25,000,000 less loan repayment 12,500,000 = net inflow 12,500,000",
+    "m": 1
+   },
+   {
+    "p": "Net increase in cash 25,300,000; opening 9,800,000; closing cash and cash equivalents 35,100,000",
+    "m": 1
+   },
+   {
+    "p": "Depreciation (non-cash) and accrued personnel costs (unpaid) correctly excluded from a cash-based statement",
+    "m": 1
+   },
+   {
+    "p": "FAAC: variance (11,400,000), 11.88% adverse; IGR: variance (2,400,000), 5.33% adverse",
+    "m": 2
+   },
+   {
+    "p": "Personnel: variance (2,800,000), 5.6% adverse (overspend); Capital expenditure: variance 16,200,000, 23.14% favourable (underspend, though it may signal under-delivery)",
+    "m": 2
+   },
+   {
+    "p": "IPSAS 24: comparison of the original budget, final budget and actual on a comparable basis (any two requirements explained 1 mark each, e.g. published budget scope, same basis and classification as the budget, explanation of material differences between final budget and actual, reconciliation of the budget basis to the financial statements basis)",
+    "m": 4
+   },
+   {
+    "p": "Cash basis (i): statement of cash receipts and payments (with total receipts, total payments and opening and closing balances) and accounting policies and explanatory notes; also required disclosures such as budget comparison where the budget is public, and external assistance or third-party payments",
+    "m": 4
+   },
+   {
+    "p": "Cash basis (ii): reasons for accrual migration, e.g. full recognition of assets, liabilities and pension obligations; better measurement of cost of services and fiscal sustainability; comparability, accountability and lender or donor expectations (2 marks each)",
+    "m": 4
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates include depreciation and unpaid accruals in a cash flow statement, and they present interest as a financing item without justification. Percentage variances must be based on the final budget, not the actual figure.",
+  "review": true
+ },
+ {
+  "id": "ican-psaf-w002",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "D",
+  "title": "Kwarasa State: health centre appraisal, inventories and value-for-money audit",
+  "marks": 30,
+  "q": "The Kwarasa State Ministry of Health proposes to build and operate a network of rural primary health centres. The following estimates, in ₦ million, were prepared by the Ministry's planning unit:\n\n- Construction and equipping cost payable immediately (Year 0): 120\n- A feasibility study costing 8 which was paid and expensed last year\n- Annual operating costs (Years 1 to 5): 15\n- Estimated annual cost to the community of improper disposal of medical waste (Years 1 to 5): 3\n- Annual savings in treatment costs elsewhere (Years 1 to 5): 40\n- Annual value of working days regained through better health (Years 1 to 5): 22\n- The network has no residual value after Year 5.\n\nThe State adopts a social discount rate of 10% and the five-year annuity factor at 10% is 3.7908.\n\nThe State Medical Stores supplies the health centres. At 31 December 2025 its inventory records showed the following:\n\n1. Antimalarial drugs held for free distribution: cost ₦18,000,000; current replacement cost ₦16,500,000.\n2. Medical consumables held for sale to private clinics: cost ₦12,400,000; expected selling price ₦13,000,000; expected selling costs ₦900,000.\n3. Mosquito nets donated by a development partner, held for free distribution: fair value on receipt ₦6,000,000; current replacement cost ₦6,300,000.\n4. Expired laboratory reagents with no further use: cost ₦2,500,000.\n\nThe Auditor-General for the State has told the Ministry that a value-for-money audit of the programme will be carried out two years after the centres open.\n\nRequired:\n(a) Prepare a cost-benefit analysis of the proposed network, computing the net present value and the benefit-cost ratio, and recommend whether it should proceed. Compute also by what percentage the annual benefits could fall before the project is no longer justified. (14 marks)\n(b) In accordance with IPSAS 12 - Inventories, determine the amount at which each inventory item should be carried at 31 December 2025, and the total write-down to be recognised as an expense. (10 marks)\n(c) Explain, with an example from the health programme, the THREE elements (the three Es) a value-for-money audit would assess. (6 marks)",
+  "guide": [
+   {
+    "p": "The feasibility study of 8 is a sunk cost and is excluded from the appraisal",
+    "m": 1
+   },
+   {
+    "p": "Annual benefits 62 (40 + 22) for five years; annuity factor 3.7908 applied",
+    "m": 1
+   },
+   {
+    "p": "Present value of benefits 62 x 3.7908 = 235.03",
+    "m": 2
+   },
+   {
+    "p": "Waste externality of 3 treated as a social cost; annual recurring costs 18 (15 + 3), present value 68.23",
+    "m": 2
+   },
+   {
+    "p": "Total present value of costs 120 + 68.23 = 188.23",
+    "m": 1
+   },
+   {
+    "p": "NPV = 235.03 - 188.23 = 46.80 (positive)",
+    "m": 2
+   },
+   {
+    "p": "Benefit-cost ratio 235.03 / 188.23 = 1.25 (greater than 1)",
+    "m": 2
+   },
+   {
+    "p": "Recommendation: proceed since NPV is positive and BCR exceeds 1, subject to non-quantified factors",
+    "m": 1
+   },
+   {
+    "p": "Break-even fall in benefits 46.80 / 235.03 = 19.9%",
+    "m": 2
+   },
+   {
+    "p": "Drugs: held for distribution at no charge, measured at lower of cost and current replacement cost = 16,500,000 (write-down 1,500,000)",
+    "m": 2
+   },
+   {
+    "p": "Consumables: NRV = 13,000,000 - 900,000 = 12,100,000; lower of cost and NRV = 12,100,000 (write-down 300,000)",
+    "m": 2
+   },
+   {
+    "p": "Mosquito nets: cost is fair value at acquisition 6,000,000 (non-exchange); lower than replacement cost 6,300,000 so carried at 6,000,000, no write-down",
+    "m": 2
+   },
+   {
+    "p": "Reagents: no future service or economic benefit, written down to nil (write-down 2,500,000)",
+    "m": 2
+   },
+   {
+    "p": "Total carrying amount 34,600,000 and total write-down 4,300,000 recognised as expense in the period",
+    "m": 2
+   },
+   {
+    "p": "Economy: acquiring resources of appropriate quality at lowest cost, e.g. buying drugs and equipment at competitive prices",
+    "m": 2
+   },
+   {
+    "p": "Efficiency: relationship between inputs and outputs, e.g. cost per patient treated or utilisation of centres",
+    "m": 2
+   },
+   {
+    "p": "Effectiveness: extent to which objectives or outcomes are achieved, e.g. reduction in malaria and maternal mortality in the catchment area",
+    "m": 2
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates include sunk costs in the appraisal, forget the externality as a cost, and apply the lower of cost and net realisable value to items distributed free instead of lower of cost and current replacement cost.",
+  "review": true
+ },
+ {
+  "id": "ican-psaf-w003",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "B",
+  "title": "Zero-base budgeting for a State Ministry of Education",
+  "marks": 20,
+  "q": "The Ugbo State Ministry of Education is preparing its 2026 budget using zero-base budgeting. The Ministry has a ceiling of ₦300 million. The managers have prepared the following decision packages, and each has been scored for expected benefit by the Commissioner and the Permanent Secretary:\n\nPackage | Activity | Cost (₦m) | Benefit points\nP1 | Core teaching staff costs | 120 | 600\nP2 | Textbooks for primary schools | 40 | 160\nP3 | School feeding programme | 90 | 270\nP4 | Teacher training | 30 | 75\nP5 | Science laboratories | 80 | 160\nP6 | ICT centres | 60 | 90\nP7 | Sports facilities | 25 | 25\n\nAssume that packages cannot be funded partially.\n\nRequired:\n(a) Rank the packages, and determine which should be funded within the ceiling, stating any unspent amount and how you would treat it. (8 marks)\n(b) Distinguish zero-base budgeting from traditional (incremental) budgeting in THREE respects and state THREE limitations of zero-base budgeting in the public sector. (6 marks)\n(c) Distinguish among rolling plans, development plans and perspective plans. (6 marks)",
+  "guide": [
+   {
+    "p": "Benefit points per ₦m: P1 5.0, P2 4.0, P3 3.0, P4 2.5, P5 2.0, P6 1.5, P7 1.0 (any five correct 2 marks, all seven 3 marks)",
+    "m": 3
+   },
+   {
+    "p": "Ranking from P1 down to P7 by benefit-cost ratio",
+    "m": 1
+   },
+   {
+    "p": "Cumulative cost: 120, 160, 250, 280, then 360 at P5",
+    "m": 2
+   },
+   {
+    "p": "Fund P1 to P4 totalling 280; P5, P6 and P7 not funded",
+    "m": 1
+   },
+   {
+    "p": "Unspent 20m: no remaining package costs 20m or less (P7 costs 25m); ministry may reconsider scaling down P5, request that the balance be held as a reserve, or request authority to redistribute",
+    "m": 1
+   },
+   {
+    "p": "ZBB versus incremental: ZBB starts from zero base and justifies all spending; incremental starts from last year's allocation plus adjustment (1 each for three valid contrasts, e.g. justification, ranking of alternatives, focus on needs versus past)",
+    "m": 3
+   },
+   {
+    "p": "Limitations of ZBB: time-consuming and costly; needs skilled staff; difficult to score and compare social benefits; statutory commitments such as salaries cannot be dropped; risk of manipulation of scoring (any three, 1 each)",
+    "m": 3
+   },
+   {
+    "p": "Rolling plan: reviewed and extended annually, with the first year updated and a new year added",
+    "m": 2
+   },
+   {
+    "p": "Development plan: medium-term plan (e.g. five years) setting out sectoral targets and capital projects of government",
+    "m": 2
+   },
+   {
+    "p": "Perspective plan: long-term plan (15-25 years) setting out the vision and broad direction from which medium-term plans derive",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates rank packages by total benefit points instead of benefit per naira of cost, and they forget to state what happens to the residual funds.",
+  "review": true
+ },
+ {
+  "id": "ican-psaf-w004",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "C",
+  "title": "Kaduwa State: consolidation under IPSAS 35",
+  "marks": 20,
+  "q": "Kaduwa State Government (the Treasury) acquired 75% of the share capital of Kaduwa Power Distribution Company Ltd (KPDC) several years ago for ₦70 million. At acquisition, KPDC's net assets were ₦88 million (share capital ₦80 million and surplus ₦8 million) and the State measures non-controlling interest at its proportionate share of net assets. Goodwill has not been impaired.\n\nThe statements of financial position at 31 December 2025 are as follows (₦ million):\n\n | Treasury | KPDC\nProperty, plant and equipment | 410 | 96\nInvestment in KPDC at cost | 70 | -\nReceivables (including a loan to KPDC of 12) | 28 | 18\nInventories | 60 | 22\nCash | 42 | 14\nTotal assets | 610 | 150\nLiabilities (KPDC's include the loan of 12 from the Treasury) | 190 | 50\nNet assets | 420 | 100\n\nThe Treasury's inventories include goods bought from KPDC for ₦40 million, which KPDC sold at a mark-up of 25% on cost. All the goods were in the Treasury's stores at year end.\n\nRequired:\n(a) Prepare the consolidated statement of financial position of Kaduwa State Government at 31 December 2025 in summary form, showing separately the net assets attributable to the owners (controlling entity) and the non-controlling interest. Show your workings for goodwill and unrealised profit. (14 marks)\n(b) Explain the THREE elements of control under IPSAS 35 - Consolidated Financial Statements. (4 marks)\n(c) Explain why intra-entity balances and unrealised profits are eliminated on consolidation. (2 marks)",
+  "guide": [
+   {
+    "p": "Non-controlling interest at acquisition 25% x 88 = 22",
+    "m": 1
+   },
+   {
+    "p": "Goodwill = 70 + 22 - 88 = 4",
+    "m": 2
+   },
+   {
+    "p": "Unrealised profit in inventory = 40 x 25/125 = 8, eliminated from inventory and from consolidated surplus",
+    "m": 2
+   },
+   {
+    "p": "Property, plant and equipment 410 + 96 = 506",
+    "m": 1
+   },
+   {
+    "p": "Receivables 28 + 18 - 12 (intra-entity loan) = 34",
+    "m": 1
+   },
+   {
+    "p": "Inventories 60 + 22 - 8 = 74",
+    "m": 1
+   },
+   {
+    "p": "Cash 42 + 14 = 56",
+    "m": 1
+   },
+   {
+    "p": "Total assets 506 + 4 + 34 + 74 + 56 = 674",
+    "m": 1
+   },
+   {
+    "p": "Liabilities 190 + 50 - 12 = 228",
+    "m": 1
+   },
+   {
+    "p": "Net assets 674 - 228 = 446",
+    "m": 1
+   },
+   {
+    "p": "Net assets attributable to owners: 420 + 75% x (12 post-acquisition surplus - 8 unrealised profit) = 423",
+    "m": 1
+   },
+   {
+    "p": "Non-controlling interest 22 + 25% x 4 = 23 (423 + 23 = 446)",
+    "m": 1
+   },
+   {
+    "p": "Control: power over the investee",
+    "m": 1
+   },
+   {
+    "p": "Control: exposure or rights to variable benefits (financial or service benefits) from involvement",
+    "m": 1
+   },
+   {
+    "p": "Control: ability to use power to affect the nature or amount of those benefits",
+    "m": 1
+   },
+   {
+    "p": "Assessment must consider all facts, not only ownership percentage (e.g. legislation, governance rights)",
+    "m": 1
+   },
+   {
+    "p": "Group is presented as a single economic entity, so transactions with itself cannot create assets, liabilities or surplus",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates forget the goodwill and non-controlling interest computed at acquisition date and apply the unrealised profit elimination to the wrong ratio (25/125, not 25/100).",
+  "review": true
+ },
+ {
+  "id": "ican-psaf-w005",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "D",
+  "title": "Nasaru State: debt sustainability and debt management",
+  "marks": 20,
+  "q": "Nasaru State's fiscal records at 31 December 2025 show (₦ million):\n\nDomestic debt stock 504,000\nExternal debt stock (naira equivalent) 336,000\nTotal revenue for 2025 600,000\nAnnual debt service (principal and interest) on existing debt 156,000\nGross State product 4,200,000\n\nThe State plans to raise a new ₦180,000 million loan from the domestic market at 15% interest, repayable in ten equal annual principal instalments, with interest on the opening balance. Assume revenue is unchanged. The State's own prudential limits are a debt stock of not more than 150% of revenue and a debt service ratio of not more than 30% of revenue.\n\nRequired:\n(a) Compute the debt-to-revenue ratio, the debt service ratio and the debt-to-GSP ratio before the new loan; compute the first-year debt service on the new loan and the debt-to-revenue and debt service ratios after it; and advise the Governor. (8 marks)\n(b) Distinguish between funded and unfunded debt, giving one example of each. (4 marks)\n(c) Explain FOUR debt management strategies that a government may adopt when it is unable to meet its obligations: loan rescheduling, debt-equity swap, debt forgiveness, and loans pooling and consolidation. (8 marks)",
+  "guide": [
+   {
+    "p": "Before: total debt 840,000; debt-to-revenue 140%; debt service ratio 156,000/600,000 = 26%; debt-to-GSP 20% (1 mark each, any three)",
+    "m": 3
+   },
+   {
+    "p": "New loan first-year service: principal 18,000 + interest 15% x 180,000 = 27,000, total 45,000; total service 201,000",
+    "m": 2
+   },
+   {
+    "p": "After: debt stock 1,020,000 and ratio 170% (above the 150% limit); service ratio 201,000 / 600,000 = 33.5% (above 30%)",
+    "m": 2
+   },
+   {
+    "p": "Advice: the loan breaches both limits, so it should not be taken as structured; reduce the amount, lengthen tenor, grant-fund part or raise revenue first; the existing 26% service ratio leaves little headroom",
+    "m": 1
+   },
+   {
+    "p": "Funded debt: long-term debt with provision (sinking fund) for repayment, e.g. bonds with sinking fund; unfunded debt is short-term, floating or without repayment provision, e.g. treasury bills or ways and means advances (2 marks each)",
+    "m": 4
+   },
+   {
+    "p": "Loan rescheduling: change of repayment terms, extending maturity or grace period to ease liquidity pressure, possibly at a higher total cost",
+    "m": 2
+   },
+   {
+    "p": "Debt-equity swap: creditor exchanges debt for equity in a state-owned entity or asset, reducing debt but ceding ownership or control",
+    "m": 2
+   },
+   {
+    "p": "Debt forgiveness: creditor cancels all or part of debt (e.g. Paris Club relief), usually with conditions on reform; moral hazard and reputational effects",
+    "m": 2
+   },
+   {
+    "p": "Loans pooling and consolidation: combining several loans into one (often longer-term, lower-rate) loan to simplify management and lower service costs",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates compute the debt service on the new loan using total interest instead of first-year interest on the opening balance, and they stop at the ratios without advising against the stated prudential limits.",
+  "review": true
+ },
+ {
+  "id": "ican-psaf-w006",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "A",
+  "title": "Idoma State Water Corporation: pensions and employee benefits",
+  "marks": 20,
+  "q": "Idoma State Water Corporation employs 250 staff, all covered by the contributory pension scheme. An average member of staff earns monthly: basic salary ₦180,000, housing allowance ₦72,000, transport allowance ₦48,000 and utility and other allowances ₦60,000. Assume all staff earn the average and the Corporation contributes the statutory minimum rates.\n\nThe Corporation also runs an old gratuity scheme for legacy staff, which is a defined benefit plan. The following information relates to the year ended 31 December 2025 (₦ million):\n\nPresent value of obligation, 1 January 2025: 780\nFair value of plan assets, 1 January 2025: 600\nPresent value of obligation, 31 December 2025: 840\nFair value of plan assets, 31 December 2025: 610\nCurrent service cost: 62\nContributions paid into the plan: 45\nDiscount rate: 11%\n\nAssume there were no benefits paid, and that other changes in the net liability arise from remeasurements.\n\nRequired:\n(a) In accordance with the Pension Reform Act, 2014 (as amended), compute (i) the monthly contributions for one member of staff by employee and employer, and in total, and the annual total; and (ii) the annual employee and employer contributions for the whole Corporation. State also TWO other statutory obligations of the employer in relation to the contributions. (10 marks)\n(b) In accordance with IPSAS 39 - Employee Benefits, classify the two schemes and compute (i) the expense to be recognised in surplus or deficit for the gratuity plan, (ii) the remeasurement amount and its treatment, and (iii) the net liability to be shown in the statement of financial position. (10 marks)",
+  "guide": [
+   {
+    "p": "Pensionable emoluments are basic + housing + transport = 300,000; utility and other allowances excluded",
+    "m": 2
+   },
+   {
+    "p": "Employee contribution at minimum 8% = 24,000 per month",
+    "m": 1
+   },
+   {
+    "p": "Employer contribution at minimum 10% = 30,000 per month",
+    "m": 1
+   },
+   {
+    "p": "Total monthly 54,000; annual per member 648,000",
+    "m": 2
+   },
+   {
+    "p": "Corporation employer contribution 250 x 30,000 x 12 = 90,000,000",
+    "m": 1
+   },
+   {
+    "p": "Corporation employee contributions 250 x 24,000 x 12 = 72,000,000 (deducted from pay and remitted, not an expense of the Corporation)",
+    "m": 1
+   },
+   {
+    "p": "Other obligations (any two): remit contributions to the pension fund custodian within the statutory period after salary payment (7 working days); maintain group life insurance for employees; ensure every employee has a retirement savings account (1 mark each)",
+    "m": 2
+   },
+   {
+    "p": "Classification: contributory scheme is a defined contribution plan (employer's obligation limited to the contribution); gratuity scheme is defined benefit (employer bears actuarial and investment risk)",
+    "m": 2
+   },
+   {
+    "p": "Current service cost 62 recognised in surplus or deficit",
+    "m": 1
+   },
+   {
+    "p": "Opening net liability 780 - 600 = 180; net interest 11% x 180 = 19.8",
+    "m": 2
+   },
+   {
+    "p": "Total expense in surplus or deficit 62 + 19.8 = 81.8",
+    "m": 1
+   },
+   {
+    "p": "Remeasurement: 230 - (180 + 81.8 - 45) = 13.2 loss",
+    "m": 2
+   },
+   {
+    "p": "Remeasurement recognised directly in net assets/equity, not in surplus or deficit",
+    "m": 1
+   },
+   {
+    "p": "Net defined benefit liability 840 - 610 = 230 presented in statement of financial position",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates apply the pension percentages to total emoluments including utility allowance, and they take the remeasurement through surplus or deficit rather than net assets.",
+  "review": true
+ },
+ {
+  "id": "ican-psaf-w007",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "E",
+  "title": "Mgbowo State Ministry of Works: ICAN Accountability Index review",
+  "marks": 15,
+  "q": "The Mgbowo State Government has asked an ICAN member to review the Ministry of Works using the framework of the ICAN Accountability Index (ICAN-AI). The following were observed:\n\n1. Of the approved capital budget of ₦42,000 million, only ₦24,360 million was released and spent, and the Ministry did not publish any explanation.\n2. Fourteen vehicles and six plots of land are used by the Ministry but are not recorded in any asset register.\n3. Contract awards and variations above the approved sums are not published on the state procurement portal.\n4. Many payments were made manually outside the GIFMIS-type platform, with vouchers lacking approval signatures, and monthly bank reconciliations were not prepared.\n5. The Auditor-General's reports for the last two years have not been considered by the Public Accounts Committee and audit queries remain unanswered.\n\nRequired:\n(a) Compute the capital budget execution rate. (1 mark)\n(b) For each of the five observations, identify the ICAN-AI pillar to which it relates and explain the weakness it reveals. (10 marks)\n(c) Recommend FOUR actions that management should take to improve the Ministry's accountability score. (4 marks)",
+  "guide": [
+   {
+    "p": "Capital budget execution rate 24,360 / 42,000 = 58%",
+    "m": 1
+   },
+   {
+    "p": "Observation 1: budget credibility; large deviation of actual from approved budget (42% shortfall) shows unreliable budget, weak revenue and release forecasting",
+    "m": 2
+   },
+   {
+    "p": "Observation 2: management of assets and debts; incomplete asset register means weak safeguarding and inaccurate financial reporting",
+    "m": 2
+   },
+   {
+    "p": "Observation 3: probity, accountability, transparency and disclosures; non-publication of awards and variations undermines public scrutiny and value for money",
+    "m": 2
+   },
+   {
+    "p": "Observation 4: controls in budget execution, accounting and reporting; manual unapproved payments and no reconciliations expose funds to fraud and error",
+    "m": 2
+   },
+   {
+    "p": "Observation 5: external audit and legislative scrutiny; unconsidered audit reports and unresolved queries indicate weak oversight and follow-up",
+    "m": 2
+   },
+   {
+    "p": "Recommendations (1 mark each, any four): align capital releases with a cash plan and publish explanations of variances; maintain and reconcile an asset register; publish all awards and variations; enforce use of the electronic platform with approvals and monthly reconciliations; respond to audit queries in time and track recommendations with the PAC",
+    "m": 4
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates list generic weaknesses without naming the pillar. Always name the pillar first, then explain what in the scenario fails against it.",
+  "review": true
+ },
+ {
+  "id": "ican-psaf-w008",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "F",
+  "title": "State Ministry of Environment: SDGs and sustainability reporting",
+  "marks": 15,
+  "q": "The Okpara State Ministry of Environment and Planning is preparing its first sustainability report, to be published alongside its annual financial statements. The Commissioner wants the report to align with the United Nations Sustainable Development Goals (SDGs) and with the IPSASB's work on reporting sustainability programme information.\n\nThe State is implementing the following programmes: (i) solar mini-grids for rural communities; (ii) borehole and water treatment schemes; (iii) free basic education and school feeding; (iv) flood control and tree planting.\n\nRequired:\n(a) Explain FOUR core content elements a public sector entity should consider in reporting sustainability programme information. (8 marks)\n(b) For each of the four programmes, state the main SDG (by number and name) to which it contributes. (4 marks)\n(c) Explain THREE challenges that hinder the achievement of the SDGs in Nigeria. (3 marks)",
+  "guide": [
+   {
+    "p": "Governance: the structures, roles and oversight over sustainability programmes",
+    "m": 2
+   },
+   {
+    "p": "Strategy: objectives and how the programme is planned, resourced and linked to policy priorities",
+    "m": 2
+   },
+   {
+    "p": "Risk and opportunity management: identification, assessment and management of sustainability risks (e.g. climate, social)",
+    "m": 2
+   },
+   {
+    "p": "Metrics and targets: indicators, baselines, targets and progress reported against them",
+    "m": 2
+   },
+   {
+    "p": "Solar mini-grids: SDG 7, Affordable and Clean Energy",
+    "m": 1
+   },
+   {
+    "p": "Boreholes and water treatment: SDG 6, Clean Water and Sanitation",
+    "m": 1
+   },
+   {
+    "p": "Free education and school feeding: SDG 4, Quality Education (SDG 2, Zero Hunger, also acceptable for feeding)",
+    "m": 1
+   },
+   {
+    "p": "Flood control and tree planting: SDG 13, Climate Action (SDG 15, Life on Land, also acceptable)",
+    "m": 1
+   },
+   {
+    "p": "Challenges (1 mark each, any three): inadequate funding and weak revenue mobilisation; poor data and monitoring; weak institutional coordination between tiers; insecurity and displacement; corruption and weak accountability; policy inconsistency",
+    "m": 3
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates describe sustainability reporting generally instead of the specific disclosure content elements, and they give SDG numbers incorrectly. Learn the numbers of the goals most relevant to Nigerian state programmes.",
+  "review": true
+ },
+ {
+  "id": "ican-psaf-w009",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "B",
+  "title": "Budgetary control: vote book and virement",
+  "marks": 15,
+  "q": "The following is the position on the overhead vote (subhead 02) of the Ministry of Youth Development of Ebute State at the end of the third quarter of 2025:\n\n₦\nAnnual provision (approved budget) 24,000,000\nWarrants released for the first three quarters 18,000,000\nPayments made against the vote 15,200,000\nOutstanding local purchase orders (LPOs) issued but not yet paid 2,100,000\n\nThe Permanent Secretary has asked the Accountant to approve a new LPO of ₦1,500,000 for office furniture. The Director of Finance suggests that the amount can be financed by transferring a saving from the training vote under the same head of expenditure.\n\nRequired:\n(a) Prepare the vote book position, computing the balance available against the warrant and against the annual provision, and explain why outstanding LPOs are deducted. (6 marks)\n(b) Advise whether the new LPO can be approved at this point. (3 marks)\n(c) Explain the term virement and state FOUR rules that normally govern it. (6 marks)",
+  "guide": [
+   {
+    "p": "Warrants issued 18,000,000 against which charges are measured",
+    "m": 1
+   },
+   {
+    "p": "Total charges (payments plus commitments) 15,200,000 + 2,100,000 = 17,300,000",
+    "m": 1
+   },
+   {
+    "p": "Balance available against warrant 18,000,000 - 17,300,000 = 700,000",
+    "m": 2
+   },
+   {
+    "p": "Balance against annual provision 24,000,000 - 17,300,000 = 6,700,000",
+    "m": 1
+   },
+   {
+    "p": "Commitments are deducted because the money is already earmarked; failure to do so causes overcommitment and accumulation of unpaid bills (expenditure control)",
+    "m": 1
+   },
+   {
+    "p": "The LPO of 1,500,000 exceeds the warrant balance of 700,000 by 800,000",
+    "m": 1
+   },
+   {
+    "p": "A commitment may not be raised without sufficient cover; the LPO should not be approved now",
+    "m": 1
+   },
+   {
+    "p": "Options: request an additional warrant (provision exists for 6,700,000), obtain authorised virement, or defer to next quarter",
+    "m": 1
+   },
+   {
+    "p": "Virement: authorised transfer of unspent provision from one subhead to another within the same head of expenditure",
+    "m": 2
+   },
+   {
+    "p": "Rules (1 mark each, any four): must have approving authority (e.g. Accountant-General, Permanent Secretary or Commissioner within limits); only between subheads within the same head; cannot be used to create new services or items not approved; no virement from capital to recurrent or vice versa without legislative approval; the saving must be genuine and not already committed; the transfer must be recorded and reported",
+    "m": 4
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates compare the new LPO with the annual provision and say that it is affordable. Control is exercised against warrants, after deducting commitments.",
+  "review": true
+ },
+ {
+  "id": "ican-psaf-w010",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "A",
+  "title": "Public Procurement Act: choice of procurement method",
+  "marks": 15,
+  "q": "The Ministry of Transport of Lowland State plans the following procurements in 2026:\n\n(i) Construction of a 30-kilometre road estimated at ₦2.5 billion.\n(ii) Routine office stationery with an annual value of ₦3 million, available from many suppliers.\n(iii) Specialised signalling equipment that is made and supplied by only one manufacturer.\n(iv) Dialysis machines for the state teaching hospital, which only a small number of qualified suppliers can provide.\n(v) Emergency relief supplies after a flood which has just displaced thousands of families.\n\nRequired:\n(a) For each procurement, state the most appropriate method under the Public Procurement Act, 2007 (as amended) and give a reason. (10 marks)\n(b) Explain FIVE fundamental principles that should guide public procurement. (5 marks)",
+  "guide": [
+   {
+    "p": "(i) Open competitive bidding (default method) because the value is high and the market is competitive; transparency and value for money",
+    "m": 2
+   },
+   {
+    "p": "(ii) Request for quotations because the value is low and the goods are standard and readily available",
+    "m": 2
+   },
+   {
+    "p": "(iii) Direct procurement (single-source) because only one supplier can provide the equipment, with justification documented",
+    "m": 2
+   },
+   {
+    "p": "(iv) Restricted tendering because goods are specialised and only a limited number of suppliers is available",
+    "m": 2
+   },
+   {
+    "p": "(v) Emergency procurement because the urgency of the disaster does not allow time for normal procedures; needs approval and accountability afterwards",
+    "m": 2
+   },
+   {
+    "p": "Principles (1 mark each, any five): economy and efficiency; competition among suppliers; transparency and publication of opportunities and awards; fairness and non-discrimination; value for money; professionalism and accountability; use of a procurement plan and prior review of the procurement entity",
+    "m": 5
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates name direct procurement for every urgent or specialised item. Match the method to the facts, and remember that open competitive bidding is the default.",
+  "review": true
+ }
+]

@@ -1,0 +1,694 @@
+[
+ {
+  "id": "ican-fr-w001",
+  "type": "written",
+  "paper": "fr",
+  "topic": "C",
+  "title": "Danbatta Fabricators: financial statements with lease, bonus issue and OCI",
+  "marks": 30,
+  "q": "Danbatta Fabricators Plc manufactures steel doors and roofing sheets in Kano. The following trial balance was extracted from its books at 31 December 2025.\n\n₦'000 | Dr | Cr\nLand and buildings at cost (land ₦1,000,000) | 4,000 |\nPlant and equipment at cost | 5,000 |\nAccumulated depreciation at 1 Jan 2025: buildings | | 600\nAccumulated depreciation at 1 Jan 2025: plant | | 1,800\nEquity investments (FVOCI) at 1 Jan 2025 fair value | 800 |\nInventory at 31 Dec 2025 (at cost) | 1,450 |\nTrade receivables | 2,020 |\nCash and bank | 700 |\nCost of sales | 5,200 |\nDistribution costs | 640 |\nAdministrative expenses | 1,260 |\nInterim dividend paid | 300 |\nRevenue | | 9,400\nOrdinary shares of 50k each | | 2,400\nShare premium | | 1,400\nRetained earnings at 1 Jan 2025 | | 2,844\nFair value reserve | | 100\n8% loan notes | | 1,500\nDeferred tax | | 150\nTrade payables | | 1,150\nIncome tax (over-provision for 2024) | | 26\nTotal | 21,370 | 21,370\n\nAdditional information:\n1. At 1 Jan 2025 there were 3,200,000 ordinary shares. On 1 April 2025, 800,000 shares were issued for cash at ₦2.00 each (full market price). On 1 October 2025 a 1-for-5 bonus issue was made out of share premium. Both were correctly recorded in the trial balance.\n2. The loan notes were issued on 1 April 2025. Interest is payable annually in arrears and nothing has been paid or accrued.\n3. On 1 Jan 2025 the company leased a machine for 4 years. Rentals of ₦800,000 are payable annually in arrears; the first was paid on 31 Dec 2025 and debited to administrative expenses. The present value of the rentals at commencement was ₦2,536,000 (implicit rate 10%). The right-of-use asset is depreciated straight-line over the lease term through cost of sales. Work to the nearest ₦'000.\n4. Inventory includes items that cost ₦300,000 but can only be sold for a net ₦210,000.\n5. A customer owing ₦120,000 has been placed in liquidation and the debt is to be written off. An expected credit loss allowance of 2% is required on the remaining receivables. Both are charged to administrative expenses.\n6. Revenue includes ₦350,000 received in December 2025 for goods that will be delivered in January 2026.\n7. Buildings (cost ₦3,000,000) are depreciated at 2% straight-line through administrative expenses. Plant is depreciated at 20% reducing balance through cost of sales. These charges for 2025 have not been made.\n8. The equity investments had a fair value of ₦920,000 at 31 Dec 2025.\n9. Current tax for the year is ₦240,000. The deferred tax liability required at 31 Dec 2025 is ₦190,000.\n10. On 20 February 2026 the directors proposed a final dividend of ₦400,000.\n\nRequired:\n(a) Prepare the statement of profit or loss and other comprehensive income for the year ended 31 December 2025. (11 marks)\n(b) Prepare the statement of changes in equity for the year. (5 marks)\n(c) Prepare the statement of financial position at 31 December 2025. (11 marks)\n(d) Calculate the basic earnings per share, showing the weighted average number of shares. (3 marks)",
+  "guide": [
+   {
+    "p": "Revenue ₦9,050,000 (9,400 - 350 received in advance recognised as contract liability, IFRS 15)",
+    "m": 1
+   },
+   {
+    "p": "Cost of sales ₦6,564 (5,200 + 90 inventory write-down to NRV under IAS 2 + 640 plant depreciation [(5,000-1,800) x 20%] + 634 right-of-use depreciation [2,536/4]); gross profit 2,486",
+    "m": 3
+   },
+   {
+    "p": "Distribution 640; administrative expenses ₦678 (1,260 - 800 lease rental reversed + 158 receivables [120 write-off + 38 ECL: (2,020-120) x 2%] + 60 buildings depreciation)",
+    "m": 2
+   },
+   {
+    "p": "Finance costs ₦344 (loan notes 1,500 x 8% x 9/12 = 90; lease interest 2,536 x 10% = 254); profit before tax 824",
+    "m": 2
+   },
+   {
+    "p": "Income tax ₦254 (current 240 - over-provision 26 + deferred tax 40 [190 - 150]); profit for the year 570",
+    "m": 2
+   },
+   {
+    "p": "OCI: gain on FVOCI equity investments 120 (920 - 800), not reclassified to profit or loss; total comprehensive income 690",
+    "m": 1
+   },
+   {
+    "p": "SOCE share capital: 1,600 + 400 issue (800,000 x 50k) + 400 bonus = 2,400; share premium 600 + 1,200 issue - 400 bonus = 1,400 (opening 600 is balancing figure)",
+    "m": 2
+   },
+   {
+    "p": "SOCE fair value reserve 100 + 120 = 220; retained earnings 2,844 + 570 - 300 interim dividend = 3,114",
+    "m": 2
+   },
+   {
+    "p": "SOCE totals: opening 5,144; closing equity 7,134; final dividend of 400 is NOT recognised (non-adjusting event, IAS 10) - disclose only",
+    "m": 1
+   },
+   {
+    "p": "SOFP property, plant and equipment ₦7,802 (land 1,000; buildings 3,000 - 660 = 2,340; plant 5,000 - 2,440 = 2,560; right-of-use 2,536 - 634 = 1,902)",
+    "m": 3
+   },
+   {
+    "p": "Equity investments at fair value 920; inventory 1,360 (1,450 - 90); receivables 1,862 (2,020 - 120 - 38); cash 700; total assets 12,644",
+    "m": 3
+   },
+   {
+    "p": "Equity: share capital 2,400; share premium 1,400; fair value reserve 220; retained earnings 3,114 = 7,134",
+    "m": 1
+   },
+   {
+    "p": "Non-current liabilities: loan notes 1,500; lease liability 1,389 (1,990 less current portion 601, i.e. 800 - 199 interest); deferred tax 190",
+    "m": 2
+   },
+   {
+    "p": "Current liabilities ₦2,431: payables 1,150; contract liability 350; lease liability 601; accrued loan interest 90; tax payable 240",
+    "m": 2
+   },
+   {
+    "p": "Weighted average shares 4,560,000: 3,200,000 x 6/5 x 3/12 = 960,000 plus 4,000,000 x 6/5 x 9/12 = 3,600,000 (bonus restated retrospectively; April issue at full price has no bonus element)",
+    "m": 2
+   },
+   {
+    "p": "Basic EPS = 570,000 / 4,560,000 = 12.5 kobo",
+    "m": 1
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates leave the lease rental in administrative expenses and so never recognise the right-of-use asset and lease interest, and forget to restate the opening shares for the bonus issue when computing EPS.",
+  "review": true
+ },
+ {
+  "id": "ican-fr-w002",
+  "type": "written",
+  "paper": "fr",
+  "topic": "D",
+  "title": "Ikeja Holdings: consolidated SOFP with subsidiary and associate",
+  "marks": 30,
+  "q": "Ikeja Holdings Plc has a subsidiary, Kano Tanners Ltd, and an associate, Aba Leather Ltd. The statements of financial position at 31 December 2025 of Ikeja and Kano are:\n\n₦'000 | Ikeja | Kano\nProperty, plant and equipment | 6,000 | 3,500\nInvestment in Kano Tanners (at cost) | 4,200 | -\nInvestment in Aba Leather (at cost) | 1,500 | -\nInventories | 1,800 | 1,100\nTrade receivables | 2,100 | 1,300\nCash and bank | 900 | 400\nTotal assets | 16,500 | 6,300\nOrdinary share capital (₦1 shares) | 5,000 | 2,000\nRetained earnings | 4,500 | 2,600\nLong-term borrowings | 4,800 | 600\nTrade payables | 2,200 | 1,100\nTotal equity and liabilities | 16,500 | 6,300\n\nAdditional information:\n(i) On 1 July 2025 Ikeja bought 1,600,000 shares in Kano for ₦4,200,000 cash when Kano's retained earnings were ₦1,200,000. Non-controlling interest (NCI) is measured at fair value, ₦1,100,000 at that date. Kano's buildings had a fair value ₦600,000 above carrying amount at that date, with a remaining life of 10 years (straight-line, time-apportioned; the buildings are in property, plant and equipment).\n(ii) On 1 January 2025 Ikeja bought 300,000 of Aba Leather's 1,000,000 ₦1 shares for ₦1,500,000. Aba's retained earnings were ₦600,000 at that date and ₦1,400,000 at 31 December 2025. Fair values equalled carrying amounts.\n(iii) Goodwill arising on Kano was impaired by ₦300,000 at 31 December 2025.\n(iv) In November 2025 Ikeja sold goods to Kano for ₦1,200,000 at a mark-up of 20% on cost. Half of these goods remain in Kano's inventory.\n(v) In December 2025 Aba sold goods to Ikeja for ₦500,000 at a margin of 25% on selling price. 40% of these goods remain in Ikeja's inventory.\n(vi) Ikeja's receivables include ₦400,000 due from Kano; Kano's payables include ₦300,000 due to Ikeja. The difference is cash Kano sent on 30 December 2025 which Ikeja received on 3 January 2026.\n\nRequired:\n(a) Prepare the consolidated statement of financial position of Ikeja Holdings Plc at 31 December 2025, with workings. (22 marks)\n(b) Using IFRS 10 and IAS 28, explain why Kano is consolidated but Aba is not. (4 marks)\n(c) Explain how goodwill and the NCI would differ had NCI been measured at its proportionate share of net assets, quantifying the goodwill. (4 marks)",
+  "guide": [
+   {
+    "p": "Goodwill at acquisition ₦1,500 = consideration 4,200 + NCI 1,100 - net assets at acquisition 3,800 (share capital 2,000 + retained earnings 1,200 + fair value uplift 600)",
+    "m": 3
+   },
+   {
+    "p": "Impairment 300: goodwill carried at 1,200; charged 240 (80%) to group retained earnings and 60 (20%) to NCI because NCI is at fair value",
+    "m": 2
+   },
+   {
+    "p": "Property, plant and equipment ₦10,070 = 6,000 + 3,500 + 600 fair value uplift - 30 extra depreciation (600/10 x 6/12)",
+    "m": 2
+   },
+   {
+    "p": "Investment in associate ₦1,725 = cost 1,500 + 30% x (1,400 - 600) = 240 less unrealised profit 15 (500 x 40% x 25% = 50; x 30%)",
+    "m": 3
+   },
+   {
+    "p": "Inventories ₦2,800 = 1,800 + 1,100 - 100 unrealised profit (1,200 x 1/2 = 600; 600 x 20/120)",
+    "m": 2
+   },
+   {
+    "p": "Receivables 3,000 (3,400 - 400 eliminated: 100 cash in transit + 300 intragroup); cash 1,400 (900 + 400 + 100 in transit); payables 3,000 (3,300 - 300); borrowings 5,400",
+    "m": 3
+   },
+   {
+    "p": "Group retained earnings ₦5,481 = Ikeja 4,500 - 100 unrealised profit (seller) + 80% x (2,600 - 1,200 - 30) = 1,096 - 240 impairment + associate 30% x 800 = 240 - 15",
+    "m": 4
+   },
+   {
+    "p": "NCI ₦1,314 = fair value 1,100 + 20% x 1,370 post-acquisition adjusted profit (274) - 60 impairment; share capital 5,000; total equity 11,795",
+    "m": 3
+   },
+   {
+    "p": "Total assets 20,195 = 10,070 + 1,200 + 1,725 + 2,800 + 3,000 + 1,400; equity 11,795 + liabilities 8,400 agrees",
+    "m": 0
+   },
+   {
+    "p": "IFRS 10 control = power over investee, exposure/rights to variable returns, and ability to use power to affect returns",
+    "m": 2
+   },
+   {
+    "p": "Ikeja holds 80% of voting rights so control is presumed: Kano consolidated line by line from 1 July 2025; Aba at 30% (20% or more) gives presumed significant influence only (IAS 28), so equity-accounted as a single line, not consolidated",
+    "m": 2
+   },
+   {
+    "p": "Proportionate method: NCI = 20% x 3,800 = 760",
+    "m": 1
+   },
+   {
+    "p": "Goodwill = 4,200 + 760 - 3,800 = 1,160, i.e. 340 lower than under fair value method",
+    "m": 1
+   },
+   {
+    "p": "The 340 difference is the goodwill attributable to NCI (1,100 - 760)",
+    "m": 1
+   },
+   {
+    "p": "Under proportionate method impairment is borne only by the parent and NCI carries no goodwill; the choice is made acquisition by acquisition (IFRS 3)",
+    "m": 1
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: the common mistake is to eliminate unrealised profit on the associate transaction in full, or to treat the cash in transit as an intragroup balance that needs no adjustment.",
+  "review": true
+ },
+ {
+  "id": "ican-fr-w003",
+  "type": "written",
+  "paper": "fr",
+  "topic": "B",
+  "title": "Sahel Pharma: development costs, CGU impairment and post-reporting events",
+  "marks": 20,
+  "q": "Sahel Pharma Plc, Kaduna, has a 31 December 2025 year end. Its financial statements were authorised for issue on 15 March 2026.\n\n1. The company is developing a new oral rehydration product. Costs incurred in 2025 (all paid in cash) were: research and testing to 31 March ₦400,000; from 1 April, when all recognition criteria were first met, materials ₦500,000 and direct labour ₦300,000; general administrative overheads allocated ₦90,000 and staff training ₦40,000 (both incurred after 1 April). The product was ready for sale on 1 January 2026, with an expected life of 5 years and no residual value.\n\n2. The Zaria plant is a cash-generating unit (CGU) with carrying amounts: goodwill ₦300,000; buildings ₦600,000; plant ₦400,000; net current assets ₦200,000 (measured under other standards and not subject to write-down). Its value in use is ₦1,100,000 and fair value less costs of disposal is ₦1,000,000.\n\n3. After the reporting date: (i) on 20 January 2026 a major customer owing ₦250,000 at 31 December 2025 was declared insolvent; (ii) on 15 February 2026 a fire destroyed a warehouse; (iii) on 10 February 2026 a court awarded ₦200,000 against the company in a case for which a provision of ₦120,000 was held at 31 December 2025.\n\nRequired:\n(a) (i) State the criteria that must be met before development expenditure is capitalised under IAS 38. (3 marks)\n    (ii) Compute the amounts capitalised and expensed in 2025 and the amortisation for 2026. (5 marks)\n(b) Calculate the impairment loss on the Zaria CGU, its allocation and the carrying amounts afterwards under IAS 36. (7 marks)\n(c) Classify each event in 3 as adjusting or non-adjusting under IAS 10, stating the treatment. (5 marks)",
+  "guide": [
+   {
+    "p": "Technical feasibility of completing the asset and intention to complete it",
+    "m": 1
+   },
+   {
+    "p": "Ability to use or sell the asset and how it will generate probable future economic benefits (market or internal usefulness)",
+    "m": 1
+   },
+   {
+    "p": "Availability of adequate technical, financial and other resources to complete, and ability to measure the expenditure reliably",
+    "m": 1
+   },
+   {
+    "p": "Research costs ₦400,000 expensed (IAS 38 - research is never capitalised)",
+    "m": 1
+   },
+   {
+    "p": "Development costs capitalised from 1 April: materials 500 + labour 300 = ₦800,000 intangible asset",
+    "m": 2
+   },
+   {
+    "p": "Admin overheads 90 and training 40 are not directly attributable: expensed; total charged to profit or loss 400 + 90 + 40 = ₦530,000",
+    "m": 1
+   },
+   {
+    "p": "Amortisation starts when available for use: 800 / 5 = ₦160,000 per year from 2026",
+    "m": 1
+   },
+   {
+    "p": "Recoverable amount = higher of VIU 1,100 and FVLCD 1,000 = 1,100; carrying amount 1,500 (300 + 600 + 400 + 200)",
+    "m": 1
+   },
+   {
+    "p": "Impairment loss ₦400,000 recognised immediately in profit or loss (IAS 36)",
+    "m": 1
+   },
+   {
+    "p": "Allocation: first to goodwill, reducing it to nil (300)",
+    "m": 1
+   },
+   {
+    "p": "Remaining 100 pro rata to buildings and plant on 600:400 = 60 and 40; net current assets not written down",
+    "m": 2
+   },
+   {
+    "p": "Carrying amounts after: goodwill nil; buildings 540; plant 360; net current assets 200 = 1,100",
+    "m": 1
+   },
+   {
+    "p": "No asset reduced below the highest of its own FVLCD, value in use and zero (IAS 36.105)",
+    "m": 1
+   },
+   {
+    "p": "(i) Customer insolvency: adjusting - evidence of condition at reporting date; write off the ₦250,000 receivable",
+    "m": 2
+   },
+   {
+    "p": "(ii) Fire: non-adjusting - condition arose after reporting date; disclose nature and estimate of effect, no adjustment",
+    "m": 1
+   },
+   {
+    "p": "(iii) Court award: adjusting - confirms the obligation at reporting date; increase provision by 200 - 120 = ₦80,000",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates spread the impairment across all assets pro rata and forget that goodwill is written off first, or they capitalise the training and overhead costs.",
+  "review": true
+ },
+ {
+  "id": "ican-fr-w004",
+  "type": "written",
+  "paper": "fr",
+  "topic": "D",
+  "title": "Niger Delta Marine: consolidated profit or loss with associate",
+  "marks": 20,
+  "q": "Niger Delta Marine Plc (NDM) acquired 75% of Warri Dredging Ltd on 1 July 2025 and has held 40% of Calabar Shipyard Ltd since 2023. The statements of profit or loss and other comprehensive income for the year ended 31 December 2025 are:\n\n₦'000 | NDM | Warri (full year)\nRevenue | 18,000 | 12,000\nCost of sales | (10,800) | (7,200)\nGross profit | 7,200 | 4,800\nOperating expenses | (2,200) | (1,800)\nDividend income | 380 | -\nFinance costs | (500) | (400)\nProfit before tax | 4,880 | 2,600\nIncome tax | (1,000) | (600)\nProfit for the year | 3,880 | 2,000\nOther comprehensive income: revaluation gain | 500 | -\nTotal comprehensive income | 4,380 | 2,000\n\nAdditional information:\n(i) Warri's revenue and expenses accrue evenly through the year. Non-controlling interest (NCI) is measured at fair value, and goodwill impairment of ₦200,000 arose in the year.\n(ii) At acquisition Warri's plant had a fair value ₦1,200,000 above carrying amount, with 6 years' remaining life; depreciation is charged to cost of sales.\n(iii) Since acquisition NDM sold goods to Warri for ₦1,000,000 at a margin of 25% on selling price. Goods with a selling price of ₦400,000 remain in Warri's inventory.\n(iv) Calabar made a profit after tax of ₦1,500,000 and other comprehensive income of ₦200,000, and paid dividends of ₦200,000.\n(v) NDM's dividend income comprises ₦300,000 from Warri (paid November 2025) and ₦80,000 from Calabar.\n\nRequired:\n(a) Prepare the consolidated statement of profit or loss and other comprehensive income for the year ended 31 December 2025, showing the attribution of profit and total comprehensive income to owners and NCI. (16 marks)\n(b) Explain the treatment of dividends from the subsidiary and the associate, and why only part of Warri's results is included. (4 marks)",
+  "guide": [
+   {
+    "p": "Revenue ₦23,000 = 18,000 + (12,000 x 6/12) - 1,000 intragroup sales",
+    "m": 2
+   },
+   {
+    "p": "Cost of sales ₦13,600 = 10,800 + 3,600 (7,200 x 6/12) + 100 extra depreciation (1,200/6 x 6/12) + 100 unrealised profit (400 x 25%) - 1,000 intragroup purchases; gross profit 9,400",
+    "m": 4
+   },
+   {
+    "p": "Operating expenses ₦3,100 = 2,200 + 900 (1,800 x 6/12)",
+    "m": 1
+   },
+   {
+    "p": "Goodwill impairment ₦200 shown as a separate expense",
+    "m": 1
+   },
+   {
+    "p": "Finance costs ₦700 = 500 + 200 (400 x 6/12)",
+    "m": 1
+   },
+   {
+    "p": "Share of profit of associate ₦600 = 40% x 1,500; dividend income from Warri and Calabar (380) excluded",
+    "m": 2
+   },
+   {
+    "p": "Profit before tax 6,000; income tax ₦1,300 = 1,000 + 300 (600 x 6/12); profit for the year ₦4,700",
+    "m": 1
+   },
+   {
+    "p": "OCI ₦580 = NDM revaluation 500 + share of associate OCI 40% x 200 = 80; total comprehensive income ₦5,280",
+    "m": 2
+   },
+   {
+    "p": "Attribution: NCI profit 25% x (1,000 - 100 depreciation) = 225 less 25% x 200 impairment = 50, giving 175; owners 4,525 (4,700 - 175); TCI owners 5,105, NCI 175",
+    "m": 2
+   },
+   {
+    "p": "Dividend from Warri is intragroup and eliminated; dividend from Calabar is not income - the equity method records only share of profit, dividend reduces carrying amount of the investment",
+    "m": 2
+   },
+   {
+    "p": "Warri's results are consolidated only from 1 July 2025, the date control was obtained (IFRS 10), so 6/12 of its results are included",
+    "m": 1
+   },
+   {
+    "p": "Calabar is equity-accounted (IAS 28): significant influence, 40% of profit and OCI shown as single lines",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: full-year figures for the subsidiary are often added instead of time-apportioning, and the unrealised profit is wrongly shared with NCI even though the parent is the seller.",
+  "review": true
+ },
+ {
+  "id": "ican-fr-w005",
+  "type": "written",
+  "paper": "fr",
+  "topic": "E",
+  "title": "Ibadan Beverages: ratio analysis and interpretation",
+  "marks": 20,
+  "q": "The summarised financial statements of Ibadan Beverages Plc, a listed bottler, for the years ended 31 December are:\n\nStatement of profit or loss (₦'000) | 2025 | 2024\nRevenue | 48,000 | 40,000\nCost of sales | (33,600) | (26,000)\nGross profit | 14,400 | 14,000\nOperating expenses | (8,400) | (8,000)\nOperating profit (PBIT) | 6,000 | 6,000\nFinance costs | (1,500) | (600)\nProfit before tax | 4,500 | 5,400\nIncome tax | (1,350) | (1,620)\nProfit for the year | 3,150 | 3,780\n\nStatement of financial position (₦'000) | 2025 | 2024\nNon-current assets | 26,200 | 20,400\nInventories | 9,600 | 5,200\nTrade receivables | 9,600 | 5,000\nCash | 400 | 2,800\nTotal assets | 45,800 | 33,400\nShare capital and reserves | 24,150 | 22,000\n12% loan (non-current) | 12,500 | 5,000\nTrade payables | 7,800 | 4,780\nTax payable | 1,350 | 1,620\nTotal equity and liabilities | 45,800 | 33,400\n\nUse closing balances and a 365-day year. ROCE = PBIT / (equity + non-current liabilities); gearing = non-current debt / (equity + non-current debt).\n\nRequired:\n(a) Calculate for both years: gross profit margin, operating profit margin, ROCE, current ratio, inventory days, receivables days, gearing and interest cover. (8 marks)\n(b) Using your ratios, comment on the performance and position of the company over the two years. (7 marks)\n(c) State THREE limitations of ratio analysis. (3 marks)\n(d) State TWO other pieces of information you would request before advising a lender. (2 marks)",
+  "guide": [
+   {
+    "p": "Gross margin 30.0% (14,400/48,000) vs 35.0% (14,000/40,000); operating margin 12.5% vs 15.0%",
+    "m": 2
+   },
+   {
+    "p": "ROCE 16.4% (6,000/36,650) vs 22.2% (6,000/27,000)",
+    "m": 1
+   },
+   {
+    "p": "Current ratio 2.14 (19,600/9,150) vs 2.03 (13,000/6,400)",
+    "m": 1
+   },
+   {
+    "p": "Inventory days 104.3 (9,600/33,600 x 365) vs 73.0; receivables days 73.0 vs 45.6",
+    "m": 2
+   },
+   {
+    "p": "Gearing 34.1% (12,500/36,650) vs 18.5% (5,000/27,000); interest cover 4.0 times vs 10.0 times",
+    "m": 2
+   },
+   {
+    "p": "Profitability: revenue up 20% but cost of sales up 29%, so margins fall and operating profit is flat at 6,000; profit after tax down 17%",
+    "m": 2
+   },
+   {
+    "p": "Return on capital employed fell sharply (22.2% to 16.4%) because capital employed grew with extra borrowing but earned no extra profit",
+    "m": 1
+   },
+   {
+    "p": "Working capital: inventory days up 31 days and receivables days up 27 days; cash fell from 2,800 to 400 - overtrading / weak credit control; current ratio appears healthy but is propped up by slow assets",
+    "m": 2
+   },
+   {
+    "p": "Financing: gearing nearly doubled and interest cover dropped from 10 to 4 times - financial risk has risen",
+    "m": 1
+   },
+   {
+    "p": "Conclusion: performance and liquidity are deteriorating; investigate pricing and costs, tighten credit and inventory control before further borrowing",
+    "m": 1
+   },
+   {
+    "p": "Limitations (any three): based on historical cost figures; year-end window dressing; different accounting policies hinder comparison; ignores non-financial factors; inflation distorts trends; needs industry benchmark",
+    "m": 3
+   },
+   {
+    "p": "Other information (any two): industry or competitor ratios; cash flow statement/forecasts; purpose and repayment plan for loan; aged receivables analysis; security available",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates list ratios and say 'increased/decreased' without explaining the cause (for example margin erosion from cost of sales) or the business consequence.",
+  "review": true
+ },
+ {
+  "id": "ican-fr-w006",
+  "type": "written",
+  "paper": "fr",
+  "topic": "C",
+  "title": "Port Harcourt Logistics: statement of cash flows",
+  "marks": 20,
+  "q": "The financial statements of Port Harcourt Logistics Plc are summarised below.\n\nStatement of financial position at 31 December (₦'000) | 2025 | 2024\nProperty, plant and equipment (carrying amount) | 13,200 | 11,800\nInventories | 2,300 | 1,900\nTrade receivables | 2,700 | 2,200\nCash and cash equivalents | 700 | 900\nTotal assets | 18,900 | 16,800\nShare capital (₦1 shares) | 6,000 | 5,000\nShare premium | 1,500 | 1,000\nRevaluation surplus | 800 | 500\nRetained earnings | 5,100 | 4,200\n10% loan | 3,000 | 4,000\nTrade payables | 1,800 | 1,500\nIncome tax payable | 700 | 600\nTotal equity and liabilities | 18,900 | 16,800\n\nExtract from the statement of profit or loss for 2025: finance costs ₦400,000; income tax ₦900,000; profit for the year ₦2,100,000.\n\nAdditional information:\n(i) Depreciation for the year was ₦1,900,000. A machine with a carrying amount of ₦600,000 was sold for ₦450,000 cash; the loss is within profit before tax.\n(ii) A revaluation gain of ₦300,000 on property was credited to revaluation surplus. All other additions to property, plant and equipment were paid for in cash.\n(iii) The company issued 1,000,000 shares at ₦1.50 each for cash. Loan repayments of ₦1,000,000 were made on 31 December 2025. Interest was paid in cash as incurred.\n(iv) Dividends were paid during the year.\n\nRequired:\n(a) Prepare the statement of cash flows for the year ended 31 December 2025 using the indirect method under IAS 7, with workings for tax paid, additions and dividends paid. (17 marks)\n(b) Explain the permitted classification of interest and dividends paid under IAS 7 and define cash equivalents. (3 marks)",
+  "guide": [
+   {
+    "p": "Profit before tax ₦3,000 (2,100 + 900)",
+    "m": 1
+   },
+   {
+    "p": "Adjustments: depreciation 1,900; loss on disposal 150 (600 - 450); finance costs 400",
+    "m": 3
+   },
+   {
+    "p": "Working capital: inventories (400); receivables (500); payables +300",
+    "m": 3
+   },
+   {
+    "p": "Cash generated from operations ₦4,850 (3,000 + 1,900 + 150 + 400 - 400 - 500 + 300)",
+    "m": 1
+   },
+   {
+    "p": "Tax paid ₦800 (opening 600 + charge 900 - closing 700)",
+    "m": 2
+   },
+   {
+    "p": "Interest paid (400); net cash from operating activities ₦3,650",
+    "m": 1
+   },
+   {
+    "p": "Additions to property, plant and equipment (3,600) = 13,200 - 11,800 + 600 + 1,900 - 300 revaluation; sale proceeds +450; net investing (3,150)",
+    "m": 3
+   },
+   {
+    "p": "Financing: proceeds of share issue 1,500 (capital 1,000 + premium 500); loan repaid (1,000)",
+    "m": 2
+   },
+   {
+    "p": "Dividends paid (1,200) = 4,200 + 2,100 - 5,100",
+    "m": 1
+   },
+   {
+    "p": "Net financing (700); net decrease in cash (200) agrees opening 900 to closing 700",
+    "m": 0
+   },
+   {
+    "p": "Net cash flow reconciliation: 3,650 - 3,150 - 700 = (200); opening 900, closing 700",
+    "m": 0
+   },
+   {
+    "p": "Interest paid may be shown as operating or financing, and dividends paid as financing or operating, provided each is applied consistently",
+    "m": 1
+   },
+   {
+    "p": "Interest and dividends received are classified as operating or investing",
+    "m": 1
+   },
+   {
+    "p": "Cash equivalents: short-term (three months or less from acquisition), highly liquid investments readily convertible to known cash with insignificant risk of change in value",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: the revaluation gain is a non-cash movement and must be removed when deriving additions; candidates who ignore it overstate the cash spent on property.",
+  "review": true
+ },
+ {
+  "id": "ican-fr-w007",
+  "type": "written",
+  "paper": "fr",
+  "topic": "A",
+  "title": "Eko Textiles: qualitative characteristics, legal framework and IASB due process",
+  "marks": 15,
+  "q": "Eko Textiles Plc, a listed company in Lagos, has appointed a new non-executive director with no accounting background. At the first audit committee meeting she asks you, as the financial controller, to explain the framework within which the company's financial statements are prepared.\n\nRequired:\n(a) Explain the qualitative characteristics of useful financial information under the IFRS Conceptual Framework, distinguishing fundamental from enhancing characteristics. (6 marks)\n(b) Describe the main legal and regulatory sources that govern the preparation and filing of Eko Textiles Plc's financial statements in Nigeria. (5 marks)\n(c) Outline the due process followed by the IASB before a new IFRS Accounting Standard is issued. (4 marks)",
+  "guide": [
+   {
+    "p": "Fundamental - relevance: information capable of making a difference to users' decisions, through predictive and/or confirmatory value; materiality is an entity-specific aspect of relevance",
+    "m": 1
+   },
+   {
+    "p": "Fundamental - faithful representation: complete, neutral (supported by prudence) and free from error, representing the substance of what it purports to represent",
+    "m": 1
+   },
+   {
+    "p": "Enhancing - comparability: lets users identify similarities and differences across entities and periods (consistency helps)",
+    "m": 1
+   },
+   {
+    "p": "Enhancing - verifiability: independent observers could reach consensus that the depiction is faithful",
+    "m": 1
+   },
+   {
+    "p": "Enhancing - timeliness: information available in time to influence decisions",
+    "m": 1
+   },
+   {
+    "p": "Enhancing - understandability: clear and concise classification and presentation; enhancing characteristics apply as far as possible but cannot make irrelevant information useful",
+    "m": 1
+   },
+   {
+    "p": "CAMA 2020 (as amended): directors must keep accounting records sufficient to explain transactions and prepare annual financial statements giving a true and fair view, filed with the Corporate Affairs Commission; auditors and audit committee required for public companies",
+    "m": 1
+   },
+   {
+    "p": "Financial Reporting Council of Nigeria Act 2023: FRC is the national regulator that adopts and enforces IFRS Accounting Standards (and IFRS S1 and S2 timetable) and sets standards for governance and professional conduct",
+    "m": 1
+   },
+   {
+    "p": "IFRS Accounting Standards as adopted in Nigeria prescribe recognition, measurement, presentation and disclosure; compliance is stated in the financial statements",
+    "m": 1
+   },
+   {
+    "p": "Listing requirements of the Nigerian Exchange (NGX) and rules of the Securities and Exchange Commission on periodic filings and corporate governance for a listed company",
+    "m": 1
+   },
+   {
+    "p": "Other laws/regulators as applicable: Companies Income Tax Act and Federal Inland Revenue Service filings; sector regulators such as CBN, NAICOM and PenCom for regulated entities",
+    "m": 1
+   },
+   {
+    "p": "Stage 1 - agenda setting: IASB consults stakeholders and the Advisory Council to add a project to its work plan; research and standard-setting project begins",
+    "m": 1
+   },
+   {
+    "p": "Stage 2 - discussion paper (optional) seeks early public views on the issue and possible solutions",
+    "m": 1
+   },
+   {
+    "p": "Stage 3 - exposure draft (mandatory): proposed standard published for public comment, normally 120 days, with fieldwork and outreach",
+    "m": 1
+   },
+   {
+    "p": "Stage 4 - issue and review: IASB considers comment letters, votes (at least 8 of 14 members) and issues the Standard; a post-implementation review follows, with the IFRS Foundation Trustees overseeing due process",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates list the characteristics without explaining them; for the legal part, mentioning only CAMA and ignoring the FRC Act 2023 and sector regulators loses easy marks.",
+  "review": true
+ },
+ {
+  "id": "ican-fr-w008",
+  "type": "written",
+  "paper": "fr",
+  "topic": "F",
+  "title": "Lagos Port Terminals: IFRS S1 and S2 disclosures",
+  "marks": 15,
+  "q": "Lagos Port Terminals Plc operates container terminals at low-lying coastal sites and is preparing its first sustainability-related financial disclosures under IFRS S1 and IFRS S2. For the year, its measured greenhouse gas emissions were: diesel used in owned generators and cranes 12,000 tonnes of CO2 equivalent (tCO2e); purchased grid electricity 8,000 tCO2e; emissions from shipping lines, hauliers and contractors using the terminals 30,000 tCO2e. Revenue for the year was ₦40,000 million.\n\nRequired:\n(a) Explain the four core content areas of disclosure required by IFRS S1 and IFRS S2. (6 marks)\n(b) Identify and explain climate-related physical and transition risks that could affect the company, with an example of each from the scenario or the port industry. (5 marks)\n(c) Classify the emissions into Scope 1, 2 and 3, compute total emissions and the emissions intensity per ₦1 million of revenue, and state how IFRS S2 requires these to be reported. (4 marks)",
+  "guide": [
+   {
+    "p": "Governance: the governance bodies and management controls and procedures used to monitor and manage sustainability-related risks and opportunities (board oversight and skills)",
+    "m": 1
+   },
+   {
+    "p": "Strategy: sustainability-related risks and opportunities that could reasonably affect prospects, business model, value chain, and their current and anticipated effects on strategy and financial position and performance",
+    "m": 1
+   },
+   {
+    "p": "Strategy also covers climate resilience of strategy, assessed using climate-related scenario analysis (IFRS S2)",
+    "m": 1
+   },
+   {
+    "p": "Risk management: processes used to identify, assess, prioritise and monitor risks and opportunities and how they are integrated into overall risk management",
+    "m": 1
+   },
+   {
+    "p": "Metrics and targets: information used to measure and monitor performance, including cross-industry metrics (such as GHG emissions) and industry-based metrics",
+    "m": 1
+   },
+   {
+    "p": "Targets set and progress made, including any emission reduction targets and how they are measured and reviewed",
+    "m": 1
+   },
+   {
+    "p": "Physical risk - acute: flooding or storm surge disrupting low-lying terminals and damaging cranes and cargo",
+    "m": 1
+   },
+   {
+    "p": "Physical risk - chronic: sea-level rise, rising temperatures and coastal erosion increasing insurance, maintenance and capital costs",
+    "m": 1
+   },
+   {
+    "p": "Transition risk - policy and legal: carbon pricing, emission limits or fuel regulation raising costs of diesel equipment",
+    "m": 1
+   },
+   {
+    "p": "Transition risk - technology and market: need to replace diesel cranes with electric equipment; shipping lines may shift to lower-carbon ports",
+    "m": 1
+   },
+   {
+    "p": "Transition risk - reputation: investors and customers penalise high-emission operators, raising cost of capital (opportunities such as efficiency also exist)",
+    "m": 1
+   },
+   {
+    "p": "Scope 1 (direct) 12,000; Scope 2 (purchased energy) 8,000; Scope 3 (value chain) 30,000; total 50,000 tCO2e",
+    "m": 2
+   },
+   {
+    "p": "Intensity = 50,000 / 40,000 = 1.25 tCO2e per ₦1 million of revenue",
+    "m": 1
+   },
+   {
+    "p": "IFRS S2 requires absolute gross Scope 1, 2 and 3 emissions to be disclosed separately in tCO2e, measured under the GHG Protocol Corporate Standard",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates list the four pillars by name only; each needs a short explanation tied to the entity. Scope 3 is often omitted or netted off against Scope 1.",
+  "review": true
+ },
+ {
+  "id": "ican-fr-w009",
+  "type": "written",
+  "paper": "fr",
+  "topic": "G",
+  "title": "Kwara Agro: revenue cut-off pressure, IFRS 18 and technology",
+  "marks": 15,
+  "q": "You are the chief accountant of Kwara Agro Plc. On 2 January 2026 the CFO instructs you to record a ₦120 million sale of fertiliser to a customer in Ilorin as December 2025 revenue. The goods were dispatched on 3 January 2026 and delivered on 5 January 2026, but an invoice was dated 31 December 2025. Without this revenue a bank covenant would be breached and the CFO's annual bonus would not be paid. The CFO has hinted that your performance review could suffer if you refuse.\n\nRequired:\n(a) Identify the fundamental principles of the IESBA Code and ICAN's Code of Ethics that are threatened, and name the types of threat present. (5 marks)\n(b) Recommend the steps you should take. (4 marks)\n(c) Explain THREE ways in which IFRS 18 Presentation and Disclosure in Financial Statements will change the statement of profit or loss. (3 marks)\n(d) Explain how technology such as AI and digital reporting is changing financial reporting, including one risk. (3 marks)",
+  "guide": [
+   {
+    "p": "Integrity: being straightforward and honest - recording a sale that did not occur in 2025 would be misleading",
+    "m": 1
+   },
+   {
+    "p": "Objectivity: judgement must not be compromised by bias or undue influence of others (CFO, bank, bonus)",
+    "m": 1
+   },
+   {
+    "p": "Professional competence and due care: IFRS 15 revenue is recognised when control passes (delivery on 5 January 2026), so the sale belongs in 2026",
+    "m": 1
+   },
+   {
+    "p": "Professional behaviour: must comply with laws and avoid action that discredits the profession; also CAMA true and fair view duty",
+    "m": 1
+   },
+   {
+    "p": "Threats: self-interest (job, performance review, bank covenant) and intimidation (CFO pressure); possibly familiarity",
+    "m": 1
+   },
+   {
+    "p": "Discuss with the CFO, explaining IFRS 15 control transfer and the cut-off error; refuse to post the entry; document all instructions and responses",
+    "m": 1
+   },
+   {
+    "p": "Escalate to the audit committee or board and inform the external auditors if unresolved",
+    "m": 1
+   },
+   {
+    "p": "Seek confidential advice from ICAN or legal counsel; consider obligations on non-compliance with laws and regulations and whistle-blowing",
+    "m": 1
+   },
+   {
+    "p": "As a last resort resign and do not remain associated with misleading information",
+    "m": 1
+   },
+   {
+    "p": "IFRS 18 replaces IAS 1 for periods beginning on or after 1 January 2027: income and expenses are classified into operating, investing and financing (plus income tax and discontinued operations) categories",
+    "m": 1
+   },
+   {
+    "p": "Mandatory new subtotals: operating profit and profit before financing and income taxes are required",
+    "m": 1
+   },
+   {
+    "p": "Management-defined performance measures (MPMs) must be disclosed in a single note with reconciliation to the nearest IFRS subtotal; stronger aggregation and disaggregation rules",
+    "m": 1
+   },
+   {
+    "p": "Technology uses: AI and data analytics automate reconciliations, journal-entry testing and anomaly detection; XBRL and digital tagging make filings machine-readable and comparable; cloud ERP improves timeliness",
+    "m": 2
+   },
+   {
+    "p": "Risks: cyber-security, data integrity, bias or lack of explainability in AI models and over-reliance; professional scepticism and controls remain necessary",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates name the principles but do not link each to a fact in the scenario, and often forget that escalation and documentation, not immediate resignation, come first.",
+  "review": true
+ },
+ {
+  "id": "ican-fr-w010",
+  "type": "written",
+  "paper": "fr",
+  "topic": "B",
+  "title": "Abuja Smart Systems: bundled contract and provisions",
+  "marks": 15,
+  "q": "On 1 October 2025 Abuja Smart Systems Ltd signed a contract with a hospital for equipment, installation and 3 years of maintenance for a total price of ₦9,000,000, paid in full on 1 October 2025. The equipment was delivered and installation, which is routine and could be done by other contractors, was completed on 1 November 2025. Maintenance runs for 36 months from 1 November 2025. Stand-alone selling prices are: equipment ₦6,200,000; installation ₦1,300,000; maintenance ₦2,500,000. Ignore any financing component. The year end is 31 December 2025.\n\nAt the year end the company also faces: (i) a customer claim of ₦500,000 for damage from a system failure, which the lawyers consider probable to succeed; (ii) a second claim of ₦300,000 which the lawyers consider possible but not probable; and (iii) an insurer has not yet accepted liability but recovery of ₦150,000 of claim (i) is considered probable.\n\nRequired:\n(a) State the five steps of IFRS 15; explain why there are three performance obligations; allocate the transaction price; and compute the revenue recognised in 2025 and the contract liability at 31 December 2025, split between current and non-current. (11 marks)\n(b) Explain the IAS 37 treatment of items (i) to (iii). (4 marks)",
+  "guide": [
+   {
+    "p": "Five steps: identify the contract; identify performance obligations; determine transaction price; allocate price to obligations; recognise revenue as each obligation is satisfied",
+    "m": 2
+   },
+   {
+    "p": "Three distinct performance obligations: equipment, installation (routine, other contractors can do it) and maintenance are each capable of being distinct and separately identifiable",
+    "m": 2
+   },
+   {
+    "p": "Total stand-alone selling price 10,000; discount 10% allocated pro rata",
+    "m": 1
+   },
+   {
+    "p": "Allocation: equipment 5,580; installation 1,170; maintenance 2,250 (total 9,000)",
+    "m": 2
+   },
+   {
+    "p": "Revenue 2025: equipment 5,580 and installation 1,170 at a point in time (1 November); maintenance over time 2,250 x 2/36 = 125; total ₦6,875,000",
+    "m": 2
+   },
+   {
+    "p": "Contract liability at 31 December 2025 = 9,000 - 6,875 = ₦2,125,000, i.e. 2,250 - 125",
+    "m": 1
+   },
+   {
+    "p": "Split: current 750 (12/36 x 2,250); non-current 1,375",
+    "m": 1
+   },
+   {
+    "p": "(i) Present obligation, outflow probable, reliable estimate: recognise a provision of ₦500,000 (best estimate)",
+    "m": 1
+   },
+   {
+    "p": "(ii) Possible outflow: contingent liability, disclose only (no provision) unless outflow becomes remote",
+    "m": 1
+   },
+   {
+    "p": "(iii) Reimbursement only probable: a contingent asset, disclosed but not recognised; recognise a separate asset (not netted) only when virtually certain",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: the common mistake is to recognise the whole 9,000,000 on delivery or spread it over 36 months; also candidates net the insurance recovery against the provision.",
+  "review": true
+ }
+]

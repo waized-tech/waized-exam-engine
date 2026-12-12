@@ -1,0 +1,658 @@
+[
+ {
+  "id": "ican-aaf-w001",
+  "type": "written",
+  "paper": "aaf",
+  "topic": "C",
+  "title": "Folorunsho Foods Plc: planning, evidence and report",
+  "marks": 30,
+  "q": "You are the audit senior on the year ended 31 December 2025 audit of Folorunsho Foods Plc, a listed Lagos-based food processor. Your firm was appointed in February 2026, after the year end. The engagement partner has asked you to assist with planning and completion issues.\n\nExtracts from the draft financial statements:\n                          2025 (₦m)   2024 (₦m)\nRevenue                      18,400        15,600\nGross profit margin             24%           28%\nProfit before tax             1,150         1,320\nTrade receivables             4,600         3,100\nInventory                     3,900         2,500\nTotal assets                 14,200        12,100\n\nOther information:\n(i) The year-end inventory count was done by management on 31 December 2025. No auditor attended. Management asserts that the inventory records are reliable.\n(ii) A ₦6,000m bank loan falls due for repayment on 31 August 2026. The bank has not yet confirmed renewal, and the cash flow forecast for 2026 shows a shortfall in the third quarter.\n(iii) Sales in the last two weeks of December 2025 were unusually high, and many customers were given extended credit terms.\n\nRequired:\n(a) Using 5% of profit before tax as the benchmark, compute overall materiality, performance materiality (75% of materiality) and the clearly trivial threshold (5% of materiality). Explain why materiality is set and when it may be revised. (7 Marks)\n(b) Compute revenue growth, receivables days (on revenue) and inventory days (on cost of sales) for both years, and explain the audit risks the analytical review suggests and the response. (8 Marks)\n(c) Explain how you would obtain sufficient appropriate evidence over the opening and closing inventory, given that no auditor attended the count (ISA 501). (5 Marks)\n(d) Outline the audit procedures on the going concern assumption (ISA 570 Revised). (5 Marks)\n(e) Advise on the effect on the audit report of: (i) an adequately disclosed material uncertainty over going concern, (ii) inadequate disclosure of it, and (iii) inventory evidence that cannot be obtained. (5 Marks)\n(Total 30 Marks)",
+  "guide": [
+   {
+    "p": "Overall materiality = 5% x ₦1,150m = ₦57.5m",
+    "m": 2
+   },
+   {
+    "p": "Performance materiality = 75% x ₦57.5m = ₦43.125m (reduces the risk that aggregate uncorrected and undetected misstatements exceed materiality)",
+    "m": 2
+   },
+   {
+    "p": "Clearly trivial threshold = 5% x ₦57.5m = ₦2.875m (below this, misstatements need not be accumulated)",
+    "m": 1
+   },
+   {
+    "p": "Purpose: to plan the nature, timing and extent of procedures and evaluate misstatements (ISA 320); qualitative factors also matter",
+    "m": 1
+   },
+   {
+    "p": "Revised if new information emerges (e.g. actual results differ from expectations, a change in the entity, or a different benchmark is appropriate), and the revision is documented (ISA 320)",
+    "m": 1
+   },
+   {
+    "p": "Revenue growth = (18,400 - 15,600)/15,600 = 17.9%, while gross margin fell from 28% to 24% (sales possibly pushed through discounts or inflated)",
+    "m": 2
+   },
+   {
+    "p": "Receivables days: 2025 = 4,600/18,400 x 365 = 91.3 days; 2024 = 3,100/15,600 x 365 = 72.5 days (a deterioration of about 19 days; credit extended late in the year)",
+    "m": 2
+   },
+   {
+    "p": "Inventory days: cost of sales 2025 = 76% x 18,400 = ₦13,984m, so 3,900/13,984 x 365 = 101.8 days; 2024 cost of sales = ₦11,232m, so 2,500/11,232 x 365 = 81.2 days (possible overstatement, obsolescence or slow-moving stock)",
+    "m": 2
+   },
+   {
+    "p": "Risks and response: presumed fraud risk in revenue recognition and cut-off (ISA 240), receivables valuation/expected credit losses (IFRS 9) and inventory existence/NRV; response includes cut-off testing, subsequent receipts testing, confirmations and ageing review",
+    "m": 2
+   },
+   {
+    "p": "Attend/observe a later count or re-perform a test count of selected lines at the audit date, and roll back/forward from the count date to the balance sheet date using sales, purchases and returns records (ISA 501)",
+    "m": 2
+   },
+   {
+    "p": "Inspect management's count sheets and reconcile to the ledger; test the reliability of the perpetual records and stock movements",
+    "m": 1
+   },
+   {
+    "p": "Cut-off tests on the last goods received and goods dispatched notes before and after year end; third-party confirmation of stock held by others",
+    "m": 1
+   },
+   {
+    "p": "Test valuation: cost build-up, ageing of slow-moving lines and net realisable value (IAS 2); review of 2024 closing inventory audited by the predecessor auditor (ISA 510) for opening balances",
+    "m": 1
+   },
+   {
+    "p": "Obtain management's assessment of going concern covering at least 12 months from the date of the financial statements; discuss the basis with management",
+    "m": 1
+   },
+   {
+    "p": "Evaluate the cash flow forecast: test the reasonableness of assumptions and its arithmetical accuracy and compare to past forecast accuracy",
+    "m": 1
+   },
+   {
+    "p": "Review the loan agreement, covenants and correspondence with the bank on renewal; inspect any commitment letter or refinancing plans and test feasibility",
+    "m": 1
+   },
+   {
+    "p": "Review events after the reporting date and board minutes; consider other sources of finance and mitigating plans",
+    "m": 1
+   },
+   {
+    "p": "Obtain written representations on management's plans, and evaluate adequacy of the disclosures",
+    "m": 1
+   },
+   {
+    "p": "(i) If a material uncertainty exists and is adequately disclosed: unmodified opinion with a separate section headed 'Material Uncertainty Related to Going Concern' referring to the note",
+    "m": 2
+   },
+   {
+    "p": "(ii) If disclosure is inadequate: qualified opinion (material) or adverse opinion (pervasive), with a Basis for Opinion section",
+    "m": 1
+   },
+   {
+    "p": "(iii) Inventory: material but not pervasive, qualified 'except for' opinion; if the possible effects are material and pervasive, disclaimer of opinion (ISA 705 Revised)",
+    "m": 2
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates compute materiality but forget performance materiality and the trivial threshold, and they mix up a Material Uncertainty paragraph (not a modification) with a qualified opinion.",
+  "review": true
+ },
+ {
+  "id": "ican-aaf-w002",
+  "type": "written",
+  "paper": "aaf",
+  "topic": "D",
+  "title": "Atlantic Logistics: payroll fraud investigation",
+  "marks": 30,
+  "q": "Atlantic Logistics Limited is a Lagos haulage company with about 2,400 employees. An anonymous whistle-blower reported to the audit committee that the Head of Human Resources, Mr. Kayode Ibe, has been adding fictitious employees to the payroll and paying their salaries into accounts he controls. The audit committee has engaged your firm, which is also the company's statutory auditor, to carry out a forensic investigation.\n\nInitial findings from a data extract of the 2024 and 2025 payroll:\n- 57 'employees' share the same bank account numbers in groups of three or four, and none has any record of leave, tax remittance history or staff identification.\n- The average monthly net pay of these 57 'employees' is ₦310,000 and they were paid for 14 months.\n- Mr. Ibe is the only person with rights to add employees to the payroll master file and also approves the monthly payroll. He has never taken annual leave.\n\nMr. Ibe's financial position over the two-year period, from public records and bank enquiries made through the court:\n  Net worth at the beginning: ₦45m\n  Net worth at the end (properties, vehicles, bank balances less loans): ₦210m\n  Living expenses over the period: ₦18m\n  Known after-tax income (salary and declared sources) over the period: ₦62m\n\nRequired:\n(a) Explain the fraud triangle as it applies to this case and identify the control weaknesses that allowed the fraud. (7 Marks)\n(b) Compute the total payroll loss from the 57 fictitious employees and the unexplained wealth of Mr. Ibe using the net worth method. (4 Marks)\n(c) Describe the steps in conducting the forensic investigation, including preservation of evidence and interviewing the suspect. (8 Marks)\n(d) Discuss the ethical and professional issues arising from your firm acting both as statutory auditor and forensic investigator, and the auditor's responsibilities for fraud under ISA 240. (6 Marks)\n(e) Explain how data analytics can be used to detect ghost workers and to extend the review to other areas. (5 Marks)\n(Total 30 Marks)",
+  "guide": [
+   {
+    "p": "Opportunity: sole control over payroll master file and approval, with no independent review of changes",
+    "m": 1
+   },
+   {
+    "p": "Pressure/incentive: personal financial pressure or lifestyle (here, significant unexplained wealth)",
+    "m": 1
+   },
+   {
+    "p": "Rationalisation: the perpetrator justifies it as deserved, or believes nobody checks (long tenure, no leave)",
+    "m": 1
+   },
+   {
+    "p": "Weakness: no segregation of duties between creation, approval and payment; no independent HR/payroll verification or headcount reconciliation",
+    "m": 2
+   },
+   {
+    "p": "Weakness: no mandatory leave or job rotation; no review of exception reports (duplicate accounts, no tax history); no biometric or physical payout verification",
+    "m": 2
+   },
+   {
+    "p": "Payroll loss = 57 x ₦310,000 x 14 = ₦247,380,000",
+    "m": 2
+   },
+   {
+    "p": "Unexplained wealth = (210 - 45) + 18 - 62 = ₦121m (increase in net worth plus expenditure, less known income)",
+    "m": 2
+   },
+   {
+    "p": "Define scope and objectives, obtain a clear engagement letter/terms from the audit committee, and assemble a team with legal advice",
+    "m": 1
+   },
+   {
+    "p": "Secure evidence quickly: image the HR and payroll systems, back up data, restrict the suspect's access, and keep a documented chain of custody",
+    "m": 2
+   },
+   {
+    "p": "Collect and analyse evidence: payroll master file, bank mandates, staff files, physical headcount, bank statements of the receiving accounts",
+    "m": 2
+   },
+   {
+    "p": "Trace funds: match receiving accounts to the suspect or relatives, and obtain property and company registry records (asset tracing)",
+    "m": 1
+   },
+   {
+    "p": "Interview: witnesses first, suspect last; plan questions, use open then closed questions, have a second person present, keep notes and avoid threats or inducements",
+    "m": 2
+   },
+   {
+    "p": "Self-review and familiarity/advocacy threats from performing the investigation for an audit client; consider using a separate team and disclosing to those charged with governance, since independence may be compromised (ICAN/IESBA code)",
+    "m": 2
+   },
+   {
+    "p": "Confidentiality must be maintained; information may be disclosed only with authority or a legal or professional duty or right, and objectivity must be preserved",
+    "m": 1
+   },
+   {
+    "p": "ISA 240: auditor is responsible for obtaining reasonable assurance that the financial statements are free from material misstatement, whether due to fraud or error; management and those charged with governance have primary responsibility for preventing and detecting fraud",
+    "m": 2
+   },
+   {
+    "p": "Fraud risk is presumed in revenue recognition and in management override; the auditor must maintain professional scepticism and communicate discovered fraud to the appropriate level of management/TCWG",
+    "m": 1
+   },
+   {
+    "p": "Match bank account numbers, test for duplicates and missing national identity, tax or pension numbers across the payroll and master file",
+    "m": 2
+   },
+   {
+    "p": "Compare payroll with the attendance/biometric, access control and leave records; test for round or repeated payments and unusual changes after approval",
+    "m": 2
+   },
+   {
+    "p": "Extend analytics to other areas (vendor master file, journal entries, expenses); Benford's law and trend/outlier analysis to highlight exceptions for follow-up",
+    "m": 1
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates list the fraud triangle without linking it to the facts, and forget that the net worth method adds living expenses and subtracts known income.",
+  "review": true
+ },
+ {
+  "id": "ican-aaf-w003",
+  "type": "written",
+  "paper": "aaf",
+  "topic": "A",
+  "title": "Harmattan Insurance Plc: CAMA audit provisions",
+  "marks": 20,
+  "q": "Harmattan Insurance Plc is a public company incorporated under the Companies and Allied Matters Act (CAMA) 2020. At its forthcoming annual general meeting (AGM), the members will consider the appointment of auditors. Three issues have arisen:\n(i) the board wants to replace the incumbent auditor, Ladi & Partners, with another firm before the end of the current term because the auditor queried certain related-party loans;\n(ii) the chairman of the proposed audit committee is an executive director, and the committee has seven members, all directors; and\n(iii) a new director asked what the auditor must state in the audit report under CAMA.\n\nRequired:\n(a) Explain the rules governing appointment, removal and remuneration of auditors of a public company and the rights of the auditor under CAMA 2020. (8 Marks)\n(b) Advise on the composition and functions of the audit committee, and state the weaknesses in the proposed committee. (6 Marks)\n(c) Explain the matters the auditor is required to report on under CAMA 2020 and the duties of the auditor on internal control. (6 Marks)\n(Total 20 Marks)",
+  "guide": [
+   {
+    "p": "Auditors are appointed at each AGM and hold office until the next AGM; the first auditors may be appointed by directors, and directors may fill a casual vacancy",
+    "m": 2
+   },
+   {
+    "p": "Removal: by ordinary resolution of the members with special notice, and the auditor can make written representations to be circulated and be heard at the meeting; the board cannot simply remove the auditor",
+    "m": 2
+   },
+   {
+    "p": "Remuneration fixed by the members at the AGM or in the manner the members decide (the directors fix it for first auditors/casual vacancies)",
+    "m": 1
+   },
+   {
+    "p": "Rights: access at all times to the books, accounts and vouchers of the company; to require information and explanations from officers",
+    "m": 1
+   },
+   {
+    "p": "Rights: to receive notices of and attend general meetings and to speak on matters concerning them; to make a report to the audit committee",
+    "m": 1
+   },
+   {
+    "p": "Application: the auditor's questions on related-party loans cannot be a lawful basis for early removal; resignation/removal must follow the statutory process",
+    "m": 1
+   },
+   {
+    "p": "Public company must have an audit committee of five members: three members (shareholders) and two non-executive directors",
+    "m": 2
+   },
+   {
+    "p": "Members should be financially literate, and at least one member should be a professional accountant (ICAN/ANAN)",
+    "m": 1
+   },
+   {
+    "p": "Functions: review the scope and planning of the audit, the effectiveness of internal controls and the audit report, and the independence and objectivity of the external auditor; recommend remuneration; examine management letters",
+    "m": 2
+   },
+   {
+    "p": "Weaknesses: seven members is not what is prescribed, it consists wholly of directors (no shareholder representatives), and an executive director chairing it threatens independence",
+    "m": 1
+   },
+   {
+    "p": "Auditor must state whether he obtained all information required, proper accounting records were kept, the company's balance sheet and profit and loss agree with the books and returns, and that the financial statements comply with the Act and show a true and fair view",
+    "m": 3
+   },
+   {
+    "p": "Auditor reports on the company's internal control assessment and any significant deficiencies, and shareholders receive it with the annual report (read with the audit committee report)",
+    "m": 2
+   },
+   {
+    "p": "The auditor must also make additional statements in case of non-compliance (e.g. directors' remuneration disclosure) where the law requires",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates state the general rule on appointment but forget the special notice and right of representation on removal, and the 3 members plus 2 non-executive directors committee structure.",
+  "review": true
+ },
+ {
+  "id": "ican-aaf-w004",
+  "type": "written",
+  "paper": "aaf",
+  "topic": "B",
+  "title": "Ogunlana Pharma: purchases cycle controls and ISA 315",
+  "marks": 20,
+  "q": "Ogunlana Pharma Distribution Limited buys drugs from local and foreign suppliers and sells to pharmacies nationwide. The statutory auditor, planning the 2025 audit under ISA 315 (Revised 2019), has noted the following in the purchases and payables cycle:\n(i) the stores clerk who receives goods also records them in the inventory system and updates the supplier master file;\n(ii) invoices are paid on suppliers' statements without three-way matching to purchase orders and goods received notes;\n(iii) payment batches are released by the Finance Manager alone, using a single online banking token;\n(iv) the ERP system permits users to share logins and no one reviews the user-access list, and IT staff can change programs directly in the live environment; and\n(v) the board has no audit committee, and internal audit has been vacant for the past eighteen months.\n\nRequired:\n(a) State the components of the system of internal control under ISA 315 (Revised 2019), and explain the inherent risk factors the auditor considers when identifying and assessing risks of material misstatement. (6 Marks)\n(b) Identify the control deficiencies in (i) to (v) and recommend an improvement for each. (8 Marks)\n(c) Explain how the auditor should communicate the deficiencies identified (ISA 265). (3 Marks)\n(d) Explain information technology general controls (ITGCs) that should be in place. (3 Marks)\n(Total 20 Marks)",
+  "guide": [
+   {
+    "p": "Five components: control environment; entity's risk assessment process; process to monitor the system of internal control; information system and communication; control activities",
+    "m": 2
+   },
+   {
+    "p": "Inherent risk factors: complexity; subjectivity; change; uncertainty; susceptibility to misstatement due to management bias or other fraud risk factors",
+    "m": 2
+   },
+   {
+    "p": "The auditor assesses inherent risk and control risk separately; inherent risk is assessed on a spectrum, and significant risks are those at the higher end",
+    "m": 1
+   },
+   {
+    "p": "Auditor identifies controls relevant to the audit (e.g. those over significant risks, journals) and evaluates design and implementation",
+    "m": 1
+   },
+   {
+    "p": "(i) Incompatible duties (custody, recording, master file): segregate receiving, recording and master file maintenance and have a supervisor review changes",
+    "m": 2
+   },
+   {
+    "p": "(ii) No three-way match: pay only on matched purchase order, goods received note and supplier invoice; reconcile supplier statements to the ledger",
+    "m": 2
+   },
+   {
+    "p": "(iii) Single approver/token: dual authorisation of payments and bank-mandate limits, with independent review of the payment list",
+    "m": 2
+   },
+   {
+    "p": "(iv) Weak ITGCs: unique IDs and periodic user access review; change management with testing and approval before moving programs to live",
+    "m": 1
+   },
+   {
+    "p": "(v) No monitoring: set up an audit committee and fill the internal audit function with risk-based work",
+    "m": 1
+   },
+   {
+    "p": "ISA 265: communicate significant deficiencies in writing, on a timely basis, to those charged with governance (and other deficiencies to the right level of management)",
+    "m": 1
+   },
+   {
+    "p": "The communication should describe the deficiencies, explain their potential effects, and give enough information for management to respond (management letter)",
+    "m": 1
+   },
+   {
+    "p": "Auditor states that the communication is limited to deficiencies noted during the audit and that the audit was not designed to identify all deficiencies",
+    "m": 1
+   },
+   {
+    "p": "ITGCs: access security (logical and physical), program change management and development, and IT operations (backups, job scheduling and recovery)",
+    "m": 3
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates list control weaknesses without a specific recommendation, or recite the old 'control environment, risk assessment...' list without the monitoring component name used in the revised ISA 315.",
+  "review": true
+ },
+ {
+  "id": "ican-aaf-w005",
+  "type": "written",
+  "paper": "aaf",
+  "topic": "C",
+  "title": "Sahel Beverages: receivables and sampling",
+  "marks": 20,
+  "q": "Sahel Beverages Plc has trade receivables of ₦840m made up of 1,260 customer accounts. In your audit of the year ended 30 September 2025, you decided to use monetary unit sampling (MUS). Performance materiality is ₦25.2m, which you have set as the tolerable misstatement for this test, and the reliability (confidence) factor for the risk level chosen, assuming no misstatements are expected, is 3.0.\n\nThe results of testing were as follows:\n- One account with a book value of ₦12.0m (greater than the sampling interval) was confirmed at ₦10.8m.\n- One sampled account of ₦6.0m was confirmed at ₦4.5m.\n- One sampled account of ₦2.0m was confirmed at ₦1.6m.\n- Management has refused you permission to send a confirmation request to one large customer with a balance of ₦30m.\n\nRequired:\n(a) Compute the sampling interval and the sample size. (4 Marks)\n(b) Compute the projected misstatement and compare it with tolerable misstatement. (5 Marks)\n(c) Explain the procedures for external confirmation of receivables under ISA 505, including the treatment of non-responses and management's refusal. (7 Marks)\n(d) Briefly explain FOUR types of audit procedure for obtaining evidence (ISA 500) and the relevant assertion tested by confirmation. (4 Marks)\n(Total 20 Marks)",
+  "guide": [
+   {
+    "p": "Sampling interval = tolerable misstatement / reliability factor = 25.2m / 3.0 = ₦8.4m",
+    "m": 2
+   },
+   {
+    "p": "Sample size = population / interval = 840m / 8.4m = 100 items",
+    "m": 2
+   },
+   {
+    "p": "The ₦12.0m item exceeds the interval, so it is tested in full and the error of ₦1.2m is a known misstatement (not projected)",
+    "m": 1
+   },
+   {
+    "p": "₦6.0m account: tainting 25% (1.5/6.0) x interval 8.4m = ₦2.1m projected",
+    "m": 1
+   },
+   {
+    "p": "₦2.0m account: tainting 20% (0.4/2.0) x interval 8.4m = ₦1.68m projected",
+    "m": 1
+   },
+   {
+    "p": "Total projected misstatement = 2.1 + 1.68 = ₦3.78m; plus known misstatement 1.2m = ₦4.98m",
+    "m": 1
+   },
+   {
+    "p": "Compare to tolerable misstatement of ₦25.2m: well below, so the sample supports the assertion, subject to an allowance for sampling risk and the 30m unconfirmed balance; the auditor evaluates the misstatements for cause and indicators of a pattern of overstatement",
+    "m": 1
+   },
+   {
+    "p": "Confirmation is external evidence, so it is more reliable; the auditor controls selection, request, and receipt (the auditor sends and replies come directly back to him), and the request is designed for the assertion",
+    "m": 2
+   },
+   {
+    "p": "Use positive confirmation for large balances, negative only where risk is low and a large number of small balances",
+    "m": 1
+   },
+   {
+    "p": "Non-responses: send a second request, then alternative procedures such as examining subsequent cash receipts, dispatch documents and the invoices",
+    "m": 2
+   },
+   {
+    "p": "Management refusal (ISA 505): enquire for reasons and evaluate their validity, evaluate implications for fraud risk and the risks of material misstatement, perform alternative procedures; if no evidence can be obtained, consider the impact on the opinion (a limitation of scope) and communicate with TCWG",
+    "m": 2
+   },
+   {
+    "p": "Four procedures: inspection, observation, external confirmation, recalculation, re-performance, analytical procedures, enquiry (any four, 0.5 each)",
+    "m": 2
+   },
+   {
+    "p": "Confirmation primarily addresses existence (and rights/obligations); it is weaker for valuation (collectability), which requires ageing and subsequent receipts",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates project the error on a high-value item above the interval instead of treating it as a known misstatement, and fail to say what the auditor does when management refuses confirmation.",
+  "review": true
+ },
+ {
+  "id": "ican-aaf-w006",
+  "type": "written",
+  "paper": "aaf",
+  "topic": "E",
+  "title": "Kogi Steel Plc: independence threats and NOCLAR",
+  "marks": 20,
+  "q": "Adeyemi, Bassey & Co is the statutory auditor of Kogi Steel Plc, a listed company, and has been for 12 years. For the 2025 audit:\n(i) the firm's fees from Kogi Steel and its related entities were 38% of total firm income in each of the last two years;\n(ii) the firm's staff prepared the financial statements from the trial balance, and also installed the accounting software;\n(iii) the engagement partner, Mr. Eze, has led the audit for the last 9 years; and\n(iv) during the audit, the team found that the company had been paying customs duty on imported steel at a lower rate than prescribed using false declarations, while management insisted that the matter was confidential.\n\nRequired:\n(a) Explain the five categories of threat to compliance with the fundamental principles under the IESBA/ICAN Codes. (5 Marks)\n(b) Identify the specific threat created by each of items (i) to (iii) and recommend safeguards. (9 Marks)\n(c) Explain the auditor's responsibilities under the Non-Compliance with Laws and Regulations (NOCLAR) framework in respect of item (iv). (6 Marks)\n(Total 20 Marks)",
+  "guide": [
+   {
+    "p": "Self-interest: financial or other interest improperly influences judgement",
+    "m": 1
+   },
+   {
+    "p": "Self-review: auditor evaluates the results of a previous judgement or service by the firm",
+    "m": 1
+   },
+   {
+    "p": "Advocacy: promoting a client's position to the point objectivity is compromised",
+    "m": 1
+   },
+   {
+    "p": "Familiarity: close relationship leading to being too sympathetic to a client's interests",
+    "m": 1
+   },
+   {
+    "p": "Intimidation: deterred from acting objectively by actual or perceived pressure",
+    "m": 1
+   },
+   {
+    "p": "(i) Fee dependency (self-interest and intimidation): fees above 15% of firm income for two consecutive years for a public interest entity; safeguards include disclosure to TCWG and a pre-issuance or post-issuance review by an external professional accountant",
+    "m": 3
+   },
+   {
+    "p": "(ii) Preparing financial statements and designing the accounting system (self-review): for a listed entity these are generally prohibited except routine or mechanical help with safeguards; the firm should decline or use separate teams and obtain management's approval and responsibility",
+    "m": 3
+   },
+   {
+    "p": "(iii) Long association (familiarity and self-interest): partner rotation after a maximum of seven years for a PIE (with a cooling-off period of five years) and consideration of the firm's overall tenure; apply rotation and an engagement quality review",
+    "m": 3
+   },
+   {
+    "p": "NOCLAR: the auditor must obtain an understanding of the law and the effect on the financial statements and discuss the suspected non-compliance with management at the appropriate level and with TCWG (ISA 250 (Revised))",
+    "m": 2
+   },
+   {
+    "p": "Assess whether management's response is adequate, and consider the need to disclose to an appropriate authority (customs/FIRS/regulator) despite the duty of confidentiality, which is overridden when there is a legal or professional duty or right to report in the public interest",
+    "m": 2
+   },
+   {
+    "p": "Document the matters discussed, the judgements made, and the effect on the audit report (e.g. a qualified opinion if misstatement or inadequate disclosure of the non-compliance)",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: candidates label every threat 'self-interest'; the examiner wants the threat matched to the fact pattern and a specific safeguard, and the confidentiality-versus-public-interest reasoning for NOCLAR.",
+  "review": true
+ },
+ {
+  "id": "ican-aaf-w007",
+  "type": "written",
+  "paper": "aaf",
+  "topic": "A",
+  "title": "Bonny Marine Services: assurance engagements and FRC",
+  "marks": 15,
+  "q": "Bonny Marine Services Limited, a Port Harcourt private company, has asked your firm to (1) audit its financial statements, (2) provide assurance on its sustainability report, which it plans to give to lenders, and (3) review its half-year management accounts. The finance director is unsure how the three engagements differ and who regulates them in Nigeria.\n\nRequired:\n(a) Explain the elements of an assurance engagement and apply them to the sustainability report engagement. (5 Marks)\n(b) Distinguish between reasonable assurance and limited assurance and explain how the audit and the review of the half-year accounts differ in these terms. (6 Marks)\n(c) Explain the role of the Financial Reporting Council of Nigeria (FRC) in relation to auditing standards and the audit profession. (4 Marks)\n(Total 15 Marks)",
+  "guide": [
+   {
+    "p": "Three-party relationship: practitioner, responsible party (Bonny Marine management) and intended users (lenders)",
+    "m": 1
+   },
+   {
+    "p": "Appropriate subject matter (sustainability information) and suitable criteria (e.g. a recognised framework, GRI or ISSB-based standards)",
+    "m": 1
+   },
+   {
+    "p": "Sufficient appropriate evidence; and a written assurance report in the form appropriate to reasonable or limited assurance",
+    "m": 1
+   },
+   {
+    "p": "Application: the sustainability report must be capable of evaluation against the criteria; users are identified; report to lenders (ISAE 3000 (Revised))",
+    "m": 2
+   },
+   {
+    "p": "Reasonable assurance: high but not absolute level of assurance, conclusion expressed positively (opinion that the information gives a true and fair view)",
+    "m": 1
+   },
+   {
+    "p": "Limited assurance: a meaningful level, lower than reasonable, conclusion in negative form (nothing has come to our attention that causes us to believe...)",
+    "m": 1
+   },
+   {
+    "p": "Audit: reasonable assurance; the work includes risk assessment, tests of controls and extensive substantive testing and corroboration",
+    "m": 2
+   },
+   {
+    "p": "Review of the half-year accounts: limited assurance; mainly enquiry and analytical procedures, so less evidence and a lower cost",
+    "m": 2
+   },
+   {
+    "p": "The FRC Nigeria is the national regulator under the FRC Act 2011, empowered to develop or adopt and enforce accounting, auditing and corporate governance standards",
+    "m": 2
+   },
+   {
+    "p": "It oversees the practice of the accountancy profession, can register and take action on practising firms for audit quality (inspection of PIE audits) and enforces compliance with the corporate governance codes",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates confuse the type of assurance with the type of conclusion; remember reasonable assurance gives a positive opinion and limited assurance a negative-form conclusion.",
+  "review": true
+ },
+ {
+  "id": "ican-aaf-w008",
+  "type": "written",
+  "paper": "aaf",
+  "topic": "C",
+  "title": "Nasarawa Plastics: modified opinions",
+  "marks": 15,
+  "q": "You are completing the audit of Nasarawa Plastics Limited, a non-listed manufacturer. Financial statement materiality is ₦60m, and total assets are ₦2,400m. Three matters remain unresolved:\n(1) Inventory with a book value of ₦120m at a remote warehouse was not counted, and no alternative procedures gave any evidence. Management will not change the figures.\n(2) Property, plant and equipment of ₦400m has been carried at an amount that exceeds its recoverable amount by ₦360m, without any impairment being recognised. Management disagrees.\n(3) Management refuses to provide a written representation on completeness of related-party transactions.\n\nRequired:\n(a) For each matter, determine the type of opinion required (ISA 705 Revised), explaining the reasoning and including the comparison with materiality. (9 Marks)\n(b) Describe the main sections of an auditor's report in the order in which they appear (ISA 700 Revised), and state what changes when the opinion is modified. (6 Marks)\n(Total 15 Marks)",
+  "guide": [
+   {
+    "p": "Matter 1: scope limitation; possible misstatement up to ₦120m = 2 times materiality (and 5% of total assets), so material",
+    "m": 1
+   },
+   {
+    "p": "Matter 1: not pervasive, since it is 5% of total assets and confined to inventory at one site; so a qualified opinion 'except for' the possible effects",
+    "m": 2
+   },
+   {
+    "p": "Matter 2: disagreement over the carrying amount: misstatement ₦360m = 6 times materiality and 15% of total assets, affects the profit and net assets, so material and pervasive",
+    "m": 2
+   },
+   {
+    "p": "Matter 2: therefore an adverse opinion that the financial statements do not give a true and fair view (ISA 705)",
+    "m": 2
+   },
+   {
+    "p": "Matter 3: refusal of representation on completeness of related parties is a scope limitation and raises doubt about management's integrity (ISA 580); consider whether other evidence is sufficient and whether to qualify, disclaim or withdraw",
+    "m": 2
+   },
+   {
+    "p": "Order of sections: title and addressee; Opinion; Basis for Opinion; Material Uncertainty on going concern (if any); Key Audit Matters (listed entities); Other Information",
+    "m": 2
+   },
+   {
+    "p": "Responsibilities of management and TCWG for the financial statements; auditor's responsibilities; signature of the firm and date and address of the auditor",
+    "m": 2
+   },
+   {
+    "p": "Modified report: the Opinion heading changes ('Qualified Opinion', 'Adverse Opinion' or 'Disclaimer'), and a 'Basis for Qualified/Adverse Opinion' section describes the matter and quantifies the effect where practicable",
+    "m": 1
+   },
+   {
+    "p": "For a disclaimer the auditor gives no opinion; the auditor's responsibilities paragraph is amended, and no Key Audit Matters are included when a disclaimer is issued",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: stating 'qualified' for all three matters. The size of the effect against materiality and pervasiveness determines the type; scope limitations and disagreements are treated separately.",
+  "review": true
+ },
+ {
+  "id": "ican-aaf-w009",
+  "type": "written",
+  "paper": "aaf",
+  "topic": "D",
+  "title": "Delta Rail Services: Benford test and evidence",
+  "marks": 15,
+  "q": "Delta Rail Services Limited suspects that a purchasing officer has been splitting and fabricating supplier invoices. Forensic accountants extracted 1,000 invoices paid during the year and tested the first digit of the invoice amounts against Benford's law. The results were as follows:\n  First digit 1: observed 180 invoices.\n  First digit 5: observed 140 invoices.\nThe forensic accountants will give evidence in the High Court, and most of the invoice records are held in electronic form. The purchasing officer will be interviewed next week.\n\nRequired:\n(a) Explain Benford's law, calculate the expected number of invoices with first digit 1 and first digit 5 (to one decimal place), and interpret the results. (6 Marks)\n(b) Explain the requirements for admissibility of computer-generated evidence under the Evidence Act 2011 and the duties of an expert witness. (5 Marks)\n(c) Give practical guidelines for interviewing the purchasing officer. (4 Marks)\n(Total 15 Marks)",
+  "guide": [
+   {
+    "p": "Benford's law: in many naturally occurring sets of numbers the leading digit is not uniformly distributed; the probability of digit d is log10(1 + 1/d)",
+    "m": 1
+   },
+   {
+    "p": "Expected digit 1: log10(2) = 30.1%, so 301.0 invoices (observed 180 is well below)",
+    "m": 1
+   },
+   {
+    "p": "Expected digit 5: log10(6/5) = 7.9%, so 79.2 invoices (observed 140 is almost double)",
+    "m": 2
+   },
+   {
+    "p": "Interpretation: significant deviation (fewer 1s and too many 5s) suggests invoices may be fabricated or manipulated, or amounts just below an approval limit; it is an indicator and not proof, so the invoices must be examined in detail",
+    "m": 2
+   },
+   {
+    "p": "Computer-generated evidence is admissible if the conditions in the Evidence Act 2011 are met: a certificate identifying the document and how it was produced, describing the device, signed by a person in a responsible position (s.84)",
+    "m": 2
+   },
+   {
+    "p": "Conditions include that the computer was regularly used for the activities and was operating properly, and information was supplied in the ordinary course of business; the forensic accountant should preserve integrity and chain of custody",
+    "m": 1
+   },
+   {
+    "p": "Expert witness: must be independent and objective, within his area of expertise, state his qualifications, facts and assumptions, and owe a duty to the court over the instructing party",
+    "m": 2
+   },
+   {
+    "p": "Plan the interview, with documents to hand, and do it in a private place with a witness present and record or note it",
+    "m": 1
+   },
+   {
+    "p": "Start with open, non-accusatory questions to establish the baseline, move to specific closed questions on the invoices; observe verbal and non-verbal behaviour",
+    "m": 2
+   },
+   {
+    "p": "Do not threaten, promise or coerce, avoid leading questions, and caution as required; obtain a signed statement if he admits to facts",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates say Benford's law proves fraud. It only identifies anomalies for further investigation, and the certificate for electronic evidence is often forgotten.",
+  "review": true
+ },
+ {
+  "id": "ican-aaf-w010",
+  "type": "written",
+  "paper": "aaf",
+  "topic": "F",
+  "title": "QuickPay Fintech: audit in a digital environment",
+  "marks": 15,
+  "q": "QuickPay Fintech Limited processes about 400,000 mobile payment transactions daily through a cloud-hosted platform. Its payment records are replicated on a distributed ledger, and its customer-support team uses an AI chatbot. The audit team wants to use technology to audit the 2025 financial statements.\n\nRequired:\n(a) Explain how data analytics can be applied in the audit of QuickPay's transactions, giving examples of tests. (5 Marks)\n(b) Explain the risks arising from the IT environment that the auditor must understand under ISA 315 (Revised 2019), including cyber risk and reliance on a cloud service provider. (5 Marks)\n(c) Distinguish between test data and audit software as computer-assisted audit techniques (CAATs), and state the benefits and limitations of using them. (5 Marks)\n(Total 15 Marks)",
+  "guide": [
+   {
+    "p": "Analytics allows testing of 100% of transactions rather than samples, for example reconciling the platform and ledger records to the bank/settlement accounts",
+    "m": 1
+   },
+   {
+    "p": "Examples: duplicate payments, payments outside business hours or limits, round-sum or just-below-threshold transactions, and unusual user or journal postings",
+    "m": 2
+   },
+   {
+    "p": "Outlier analysis, trend and ratio analysis of fees and revenue per channel, and Benford's law to highlight anomalies for follow-up",
+    "m": 1
+   },
+   {
+    "p": "Data must be tested for completeness and reliability (reconciled to the ledger) before it is used for analytics; the exceptions found are investigated manually",
+    "m": 1
+   },
+   {
+    "p": "Risks from IT: inaccurate processing of data, unauthorised access to data and system changes, data loss, and failure to make necessary changes (ISA 315 Revised, para on IT risks)",
+    "m": 2
+   },
+   {
+    "p": "Cyber risk: hacking, ransomware, data breach, and fraud involving credentials; consider the controls (firewalls, encryption, multi-factor authentication) and the regulatory reporting duty (NDPA)",
+    "m": 1
+   },
+   {
+    "p": "Cloud service provider: understand the service organisation and obtain a SOC 1/ISAE 3402 report; consider the effect on the audit (ISA 402)",
+    "m": 2
+   },
+   {
+    "p": "Test data: the auditor processes dummy transactions, valid and invalid, through the client's live or test system to see whether controls reject errors; it tests the program's logic",
+    "m": 1
+   },
+   {
+    "p": "Audit software: tools used to interrogate the client's files (selecting, sorting, recalculating, matching, stratifying and sampling)",
+    "m": 1
+   },
+   {
+    "p": "Benefits: speed, coverage of whole population, repeatability and fewer manual errors; limitations: cost and skills required, test data can be contaminated if used on live files, data extraction risk, and results depend on the quality of the client's data",
+    "m": 3
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: candidates discuss technology in general terms. Marks go to named tests, risks to the audit and a clear distinction between test data and audit software.",
+  "review": true
+ }
+]

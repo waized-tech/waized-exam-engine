@@ -1,0 +1,538 @@
+[
+ {
+  "id": "ican-fm-w001",
+  "type": "written",
+  "paper": "fm",
+  "topic": "C",
+  "title": "Zenith Packaging: machine appraisal with inflation and tax",
+  "marks": 30,
+  "q": "Zenith Packaging Ltd manufactures plastic containers in Ogun State. The directors are considering buying a new moulding machine to make a new product line. The following information is available.\n1. The machine costs ₦120 million, payable immediately (Year 0). It will be used for four years and sold at the end of Year 4 for ₦20 million (nominal).\n2. Sales volume will be 300,000 units each year. The selling price is ₦600 per unit at current prices and will rise by 6% a year.\n3. Variable cost is ₦330 per unit at current prices and will rise by 8% a year. Fixed cash costs are ₦20 million a year at current prices and will rise by 5% a year.\n4. Working capital equal to 10% of each year's sales revenue must be in place at the start of that year (Year 0 for Year 1 sales, and so on). All working capital is recovered at the end of Year 4.\n5. Corporate tax is 30%, paid in the same year as the profit arises. Capital allowances are 25% reducing balance, with a balancing allowance or charge in Year 4 when the machine is sold. Assume the company has sufficient profits elsewhere to use all allowances.\n6. Zenith's nominal (money) cost of capital is 15%. General inflation is expected to be 7% a year.\nAll cash flows other than the Year 0 outlay arise at the end of the year. Use ₦ million to one decimal place. Discount factors supplied:\nYear:  1 / 2 / 3 / 4\n15%:  0.870 / 0.756 / 0.658 / 0.572\n25%:  0.800 / 0.640 / 0.512 / 0.410\n30%:  0.769 / 0.592 / 0.455 / 0.350\n\nRequired:\n(a) Prepare a schedule of relevant after-tax cash flows and calculate the net present value of the project at 15%. (20 marks)\n(b) Estimate the project's internal rate of return using the 25% and 30% factors. (4 marks)\n(c) (i) Explain why a money discount rate is appropriate here, and calculate the equivalent real discount rate. (ii) Advise the directors on whether to proceed. (6 marks)",
+  "guide": [
+   {
+    "p": "Inflated revenue (300,000 x 600 x 1.06^t): 190.8, 202.2, 214.4, 227.2",
+    "m": 2
+   },
+   {
+    "p": "Inflated variable costs (x 330 x 1.08^t): 106.9, 115.5, 124.7, 134.7",
+    "m": 2
+   },
+   {
+    "p": "Inflated fixed costs (20 x 1.05^t): 21.0, 22.1, 23.2, 24.3",
+    "m": 1
+   },
+   {
+    "p": "Operating cash flow before tax: 62.9, 64.7, 66.5, 68.2",
+    "m": 1
+   },
+   {
+    "p": "Capital allowances: 30.0, 22.5, 16.9; Year 4 balancing allowance 30.6 (WDV 50.6 less scrap 20)",
+    "m": 3
+   },
+   {
+    "p": "Tax at 30% on (operating cash flow less allowance): 9.9, 12.7, 14.9, 11.3",
+    "m": 3
+   },
+   {
+    "p": "Working capital: 19.1 at Year 0; increments 1.1, 1.2, 1.3 in Years 1-3; recovery 22.7 in Year 4",
+    "m": 3
+   },
+   {
+    "p": "Scrap 20.0 in Year 4; net cash flows: -139.1, 51.9, 50.8, 50.3, 99.6",
+    "m": 2
+   },
+   {
+    "p": "PVs at 15%: 45.15, 38.41, 33.10, 56.97 = 173.63; NPV = +34.5 (accept 34.5 to 34.6)",
+    "m": 3
+   },
+   {
+    "p": "NPV at 25% = +1.5 (41.5+32.5+25.8+40.8-139.1)",
+    "m": 2
+   },
+   {
+    "p": "IRR by interpolation: 25% + 5 x 1.5/(1.5+11.4) = about 25.6% (NPV at 30% = -11.4)",
+    "m": 2
+   },
+   {
+    "p": "Cash flows contain inflation so the rate must be a nominal rate; mixing real rate with inflated flows is inconsistent",
+    "m": 2
+   },
+   {
+    "p": "Real rate = 1.15/1.07 - 1 = 7.5% (discounting real flows at 7.5% gives the same NPV only if all items inflate at 7%; here they differ)",
+    "m": 2
+   },
+   {
+    "p": "Accept: NPV positive and IRR 25.6% well above 15%; note sensitivity to selling price/cost inflation, scrap value and volume",
+    "m": 2
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates forget the Year 4 balancing allowance, tax the scrap value separately, or include only the working capital increase and omit the final recovery.",
+  "review": true
+ },
+ {
+  "id": "ican-fm-w002",
+  "type": "written",
+  "paper": "fm",
+  "topic": "B",
+  "title": "Oriental Foods: working capital, discount and overtrading",
+  "marks": 30,
+  "q": "Oriental Foods Plc distributes packaged foods across the South-West. Sales have grown quickly and the finance director is worried about the bank overdraft. Extracts (all sales and purchases are on credit; use cost of sales for inventory and payables days, year-end balances, 365 days):\n₦m / Current year / Previous year\nSales: 900 / 700\nCost of sales: 630 / 490\nInventory: 175 / 110\nTrade receivables: 225 / 140\nTrade payables: 105 / 85\nBank overdraft: 90 / 30\n\nThe overdraft costs 15% a year. The board proposes to offer a 2.5% discount to customers who pay within 10 days. Management expects 40% of sales (by value) to take the discount and pay on day 10, while the remaining 60% continue to pay at the current average collection period. Sales volumes and bad debts are unaffected.\n\nRequired:\n(a) Calculate inventory days, receivables days, payables days and the cash operating cycle for both years. (8 marks)\n(b) Evaluate the proposed discount, showing the effect on receivables and the net annual benefit. (10 marks)\n(c) Explain, using the data, why Oriental may be overtrading, and recommend measures to correct it. (6 marks)\n(d) Distinguish between factoring and invoice discounting as ways of financing receivables. (6 marks)",
+  "guide": [
+   {
+    "p": "Inventory days: 175/630 x 365 = 101.4 (prior 110/490 x 365 = 81.9)",
+    "m": 2
+   },
+   {
+    "p": "Receivables days: 225/900 x 365 = 91.3 (prior 73.0)",
+    "m": 2
+   },
+   {
+    "p": "Payables days: 105/630 x 365 = 60.8 (prior 63.3)",
+    "m": 2
+   },
+   {
+    "p": "Cash operating cycle: 101.4+91.3-60.8 = 131.8 days (prior 91.6): lengthened by about 40 days",
+    "m": 2
+   },
+   {
+    "p": "New average collection period: 0.4 x 10 + 0.6 x 91.25 = 58.75 days",
+    "m": 2
+   },
+   {
+    "p": "New receivables = 900 x 58.75/365 = 144.9",
+    "m": 2
+   },
+   {
+    "p": "Reduction in receivables = 225 - 144.9 = 80.1",
+    "m": 1
+   },
+   {
+    "p": "Overdraft interest saved = 80.1 x 15% = 12.0",
+    "m": 2
+   },
+   {
+    "p": "Discount cost = 2.5% x 40% x 900 = 9.0",
+    "m": 2
+   },
+   {
+    "p": "Net benefit = +3.0 m a year; annualised cost of discount about 12% is below the 15% overdraft rate, so accept (subject to take-up assumption)",
+    "m": 1
+   },
+   {
+    "p": "Overtrading evidence: sales up 28.6%, overdraft tripled 30 to 90, inventory and receivables days lengthening, cycle up 40 days, payables not stretching to compensate",
+    "m": 3
+   },
+   {
+    "p": "Remedies: tighter credit control and inventory reduction; raise long-term finance (equity or term loan); slow growth; use discounts or factoring",
+    "m": 3
+   },
+   {
+    "p": "Factoring: factor administers sales ledger, may give credit protection (non-recourse) and advance of about 80% of invoices; customers know; service fee plus interest",
+    "m": 3
+   },
+   {
+    "p": "Invoice discounting: finance only, confidential, company keeps ledger and credit control; advance against invoices; lower fee, no credit protection",
+    "m": 3
+   }
+  ],
+  "sect": "A",
+  "trap": "Examiner-style tip: candidates compute days on sales for payables instead of cost of sales, or compare the full discount to the overdraft rate without allowing for the proportion of customers who take it.",
+  "review": true
+ },
+ {
+  "id": "ican-fm-w003",
+  "type": "written",
+  "paper": "fm",
+  "topic": "D",
+  "title": "Delta Cement: cost of capital and gearing",
+  "marks": 20,
+  "q": "Delta Cement Plc has the following capital structure and data.\n- 500 million ordinary shares, current ex-dividend price ₦3.60. The dividend per share just paid is ₦0.2662; the dividend three years ago was ₦0.2000. Past growth is expected to continue.\n- 14% bonds with nominal value ₦600 million, redeemable at par in 5 years, trading at ₦92 per ₦100 nominal.\n- A ₦300 million bank loan at a pre-tax interest rate of 20%.\n- Corporate tax is 30%.\nDiscount factors: 10% - 5-year annuity 3.791, Year 5 factor 0.621; 14% - 5-year annuity 3.433, Year 5 factor 0.519.\n\nRequired:\n(a) Calculate Delta's weighted average cost of capital using market values. (13 marks)\n(b) The directors propose to issue ₦400 million of new debt and use it to buy back shares. Discuss the likely effect on the cost of equity and WACC under (i) the traditional view and (ii) Modigliani and Miller (with and without tax). (7 marks)",
+  "guide": [
+   {
+    "p": "Dividend growth g: (0.2662/0.2000)^(1/3) - 1 = 10%",
+    "m": 1
+   },
+   {
+    "p": "Cost of equity (dividend growth model): 0.2662 x 1.10/3.60 + 0.10 = 18.1%",
+    "m": 2
+   },
+   {
+    "p": "Bond cash flows: after-tax interest 14 x 0.7 = 9.8 a year; redemption 100; price 92",
+    "m": 1
+   },
+   {
+    "p": "PV at 10% = 9.8 x 3.791 + 100 x 0.621 = 99.25; PV at 14% = 85.54",
+    "m": 2
+   },
+   {
+    "p": "Bond after-tax cost by interpolation: 10% + 4 x (99.25-92)/(99.25-85.54) = 12.1%",
+    "m": 2
+   },
+   {
+    "p": "Bank loan after tax: 20% x 0.7 = 14.0%",
+    "m": 1
+   },
+   {
+    "p": "Market values: equity 1,800; bonds 600 x 0.92 = 552; loan 300; total 2,652",
+    "m": 2
+   },
+   {
+    "p": "WACC = (1,800 x 18.1% + 552 x 12.1% + 300 x 14.0%)/2,652 = 16.4%",
+    "m": 2
+   },
+   {
+    "p": "Traditional: moderate gearing lowers WACC as cheaper debt is added; beyond an optimum, Ke and Kd rise with financial risk so WACC rises",
+    "m": 2
+   },
+   {
+    "p": "M&M without tax: WACC constant; Ke rises linearly with gearing, exactly offsetting cheaper debt",
+    "m": 2
+   },
+   {
+    "p": "M&M with tax: tax shield lowers WACC as gearing rises (theoretically 100% debt); in practice offset by bankruptcy and agency costs",
+    "m": 2
+   },
+   {
+    "p": "Conclusion: the buy-back raises gearing and Ke; WACC effect depends on whether gearing is below the optimum",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: using book values for weights, forgetting to tax-adjust the bond interest before finding the IRR, or using next year dividend without growing it.",
+  "review": true
+ },
+ {
+  "id": "ican-fm-w004",
+  "type": "written",
+  "paper": "fm",
+  "topic": "E",
+  "title": "Kano Agro: valuing an unlisted target",
+  "marks": 20,
+  "q": "Sahel Holdings Plc wishes to acquire 100% of Kano Agro Ltd, an unlisted company with 400 million shares. Data on Kano Agro:\n- Profit after tax ₦240 million.\n- Dividend per share last year ₦0.30, expected to grow at 5% a year indefinitely; shareholders' required return is 14%.\n- A similar quoted company has a P/E ratio of 9. An unlisted company is normally valued at a 25% discount to quoted P/E.\n- Net assets per the books: ₦1,500 million. Land is worth ₦200 million more than book value; inventory of ₦40 million is obsolete and worthless; ₦30 million of receivables is irrecoverable.\n\nRequired:\n(a) Calculate the value per share of Kano Agro using (i) the P/E method, (ii) the dividend valuation model and (iii) adjusted net assets. (9 marks)\n(b) Comment on the three values and advise on the price range Sahel should consider. (5 marks)\n(c) Explain the limitations of the P/E method for valuing an unlisted company. (3 marks)\n(d) Explain why Sahel may pay more than the standalone value. (3 marks)",
+  "guide": [
+   {
+    "p": "EPS = 240/400 = ₦0.60",
+    "m": 1
+   },
+   {
+    "p": "P/E value = 0.60 x 9 x 0.75 = ₦4.05 per share (total ₦1,620m)",
+    "m": 2
+   },
+   {
+    "p": "DVM: 0.30 x 1.05/(0.14 - 0.05) = ₦3.50 per share",
+    "m": 3
+   },
+   {
+    "p": "Adjusted net assets: 1,500 + 200 - 40 - 30 = ₦1,630m",
+    "m": 2
+   },
+   {
+    "p": "NAV per share = 1,630/400 = ₦4.075",
+    "m": 1
+   },
+   {
+    "p": "Range ₦3.50 to ₦4.08; earnings method most suitable for a going concern acquisition; DVM suits minority holdings; NAV a floor/asset-stripping value",
+    "m": 3
+   },
+   {
+    "p": "Recommend opening bid near the lower end of the range, maximum around ₦4.05-4.08 before synergies",
+    "m": 2
+   },
+   {
+    "p": "P/E limitations: no truly comparable quoted firm; the unlisted discount is subjective; earnings may be manipulated or volatile",
+    "m": 3
+   },
+   {
+    "p": "Synergies, control premium, cost savings and strategic value (market access) justify paying above standalone value, but the bidder should not pay away all synergy benefits",
+    "m": 3
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: forgetting to grow the dividend by (1+g) in the DVM, or applying the unlisted discount twice.",
+  "review": true
+ },
+ {
+  "id": "ican-fm-w005",
+  "type": "written",
+  "paper": "fm",
+  "topic": "F",
+  "title": "Aba Auto Parts: hedging a dollar payable",
+  "marks": 20,
+  "q": "Aba Auto Parts Ltd must pay a US supplier US$500,000 in three months. Market data:\nSpot rate: ₦1,520 - ₦1,530 per US$ (bank buys $ at 1,520, sells $ at 1,530)\n3-month forward: ₦1,560 - ₦1,575 per US$\nUS$ deposit rate: 3% a year (0.75% for three months)\nNaira borrowing rate: 24% a year (6% for three months)\n\nRequired:\n(a) Calculate the naira cost of hedging with a forward contract. (5 marks)\n(b) Calculate the naira cost, in three months, of hedging on the money market. (7 marks)\n(c) Compute the unhedged cost if the spot rate in three months is ₦1,600 or ₦1,520, and comment. (3 marks)\n(d) Explain transaction, translation and economic exchange rate risk. (5 marks)",
+  "guide": [
+   {
+    "p": "Company buys dollars, so the bank sells at the higher forward rate of 1,575",
+    "m": 2
+   },
+   {
+    "p": "Forward cost = 500,000 x 1,575 = ₦787.5 million",
+    "m": 3
+   },
+   {
+    "p": "Dollars to buy today = 500,000/1.0075 = $496,278 (deposited at 0.75%)",
+    "m": 2
+   },
+   {
+    "p": "Naira needed at spot 1,530 = ₦759.3 million",
+    "m": 2
+   },
+   {
+    "p": "Borrowed naira with 6% interest after three months = 759.3 x 1.06 = ₦804.9 million",
+    "m": 2
+   },
+   {
+    "p": "Forward is cheaper by about ₦17.4 million; choose forward",
+    "m": 1
+   },
+   {
+    "p": "Unhedged: at 1,600 cost ₦800m; at 1,520 cost ₦760m (spot paying rate must be the sell rate in practice)",
+    "m": 2
+   },
+   {
+    "p": "Hedged cost is certain, unhedged outcome uncertain; range 760m to 800m versus fixed 787.5m",
+    "m": 1
+   },
+   {
+    "p": "Transaction risk: gains/losses on settling foreign currency receivables/payables",
+    "m": 2
+   },
+   {
+    "p": "Translation risk: restating foreign subsidiary accounts into naira; accounting rather than cash effect",
+    "m": 2
+   },
+   {
+    "p": "Economic risk: long-term effect of rate changes on competitiveness and future cash flows",
+    "m": 1
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: using the wrong side of the bid-offer spread; an importer buying dollars must use the higher rate.",
+  "review": true
+ },
+ {
+  "id": "ican-fm-w006",
+  "type": "written",
+  "paper": "fm",
+  "topic": "C",
+  "title": "Capital rationing at Ikeja Plastics",
+  "marks": 20,
+  "q": "Ikeja Plastics Ltd has ₦500 million available for investment in Year 0 only. The following independent projects are available (each can only be undertaken once):\nProject / Investment ₦m / NPV ₦m\nA / 200 / 52\nB / 150 / 48\nC / 180 / 45\nD / 120 / 33\nE / 100 / 22\n\nRequired:\n(a) Assuming projects are divisible, rank them using profitability indices and determine the best investment plan and total NPV. (8 marks)\n(b) Assuming projects are indivisible, identify the best combination and its NPV. (6 marks)\n(c) Distinguish between hard and soft capital rationing and explain how the unused funds in (b) should be treated. (6 marks)",
+  "guide": [
+   {
+    "p": "PIs: B 0.32; D 0.275; A 0.26; C 0.25; E 0.22",
+    "m": 3
+   },
+   {
+    "p": "Rank B, D, A then C partly; funds: 150+120+200 = 470, leaving 30",
+    "m": 2
+   },
+   {
+    "p": "Take 30/180 of C: NPV 7.5",
+    "m": 1
+   },
+   {
+    "p": "Total NPV = 48 + 33 + 52 + 7.5 = ₦140.5m",
+    "m": 2
+   },
+   {
+    "p": "Feasible combinations within 500: B+D+A = 470, NPV 133; A+C+D = 500, NPV 130; B+D+C = 450, NPV 126; others lower",
+    "m": 3
+   },
+   {
+    "p": "Best indivisible: B, D and A, NPV ₦133m (leaving ₦30m unused)",
+    "m": 3
+   },
+   {
+    "p": "Hard rationing: externally imposed (banks, markets); soft rationing: internal limits by management (budget, caution)",
+    "m": 2
+   },
+   {
+    "p": "Unused 30m: invest short term at market rate/return to shareholders; soft rationing may be relaxed if NPV is high",
+    "m": 2
+   },
+   {
+    "p": "Divisible plan is theoretical; with multi-period limits use linear programming",
+    "m": 2
+   }
+  ],
+  "sect": "B",
+  "trap": "Examiner-style tip: ranking by NPV or IRR instead of PI when funds are limited, or splitting projects in the indivisible case.",
+  "review": true
+ },
+ {
+  "id": "ican-fm-w007",
+  "type": "written",
+  "paper": "fm",
+  "topic": "A",
+  "title": "Harmattan Breweries: objectives and agency",
+  "marks": 15,
+  "q": "Harmattan Breweries Plc is listed on the Nigerian Exchange. The managing director owns 2% of the shares and is rewarded with a bonus tied to annual profit. He has recently cut research spending and delayed plant maintenance to hit profit targets, while the share price has fallen. Institutional shareholders are concerned. The CBN has also raised the Monetary Policy Rate.\n\nRequired:\n(a) Explain why shareholder wealth maximisation is preferred to profit maximisation as a financial objective. (5 marks)\n(b) Explain the agency problem illustrated and suggest mechanisms to align management with shareholders. (6 marks)\n(c) Explain how an increase in the Monetary Policy Rate affects the company's financial decisions. (4 marks)",
+  "guide": [
+   {
+    "p": "Profit maximisation ignores timing of cash flows and risk; can be manipulated by accounting choices",
+    "m": 2
+   },
+   {
+    "p": "Wealth maximisation uses PV of dividends/share price, reflecting time value, risk and long-term view",
+    "m": 2
+   },
+   {
+    "p": "Wealth is measurable through share price and total shareholder return",
+    "m": 1
+   },
+   {
+    "p": "Agency problem: managers (agents) act in own interest (bonus), shareholders (principals) want long-term value; short-termism",
+    "m": 2
+   },
+   {
+    "p": "Mechanisms: share options/ESOP, long-term incentives tied to total shareholder return, non-executive directors, audit committee, monitoring by institutions, threat of takeover",
+    "m": 3
+   },
+   {
+    "p": "Agency costs: monitoring and bonding costs",
+    "m": 1
+   },
+   {
+    "p": "Higher MPR raises borrowing costs, cost of capital and discount rates, so fewer projects pass the NPV test",
+    "m": 2
+   },
+   {
+    "p": "Affects gearing choice, dividend/yield expectations, and increases attractiveness of treasury bills versus equities",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: stating the objective without explaining why profit is a poor substitute, and listing agency mechanisms with no link to the scenario.",
+  "review": true
+ },
+ {
+  "id": "ican-fm-w008",
+  "type": "written",
+  "paper": "fm",
+  "topic": "F",
+  "title": "Interest rate swap and FRA for Lekki Logistics",
+  "marks": 15,
+  "q": "Lekki Logistics Ltd (LL) and Ikoyi Capital Ltd (IC) wish to borrow N2 billion each. Rates available to them:\nFixed rate: LL 25%; IC 22%\nFloating rate: LL NIBOR + 2.5%; IC NIBOR + 0.5%\nLL prefers fixed rate debt and IC prefers floating rate debt. Any gain from a swap is shared equally (ignore bank fees).\n\nRequired:\n(a) Design a swap that benefits both parties and state each party's net cost. (8 marks)\n(b) Separately, LL buys a 3v9 forward rate agreement on ₦2 billion at 23%. At settlement the market rate is 28%. Calculate the FRA settlement (undiscounted and discounted). (4 marks)\n(c) Explain two risks of a swap and one alternative hedge. (3 marks)",
+  "guide": [
+   {
+    "p": "Comparative advantage: fixed differential 3%, floating differential 2%; net gain 1%, 0.5% each",
+    "m": 3
+   },
+   {
+    "p": "LL borrows floating (NIBOR + 2.5%), IC borrows fixed at 22%",
+    "m": 1
+   },
+   {
+    "p": "Swap: LL pays IC 22% fixed, IC pays LL NIBOR",
+    "m": 2
+   },
+   {
+    "p": "LL net cost: 24.5% fixed (saves 0.5% vs 25%); IC net cost: NIBOR + 0% (saves 0.5% vs NIBOR + 0.5%)",
+    "m": 2
+   },
+   {
+    "p": "FRA payoff = (28% - 23%) x ₦2,000m x 6/12 = ₦50m receivable by LL",
+    "m": 2
+   },
+   {
+    "p": "Discounted at settlement: 50/(1 + 0.28 x 0.5) = ₦43.9m",
+    "m": 2
+   },
+   {
+    "p": "Risks: counterparty default; basis/rate mismatch; lose benefit if rates fall (opportunity cost)",
+    "m": 2
+   },
+   {
+    "p": "Alternative: interest rate cap/option (premium but keeps downside benefit)",
+    "m": 1
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: dividing the total swap gain incorrectly or forgetting that the FRA settlement is paid at the start of the period and so discounted.",
+  "review": true
+ },
+ {
+  "id": "ican-fm-w009",
+  "type": "written",
+  "paper": "fm",
+  "topic": "D",
+  "title": "Dividend policy at Niger Delta Power",
+  "marks": 15,
+  "q": "Niger Delta Power Plc has 1 billion shares and earned profit after tax of ₦1,200 million this year. It paid a dividend of ₦0.50 per share last year. Next year it needs ₦1,500 million for new investment and wishes to maintain its target capital structure of 40% debt and 60% equity for new funds, using retained earnings before issuing shares.\n\nRequired:\n(a) Calculate the dividend per share under a residual dividend policy, and compare the payout with last year. (5 marks)\n(b) Explain the Modigliani and Miller dividend irrelevance theory and the assumptions behind it. (5 marks)\n(c) Discuss practical reasons why shareholders may prefer a stable dividend. (5 marks)",
+  "guide": [
+   {
+    "p": "Equity funding needed = 60% x 1,500 = ₦900m",
+    "m": 1
+   },
+   {
+    "p": "Residual dividend = 1,200 - 900 = ₦300m",
+    "m": 2
+   },
+   {
+    "p": "DPS = ₦0.30 (versus ₦0.50 last year, a cut of 40%); payout 25% versus 41.7%",
+    "m": 2
+   },
+   {
+    "p": "M&M: in perfect markets value depends on investment decisions, not dividend split",
+    "m": 2
+   },
+   {
+    "p": "Assumptions: no taxes or transaction costs, perfect information, no information asymmetry; shareholders can create homemade dividends",
+    "m": 3
+   },
+   {
+    "p": "Signalling: cutting dividends signals bad news; stable dividends reduce uncertainty",
+    "m": 2
+   },
+   {
+    "p": "Clientele effect: income-seeking investors; tax and transaction costs; agency/ discipline of cash payout",
+    "m": 3
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: forgetting to split the investment between debt and equity, or treating the full 1,500 as equity-funded.",
+  "review": true
+ },
+ {
+  "id": "ican-fm-w010",
+  "type": "written",
+  "paper": "fm",
+  "topic": "B",
+  "title": "Cash models at Apapa Trading",
+  "marks": 15,
+  "q": "Apapa Trading Ltd needs ₦48 million cash a year, used evenly. The cost of each sale of securities to raise cash is ₦1,200 and the interest rate on securities is 12% a year.\nThe company also wants to apply the Miller-Orr model: minimum balance ₦5 million; standard deviation of daily net cash flow ₦0.8 million; transaction cost ₦150,000 per transfer; daily interest rate 0.05%.\nSpread = 3 x (3/4 x transaction cost x variance / interest rate)^(1/3).\n\nRequired:\n(a) Use the Baumol model to calculate the optimal cash transfer, the number of transfers a year and the total annual cost. (7 marks)\n(b) Calculate the upper limit and return point under the Miller-Orr model. (6 marks)\n(c) Explain two limitations of these models. (2 marks)",
+  "guide": [
+   {
+    "p": "Baumol: Q = sqrt(2 x 1,200 x 48,000,000/0.12) = ₦979,796",
+    "m": 2
+   },
+   {
+    "p": "Number of transfers = 48,000,000/979,796 = 49",
+    "m": 1
+   },
+   {
+    "p": "Holding cost = 979,796/2 x 12% = ₦58,788; transaction cost = 49 x 1,200 = ₦58,788 (about); total about ₦117,576",
+    "m": 4
+   },
+   {
+    "p": "Variance = 0.8^2 = 0.64 (m^2): spread = 3 x (0.75 x 150,000 x 0.64e12/0.0005)^(1/3) = ₦15.72m",
+    "m": 2
+   },
+   {
+    "p": "Return point = 5 + 15.72/3 = ₦10.24m",
+    "m": 2
+   },
+   {
+    "p": "Upper limit = 5 + 15.72 = ₦20.72m",
+    "m": 2
+   },
+   {
+    "p": "Limitations: Baumol assumes constant, predictable usage and no inflows; Miller-Orr assumes random flows and known variance; both ignore overdraft facilities",
+    "m": 2
+   }
+  ],
+  "sect": "C",
+  "trap": "Examiner-style tip: applying the annual interest rate in Miller-Orr when flows are daily, or forgetting that the return point is one third of the spread above the lower limit.",
+  "review": true
+ }
+]

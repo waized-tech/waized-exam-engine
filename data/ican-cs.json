@@ -165,5 +165,470 @@
   ],
   "review": true,
   "trap": "Do not simply list ratios or restate the case. Marks go to explaining what is driving the numbers, judging whether HFL can afford the deal, giving a clear recommendation, and handling the ethical pressure. A report that skips the ethics or the appendices cannot pass."
+ },
+ {
+  "id": "ican-cs-w002",
+  "type": "written",
+  "paper": "cs",
+  "topic": "A",
+  "title": "Rimfield Agro-Processors Limited: performance review and the irrigation project",
+  "marks": 100,
+  "exhibits": [
+   {
+    "t": "About you and your employer, Rimfield Agro-Processors Limited",
+    "x": "You are Halima Abubakar, a student member of ICAN writing the Professional level examinations. You work as a Finance and Strategy Analyst at Rimfield Agro-Processors Limited (RAPL), an integrated maize and soybean business based in Lafia, Nasarawa State. You report to Mr Tunde Ayodele, the Finance Director.\n\nYour responsibilities include:\n- analysing RAPL's financial and operating performance for the Board;\n- evaluating capital projects, their assumptions and risks;\n- advising on funding options and compliance with loan covenants;\n- contributing to the annual sustainability report and lender certificates;\n- drafting reports for the Finance Director.\n\nYou are expected to keep up with developments in the accounting profession, agriculture and the Nigerian business environment. Your work is subject to the ICAN Code of Ethics. All industry and economic data in this case are illustrative."
+   },
+   {
+    "t": "The Nigerian business environment (summary appraisal)",
+    "x": "Economy: Nigeria's population (over 200 million) is large and urbanising, which supports demand for flour, vegetable oil and poultry and fish feed. Headline inflation has run at roughly 20% to 25%, with food inflation higher. Households trade down and buy smaller packs.\n\nExchange rate and interest rates: The naira has weakened sharply over three years. Fertiliser, hybrid seed, agrochemicals and irrigation equipment are largely imported, so input costs track the exchange rate. Commercial lending rates for mid-sized corporates are commonly 25% to 30%. Government-backed agricultural intervention windows and development finance institutions (DFIs) lend at 9% to 12% to qualifying agribusinesses, with caps on the share of project cost financed and environmental and social conditions.\n\nSecurity and land: Farmer-herder conflict and banditry in parts of the Middle Belt restrict access to farmland and raise labour, transport and insurance costs. Land is held under customary tenure or state-issued rights of occupancy; boundary disputes with host communities are common and certificates of occupancy are slow to obtain.\n\nClimate: Rainfall has become more variable, with late onset, mid-season dry spells and flooding. Rain-fed yields fluctuate widely from year to year.\n\nInfrastructure: Grid power is unreliable (factories use diesel or gas generators) and rural roads deteriorate in the rainy season.\n\nRegulation and reporting: NAFDAC registration and standards apply to processed foods; export markets require aflatoxin and traceability compliance. Companies are moving towards sustainability reporting aligned to IFRS S1 and S2."
+   },
+   {
+    "t": "The maize and soybean value chain in Nigeria",
+    "x": "Maize and soybean are staples and feed ingredients. Demand from poultry, fish and flour and oil producers exceeds domestic supply in most years, so grain prices are volatile and strongly seasonal: lowest at harvest (October to December) and highest in the lean months (May to August). Processors that stockpile at harvest can gain, but carry storage, financing and price risk.\n\nTypical features: smallholder yields of 1.5 to 2.5 tonnes per hectare against 4 to 6 on mechanised, irrigated commercial farms; post-harvest losses of 15% to 30% for smallholders (shelling, drying, storage, aflatoxin); very low mechanisation; and out-grower schemes in which processors advance seed and fertiliser against delivery of grain, often suffering side-selling when open-market prices spike.\n\nMargins: Processors are squeezed when grain prices rise faster than product prices. Large industrial buyers (feed millers, flour and edible oil brands) are few and concentrated, and they have strong bargaining power. Soybean cake is a by-product of oil extraction and is sold as feed ingredient.\n\nAccounting: Growing crops are biological assets measured at fair value less costs to sell under IAS 41; harvested produce is measured at fair value less costs to sell at the point of harvest and then treated as inventory under IAS 2 at lower of cost and net realisable value. Fair value gains are recognised in profit or loss.\n\nReference ranges: Listed agro-processors trade at about 4 to 5 times EBITDA."
+   },
+   {
+    "t": "Rimfield Agro-Processors Limited: company overview",
+    "x": "Ownership: RAPL was founded in 2009 by Chief Daniel Adaji, Managing Director, who holds 48% of the shares. Nile Valley Agri-Capital Fund, an impact investor, holds 22%; the Adaji family hold 18% and a staff and community trust 12%. The Board has seven members: the MD, the Finance Director, two Fund nominees, one family non-executive director and two independent directors, one of whom chairs the Audit Committee.\n\nOperations: RAPL farms 2,400 hectares (ha) of its own land (mostly rain-fed) and contracts 7,200 out-growers on 14,000 ha, advancing seed, fertiliser and chemicals against delivery. It operates a 90,000-tonne-a-year processing plant (maize milling, soybean oil extraction) and a feed mill. About 4,000 hectares of own and out-grower land is within communities affected by insecurity. About 900 people are employed, plus seasonal labour.\n\nProducts and customers: flour and grits (39% of revenue), soybean oil (24%), feed and soy cake (26%) and spot grain sales (11%). Two buyers, Sahelia Brands Limited (flour and oil) and Corridor Poultry Farms Limited (feed), account for 61% of revenue and 61% of receivables. Contracts are annual, with prices reset quarterly and credit terms of 45 days.\n\nFunding: Two commercial banks provide term loans and working-capital lines at 26% to 28%. RAPL also has a N3,000m agricultural intervention loan at 9%. Bank covenants (tested annually on audited accounts, using operating profit as reported, including fair value gains) require net debt to EBITDA of no more than 3.0 times and interest cover (operating profit divided by finance costs) of at least 1.5 times. The 2025 covenant compliance certificate is due to the banks with the audited accounts in March 2026.\n\nGovernance and controls: The Audit Committee meets quarterly. Biological asset valuations are prepared by the farm accountant and reviewed by the Finance Director. There is no related-party policy beyond statutory disclosure.\n\nSustainability: RAPL's first sustainability report is due with the 2025 annual report. A field audit by the sustainability officer (internal) found seasonal child labour (children aged 11 to 15 working on harvest and bird scaring) on some out-grower farms and bush burning on land cleared in the dry season. There is no formal labour-standards policy for out-growers.\n\nStrategy: Become the leading integrated grain processor in the Middle Belt through better yields, mechanisation, irrigation and eventually exports."
+   },
+   {
+    "t": "Rimfield Agro-Processors Limited: summary financial statements and operating data",
+    "x": "N million. Year ended 31 December.\n\nINCOME STATEMENT                          2025      2024\nRevenue                                  31,500    26,800\nCost of sales                         ( 25,200) ( 20,300)\nGross profit                              6,300     6,500\nSelling and distribution expenses     (  2,300) (  1,900)\nAdministrative expenses               (  1,900) (  1,650)\nOther income (grants, FX gains)             350       500\nFair value gain, biological assets          800       600\nOperating profit                          3,250     4,050\nFinance costs                         (  2,150) (  1,500)\nFinance income                               60        90\nProfit before tax                         1,160     2,640\nIncome tax expense (30%)              (    348) (    792)\nProfit for the year                         812     1,848\nDepreciation included above: 2025 N1,000m; 2024 N900m. Dividends paid in 2025: N612m.\nCost of sales includes inventory write-downs (moisture, aflatoxin, spoilage): 2025 N380m; 2024 N210m.\n\nSTATEMENT OF FINANCIAL POSITION           2025      2024\nProperty, plant and equipment             9,850     9,750\nInventories (note 1)                      9,600     5,900\nTrade and other receivables (note 2)      3,900     2,500\nBiological assets, standing crops         2,100     1,500\nCash and cash equivalents                   900     1,800\nTotal assets                             26,350    21,450\nShare capital                           1,500     1,500\nShare premium                             800       800\nRetained earnings                         2,900     2,700\nTotal equity                              5,200     5,000\nLong-term borrowings                      7,500     6,000\nDeferred tax                              1,300     1,150\nTrade and other payables                  7,700     5,600\nShort-term borrowings                     4,200     3,000\nCurrent tax payable                         450       700\nTotal equity and liabilities             26,350    21,450\n\nNote 1. Inventories: grain 5,300 (2,600); finished goods 3,500 (2,600); inputs and packaging 800 (700). Grain stock was bought at harvest prices in anticipation of lean-season price rises.\nNote 2. Receivables include advances to out-growers of N1,100m (2024: N700m).\nNote 3. Biological assets at 31 December 2025: 1,700 ha of late-planted soybean and maize; expected yield 2.6 tonnes per ha; expected harvest price N500,000 per tonne; costs to harvest and sell N110m (Level 3 measurement). Fair value N2,100m.\n\nOPERATING DATA                            2025      2024\nProduct sold (tonnes)                    64,000    66,500\nGrain processed (tonnes)                 61,000    66,000\nPlant capacity (tonnes)                  90,000    90,000\nGrain sources (tonnes): out-growers      24,800    30,200\n   own farms                              6,200     7,800\n   open-market purchases                 30,000    28,000\nOut-grower contracted hectares           14,000    12,500\nOwn-farm hectares                         2,400     2,400\nSide-selling by out-growers (% of contracted output)  27%   15%\nStorage and handling losses (% of grain intake)     6.5%  4.8%\nAverage open-market grain cost (N000 per tonne)       486   372\nRevenue by line (N million): flour and grits 12,400 (10,900); oil 7,600 (6,300); feed 8,300 (6,900); spot grain 3,200 (2,700)."
+   }
+  ],
+  "q": "UNSEEN: EXHIBIT 6. Email from Mr Tunde Ayodele, Finance Director, to you.\n\nHalima,\n\nThe Board meets in two weeks and I need a draft report that I can adapt for it. Two matters are on the agenda.\n\n1. Performance and financial position. Chief Adaji wants to tell the banks that 2025 was a record year because revenue grew 17.5%. Nile Valley Fund thinks the picture is less comfortable and wants an independent view. Analyse RAPL's 2025 performance and position against 2024, explain what is driving the changes, and advise whether RAPL can safely take on more debt, including the 2025 covenant position.\n\n2. The Rimfield Irrigation and Mechanisation Project. We propose to irrigate and mechanise 1,800 ha of our own farmland so we can grow a dry-season crop and lift wet-season yields. Details:\n- Capital cost N5,400m at time 0. Life 8 years; residual value N600m at the end of year 8; straight-line depreciation; tax at 30% paid in the year earned.\n- Incremental yield at full output: 3.6 tonnes per ha from the dry-season crop plus 0.6 tonnes per ha uplift in the wet season. Grain is valued at N500,000 per tonne (what we would otherwise pay on the open market).\n- Costs: dry-season variable cost N520,000 per ha, mechanisation running cost N90,000 per ha, and fixed irrigation operating costs of N300m a year, all incurred in full from year 1.\n- Output ramp: 80% of full output in year 1, 90% in year 2 and 100% thereafter. Ignore working capital and inflation. Use a discount rate of 22%.\n- Funding options: (a) a N5,400m commercial loan at 27%; (b) a N3,500m concessional DFI loan at 9% (the maximum the DFI will lend, 65% of project cost) plus N1,900m commercial loan at 27%; (c) the same N3,500m DFI loan plus N1,900m of new equity from Nile Valley at a pre-money value of N9,000m. The DFI requires an environmental and social action plan and a signed annual sustainability certificate.\n\nPlease appraise the project (NPV, IRR and payback), test the sensitivity of NPV to grain price and yield, and test each funding option against our covenants (net debt to EBITDA not more than 3.0 times; interest cover of at least 1.5 times) on a year 1 pro forma basis: assume 2025 group EBITDA, operating profit and finance costs of N2,150m repeat, with all new debt drawn and nothing repaid, and add the project's year 1 result and new interest. Then tell me whether the Board should proceed, and how it should be funded.\n\nTwo further points. First, Chief Adaji has asked me to revalue the year-end standing crops before the covenant certificate goes to the banks, using a yield of 3.4 tonnes per ha, which is our plan yield, and a price of N560,000 per tonne, \"so that interest cover is comfortably above 1.5 times\". Second, he wants the sustainability report to say nothing about the child labour and bush burning your colleague found on out-grower farms, \"because the DFI is about to approve our loan and these are community and cultural matters that we are already fixing\".\n\nYour report should have an executive summary, your analysis of both matters, recommendations, ethical issues, and appendices with your workings. State clearly any assumptions.\n\nTunde",
+  "guide": [
+   {
+    "p": "Executive summary: clear, Board-ready, states the headline on performance: revenue up 17.5% but volume down 3.8%, margins and profit down (profit after tax N1,848m to N812m), working capital and leverage worse, covenant headroom thin",
+    "m": 4
+   },
+   {
+    "p": "Executive summary states the project result: NPV about N797m and IRR about 26.6% at 22%, payback about 3.4 years, but NPV turns negative if grain prices fall by more than about 9% (or yields by a similar amount)",
+    "m": 4
+   },
+   {
+    "p": "Executive summary states the funding conclusion: commercial funding (a) and the part-commercial option (b) breach interest cover; the DFI loan plus equity (c) passes but with little headroom; recommends (c) and/or conditional proceeding",
+    "m": 4
+   },
+   {
+    "p": "Executive summary gives a clear recommendation on the project (proceed only with conditions such as price-protected offtake, covenant reset, phasing, DFI approval) and on the covenant certificate",
+    "m": 3
+   },
+   {
+    "p": "Executive summary flags the two ethical issues (inflating the biological asset valuation; suppressing sustainability findings) and how they will be handled",
+    "m": 3
+   },
+   {
+    "p": "Executive summary is concise, balanced between the two requirements and refers to the appendices",
+    "m": 2
+   },
+   {
+    "p": "Revenue growth 17.5% is price driven: average price per tonne sold up 22.1% (N403k to N492k) while volume fell 3.8% (66,500 to 64,000 tonnes); cost per tonne up 29.0%, so growth is not 'record' quality",
+    "m": 4
+   },
+   {
+    "p": "Gross margin 24.3% to 20.0%; operating margin 15.1% to 10.3%; causes: grain and input cost inflation and FX, higher open-market purchases (42.4% to 49.2% of grain intake), lower utilisation (73.3% to 67.8%), write-downs (N210m to N380m), insecurity and distribution costs",
+    "m": 4
+   },
+   {
+    "p": "Profit quality: profit after tax fell 56% (N1,848m to N812m); operating profit of N3,250m includes a non-cash fair value gain of N800m; excluding it operating profit is N2,450m (margin 7.8%); finance costs up from N1,500m to N2,150m",
+    "m": 4
+   },
+   {
+    "p": "Operations and yield: out-grower delivered tonnes per contracted hectare fell from 2.42 to 1.77; own-farm output per hectare from 3.25 to 2.58; drivers: rainfall variability, insecurity, side-selling (15% to 27%), post-harvest losses (4.8% to 6.5%), low mechanisation",
+    "m": 3
+   },
+   {
+    "p": "Working capital: inventory days 106.1 to 139.0, receivable days 34.0 to 45.2, payable days 100.7 to 111.5; cash cycle 39.4 to 72.7 days; stockpiled grain (N5,300m) carries price and NRV risk under IAS 2; two customers are 61% of receivables",
+    "m": 4
+   },
+   {
+    "p": "Liquidity: current ratio 1.34 (from 1.26) looks better but is flattered by inventory and biological assets; quick ratio fell 0.46 to 0.39; cash N1,800m to N900m; short-term borrowing up N1,200m",
+    "m": 3
+   },
+   {
+    "p": "Covenants and leverage: net debt/EBITDA 1.45 to 2.54 times (limit 3.0), interest cover 2.70 to 1.51 times (limit 1.5) which barely passes; gearing 64.3% to 69.2%; excluding the N800m fair value gain, net debt/EBITDA would be 3.13 and interest cover 1.14, both breaches; spare net debt capacity only about N1,950m",
+    "m": 5
+   },
+   {
+    "p": "Conclusion on Requirement 1: the 'record year' message is misleading; RAPL should not add debt without equity or a margin recovery; sensible actions (reduce stockpiles or hedge, price pass-through and quarterly reset in offtake contracts, out-grower loan recovery, drying and storage, FX-aware input buying, dividend restraint, early talks with banks)",
+    "m": 3
+   },
+   {
+    "p": "Cash flows built correctly: incremental revenue N3,780m at full output (1,800 ha x 4.2 t x N500,000), costs N1,398m, EBITDA N1,626m, N2,004m then N2,382m a year; after-tax cash flow = EBITDA x 0.7 + depreciation (N600m) x 0.3, plus residual N600m in year 8: N1,318.2m, N1,582.8m, N1,847.4m (years 3 to 7), N2,447.4m in year 8",
+    "m": 5
+   },
+   {
+    "p": "NPV at 22% about N797m (positive); IRR about 26.6%; payback about 3.35 years; discounted payback about 6.4 years (rounded); conclusion that the project adds value on base assumptions",
+    "m": 5
+   },
+   {
+    "p": "Discount rate: 22% reflects project business risk and is not replaced by the 9% concessional rate; financing effects should be treated separately (e.g. APV); concessional subsidy is a financing benefit, not a project cash flow",
+    "m": 2
+   },
+   {
+    "p": "Sensitivity: NPV with price -10% is about -N100m, -15% about -N548m, -20% about -N996m; yield -15% about -N548m; NPV is zero at a price fall of about 9%; operating gearing from fixed and per-hectare costs; project is highly sensitive and grain prices are volatile and seasonal",
+    "m": 5
+   },
+   {
+    "p": "Covenant tests, year 1 pro forma (group EBITDA N5,876m, group operating profit N4,276m): option (a) interest N3,608m, cover 1.19 (breach), net debt/EBITDA 2.76 (pass); option (b) interest N2,978m, cover 1.44 (breach), net debt/EBITDA 2.76 (pass)",
+    "m": 4
+   },
+   {
+    "p": "Option (c): interest N2,465m, cover 1.73 (pass), net debt/EBITDA 2.43 (pass); but headroom is thin: without the 2025 fair value gain cover would be 1.41 (breach), and with a 20% grain price fall in year 1 cover would be 1.49 (breach)",
+    "m": 4
+   },
+   {
+    "p": "Funding judgement: concessional element saves about N630m a year of interest (N441m after tax) but carries conditions (ESAP, sustainability certificate, cross-default); equity of N1,900m issues 17.4% new shares, diluting the MD from 48% to about 39.6% and lifting the Fund to about 35.6% (rounded); DFI cap is 65% of cost (N3,510m)",
+    "m": 3
+   },
+   {
+    "p": "Risks and mitigations: grain price and yield, rainfall and irrigation reliability, insecurity and land tenure/community consent, FX on imported equipment, execution and ramp-up, offtake concentration (use price floors or forward contracts), skills for mechanisation, power costs; recommendation: proceed only if (c) is agreed with a covenant reset, phase the project, secure price-protected offtake, and ensure sustainability compliance",
+    "m": 2
+   },
+   {
+    "p": "Biological asset valuation: instruction to use N560,000/t and 3.4 t/ha (against N500,000/t and 2.6 t/ha supportable; own-farm yield was 2.58 t/ha) would raise the valuation by about N1,027m and interest cover to about 1.99; this is manipulation to meet a covenant and a breach of integrity and objectivity; must refuse",
+    "m": 3
+   },
+   {
+    "p": "Technical basis: IAS 41 and IFRS 13 require fair value from market-participant assumptions and observable prices where available; plan yields are not fair value inputs; the Level 3 inputs must be supported, disclosed and reviewed; a misleading covenant certificate could amount to misrepresentation to lenders",
+    "m": 2
+   },
+   {
+    "p": "Sustainability report: omitting child labour and bush burning would be misleading by omission, risks misrepresenting to the DFI (certificate and ESAP), legal and reputational risk (Child Rights Act, environmental law) and breach of the fundamental principles; report truthfully with a remediation plan (age verification, labour policy in out-grower contracts, no-burn rules, training)",
+    "m": 3
+   },
+   {
+    "p": "Appropriate actions: document, raise with the Finance Director and the Audit Committee chair, escalate to the Board and independent directors, consider legal advice and ICAN guidance, offer a constructive alternative (disclose with a credible remediation plan, engage the banks early on covenant reset); resign only as a last resort",
+    "m": 2
+   },
+   {
+    "p": "Appendix of ratios and covenant calculations (historical), correctly calculated and cross-referenced",
+    "m": 3
+   },
+   {
+    "p": "Appendix of project workings: cash flow table, NPV/IRR/payback and sensitivity, with assumptions stated",
+    "m": 3
+   },
+   {
+    "p": "Appendix of funding and covenant workings for options (a), (b) and (c), with assumptions (existing interest N2,150m, nothing repaid)",
+    "m": 2
+   },
+   {
+    "p": "Professional report format, logical structure, reasoned judgement and balance between the two requirements",
+    "m": 2
+   }
+  ],
+  "review": true,
+  "trap": "Do not simply list ratios or restate the case. Marks go to explaining what drives the numbers (price not volume, FV gains, stockpiling), judging the project and its funding against the covenants, giving a clear recommendation and refusing the two ethical pressures. A report that skips ethics or appendices cannot pass."
+ },
+ {
+  "id": "ican-cs-w003",
+  "type": "written",
+  "paper": "cs",
+  "topic": "A",
+  "title": "Savannah Crest Schools: performance review and the Katampe campus",
+  "marks": 100,
+  "exhibits": [
+   {
+    "t": "About you and your employer, Savannah Crest Schools Limited",
+    "x": "You are Tobi Alabi, a student member of ICAN writing the Professional level examinations. You work as a Finance and Strategy Analyst at Savannah Crest Schools Limited (SCS), a private school group with nursery, primary and secondary campuses in Abuja and Port Harcourt. You report to Mr Segun Bakare, the Finance Director.\n\nYour work includes:\n- analysing SCS's financial and operating performance for the Board;\n- appraising capital projects and advising on funding and covenant compliance;\n- supporting the preparation of covenant compliance packs for the banks and the investor;\n- drafting reports for the Finance Director.\n\nYou are expected to keep up with the Nigerian business environment and the education sector. Your work is subject to the ICAN Code of Ethics."
+   },
+   {
+    "t": "The Nigerian business environment (summary appraisal)",
+    "x": "Figures are illustrative for the purposes of this case.\n\nEconomy: Inflation has run at roughly 20% to 25% and household incomes have been squeezed. Middle-class parents are the core market for private schools, and many now ask for instalments, change schools or withdraw children when fees rise.\n\nInterest and exchange rates: Commercial lending rates for mid-sized corporates are commonly 24% to 30%. Development-finance institutions sometimes offer cheaper long-term naira loans (about 16% to 20%) for projects with clear social impact. The naira has weakened, raising the cost of imported books, ICT equipment and examination fees paid in foreign currency.\n\nInfrastructure: Grid power is unreliable, so campuses run on diesel generators, with solar still rare. Security staffing, perimeter works and school-bus costs are high. Construction costs have risen faster than general inflation.\n\nPeople: Skilled teachers, especially in sciences, mathematics and English, are emigrating or moving to international schools abroad and online tutoring. Schools face rising salary demands and higher recruitment and training costs.\n\nRegulation: Schools are registered and inspected by state ministries of education (the FCT Education Secretariat in Abuja and the Rivers State Ministry of Education), and follow national curriculum guidelines, with WAEC and NECO examinations. New schools need land title, building approvals and ministry approval before admitting pupils.\n\nPESTLE summary: political and security risk; inflation, FX and high interest rates; social pressure on fees and a growing middle class; online learning and ICT; child-safeguarding and school-safety rules; climate and flooding in the Niger Delta."
+   },
+   {
+    "t": "The private education industry in Nigeria",
+    "x": "Private schools educate a large and growing share of children in the cities, because parents distrust public school quality. Demand is resilient but fee-sensitive.\n\nCompetition: premium schools offer international curricula (Cambridge or IB), small classes and strong facilities. Low-cost private schools are growing quickly at the bottom of the market and are pulling away price-sensitive families. Online learning and tutoring platforms are a growing substitute, especially for upper secondary.\n\nEconomics: Staff costs are typically 40% to 55% of fee revenue. Power, security and maintenance take a further 10% to 20%. Fees have risen 15% to 30% a year, but often below inflation, so margins are under pressure. Typical operating (EBITDA) margins are 18% to 28% for well-run groups. A new campus normally takes five to six years to fill, and early years carry heavy fixed costs.\n\nFees and cash: Fees are billed per term and many schools collect the next term's fees before it starts, so year-end cash includes fees received in advance. Under IFRS 15 these are contract liabilities and are recognised as revenue only as teaching is delivered across the term. Schools also give scholarships, sibling discounts and early-payment discounts, which reduce net revenue.\n\nFacilities: Boarding adds fee income but needs heavy capital spending and welfare staffing. Parents increasingly expect modern laboratories, ICT, sports facilities and reliable power, and school buildings are expensive to build and slow to earn a return.\n\nGrowth: Groups expand through new campuses, boarding and facilities, or by buying smaller schools. School groups have recently been valued at about 6 to 8 times EBITDA (illustrative).\n\nSustainability: Child safeguarding, school safety, access and scholarships, energy use (diesel), and teacher wellbeing are the main topics for investors."
+   },
+   {
+    "t": "Savannah Crest Schools Limited: company overview",
+    "x": "History and ownership: SCS was founded in 2008 by Dr Kelechi Anozie, who is Chairman and Chief Proprietor. The founder family holds 62% of the shares, Tamarind Impact Partners (TIP), a development-finance investor, holds 30%, and a staff share trust holds 8%. The Board has eight members: the Chairman, the Managing Director, the Finance Director, two family non-executive directors, two TIP nominees and one independent director.\n\nOperations: Four campuses educate about 4,000 pupils: Gwarinpa, Abuja (nursery and primary, 1,250 pupils); Jabi, Abuja (secondary with boarding for 180 pupils, 900); GRA, Port Harcourt (nursery and primary, 950); and Rumuola, Port Harcourt (secondary, 900). Combined capacity is 5,000 places. The group employs about 780 people, including 300 teachers. It offers a national curriculum with Cambridge options at the secondary campuses.\n\nCustomers and fees: Parents pay termly, usually before the term starts. Scholarships, bursaries and discounts are deducted from fees. In 2025 SCS introduced a discount for parents paying the January term fees before 15 December. Fees rose by about 9% on average in 2025.\n\nFunding: SCS borrows from two banks (about ₦5,800m, at 20% to 28%). Covenants, tested annually on the audited accounts, require (i) net debt (borrowings less cash) to EBITDA of not more than 3.0 times and (ii) debt service cover (EBITDA less tax, divided by finance costs plus scheduled loan repayments) of at least 1.25 times. Scheduled repayments were ₦600m in 2025 (2024: ₦500m). Annual compliance packs are certified by the Finance Director.\n\nGovernance and controls: The Audit Committee is chaired by a TIP nominee and meets twice a year. SCS has no formal related-party policy and no rule requiring competitive tenders for contracts above a set value. Procurement is approved by the Chairman.\n\nSustainability: Diesel generators supply most power, with a small solar pilot at one campus. About 6% of gross fees are given as scholarships. Child-safeguarding policies exist but are not audited. Teacher attrition rose in 2025."
+   },
+   {
+    "t": "Savannah Crest Schools Limited: summary financial statements and operating data",
+    "x": "BALANCE AND RESULTS (₦ million). Year ended 31 December.\n\nINCOME STATEMENT                          2025      2024\nGross fees                              10,200     8,590\nScholarships and discounts            (    600) (    450)\nRevenue (net fees)                       9,600     8,140\nStaff costs                           (  4,800) (  3,700)\nFacilities, power, security           (  1,950) (  1,500)\nAdministration and marketing          (  1,100) (    900)\nEBITDA                                   1,750     2,040\nDepreciation and amortisation         (    780) (    650)\nOperating profit                           970     1,390\nFinance costs                         (    520) (    380)\nFinance income                              30        40\nProfit before tax                          480     1,050\nIncome tax (30%)                      (    144) (    315)\nProfit for the year                        336       735\nDividends paid 2025: ₦300m (2024 not given). Short-term borrowings include the current portion of long-term loans. Fees received in advance are a contract liability. Capital expenditure 2025 was ₦2,030m (science block, ICT, solar pilot, buses).\n\nSTATEMENT OF FINANCIAL POSITION           2025      2024\nProperty, plant and equipment           14,200    12,900\nIntangible assets (licences)               300       350\nInventories (books, uniforms)              150       120\nFees and other receivables               1,100       700\nCash and cash equivalents                2,350     1,600\nTotal assets                            18,100    15,670\nShare capital and premium               2,500     2,500\nRetained earnings                        4,456     4,420\nTotal equity                             6,956     6,920\nLong-term borrowings                     5,000     4,600\nDeferred tax                               700       650\nShort-term borrowings                      800       500\nPayables and accruals                    1,500     1,100\nFees received in advance                 2,600     1,300\nCaution and boarding deposits              400       300\nCurrent tax payable                        144       300\nTotal equity and liabilities            18,100    15,670\n\nOPERATING DATA                            2025      2024\nAverage pupils                           4,000     3,700\nCapacity (places)                        5,000     5,000\nTeachers / total staff                  300/780   280/700\nPupils withdrawn for fee reasons          260       120\nTeacher attrition                         24%       15%"
+   }
+  ],
+  "q": "UNSEEN: EXHIBIT 6. Email from Mr Segun Bakare, Finance Director, to you.\n\nTobi,\n\nThe Board meets in two weeks and I need a draft report that I can adapt. Two matters are on the agenda.\n\n1. Performance and position. Dr Anozie says 2025 was our best year because revenue rose by about 18% and cash is higher. The TIP directors disagree and want an independent view. Please analyse 2025 against 2024, explain what drives the change in margins and cost per pupil, assess the quality of our cash and liquidity (including the fees received in advance), and say whether we can take on more debt.\n\n2. The Katampe campus. The Board wants to build a new Cambridge-curriculum campus in Abuja for up to 1,200 pupils. Assumptions:\n- Capital cost ₦6,000m (land ₦1,200m) at time 0; cash flows arise at the end of years 1 to 6.\n- Enrolment, years 1 to 6: 400, 700, 950, 1,100, 1,150, 1,200.\n- Net fee per pupil ₦3.4m in year 1, variable cost per pupil ₦1.9m and fixed campus costs ₦400m, all rising 11% a year.\n- Tax is 30% of EBITDA less tax depreciation of ₦240m a year. Fees received in advance equal 25% of each year's fee revenue and the movement is a cash flow. Maintenance capex is 3% of fee revenue from year 2.\n- Use a discount rate of 20%. Terminal value is year 6 cash flow, before the working-capital movement, growing at 6% a year.\n\nPlease appraise the project (NPV, payback and a sensitivity to enrolment of 90% and 80% in every year) and test three funding options against our covenants (net debt to EBITDA of not more than 3.0 times and debt service cover of at least 1.25 times) on a 2027 pro forma basis:\n- (a) bank loan ₦6,000m at 27%;\n- (b) bank loan ₦3,500m at 24% and ₦2,500m new TIP equity;\n- (c) development loan ₦3,000m at 18% and ₦3,000m new TIP equity.\nAssume no principal is repaid on new loans in 2027, and that TIP invests at a pre-money equity value of ₦9,000m. For 2027, our existing business is forecast at EBITDA ₦2,000m, net debt ₦3,000m, finance costs ₦480m, scheduled repayments ₦600m and tax ₦150m. Add the campus year 1 EBITDA. Comment on what the equity does to control, and tell me whether the Board should proceed, and on what terms.\n\nTwo pressure points.\n\nFirst, Dr Anozie wants the construction contract (₦3,900m) given to Dunmade Projects Limited, owned by his brother-in-law, with no tender because \"bids will delay us by four months\". He also does not want TIP told of the family link.\n\nSecond, for the annual covenant pack for the banks he wants enrolment reported as 4,350 pupils, including 350 children admitted for January who have not yet paid. He has also asked that ₦46m for his daughter's wedding reception be booked as \"staff and board retreat\" costs.\n\nYour report should have an executive summary, your analysis of both matters with workings in appendices, recommendations and a discussion of the ethical issues. State your assumptions.\n\nSegun",
+  "guide": [
+   {
+    "p": "Executive summary: clear, self-contained, written for the Board; headline on position: revenue up 17.9% but EBITDA down from ₦2,040m to ₦1,750m and profit down 54% (₦735m to ₦336m); higher cash is mostly fees received in advance, so SCS has limited room for more debt",
+    "m": 5
+   },
+   {
+    "p": "Executive summary states the project appraisal: NPV about ₦1,410m at 20% (IRR about 23.0%), payback about 5.3 years, but value is fragile (enrolment 90% gives ₦459m; 80% gives ₦-491m)",
+    "m": 4
+   },
+   {
+    "p": "Executive summary states the funding conclusion: option (a) breaches both covenants, option (b) breaches debt service cover, only option (c) passes in the base case and fails on cover if enrolment is only 90% of plan; TIP equity changes control",
+    "m": 4
+   },
+   {
+    "p": "Executive summary gives a clear recommendation (proceed only on conditions: competitive tender, covenant reset or equity cure, phasing or enrolment pre-commitments, governance safeguards)",
+    "m": 4
+   },
+   {
+    "p": "Executive summary flags the ethical issues (related-party contract, inflated enrolment, personal expense) and how they will be handled; refers to appendices",
+    "m": 3
+   },
+   {
+    "p": "Revenue growth 17.9% is mostly volume (pupils 3,700 to 4,000, +8.1%) and fee (net fee per pupil ₦2.2m to ₦2.4m, +9.1%), but the fee rise is far below inflation of 20% to 25%; discounts rose from 5.2% to 5.9% of gross fees",
+    "m": 4
+   },
+   {
+    "p": "Cost per pupil: operating cost (before depreciation) per pupil ₦1.65m to ₦1.96m (+19.0%) against net fee per pupil +9.1%; staff cost per pupil ₦1.0m to ₦1.2m (+20%); staff cost 45.5% to 50.0% of revenue; causes: teacher retention and pay, power and security",
+    "m": 5
+   },
+   {
+    "p": "Margins: EBITDA margin 25.1% to 18.2%; operating margin 17.1% to 10.1%; EBITDA per pupil ₦551k to ₦438k; profit after tax down 54.3%; utilisation 74% to 80% so there is spare capacity to fill",
+    "m": 4
+   },
+   {
+    "p": "Cash quality: cash ₦1,600m to ₦2,350m is flattered by fees received in advance (contract liability ₦1,300m to ₦2,600m, 27.1% of revenue, boosted by the early-payment discount); cash cover of those fees 0.90 times (2024: 1.23); excluding the ₦1,300m increase cash would have fallen by ₦550m; these fees are earned revenue only as teaching is delivered (IFRS 15)",
+    "m": 5
+   },
+   {
+    "p": "Leverage and covenants: debt ₦5,800m (from ₦5,100m); net debt to EBITDA 1.97 times (from 1.72), but 3.31 times (from 2.35) if cash matched by fees in advance is excluded; debt service cover 1.43 times (from 1.96) against 1.25; interest cover 1.87 (from 3.66); gearing 45.5% (from 42.4%)",
+    "m": 4
+   },
+   {
+    "p": "Other points: fee receivable days 31.4 to 41.8; withdrawals for fee reasons 120 to 260; teacher attrition 15% to 24%; capex ₦2,030m and dividends ₦300m paid while profit fell and borrowing rose by ₦700m; current ratio 0.66 (normal for schools because of deferred fees, so not alone a concern)",
+    "m": 4
+   },
+   {
+    "p": "Conclusion on Requirement 1: the Chairman's view is misleading; growth is volume-led with weakening unit economics; SCS has little real headroom for new debt; recommendations: fee and discount policy, teacher retention and pay structure, power and cost controls, fill spare places, reconsider dividends, tighten fee collection",
+    "m": 4
+   },
+   {
+    "p": "Project cash flows: revenue ₦1,360m rising to ₦6,875m; EBITDA ₦200m, ₦722m, ₦1,263m, ₦1,710m, ₦2,011m, ₦2,359m; net cash flows ₦540m, ₦818m, ₦1,171m, ₦1,399m, ₦1,507m, ₦1,752m including the fees-in-advance inflow; correct tax and maintenance treatment",
+    "m": 4
+   },
+   {
+    "p": "NPV at 20%: PV of years 1 to 6 ₦3,563m; terminal value ₦11,487m (PV ₦3,847m, about 52% of gross value); NPV about ₦1,410m; IRR about 23.0%; terminal value is 4.9 times year 6 EBITDA, which is below the 6 to 8 times sector range",
+    "m": 5
+   },
+   {
+    "p": "Payback: cumulative cash flow ₦5,436m after 5 years, so payback about 5.3 years; discounted flows over 6 years total ₦3,563m, below the ₦6,000m cost, so value depends on the terminal value; the model treats fees in advance as inflow that would reverse if the campus closed",
+    "m": 3
+   },
+   {
+    "p": "Sensitivity: 90% of planned enrolment gives NPV about ₦459m; 80% gives ₦-491m; break-even enrolment about 85.2% of plan; project is marginal against slow filling of new campuses, fee resistance and cost inflation; challenge the assumptions (year 6 EBITDA margin 34% against group margin 18.2%; fee premium over group average ₦2.4m)",
+    "m": 4
+   },
+   {
+    "p": "Covenant test option (a): net debt ₦9,000m / EBITDA ₦2,200m = 4.09 times and cover 0.76 times: breaches both (limits 3.0 and 1.25)",
+    "m": 3
+   },
+   {
+    "p": "Covenant test option (b): net debt to EBITDA 2.95 times (pass, very thin) but debt service cover 1.07 times (breach); option (c): 2.73 times and cover 1.27 times (pass, cover headroom very thin); EBITDA includes campus year 1 EBITDA of ₦200m",
+    "m": 4
+   },
+   {
+    "p": "Enrolment effect on covenants: at 90% of plan option (c) cover falls to 1.23 (breach) and (b) net debt to EBITDA to 3.04; at 80% cover is 1.19 for (c); cover breaches if year 1 enrolment is below about 95.8% of plan; so covenant reset, equity cure or deferred drawdown is needed",
+    "m": 3
+   },
+   {
+    "p": "Equity and control: pre-money ₦9,000m is 7.1 times EBITDA on EV of ₦12,450m (within 6 to 8 times); with all equity from TIP, option (b) gives TIP 45.2% and family 48.5%; option (c) gives TIP 47.5% and family 46.5% (family loses largest-holder position); consider family participation, reserved matters and board seats",
+    "m": 2
+   },
+   {
+    "p": "Recommendation: do not commit on the current terms; proceed only if funding is (c)-type with a covenant reset or equity cure, phasing or pre-enrolment commitments, tendered construction, cost controls; consider alternatives (phased build, acquiring a small school group, expanding into the 1,000 spare places) and non-financial risks (regulatory approval, power, security, safeguarding, teacher recruitment)",
+    "m": 2
+   },
+   {
+    "p": "Contract to the Chairman's relative: undisclosed related-party interest and no tender on a ₦3,900m contract; the conflict must be disclosed to the Board and TIP, the Chairman should not decide, a competitive tender and independent review are needed (integrity, objectivity); delay is not a valid excuse, and the TIP facility is likely to require competitive procurement",
+    "m": 3
+   },
+   {
+    "p": "Enrolment of 4,350 in the covenant pack: counting 350 unpaid admitted pupils is misleading to the banks; the Finance Director certifies the pack, so this risks misrepresentation and fraud exposure; report actual enrolment, with a footnote on January admissions if helpful",
+    "m": 3
+   },
+   {
+    "p": "Personal wedding expense ₦46m disguised as a retreat: personal cost cannot be a school expense; false description, tax and shareholder (TIP, staff trust) implications; refuse; if the family wants a benefit it must be via properly approved and disclosed dividend or loan",
+    "m": 2
+   },
+   {
+    "p": "Appropriate actions: document, escalate to the Finance Director, the independent director and Audit Committee chair, consider ICAN ethics guidance, professional advice and a related-party and procurement policy; resignation as last resort",
+    "m": 2
+   },
+   {
+    "p": "Appendix of ratios, correct and cross-referenced (margins, cost per pupil, working capital, covenant ratios, adjusted net debt)",
+    "m": 3
+   },
+   {
+    "p": "Appendix of project workings: cash flows, NPV, payback and sensitivity, with assumptions and rounding stated",
+    "m": 3
+   },
+   {
+    "p": "Appendix of funding and covenant workings for options (a) to (c) and the equity dilution table",
+    "m": 2
+   },
+   {
+    "p": "Professional report format, logical structure, balance between the two requirements, clear judgement",
+    "m": 2
+   }
+  ],
+  "review": true,
+  "trap": "Do not just list ratios or restate the case. Marks go to explaining why margins and cost per pupil moved, seeing that cash is inflated by fees received in advance, judging whether the campus and its funding are affordable under the covenants, and giving a clear recommendation while resisting the Chairman. A report with no ethics or appendices cannot pass. Figures are rounded as in the guide (ratios to 2 decimal places, money to the nearest ₦1m)."
+ },
+ {
+  "id": "ican-cs-w004",
+  "type": "written",
+  "paper": "cs",
+  "topic": "A",
+  "title": "Eleyele Freight and Logistics Limited: performance review and the CNG truck proposal",
+  "marks": 100,
+  "exhibits": [
+   {
+    "t": "About you and your employer, Eleyele Freight and Logistics Limited",
+    "x": "You are Tobi Adewale, a student member of ICAN writing the Professional level examinations. You work as a Finance and Strategy Analyst at Eleyele Freight and Logistics Limited (EFL), a road haulage and last-mile delivery company headquartered in Ibadan with its main depot in Lagos. You report to Mrs Funke Odukoya, the Finance Director.\n\nYour responsibilities include:\n- preparing analyses of EFL's financial and operating performance for the Board;\n- appraising capital projects and testing their assumptions and risks;\n- advising on funding options and compliance with bank covenants;\n- contributing to EFL's sustainability and governance reporting;\n- drafting reports for the Finance Director.\n\nYou are expected to keep up with developments in the accounting profession and the Nigerian business environment. Your work is subject to the ICAN Code of Ethics, which requires integrity, objectivity, professional competence and due care, confidentiality and professional behaviour."
+   },
+   {
+    "t": "The Nigerian business environment (summary appraisal)",
+    "x": "Figures below are illustrative for the purposes of this case.\n\nEconomy: Nigeria has a large and urbanising population of over 200 million. Growth is modest and inflation has run at about 20% to 25%, squeezing customers' margins and their willingness to pay on time. Online retail and quick-commerce are growing quickly in Lagos, Ibadan, Abuja and Port Harcourt.\n\nExchange rate and interest rates: The naira has weakened sharply over three years. Imported trucks, tyres and spare parts are priced in dollars, so their naira cost has risen faster than domestic inflation. Policy rates are high; commercial term loans cost 26% to 32% and are usually floating. Development finance institutions offer a limited number of concessional facilities, at about 15% to 18% fixed, for approved cleaner-transport projects.\n\nFuel and energy: Following the removal of the fuel subsidy, diesel is priced at market and is volatile. Compressed natural gas (CNG) is cheaper per kilometre than diesel, with pump prices at roughly 45% below diesel for equal distance travelled, but refuelling stations are few and the cost of vehicle conversion or new CNG trucks is high.\n\nInfrastructure and operating costs: Many trunk roads are in poor condition, increasing breakdowns, tyre wear and journey times. Hauliers pay multiple levies, state and local government charges, port and terminal fees and security-related costs along their routes. Theft and security incidents add insurance cost and delay.\n\nRegulation and integrity: Port, customs and road agencies license and regulate haulage. The Corrupt Practices and Other Related Offences Act, the Criminal Code and the Money Laundering laws apply, and banks and development lenders increasingly require anti-bribery and sustainability commitments. IFRS S1 and S2 sustainability disclosure is phasing in.\n\nPESTLE summary: security and route risk; inflation, FX and interest-rate risk; urbanisation and e-commerce growth; telematics, route optimisation and electric motorbikes for last mile; CNG and emissions rules; high compliance and levy burden."
+   },
+   {
+    "t": "The road haulage and delivery industry in Nigeria",
+    "x": "Road carries the large majority of freight in Nigeria because rail and inland waterways are limited. The market is fragmented: a few hundred organised fleets serve manufacturers, ports and retailers, alongside many owner-operators who compete on price and often work with older vehicles.\n\nCost structure: for organised hauliers, fuel is typically 22% to 28% of revenue, maintenance and tyres 10% to 14%, crew 13% to 16% and levies, insurance and security 7% to 9%. Fuel and spare-part costs have risen much faster than freight rates. Contracts commonly include a fuel surcharge, but it often recovers only part of a diesel price rise and with a delay.\n\nCustomers and credit: large manufacturers and e-commerce platforms pay slowly; 60 to 90 days is common. Competitive tenders for port and bonded-haulage contracts are common.\n\nLast-mile delivery: parcel volumes are growing at 30% to 40% a year, led by e-commerce. Margins are thinner than for trunk haulage, rates per parcel are under pressure, and operators need motorbikes and vans, sorting hubs and route-planning software. Electric motorbikes are being piloted to cut fuel cost.\n\nTechnology and cleaner fuel: telematics and route optimisation typically improve utilisation by 3 to 6 percentage points and cut fuel use by 5% to 10%. A small number of fleets have begun CNG conversion, with mixed results because of station availability and gas supply interruptions.\n\nBenchmarks for well-run organised fleets (illustrative): operating margin 10% to 14%; fleet utilisation 75% to 80%; receivable days 45 to 60; net debt to EBITDA under 2.5 times."
+   },
+   {
+    "t": "Eleyele Freight and Logistics Limited: company overview",
+    "x": "History and ownership: EFL was founded in 2007 by Chief Kayode Alabi, who is the Managing Director and holds 55% of the shares. Lagoon Infrastructure Partners, a private equity fund, holds 25%, and the Alabi family holds 20%. The Board has seven members: the Managing Director, the Finance Director, two family non-executive directors, two nominees of Lagoon and one independent director.\n\nOperations: EFL runs trunk haulage and contract logistics for manufacturers and ports from Lagos and Ibadan to the north and east (76.7% of 2025 revenue), and a last-mile delivery business for e-commerce platforms in Lagos, Ibadan and Abuja (23.3% of 2025 revenue). The year-end fleet was 265 trucks and 640 motorbikes and vans. Telematics is installed on about 60% of trucks.\n\nCustomers: five customers account for 46% of revenue, including three consumer-goods manufacturers and two e-commerce platforms. Credit terms are typically 45 to 60 days, but several large customers regularly pay after 90 days. Fuel surcharges recover about 60% of diesel price increases, after about 60 days.\n\nStrategy: The Board wants EFL to become the leading Southwest-based national logistics operator by 2030, through fleet renewal, cleaner fuel, technology and last-mile growth.\n\nFunding: EFL is financed by term loans and overdrafts from two banks and by equity. Loan covenants, tested annually on the audited accounts, require net debt (borrowings less cash) to EBITDA of no more than 3.0 times and interest cover (operating profit divided by finance costs) of at least 1.5 times. A breach allows the banks to demand early repayment or reprice the loans.\n\nGovernance and controls: The Audit Committee is chaired by the independent director and meets twice a year. EFL has a code of conduct but no anti-bribery policy, no whistleblowing channel and no related-party policy. Port clearance and permits are often handled through outside agents who are paid on invoice. Internal audit reports to the Finance Director.\n\nSustainability: Diesel is EFL's main source of emissions. EFL does not yet report its emissions externally. Driver safety and working hours are monitored only on telematics-equipped trucks. Used tyres and oil are sold to third parties without waste tracking."
+   },
+   {
+    "t": "Eleyele Freight and Logistics Limited: summary financial statements and operating data",
+    "x": "SUMMARY FINANCIAL STATEMENTS (₦ million). Year ended 31 December.\n\nINCOME STATEMENT                          2025      2024\nRevenue: trunk haulage and contract      41,400    36,000\nRevenue: last-mile delivery              12,600     9,000\nTotal revenue                            54,000    45,000\nFuel                                  ( 14,800) ( 10,400)\nCrew costs                            (  7,600) (  6,500)\nMaintenance, tyres and spares         (  6,500) (  4,500)\nLevies, permits, insurance, security  (  4,300) (  3,500)\nSubcontracted haulage                 (  6,600) (  5,500)\nDepreciation                          (  4,600) (  4,100)\nGross profit                              9,600    10,500\nAdministrative and selling expenses   (  5,200) (  4,500)\nOperating profit                          4,400     6,000\nFinance costs                         (  2,850) (  1,500)\nFinance income                               60        90\nProfit before tax                         1,610     4,590\nIncome tax expense (30%)              (    483) (  1,377)\nProfit for the year                       1,127     3,213\nDividends paid in 2025: ₦1,500m.\n\nSTATEMENT OF FINANCIAL POSITION           2025      2024\nProperty, plant and equipment            35,677    32,300\nInventories (fuel, tyres, spares)         2,500     2,100\nTrade and other receivables              11,400     7,150\nCash and cash equivalents                   700     2,200\nTotal assets                             50,277    43,750\nShare capital and premium                3,000     3,000\nRetained earnings                        20,777    21,150\nTotal equity                             23,777    24,150\nLong-term borrowings                     11,000     7,500\nDeferred tax                              3,100     2,700\nTrade and other payables                  7,600     5,500\nShort-term borrowings and overdraft       4,200     2,800\nCurrent tax payable                         600     1,100\nTotal equity and liabilities             50,277    43,750\n\nOPERATING DATA                            2025      2024\nTrucks at year end                         265       240\nMotorbikes and vans at year end            640       450\nFleet utilisation (days earning)           72%       78%\nDiesel purchased (million litres)          12.9      12.6\nParcels delivered (million)                 5.4       4.2\nEmployees                                2,150     1,900\nCapital expenditure in 2025: ₦7,977m (25 trucks, motorbikes and vans, trailers, telematics and Lagos depot works).\nInterest is paid in cash as charged. Depreciation is the only significant non-cash expense."
+   }
+  ],
+  "q": "UNSEEN: EXHIBIT 6. Email from Mrs Funke Odukoya, Finance Director, to you.\n\nTobi,\n\nThe Board meets in two weeks and I need a draft report that I can adapt. Two matters are on the agenda.\n\n1. Performance and financial position. The MD wants to tell the banks that 2025 was a strong year because revenue grew by 20%. Lagoon Infrastructure Partners disagrees and wants an independent view. Please analyse EFL's performance and position in 2025 against 2024, explain what is driving the changes, and tell me how much room we really have under our covenants.\n\n2. The CNG truck proposal. The MD wants to buy 40 new CNG trucks. Details:\n- Cost: ₦5,800m for the trucks (about ₦145m each) and ₦700m for a CNG fuelling depot at Lagos, paid now (year 0), plus ₦400m of working capital in year 0, recovered at the end of year 8.\n- Project life is 8 years. Trucks and depot are assumed to be worth ₦580m at the end of year 8, which is taxable.\n- At 80% utilisation, annual revenue is ₦4,992m, CNG fuel ₦864m and maintenance ₦400m (both vary in proportion to utilisation), and fixed crew, levy and insurance costs ₦1,200m. Revenue is also proportional to utilisation. Ignore inflation.\n- Tax is 30%, paid in the year the profit arises. Capital allowances are 20% a year on the ₦6,500m cost for five years. Accounting depreciation is ₦740m a year.\n- Use a discount rate of 22% after tax and calculate NPV, IRR, payback and discounted payback. Also show how sensitive the NPV is to utilisation and to the CNG fuel cost. Our fleet averaged only 72% utilisation in 2025.\n\nFunding options, for total funding of ₦6,900m:\n(a) a ₦6,900m bank term loan at 29% floating;\n(b) a ₦2,800m development bank loan at 16% fixed, a ₦2,100m bank loan at 29% floating and ₦2,000m of new equity from Lagoon.\nTest each against our two covenants (net debt to EBITDA of no more than 3.0 times and interest cover of at least 1.5 times) on a pro forma basis, as if the trucks had operated for the whole of 2025 at the project's 80% case, with existing finance costs unchanged. Then test the weaker option again at 72% utilisation. Tell me whether the Board should proceed, and on what terms.\n\nTwo further points. First, Chief Alabi wants us to win a three-year bonded container haulage contract (about ₦2,200m a year) at the Lekki port. He has asked me to arrange a ₦45m \"facilitation fee\", paid in cash through an agent to an official who influences the award, and to record it as \"consulting fees\". Second, our 2025 interest cover is very close to the bank covenant. He has asked me to capitalise ₦650m of routine truck servicing and tyre replacements as property, plant and equipment before the auditors finalise the accounts, so that the \"bank test looks comfortable\".\n\nYour report should have an executive summary, your analysis of both matters with workings in appendices, recommendations, and a discussion of the ethical issues. State your assumptions clearly.\n\nFunke",
+  "guide": [
+   {
+    "p": "Executive summary: self-contained, written for the Board, states the headline view that 2025 was weaker than the MD claims (revenue up, profit, margins and cash conversion down) and that headroom under the covenants is thin",
+    "m": 4
+   },
+   {
+    "p": "Executive summary gives the project result: NPV about ₦786m at 22% and IRR about 25.9% in the 80% case, but the project is only marginally attractive and turns negative at 72% utilisation (NPV about -₦159m)",
+    "m": 4
+   },
+   {
+    "p": "Executive summary states the funding conclusion: option (a) breaches interest cover (1.28 times against 1.5) while option (b) passes (1.58 times) but falls to 1.49 times at 72% utilisation",
+    "m": 4
+   },
+   {
+    "p": "Executive summary gives a clear recommendation (for example proceed only with option (b), in phases or with secured utilisation, and after agreeing covenant headroom with the banks) and the key conditions",
+    "m": 4
+   },
+   {
+    "p": "Executive summary flags the two ethical matters (the facilitation fee and capitalising maintenance) and states they will not be done",
+    "m": 2
+   },
+   {
+    "p": "Executive summary is concise, balanced between the two requirements and refers to the appendices",
+    "m": 2
+   },
+   {
+    "p": "Revenue growth of 20% (45,000 to 54,000) is driven by both segments: trunk haulage up 15%, last-mile up 40% (parcels up 29%, revenue per parcel up about 9% to ₦2,333); growth was bought with a larger fleet while utilisation fell from 78% to 72%",
+    "m": 3
+   },
+   {
+    "p": "Margins: gross margin 23.3% to 17.8%, operating margin 13.3% to 8.1% (below the 10-14% benchmark), EBITDA margin 22.4% to 16.7%; operating profit fell from ₦6,000m to ₦4,400m (-27%) despite higher revenue",
+    "m": 4
+   },
+   {
+    "p": "Cost drivers: fuel up 42.3% on litres up only 2.4% (price paid ₦825 to ₦1,147 a litre, +39%), fuel from 23.1% to 27.4% of revenue because surcharges recover only about 60%; maintenance up 44.4% (naira weakness, imported tyres and spares, poor roads); levies and security up 22.9%",
+    "m": 4
+   },
+   {
+    "p": "Profit after tax fell from ₦3,213m to ₦1,127m (-65%) as finance costs rose from ₦1,500m to ₦2,850m (higher borrowings and rates); profit does not support the 'strong year' message",
+    "m": 3
+   },
+   {
+    "p": "Working capital: receivable days 58 to 77 (benchmark 45-60), payable days 98.4 to 99.4, inventory days 51.4 to 42.8; cash cycle 11.0 to 20.5 days; working capital absorbed ₦2,550m, cash conversion (EBITDA less working capital increase) about 72% of EBITDA; slow-paying large customers and e-commerce platforms; credit control needed",
+    "m": 4
+   },
+   {
+    "p": "Leverage and cash: debt ₦10,300m to ₦15,200m; net debt ₦8,100m to ₦14,500m; cash fell from ₦2,200m to ₦700m; gearing 29.9% to 39.0%; net debt to EBITDA 0.80 to 1.61 times (limit 3.0)",
+    "m": 3
+   },
+   {
+    "p": "Covenant headroom: interest cover fell from 4.00 to 1.54 times against a minimum of 1.5; operating profit could fall by only about ₦125m before a breach, so headroom is very thin although net debt to EBITDA (headroom about ₦12,500m of extra net debt) looks comfortable",
+    "m": 4
+   },
+   {
+    "p": "Dividends of ₦1,500m exceeded profit of ₦1,127m while borrowings rose and capital expenditure was ₦7,977m; question the dividend policy",
+    "m": 2
+   },
+   {
+    "p": "Conclusion on Requirement 1: 2025 was a year of low-quality growth, not a strong year; sensible recommendations (reprice contracts and improve fuel-surcharge recovery, pursue utilisation through telematics and route optimisation, tighten credit control, review last-mile pricing, hold dividends, control capex)",
+    "m": 3
+   },
+   {
+    "p": "After-tax cash flows computed correctly: year 0 -₦6,900m; years 1-5 about ₦2,160m (operating cash ₦2,528m less tax after capital allowances of ₦1,300m); years 6-7 about ₦1,770m; year 8 about ₦2,576m including working capital and residual value (tax on residual ₦174m)",
+    "m": 5
+   },
+   {
+    "p": "NPV at 22% about ₦786m (positive); IRR about 25.9%; simple payback about 3.2 years; discounted payback about 6.4 years (rounding to 1 decimal place; accept reasonable rounding)",
+    "m": 5
+   },
+   {
+    "p": "Sensitivity: break-even utilisation about 73.3%; at 72% (the 2025 fleet actual) NPV about -₦159m; at 70% about -₦395m; CNG fuel cost +25% gives NPV about ₦238m and +40% about -₦90m (break-even about +36%); both together (72% and +25%) about -₦651m; so the NPV is positive only under certain assumptions",
+    "m": 4
+   },
+   {
+    "p": "Covenant test, option (a): pro forma EBITDA ₦11,528m, net debt ₦21,400m, ratio 1.86 times (pass); interest ₦4,851m, operating profit ₦6,188m, interest cover 1.28 times (breach of 1.5); at 72% cover is 1.20 times",
+    "m": 4
+   },
+   {
+    "p": "Covenant test, option (b): net debt ₦19,400m / EBITDA ₦11,528m = 1.68 times (pass); interest ₦3,907m, cover 1.58 times (pass, headroom about ₦218m of extra interest); at 72% utilisation cover 1.49 times (breach) and net debt to EBITDA 1.74; so even option (b) has almost no margin for error",
+    "m": 4
+   },
+   {
+    "p": "Judgement on funding and risk: concessional development loan is cheaper but has conditions (CNG use, reporting); floating-rate exposure on the bank loan; Lagoon's equity dilutes the family; consider phasing (for example 20 trucks), hedging or fixing the rate, covenant reset or waiver, and contracted take-or-pay volumes",
+    "m": 3
+   },
+   {
+    "p": "Commercial, operational and sustainability risks: CNG station availability and gas supply interruptions, residual values and FX on imported trucks, driver and maintenance skills, customer concentration, the 80% utilisation assumption versus 72% actual, emissions reduction benefits and IFRS S1/S2 reporting, safety",
+    "m": 2
+   },
+   {
+    "p": "Recommendation on Requirement 2: do not commit to all 40 trucks on the present assumptions; proceed (phased or with contracted utilisation) using option (b), after lifting utilisation, agreeing covenant headroom with the banks and obtaining Board and Lagoon approval",
+    "m": 3
+   },
+   {
+    "p": "Facilitation fee: a cash payment to an official to influence a contract award is bribery (Corrupt Practices Act, IESBA/ICAN Code: integrity and professional behaviour); it must not be paid or arranged by EFL, directly or through an agent",
+    "m": 3
+   },
+   {
+    "p": "Booking the payment as 'consulting fees': deliberately false recording; misleading accounts and tax filings; possible money-laundering and false-accounting offences; the accountant must refuse to record it",
+    "m": 2
+   },
+   {
+    "p": "Capitalising ₦650m routine servicing and tyres as PPE: contravenes IAS 16 (day-to-day servicing is an expense); it would lift operating profit from ₦4,400m to ₦5,050m and interest cover from 1.54 to 1.77 times, deliberately misleading the banks and the auditors; must not be done",
+    "m": 3
+   },
+   {
+    "p": "Appropriate actions: refuse, explain the legal and professional consequences, document the instructions, escalate to the Audit Committee chair and Lagoon nominees, introduce anti-bribery, whistleblowing and related-party policies, take legal and ICAN guidance, and treat resignation as a last resort",
+    "m": 2
+   },
+   {
+    "p": "Appendix of ratios (margins, days, liquidity, leverage, interest cover) correctly calculated and cross-referenced to the body",
+    "m": 3
+   },
+   {
+    "p": "Appendix of project workings: annual cash flows, tax and capital allowances, NPV, IRR and payback, with assumptions stated",
+    "m": 3
+   },
+   {
+    "p": "Appendix of covenant and funding workings for both options and the 72% sensitivity, with assumptions stated",
+    "m": 2
+   },
+   {
+    "p": "Professional report format, logical structure, clear headings, reasoned judgement, and balance between the two requirements",
+    "m": 2
+   }
+  ],
+  "review": true,
+  "trap": "Do not simply list ratios or restate the case. Marks go to explaining what is driving the numbers, judging how safe the covenants really are, testing whether the NPV survives realistic utilisation, giving a clear recommendation and handling the two ethical pressures. A report that skips the ethics or the appendices cannot pass."
  }
 ]

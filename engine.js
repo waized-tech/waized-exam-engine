@@ -10,13 +10,17 @@ const FB_CONFIG = {
   messagingSenderId: "702051880725",
   appId: "1:702051880725:web:a12639be80a5e3b8f4231c"
 };
-const DATA_BASE = (window.WZ_DATA_BASE || "https://cdn.jsdelivr.net/gh/waized-tech/waized-exam-engine@v1") + "/data/";
+const DATA_BASE = window.WZ_DATA_BASE ? window.WZ_DATA_BASE + "/data/" : new URL("data/", import.meta.url).href; /* the data folder next to this engine.js, in the same release */
 const CHUNK = 25;
 
 /* ---------------- Exam structures (ICAN from the 2025 syllabus, updated) ---------------- */
 const FMT_FOUNDATION = { mcq: 20, written: 6, choose: 4, wmarks: 20, minutes: 180, reading: 15 };
 const FMT_SKILLS = { kind: "skills", written: 7, minutes: 180, reading: 15,
   secs: [{ s: "A", n: 1, choose: 1, marks: 30 }, { s: "B", n: 3, choose: 2, marks: 20 }, { s: "C", n: 3, choose: 2, marks: 15 }] };
+const FMT_OT = { kind: "ot", mcq: 50, minutes: 120, reading: 0 };
+const FMT_AS = { kind: "as", mcq: 15, mmark: 2, written: 3, choose: 3, wmix: [30, 20, 20], bmax: 70, wmarks: 20, minutes: 180, reading: 15 };
+const FMT_SP = { kind: "skills", written: 3, minutes: 180, reading: 15, secs: [{ s: "A", n: 1, choose: 1, marks: 50 }, { s: "B", n: 2, choose: 2, marks: 25 }] };
+const FMT_SBL = { kind: "case", minutes: 195, reading: 0, card: "Case study exam: compulsory requirements, 3 hours 15 minutes", about: "a case study with several compulsory requirements, which include marks for professional skills such as analysis, evaluation, commercial acumen, scepticism and communication. Read the exhibits, then answer all the requirements in 3 hours 15 minutes. Spend time on planning, because marks reward reasoned judgement and recommendations, not copying from the case." };
 const FMT_CASE = { kind: "case", minutes: 240, reading: 0 };
 const BODIES = {
   ican: {
@@ -59,10 +63,59 @@ const BODIES = {
       ] },
     ]
   },
-  acca: { name: "ACCA", full: "Association of Chartered Certified Accountants", levels: [] },
+  anan: {
+    name: "ANAN", full: "Association of National Accountants of Nigeria", pass: 50, official: false,
+    topicNote: ". Original practice questions for the Professional Examination A and B (PEA and PEB) papers listed by the Nigerian College of Accountancy. Topic areas are our own grouping of each paper, not official ANAN weightings.",
+    levels: [
+      { id: "pea", name: "Professional Examination A (PEA)", live: true, papers: [
+        { id: "itb", name: "Information Technology for Business", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "IT Systems, Hardware, Software and Networks", w: 15 }, { k: "B", n: "Information Systems in Accounting and Business", w: 20 }, { k: "C", n: "Data Management, Databases and Spreadsheets", w: 20 }, { k: "D", n: "Cybersecurity, Controls and Data Protection", w: 20 }, { k: "E", n: "E-Business, Digital Payments and Emerging Technologies", w: 15 }, { k: "F", n: "IT Governance, Ethics and Project Management", w: 10 }] },
+        { id: "ffm", name: "Finance and Financial Management", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Financial Management Function and Environment", w: 10 }, { k: "B", n: "Working Capital Management", w: 20 }, { k: "C", n: "Investment Appraisal", w: 25 }, { k: "D", n: "Sources of Finance and Cost of Capital", w: 20 }, { k: "E", n: "Financial Markets and Business Valuation", w: 15 }, { k: "F", n: "Risk and Financial Analysis", w: 10 }] },
+        { id: "ed", name: "Entrepreneurial Development", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Entrepreneurship and the Nigerian Business Environment", w: 15 }, { k: "B", n: "Opportunities, Business Ideas and Business Plans", w: 20 }, { k: "C", n: "Starting and Financing a Small Business", w: 20 }, { k: "D", n: "Marketing and Operations for Small Businesses", w: 15 }, { k: "E", n: "Managing People, Records and Growth", w: 15 }, { k: "F", n: "Innovation, Ethics and Legal Matters", w: 15 }] },
+        { id: "aas", name: "Auditing and Assurance Services", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Legal and Regulatory Framework of Audit", w: 15 }, { k: "B", n: "Planning and Risk Assessment", w: 20 }, { k: "C", n: "Internal Control", w: 15 }, { k: "D", n: "Audit Evidence and Procedures", w: 25 }, { k: "E", n: "Completion and Reporting", w: 15 }, { k: "F", n: "Ethics and Independence", w: 10 }] },
+        { id: "cr", name: "Corporate Reporting", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Conceptual and Regulatory Frameworks", w: 10 }, { k: "B", n: "Reporting Performance and Single Entity Statements", w: 25 }, { k: "C", n: "Group Financial Statements", w: 25 }, { k: "D", n: "Specific Standards: Leases, Provisions, Financial Instruments, Tax", w: 20 }, { k: "E", n: "Analysis and Interpretation", w: 10 }, { k: "F", n: "Sustainability and Current Developments", w: 10 }] },
+        { id: "eog", name: "Environmental, Oil and Gas Accounting", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Environmental Accounting and Management", w: 15 }, { k: "B", n: "The Nigerian Oil and Gas Industry and Its Regulation", w: 15 }, { k: "C", n: "Upstream Accounting: Exploration, Development and Production", w: 25 }, { k: "D", n: "Joint Arrangements, Production Sharing and Cost Recovery", w: 15 }, { k: "E", n: "Decommissioning, Environmental Liabilities and Reporting", w: 15 }, { k: "F", n: "Petroleum Fiscal Regime and Taxes", w: 15 }] },
+        { id: "pvea", name: "Professional Values and Ethics in Accounting", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Ethical Theory and Professional Values", w: 15 }, { k: "B", n: "Fundamental Principles of Professional Ethics", w: 20 }, { k: "C", n: "Threats and Safeguards", w: 20 }, { k: "D", n: "Independence, Conflicts of Interest and Confidentiality", w: 15 }, { k: "E", n: "Fraud, Money Laundering and Whistleblowing", w: 15 }, { k: "F", n: "Professional Regulation and Discipline", w: 15 }] }
+      ] },
+      { id: "peb", name: "Professional Examination B (PEB)", live: true, papers: [
+        { id: "acr", name: "Advanced Corporate Reporting", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Regulatory, Ethical and Conceptual Frameworks", w: 10 }, { k: "B", n: "Complex Group Reporting", w: 30 }, { k: "C", n: "Financial Instruments and Share-Based Payment", w: 20 }, { k: "D", n: "Performance Reporting and Current Developments", w: 15 }, { k: "E", n: "Integrated and Sustainability Reporting", w: 15 }, { k: "F", n: "Analysis and Interpretation of Financial Statements", w: 10 }] },
+        { id: "atx", name: "Advanced Taxation", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Tax Administration and Planning", w: 15 }, { k: "B", n: "Corporate Taxation", w: 25 }, { k: "C", n: "Personal and Investment Income Taxation", w: 15 }, { k: "D", n: "Transaction Taxes and Capital Gains", w: 15 }, { k: "E", n: "International Taxation", w: 15 }, { k: "F", n: "Extractive Industries and Current Issues", w: 15 }] },
+        { id: "ama", name: "Advanced Management Accounting", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Strategic Management Accounting", w: 15 }, { k: "B", n: "Advanced Costing Techniques", w: 20 }, { k: "C", n: "Decision Making and Risk", w: 20 }, { k: "D", n: "Budgeting, Transfer Pricing and Divisional Performance", w: 20 }, { k: "E", n: "Advanced Variance Analysis", w: 15 }, { k: "F", n: "Contemporary and Sustainability Management Accounting", w: 10 }] },
+        { id: "cl", name: "Corporate Law", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Company Formation, Constitution and Corporate Personality", w: 20 }, { k: "B", n: "Directors, Officers and Members' Rights", w: 20 }, { k: "C", n: "Share Capital, Debentures and Charges", w: 20 }, { k: "D", n: "Meetings, Resolutions and Minority Protection", w: 15 }, { k: "E", n: "Insolvency, Arrangements and Restructuring", w: 15 }, { k: "F", n: "Securities, Takeovers and Regulatory Bodies", w: 10 }] },
+        { id: "fora", name: "Forensic Accounting", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Fraud: Nature, Theory and Risk", w: 15 }, { k: "B", n: "Investigation Techniques", w: 20 }, { k: "C", n: "Evidence and Expert Witness Practice", w: 15 }, { k: "D", n: "Financial Crime, Corruption and Money Laundering", w: 20 }, { k: "E", n: "Digital Forensics and Data Analytics", w: 15 }, { k: "F", n: "Litigation Support and Reporting", w: 15 }] },
+        { id: "psaf", name: "Public Sector Accounting and Finance", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Regulatory and Conceptual Frameworks", w: 15 }, { k: "B", n: "Public Sector Budgeting and Planning", w: 20 }, { k: "C", n: "Public Sector Financial Reporting", w: 25 }, { k: "D", n: "Public Revenue, Expenditure and Debt", w: 15 }, { k: "E", n: "Public Sector Audit and Accountability", w: 15 }, { k: "F", n: "Performance and Public Financial Management Reform", w: 10 }] },
+        { id: "cg", name: "Corporate Governance", fmt: FMT_FOUNDATION, topics: [{ k: "A", n: "Governance Concepts and Theories", w: 15 }, { k: "B", n: "Codes and Regulatory Framework", w: 20 }, { k: "C", n: "Board Structure, Committees and Evaluation", w: 20 }, { k: "D", n: "Risk Management, Internal Control and Audit Committee", w: 20 }, { k: "E", n: "Directors' Remuneration and Business Ethics", w: 15 }, { k: "F", n: "Stakeholders, Sustainability and Whistleblowing", w: 10 }] }
+      ] }
+    ]
+  },
+  acca: {
+    name: "ACCA", full: "Association of Chartered Certified Accountants", pass: 50, official: false,
+    topicNote: ". Original practice questions for the ACCA Applied Knowledge papers (BT, MA and FA) the Applied Skills papers FR, PM, FM, AA, LW (Global) and TX (UK), and the Strategic Professional papers SBL, SBR, AFM, APM, AAA and ATX (UK). Tax papers follow UK rules, with rates and reliefs stated as assumptions inside each question. Topic areas are our own grouping of each paper, not official ACCA weightings. ACCA is changing its qualification structure from 2027, so check the latest ACCA syllabus.",
+    levels: [
+      { id: "ak", name: "Applied Knowledge", live: true, papers: [
+        { id: "bt", name: "Business and Technology (BT)", fmt: FMT_OT, topics: [{ k: "A", n: "The Business Organisation and Its Stakeholders", w: 15 }, { k: "B", n: "Strategy, Structure and the External Environment", w: 15 }, { k: "C", n: "Governance, Ethics and Social Responsibility", w: 15 }, { k: "D", n: "Accounting, Finance and Internal Control", w: 20 }, { k: "E", n: "Technology, Data and Cyber Security", w: 15 }, { k: "F", n: "Leadership, Management, People and Communication", w: 20 }] },
+        { id: "ma", name: "Management Accounting (MA)", fmt: FMT_OT, topics: [{ k: "A", n: "Nature, Source and Purpose of Management Information", w: 15 }, { k: "B", n: "Cost Accounting: Costs, Overheads and Costing Methods", w: 25 }, { k: "C", n: "Budgeting", w: 15 }, { k: "D", n: "Standard Costing and Variances", w: 15 }, { k: "E", n: "Performance Measurement", w: 15 }, { k: "F", n: "Decision Making: Relevant Costs and CVP", w: 15 }] },
+        { id: "fa", name: "Financial Accounting (FA)", fmt: FMT_OT, topics: [{ k: "A", n: "Conceptual and Regulatory Framework", w: 10 }, { k: "B", n: "Double Entry and Accounting Records", w: 20 }, { k: "C", n: "Accounting for Transactions", w: 25 }, { k: "D", n: "Preparing Financial Statements", w: 20 }, { k: "E", n: "Reconciliations and Error Correction", w: 10 }, { k: "F", n: "Cash Flows and Interpretation", w: 15 }] }
+      ] },
+      { id: "as", name: "Applied Skills", live: true, papers: [
+        { id: "fr", name: "Financial Reporting (FR)", fmt: FMT_AS, topics: [{ k: "A", n: "Conceptual and Regulatory Framework", w: 10 }, { k: "B", n: "Accounting for Transactions in Financial Statements", w: 25 }, { k: "C", n: "Single Entity Financial Statements", w: 20 }, { k: "D", n: "Consolidated Financial Statements", w: 25 }, { k: "E", n: "Cash Flows and Interpretation of Financial Statements", w: 15 }, { k: "F", n: "Reporting Developments, Ethics and Sustainability", w: 5 }] },
+        { id: "pm", name: "Performance Management (PM)", fmt: FMT_AS, topics: [{ k: "A", n: "Management Information, Strategy and Performance", w: 10 }, { k: "B", n: "Advanced Costing Techniques", w: 20 }, { k: "C", n: "Budgeting and Variance Control", w: 20 }, { k: "D", n: "Decision Making and Risk", w: 20 }, { k: "E", n: "Performance Measurement", w: 20 }, { k: "F", n: "Data Analytics and Contemporary Issues", w: 10 }] },
+        { id: "fm", name: "Financial Management (FM)", fmt: FMT_AS, topics: [{ k: "A", n: "Financial Management Function and Environment", w: 10 }, { k: "B", n: "Working Capital Management", w: 15 }, { k: "C", n: "Investment Appraisal", w: 25 }, { k: "D", n: "Business Finance and Cost of Capital", w: 25 }, { k: "E", n: "Business Valuation", w: 10 }, { k: "F", n: "Risk Management", w: 15 }] },
+        { id: "aa", name: "Audit and Assurance (AA)", fmt: FMT_AS, topics: [{ k: "A", n: "Audit Framework and Regulation", w: 15 }, { k: "B", n: "Ethics, Professional Scepticism and Quality", w: 15 }, { k: "C", n: "Planning and Risk Assessment", w: 20 }, { k: "D", n: "Internal Control", w: 15 }, { k: "E", n: "Audit Evidence and Procedures", w: 20 }, { k: "F", n: "Review, Completion and Reporting", w: 15 }] },
+        { id: "lw", name: "Corporate and Business Law (LW Global)", fmt: FMT_AS, topics: [{ k: "A", n: "Essential Elements of the Legal System", w: 10 }, { k: "B", n: "Contract and Tort (Law of Obligations)", w: 25 }, { k: "C", n: "Employment and Agency Law", w: 15 }, { k: "D", n: "Formation, Constitution and Capital of Companies", w: 20 }, { k: "E", n: "Management, Administration and Regulation of Companies", w: 15 }, { k: "F", n: "Insolvency, Fraud, Corruption and Money Laundering", w: 15 }] },
+        { id: "tx", name: "Taxation (TX UK)", fmt: FMT_AS, topics: [{ k: "A", n: "The UK Tax System and its Administration", w: 10 }, { k: "B", n: "Income Tax Liabilities", w: 25 }, { k: "C", n: "Chargeable Gains and Inheritance Tax", w: 15 }, { k: "D", n: "National Insurance and Employment Taxes", w: 10 }, { k: "E", n: "Corporation Tax Liabilities", w: 20 }, { k: "F", n: "Value Added Tax", w: 20 }] }
+      ] },
+      { id: "sp", name: "Strategic Professional", live: true, papers: [
+        { id: "sbl", name: "Strategic Business Leader (SBL)", fmt: FMT_SBL, topics: [{ k: "A", n: "Strategic leadership, governance, ethics, risk, change and digital strategy", w: 100 }] },
+        { id: "sbr", name: "Strategic Business Reporting (SBR)", fmt: FMT_SP, topics: [{ k: "A", n: "Ethics and the Regulatory Framework", w: 10 }, { k: "B", n: "Group Financial Statements", w: 30 }, { k: "C", n: "Reporting Performance and Complex Single-Entity Issues", w: 25 }, { k: "D", n: "Specialised and Complex Transactions", w: 15 }, { k: "E", n: "Sustainability, Integrated and Other Reporting", w: 10 }, { k: "F", n: "Analysis, Evaluation and Reporting Developments", w: 10 }] },
+        { id: "afm", name: "Advanced Financial Management (AFM)", fmt: FMT_SP, topics: [{ k: "A", n: "Financial Strategy and Ethics", w: 10 }, { k: "B", n: "Advanced Investment Appraisal", w: 25 }, { k: "C", n: "Acquisitions, Mergers and Restructuring", w: 25 }, { k: "D", n: "Treasury and Advanced Risk Management", w: 25 }, { k: "E", n: "Business Valuation and Raising Finance", w: 10 }, { k: "F", n: "Emerging Issues and ESG", w: 5 }] },
+        { id: "apm", name: "Advanced Performance Management (APM)", fmt: FMT_SP, topics: [{ k: "A", n: "Strategic Planning, Control and the Performance Hierarchy", w: 10 }, { k: "B", n: "Performance Measurement Frameworks and Divisional Evaluation", w: 25 }, { k: "C", n: "Corporate Failure and Financial and Non-Financial Analysis", w: 20 }, { k: "D", n: "Management Control Systems and Risk", w: 20 }, { k: "E", n: "Strategic Costing, Pricing and Data", w: 15 }, { k: "F", n: "Emerging Issues, Behaviour and Sustainability", w: 10 }] },
+        { id: "aaa", name: "Advanced Audit and Assurance (AAA)", fmt: FMT_SP, topics: [{ k: "A", n: "Regulatory and Ethical Frameworks", w: 15 }, { k: "B", n: "Quality and Risk Management in Firms", w: 20 }, { k: "C", n: "Planning, Risk and Group Audits", w: 20 }, { k: "D", n: "Evidence, Data and Technology in Audit", w: 20 }, { k: "E", n: "Reporting and Review Engagements", w: 15 }, { k: "F", n: "Emerging Issues and Other Assurance", w: 10 }] },
+        { id: "atx", name: "Advanced Taxation (ATX UK)", fmt: FMT_SP, topics: [{ k: "A", n: "Ethics, Tax Planning and Administration", w: 15 }, { k: "B", n: "Income Tax and NIC for Individuals and Owner-Managed Businesses", w: 20 }, { k: "C", n: "Chargeable Gains and Inheritance Tax Planning", w: 20 }, { k: "D", n: "Corporation Tax and Groups", w: 20 }, { k: "E", n: "Overseas Aspects and Residence", w: 10 }, { k: "F", n: "VAT, Stamp Taxes and Wider Reliefs", w: 15 }] }
+      ] }
+    ]
+  },
   cis: { name: "CIS", full: "Chartered Institute of Stockbrokers", levels: [] },
-  cibn: { name: "CIBN", full: "Chartered Institute of Bankers of Nigeria", levels: [] },
-  anan: { name: "ANAN", full: "Association of National Accountants of Nigeria", levels: [] }
+  cibn: { name: "CIBN", full: "Chartered Institute of Bankers of Nigeria", levels: [] }
 };
 
 /* ---------------- helpers ---------------- */
@@ -77,6 +130,7 @@ function fmt(s) { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600)
 function lsGet(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
 function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } }
 function lsDel(k) { try { localStorage.removeItem(k); } catch (e) { /* ignore */ } }
+function dur(m) { const h = Math.floor(m / 60), r = m % 60; return h + (h === 1 ? " hour" : " hours") + (r ? " " + r + " minutes" : ""); }
 function pct(a, b) { return b ? Math.round((a / b) * 100) : 0; }
 
 const CSS = `
@@ -175,6 +229,7 @@ function boot() {
   const BODY = mount.dataset.body || "ican";
   const MODE = mount.dataset.mode || "";
   const B = BODIES[BODY];
+  const PASSLBL = B.official === false ? "practice benchmark" : "pass mark";
   const stl = document.createElement("style"); stl.textContent = CSS; document.head.appendChild(stl);
   clear(mount);
   const root = el("div"); root.id = "wz"; mount.appendChild(root);
@@ -353,7 +408,7 @@ function boot() {
 
   function stop() { if (timer) { clearInterval(timer); timer = null; } }
   function top() { try { mount.scrollIntoView({ block: "start" }); } catch (e) { /* ignore */ } }
-  const KIND = { drill: "Topic drill", secA: "Section A mock", errlog: "Error log practice", written: "Written practice", sim: "Full paper simulator" };
+  const KIND = { drill: "Topic drill", otest: "Full objective test", secA: "Section A mock", errlog: "Error log practice", written: "Written practice", sim: "Full paper simulator" };
   const L = ["A", "B", "C", "D"];
 
   /* ---------- home ---------- */
@@ -367,10 +422,10 @@ function boot() {
     }
     root.appendChild(hd("h2", B.name + " exam practice"));
     if (!liveLevels.length) {
-      root.appendChild(el("p", null, B.full + " practice is coming soon. ICAN practice is available now."));
+      root.appendChild(el("p", null, B.full + " practice is coming soon. See the exam prep hub for the bodies that are open now."));
       return;
     }
-    root.appendChild(el("p", "note", B.full + ". Original practice questions arranged by the published syllabus topics and weightings."));
+    root.appendChild(el("p", "note", B.full + (B.topicNote || ". Original practice questions arranged by the published syllabus topics and weightings.")));
     const mine = prog.attempts.filter((a) => a.body === BODY);
     const m = mine.filter((a) => a.type === "mcq");
     const avg = m.length ? Math.round(m.reduce((s, a) => s + pct(a.correct, a.n), 0) / m.length) : null;
@@ -383,12 +438,12 @@ function boot() {
       const g = el("div", "grid");
       lv.papers.forEach((p) => {
         if (lv.live) {
-          const c = el("button", "card"); c.type = "button"; c.appendChild(el("span", "cn", p.name)); c.appendChild(el("span", "cm", p.fmt.kind === "case" ? "Pre-seen case study: one report, 4 hours" : p.fmt.kind === "skills" ? "7 written questions: 1 compulsory + 4 chosen" : p.fmt.mcq + " MCQs + " + p.fmt.written + " written questions (answer " + p.fmt.choose + ")")); c.onclick = () => paperScreen(p.id); g.appendChild(c);
+          const c = el("button", "card"); c.type = "button"; c.appendChild(el("span", "cn", p.name)); c.appendChild(el("span", "cm", p.fmt.kind === "case" ? (p.fmt.card || "Pre-seen case study: one report, " + dur(p.fmt.minutes)) : p.fmt.kind === "ot" ? p.fmt.mcq + " objective test questions, " + (p.fmt.minutes / 60) + " hours" : p.fmt.kind === "as" ? p.fmt.mcq + " MCQs + " + p.fmt.written + " written questions, " + (p.fmt.minutes / 60) + " hours" : p.fmt.kind === "skills" ? (p.fmt.secs.length === 3 ? "7 written questions: 1 compulsory + 4 chosen" : p.fmt.written + " compulsory written questions, " + (p.fmt.minutes / 60) + " hours") : p.fmt.mcq + " MCQs + " + p.fmt.written + " written questions (answer " + p.fmt.choose + ")")); c.onclick = () => paperScreen(p.id); g.appendChild(c);
         } else { const c = el("div", "card off"); c.appendChild(el("span", "cn", p.name)); c.appendChild(el("span", "cm", "Coming soon")); g.appendChild(c); }
       });
       root.appendChild(g);
     });
-    root.appendChild(el("p", "note", "Pass mark for each ICAN paper is " + B.pass + "%. Practice results here do not predict exam results."));
+    root.appendChild(el("p", "note", (B.official === false ? "Practice benchmark for each paper is " + B.pass + "%. Please check the official pass mark with " + B.name + ". " : "Pass mark for each " + B.name + " paper is " + B.pass + "%. ") + "Practice results here do not predict exam results."));
     if (MODE !== "admin") top();
   }
 
@@ -406,9 +461,13 @@ function boot() {
     const M = mcqs(bank.items), W = writs(bank.items), f = P.fmt;
     if (f.kind === "skills") { skillsScreen(pid, P, bank, W); return; }
     if (f.kind === "case") { caseScreen(pid, P, bank, W); return; }
+    const OT = f.kind === "ot";
     if (bank.source === "sample") root.appendChild(msg("You are seeing the starter sample set. The full question bank loads once it is published."));
     if (bank.source === "none") root.appendChild(msg("Questions could not be loaded. Check your connection and try again."));
-    root.appendChild(el("p", null, "Real exam format: Section A has " + f.mcq + " multiple-choice questions (" + f.mcq + " marks). Section B has " + f.written + " questions of " + f.wmarks + " marks each; you answer " + f.choose + ". Time: " + Math.floor(f.minutes / 60) + " hours plus " + f.reading + " minutes' reading time. Pass mark " + B.pass + "%."));
+    const AS = f.kind === "as";
+    if (AS) root.appendChild(el("p", null, (B.official === false ? "Practice format (modelled on a common layout, not the official " + B.name + " format): " : "Real exam format: ") + "Section A has " + f.mcq + " multiple-choice questions of " + f.mmark + " marks each (" + (f.mcq * f.mmark) + " marks). Section B has " + f.written + " written questions of " + f.wmix.join(", ") + " marks (" + f.bmax + " marks), all compulsory. Time: " + Math.floor(f.minutes / 60) + " hours plus " + f.reading + " minutes' reading time. " + (B.official === false ? "Practice benchmark " : "Pass mark ") + B.pass + "%."));
+    else if (OT) root.appendChild(el("p", null, (B.official === false ? "Practice format (modelled on a common layout, not the official " + B.name + " format): " : "Real exam format: ") + f.mcq + " objective test questions in " + (f.minutes / 60) + " hours, all multiple choice. " + (B.official === false ? "Practice benchmark " : "Pass mark ") + B.pass + "%."));
+    else root.appendChild(el("p", null, (B.official === false ? "Practice format (modelled on a common layout, not the official " + B.name + " format): Section A has " : "Real exam format: Section A has ") + f.mcq + " multiple-choice questions (" + f.mcq + " marks). Section B has " + f.written + " questions of " + f.wmarks + " marks each; you answer " + f.choose + ". Time: " + Math.floor(f.minutes / 60) + " hours plus " + f.reading + " minutes' reading time. " + (B.official === false ? "Practice benchmark " : "Pass mark ") + B.pass + "%."));
     const ts = topicStats(pid), tb = el("table"); const hr = el("tr");
     ["Topic", "Weight", "MCQs here", "Your accuracy"].forEach((h) => hr.appendChild(el("th", null, h))); tb.appendChild(hr);
     P.topics.forEach((t) => { const r = el("tr"); const s = ts[t.k]; [t.k + ". " + t.n, t.w + "%", String(M.filter((q) => q.topic === t.k).length), s ? pct(s[0], s[1]) + "% (" + s[0] + "/" + s[1] + ")" : "-"].forEach((x) => r.appendChild(el("td", null, x))); tb.appendChild(r); });
@@ -426,12 +485,13 @@ function boot() {
     root.appendChild(ra);
 
     // section A mock
-    root.appendChild(hd("h3", "2. Section A mock (timed)", 3));
-    const nA = Math.min(f.mcq, M.length), mins = Math.round(nA * (f.minutes / 100));
+    root.appendChild(hd("h3", OT ? "2. Full objective test (timed)" : "2. Section A mock (timed)", 3));
+    const nA = Math.min(f.mcq, M.length), mins = OT ? Math.round(nA * (f.minutes / f.mcq)) : Math.round(nA * (f.minutes / 100) * (f.mmark || 1));
     root.appendChild(el("p", "note", nA < f.mcq ? "Only " + M.length + " questions are available so far, so this mock has " + nA + " (guide time " + mins + " minutes)." : f.mcq + " questions chosen by syllabus weighting. Guide time " + mins + " minutes (the same pace as the real paper). No feedback until you submit."));
-    const ma = el("div", "acts"); const bA = btn("Start Section A mock", "b3", () => startMcq("secA", pid, pickWeighted(M, P, nA), "mock", mins * 60)); bA.disabled = nA < 5; ma.appendChild(bA); root.appendChild(ma);
+    const ma = el("div", "acts"); const bA = btn(OT ? "Start the full objective test" : "Start Section A mock", "b3", () => startMcq(OT ? "otest" : "secA", pid, pickWeighted(M, P, nA), "mock", mins * 60)); bA.disabled = nA < 5; ma.appendChild(bA); root.appendChild(ma);
 
     // written
+    if (!OT) {
     root.appendChild(hd("h3", "3. Written practice (Section B style)", 3));
     root.appendChild(el("p", "note", "Write your answer, then reveal the marking guide and mark yourself honestly, point by point."));
     if (!W.length) root.appendChild(el("p", "note", "No written questions yet for this paper."));
@@ -442,13 +502,14 @@ function boot() {
 
     // simulator
     root.appendChild(hd("h3", "4. Full paper simulator", 3));
-    const can = M.length >= f.mcq && W.length >= f.written;
-    root.appendChild(el("p", "note", can ? "Section A and Section B in one sitting: " + f.reading + " minutes' reading time, then " + Math.floor(f.minutes / 60) + " hours. Choose " + f.choose + " of " + f.written + " written questions. Written answers are self-marked at the end." : "Unlocks when this paper has at least " + f.mcq + " multiple-choice and " + f.written + " written questions. Now: " + M.length + " and " + W.length + "."));
+    const can = M.length >= f.mcq && (f.wmix ? !!pickWritten(W, f) : W.length >= f.written);
+    root.appendChild(el("p", "note", can ? "Section A and Section B in one sitting: " + f.reading + " minutes' reading time, then " + Math.floor(f.minutes / 60) + " hours. " + (AS ? "Answer all " + f.written + " written questions (" + f.wmix.join(", ") + " marks)." : "Choose " + f.choose + " of " + f.written + " written questions.") + " Written answers are self-marked at the end." : "Unlocks when this paper has at least " + f.mcq + " multiple-choice questions and enough written questions" + (AS ? " (at least one of " + Math.max.apply(null, f.wmix) + " marks and two of " + Math.min.apply(null, f.wmix) + " marks)" : " (" + f.written + ")") + ". Now: " + M.length + " and " + W.length + "."));
     const sa = el("div", "acts"); const sb = btn("Start the simulator", "b3", () => startSim(pid, M, W)); sb.disabled = !can; sa.appendChild(sb); root.appendChild(sa);
+    }
 
     // error log
     const myErr = Object.keys(prog.errors).filter((id) => M.some((q) => q.id === id));
-    root.appendChild(hd("h3", "5. My error log", 3));
+    root.appendChild(hd("h3", (OT ? "3" : "5") + ". My error log", 3));
     root.appendChild(el("p", "note", myErr.length ? myErr.length + " question(s) you got wrong are waiting. Get each one right twice in a row to clear it." : "Questions you get wrong are collected here for revision."));
     const ea = el("div", "acts"); const eb = btn("Practise my errors", "b3", () => startMcq("errlog", pid, shuffle(M.filter((q) => prog.errors[q.id])).slice(0, 20), "practice", 0)); eb.disabled = !myErr.length; ea.appendChild(eb); root.appendChild(ea);
     top();
@@ -535,7 +596,7 @@ function boot() {
     clear(root); root.appendChild(authBar()); const s = sess, P = paperById(s.paper), p = pct(R.correct, R.n);
     root.appendChild(hd("h2", R.timeUp ? "Time is up. Here are your results" : "Your results"));
     const sc = el("div", "score"); sc.appendChild(el("div", "big", p + "%")); const d = el("div", "sd"); d.appendChild(el("b", null, R.correct + " of " + R.n + " correct"));
-    d.appendChild(el("span", null, (R.n - R.correct - R.un) + " wrong · " + R.un + " unanswered · time " + fmt(s.used))); d.appendChild(el("span", null, p >= B.pass ? "At or above the " + B.pass + "% pass mark." : "Below the " + B.pass + "% pass mark. Review and try again.")); sc.appendChild(d); root.appendChild(sc);
+    d.appendChild(el("span", null, (R.n - R.correct - R.un) + " wrong · " + R.un + " unanswered · time " + fmt(s.used))); d.appendChild(el("span", null, p >= B.pass ? "At or above the " + B.pass + "% " + PASSLBL + "." : "Below the " + B.pass + "% " + PASSLBL + ". Review and try again.")); sc.appendChild(d); root.appendChild(sc);
     const ks = Object.keys(R.topics);
     if (ks.length > 1) { root.appendChild(hd("h3", "By topic", 3)); ks.sort().forEach((k) => { const t = R.topics[k], r = el("div", "tr"); r.appendChild(el("span", null, k + ". " + topicName(P, k))); const bar = el("span", "bar"), fi = el("i"); fi.style.width = pct(t[0], t[1]) + "%"; bar.appendChild(fi); r.appendChild(bar); r.appendChild(el("span", null, t[0] + "/" + t[1])); root.appendChild(r); }); }
     const acts = el("div", "acts");
@@ -571,7 +632,7 @@ function boot() {
     const f = P.fmt;
     if (bank.source === "sample") root.appendChild(msg("You are seeing the starter sample set. The full question bank loads once it is published."));
     if (bank.source === "none") root.appendChild(msg("Questions could not be loaded. Check your connection and try again."));
-    root.appendChild(el("p", null, "Real exam format: seven written questions. Section A is one compulsory 30-mark question. In Section B you answer two of three questions (20 marks each). In Section C you answer two of three questions (15 marks each). Time: " + Math.floor(f.minutes / 60) + " hours plus " + f.reading + " minutes' reading time. Pass mark " + B.pass + "%."));
+    root.appendChild(el("p", null, (B.official === false ? "Practice format (modelled on a common layout, not the official " + B.name + " format): " : "Real exam format: ") + (f.secs.length === 3 ? "seven written questions. Section A is one compulsory 30-mark question. In Section B you answer two of three questions (20 marks each). In Section C you answer two of three questions (15 marks each)." : f.secs.map((S) => "Section " + S.s + (S.choose === S.n ? (S.n === 1 ? " is one compulsory " + S.marks + "-mark question." : " has " + S.n + " compulsory questions of " + S.marks + " marks each.") : ": answer " + S.choose + " of " + S.n + " questions of " + S.marks + " marks each.")).join(" ")) + " Time: " + Math.floor(f.minutes / 60) + " hours plus " + f.reading + " minutes' reading time. " + (B.official === false ? "Practice benchmark " : "Pass mark ") + B.pass + "%."));
     const tb = el("table"), hr = el("tr"); ["Topic", "Weight", "Questions here", "Your best marks"].forEach((h) => hr.appendChild(el("th", null, h))); tb.appendChild(hr);
     P.topics.forEach((t) => {
       const qs = W.filter((q) => q.topic === t.k), done = qs.filter((q) => prog.written[q.id]);
@@ -593,7 +654,7 @@ function boot() {
     });
     root.appendChild(hd("h3", "2. Full paper simulator", 3));
     const have = f.secs.map((S) => W.filter((q) => q.sect === S.s).length), can = f.secs.every((S, i) => have[i] >= S.n);
-    root.appendChild(el("p", "note", can ? "All three sections in one sitting: " + f.reading + " minutes' reading time, then " + Math.floor(f.minutes / 60) + " hours. Answer Section A, two of three in Section B and two of three in Section C. Written answers are self-marked at the end." : "Unlocks when the paper has at least 1 Section A, 3 Section B and 3 Section C questions. Now: " + have.join(", ") + "."));
+    root.appendChild(el("p", "note", can ? "All sections in one sitting: " + f.reading + " minutes' reading time, then " + Math.floor(f.minutes / 60) + " hours. " + f.secs.map((S) => S.choose === S.n ? "Section " + S.s + " is compulsory." : "In Section " + S.s + " answer " + S.choose + " of " + S.n + ".").join(" ") + " Written answers are self-marked at the end." : "Unlocks when the paper has at least " + f.secs.map((S) => S.n + " Section " + S.s).join(", ") + " questions. Now: " + have.join(", ") + "."));
     const sa = el("div", "acts"); const sb = btn("Start the simulator", "b3", () => startSimSkills(pid, W)); sb.disabled = !can; sa.appendChild(sb); root.appendChild(sa);
     top();
   }
@@ -650,7 +711,7 @@ function boot() {
         record({ paper: pid, mode: "sim", type: "paper", n: 100, correct: tot, max: 100, secA: by.A, secB: by.B, secC: by.C, used: used });
         clear(root); root.appendChild(authBar()); view = { name: "result" };
         root.appendChild(hd("h2", "Your paper result")); const sc = el("div", "score"); sc.appendChild(el("div", "big", tot + "%")); const d = el("div", "sd");
-        d.appendChild(el("b", null, tot + " / 100")); d.appendChild(el("span", null, "Section A " + by.A + " / 30 · Section B " + by.B + " / 40 · Section C " + by.C + " / 30")); d.appendChild(el("span", null, tot >= B.pass ? "At or above the " + B.pass + "% pass mark (self-marked)." : "Below the " + B.pass + "% pass mark (self-marked)."));
+        d.appendChild(el("b", null, tot + " / 100")); d.appendChild(el("span", null, f.secs.map((S) => "Section " + S.s + " " + by[S.s] + " / " + (S.choose * S.marks)).join(" · "))); d.appendChild(el("span", null, tot >= B.pass ? "At or above the " + B.pass + "% " + PASSLBL + " (self-marked)." : "Below the " + B.pass + "% " + PASSLBL + " (self-marked)."));
         sc.appendChild(d); root.appendChild(sc);
         root.appendChild(el("p", "note", "Written marks are self-assessed, so treat this as a guide. Real markers may be stricter."));
         const ac = el("div", "acts"); ac.appendChild(btn("Back to " + P.name, "b3", () => paperScreen(pid))); ac.appendChild(btn("All papers", "b4", home)); root.appendChild(ac); top();
@@ -664,13 +725,13 @@ function boot() {
   function caseScreen(pid, P, bank, W) {
     if (bank.source === "sample") root.appendChild(msg("You are seeing the starter sample set. The full question bank loads once it is published."));
     if (bank.source === "none") root.appendChild(msg("Questions could not be loaded. Check your connection and try again."));
-    root.appendChild(el("p", null, "Real exam format: you study a pre-seen case beforehand, then at the start of the exam you receive the unseen requirements and write one report in 4 hours. Marks reward professional skills: using the information, structuring problems, judgement, conclusions and recommendations, integration, and good appendices. About 20% of the marks go to the executive summary and about 10% to ethical issues. Suggested timing: 1 hour reading and planning, 1 hour calculations, 2 hours drafting."));
-    root.appendChild(el("p", "note", "Practice cases are original and invented. They follow the style of the exam but are not ICAN cases."));
+    root.appendChild(el("p", null, (P.fmt.about ? (B.official === false ? "Practice format (modelled on the published style of the paper, not the official " + B.name + " format): " : "Real exam format: ") + P.fmt.about : null) || "Real exam format: you study a pre-seen case beforehand, then at the start of the exam you receive the unseen requirements and write one report in 4 hours. Marks reward professional skills: using the information, structuring problems, judgement, conclusions and recommendations, integration, and good appendices. About 20% of the marks go to the executive summary and about 10% to ethical issues. Suggested timing: 1 hour reading and planning, 1 hour calculations, 2 hours drafting."));
+    root.appendChild(el("p", "note", "Practice cases are original and invented. They follow the style of the exam but are not " + B.name + " cases."));
     if (!W.length) root.appendChild(el("p", "note", "No cases yet."));
     W.forEach((q) => {
       const c = el("div", "wq"); c.appendChild(el("b", null, q.title));
-      c.appendChild(el("div", "cm", q.marks + " marks · 4 hours" + (prog.written[q.id] ? " · best " + prog.written[q.id].s + "/" + prog.written[q.id].m : "")));
-      const a = el("div", "acts"); a.appendChild(btn("Read the pre-seen", "b4", () => openPreseen(pid, q))); a.appendChild(btn("Start the exam", "b3", () => openCase(pid, q))); c.appendChild(a); root.appendChild(c);
+      c.appendChild(el("div", "cm", q.marks + " marks · " + dur(P.fmt.minutes) + (prog.written[q.id] ? " · best " + prog.written[q.id].s + "/" + prog.written[q.id].m : "")));
+      const a = el("div", "acts"); a.appendChild(btn(P.fmt.about ? "Read the exhibits" : "Read the pre-seen", "b4", () => openPreseen(pid, q))); a.appendChild(btn("Start the exam", "b3", () => openCase(pid, q))); c.appendChild(a); root.appendChild(c);
     });
     top();
   }
@@ -685,21 +746,22 @@ function boot() {
     root.appendChild(hd("h2", q.title + ": pre-seen material"));
     root.appendChild(el("p", "note", "Read this before the exam and do your own analysis. In the real exam the pre-seen material is given back to you together with the unseen requirements."));
     root.appendChild(exhibits(q, false));
-    const a = el("div", "acts"); a.appendChild(btn("Start the exam (4 hours)", "b3", () => openCase(pid, q))); root.appendChild(a); top();
+    const a = el("div", "acts"); a.appendChild(btn("Start the exam (" + dur(paperById(pid).fmt.minutes) + ")", "b3", () => openCase(pid, q))); root.appendChild(a); top();
   }
   function openCase(pid, q) {
     view = { name: "written", pid: pid }; stop(); clear(root);
     root.appendChild(btn("← Back", "b4", () => { if (window.confirm("Leave the exam? Your draft stays saved on this device.")) paperScreen(pid); }));
     root.appendChild(hd("h2", q.title + ": exam"));
     q.review && root.appendChild(msg("This case is awaiting review by a subject tutor."));
-    const tm = el("div", "timer"); let used = 0; const total = 240 * 60;
+    const tm = el("div", "timer"); let used = 0; const total = paperById(pid).fmt.minutes * 60;
     function upd() { const left = total - used; tm.textContent = "Time left " + fmt(left); tm.className = "timer" + (left <= 600 ? " low" : ""); }
     upd(); root.appendChild(tm);
     timer = setInterval(() => { used++; upd(); if (used >= total) { stop(); window.alert("Time is up. Mark your report against the guide."); finish(); } }, 1000);
-    root.appendChild(el("p", "note", "Suggested: 1 hour reading and planning, 1 hour analysis and appendices, 2 hours drafting the report. Include an executive summary, your analysis, conclusions and recommendations, ethical issues, and appendices with workings."));
-    root.appendChild(hd("h3", "Pre-seen material", 3)); root.appendChild(exhibits(q, false));
-    root.appendChild(hd("h3", "Unseen requirements", 3)); const rq = el("p", "qtext", q.q); rq.style.whiteSpace = "pre-wrap"; root.appendChild(rq);
-    const lab = el("label", null, "Your report (saved on this device as you type)"); lab.style.fontWeight = "600"; lab.style.display = "block"; root.appendChild(lab);
+    const GEN = !!paperById(pid).fmt.about;
+    root.appendChild(el("p", "note", GEN ? "Answer every requirement. Plan for the first 15 to 20 minutes, show your workings, and give reasoned recommendations, not just descriptions." : "Suggested: 1 hour reading and planning, 1 hour analysis and appendices, 2 hours drafting the report. Include an executive summary, your analysis, conclusions and recommendations, ethical issues, and appendices with workings."));
+    root.appendChild(hd("h3", GEN ? "Case exhibits" : "Pre-seen material", 3)); root.appendChild(exhibits(q, false));
+    root.appendChild(hd("h3", GEN ? "Requirements" : "Unseen requirements", 3)); const rq = el("p", "qtext", q.q); rq.style.whiteSpace = "pre-wrap"; root.appendChild(rq);
+    const lab = el("label", null, GEN ? "Your answer (saved on this device as you type)" : "Your report (saved on this device as you type)"); lab.style.fontWeight = "600"; lab.style.display = "block"; root.appendChild(lab);
     const ta = el("textarea"); ta.style.minHeight = "420px"; ta.value = lsGet("wz_draft_" + q.id) || ""; ta.oninput = () => lsSet("wz_draft_" + q.id, ta.value); root.appendChild(ta);
     const area = el("div"); root.appendChild(area); const acts = el("div", "acts"); root.appendChild(acts);
     function finish() {
@@ -748,14 +810,20 @@ function boot() {
   }
 
   /* ---------- full paper simulator ---------- */
+  function pickWritten(W, f) {
+    if (!f.wmix) return shuffle(W).slice(0, f.written);
+    const pool = shuffle(W), out = [];
+    for (const m of f.wmix) { const i = pool.findIndex((q) => q.marks === m && out.indexOf(q) < 0); if (i < 0) return null; out.push(pool[i]); }
+    return out;
+  }
   function startSim(pid, M, W) {
     const P = paperById(pid), f = P.fmt;
-    const sim = { pid: pid, phase: "read", t: 0, secA: pickWeighted(M, P, f.mcq).map((q) => ({ q: q, perm: shuffle([0, 1, 2, 3]) })), ans: {}, wq: shuffle(W).slice(0, f.written), chosen: {}, draft: {} };
+    const sim = { pid: pid, phase: "read", t: 0, secA: pickWeighted(M, P, f.mcq).map((q) => ({ q: q, perm: shuffle([0, 1, 2, 3]) })), ans: {}, wq: pickWritten(W, f), chosen: {}, draft: {} };
     view = { name: "sim" }; stop(); clear(root);
     const head = el("div", "ehead"), info = el("div"); info.appendChild(el("b", null, B.name + " " + P.name + " - full paper")); const ph = el("span"); info.appendChild(ph); head.appendChild(info);
     const tmr = el("div", "timer"); head.appendChild(tmr); root.appendChild(head);
     const bar = el("div", "acts"); const skip = btn("Skip reading time and start writing", "b4", () => { sim.phase = "write"; sim.t = 0; lock(); upd(); }); bar.appendChild(skip); root.appendChild(bar);
-    const tabs = el("div", "tabs"); const tA = el("button", "fl", "Section A (" + f.mcq + " MCQs)"), tB = el("button", "fl", "Section B (answer " + f.choose + " of " + f.written + ")"); [tA, tB].forEach((b) => { b.type = "button"; tabs.appendChild(b); }); root.appendChild(tabs);
+    const tabs = el("div", "tabs"); const tA = el("button", "fl", "Section A (" + f.mcq + " MCQs)"), tB = el("button", "fl", f.wmix ? "Section B (" + f.bmax + " marks, answer all)" : "Section B (answer " + f.choose + " of " + f.written + ")"); [tA, tB].forEach((b) => { b.type = "button"; tabs.appendChild(b); }); root.appendChild(tabs);
     const pA = el("div"), pB = el("div"); root.appendChild(pA); root.appendChild(pB);
     function show(w) { pA.style.display = w === "A" ? "" : "none"; pB.style.display = w === "B" ? "" : "none"; tA.setAttribute("aria-pressed", w === "A" ? "true" : "false"); tB.setAttribute("aria-pressed", w === "B" ? "true" : "false"); }
     tA.onclick = () => show("A"); tB.onclick = () => show("B");
@@ -784,7 +852,7 @@ function boot() {
       let a = 0; sim.secA.forEach((Q, k) => { if (sim.ans[k] === Q.q.a) a++; });
       const chosen = sim.wq.map((q, k) => ({ q: q, k: k })).filter((x) => sim.chosen[x.k]);
       root.appendChild(hd("h2", "Mark your written answers"));
-      root.appendChild(el("p", null, "Section A is marked automatically: " + a + " / " + f.mcq + ". Now mark each written answer against its guide."));
+      root.appendChild(el("p", null, "Section A is marked automatically: " + a + " / " + f.mcq + (f.mmark ? " (" + (a * f.mmark) + " / " + (f.mcq * f.mmark) + " marks)" : "") + ". Now mark each written answer against its guide."));
       const ms = [];
       if (!chosen.length) root.appendChild(el("p", "note", "You did not choose any written questions."));
       chosen.forEach((x) => {
@@ -793,11 +861,11 @@ function boot() {
         const m = markUI(x.q); ms.push(m); c.appendChild(m.node); root.appendChild(c);
       });
       root.appendChild(btn("Finish and see my result", "b3", () => {
-        const b = ms.reduce((s, m) => s + m.total(), 0), tot = a + b, used = sim.t + (sim.phase === "write" ? f.reading * 60 : 0);
-        record({ paper: pid, mode: "sim", type: "paper", n: 100, correct: tot, max: 100, secA: a, secB: b, used: used });
+        const b = ms.reduce((s, m) => s + m.total(), 0), am = a * (f.mmark || 1), tot = am + b, used = sim.t + (sim.phase === "write" ? f.reading * 60 : 0);
+        record({ paper: pid, mode: "sim", type: "paper", n: 100, correct: tot, max: 100, secA: am, secB: b, used: used });
         clear(root); root.appendChild(authBar()); view = { name: "result" };
         root.appendChild(hd("h2", "Your paper result")); const sc = el("div", "score"); sc.appendChild(el("div", "big", tot + "%")); const d = el("div", "sd");
-        d.appendChild(el("b", null, tot + " / 100")); d.appendChild(el("span", null, "Section A " + a + " / " + f.mcq + " · Section B " + b + " / " + (f.choose * f.wmarks))); d.appendChild(el("span", null, tot >= B.pass ? "At or above the " + B.pass + "% pass mark (self-marked)." : "Below the " + B.pass + "% pass mark (self-marked)."));
+        d.appendChild(el("b", null, tot + " / 100")); d.appendChild(el("span", null, "Section A " + am + " / " + (f.mcq * (f.mmark || 1)) + " · Section B " + b + " / " + (f.bmax || f.choose * f.wmarks))); d.appendChild(el("span", null, tot >= B.pass ? "At or above the " + B.pass + "% " + PASSLBL + " (self-marked)." : "Below the " + B.pass + "% " + PASSLBL + " (self-marked)."));
         sc.appendChild(d); root.appendChild(sc);
         root.appendChild(el("p", "note", "Written marks are self-assessed, so treat this as a guide. Real markers may be stricter."));
         const ac = el("div", "acts"); ac.appendChild(btn("Back to " + P.name, "b3", () => paperScreen(pid))); ac.appendChild(btn("All papers", "b4", home)); root.appendChild(ac); top();
@@ -821,9 +889,11 @@ function boot() {
         if (q.type !== "written") errs.push(w + "Case Study papers have written cases only");
         else { if (q.marks !== 100) errs.push(w + "a case carries 100 marks"); if (!Array.isArray(q.exhibits) || !q.exhibits.length) errs.push(w + "needs a list of exhibits"); else if (q.exhibits.some((x) => !x || typeof x.t !== "string" || typeof x.x !== "string")) errs.push(w + "each exhibit needs t (title) and x (text)"); }
       }
+      if (P.fmt && P.fmt.kind === "as" && q.type === "written" && P.fmt.wmix.indexOf(q.marks) < 0) errs.push(w + "written questions carry " + P.fmt.wmix.join(" or ") + " marks");
+      if (P.fmt && P.fmt.kind === "ot" && q.type !== "mcq") errs.push(w + "objective test papers have multiple-choice questions only");
       if (P.fmt && P.fmt.kind === "skills") {
         if (q.type !== "written") errs.push(w + "Skills papers have written questions only");
-        else { const S = P.fmt.secs.find((z) => z.s === q.sect); if (!S) errs.push(w + "sect must be A, B or C"); else if (q.marks !== S.marks) errs.push(w + "Section " + q.sect + " questions carry " + S.marks + " marks"); }
+        else { const S = P.fmt.secs.find((z) => z.s === q.sect); if (!S) errs.push(w + "sect must be one of " + P.fmt.secs.map((z) => z.s).join(", ")); else if (q.marks !== S.marks) errs.push(w + "Section " + q.sect + " questions carry " + S.marks + " marks"); }
       }
       if (q.type === "mcq") {
         if (typeof q.q !== "string" || !q.q) errs.push(w + "missing question text");

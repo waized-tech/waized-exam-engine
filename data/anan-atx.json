@@ -1,0 +1,882 @@
+[
+ {
+  "id": "anan-atx-m001",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "A",
+  "q": "Which of the following is an example of tax evasion rather than tax avoidance?",
+  "o": [
+   "Timing the purchase of qualifying plant so that allowances fall in a year with higher profits",
+   "Financing a project with a loan rather than equity because loan interest is deductible",
+   "Banking part of the sales in an unrecorded account and leaving them out of the tax return",
+   "Locating a new factory in a zone where the law offers a stated incentive"
+  ],
+  "a": 2,
+  "e": "Evasion is the deliberate concealment or misstatement of facts to reduce tax, and it is illegal. Avoidance uses the rules as written (even if the result was not intended) to reduce tax lawfully. Omitting sales is concealment.",
+  "trap": "Legitimate planning relies on disclosed transactions with commercial substance.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m002",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "A",
+  "q": "How does a tax audit differ from a tax investigation?",
+  "o": [
+   "They are the same process under two names",
+   "An audit is limited to individuals and an investigation to companies",
+   "An audit is conducted only by the taxpayer own accountants",
+   "An audit is a routine verification of records for compliance, whereas an investigation normally follows suspicion of serious non-compliance such as fraud and may lead to prosecution"
+  ],
+  "a": 3,
+  "e": "Audits check the accuracy of returns and records, often chosen on risk criteria. Investigations are targeted at suspected evasion or fraud and have wider powers and consequences.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m003",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "A",
+  "q": "Assume interest on late-paid tax is charged at 1.5% per month (simple) on the unpaid tax for each month late, and a fixed penalty of ₦50,000 applies for a late return. Tax of ₦8,000,000 is paid four months late and the return was also late. What is the total interest and penalty?",
+  "o": [
+   "₦480,000",
+   "₦8,530,000",
+   "₦50,000",
+   "₦530,000"
+  ],
+  "a": 3,
+  "e": "Interest = 8,000,000 x 1.5% x 4 = 480,000. Add the fixed penalty of 50,000: 530,000. The tax itself is separate.",
+  "trap": "The question asks for the additional amount only, not tax plus additions.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m004",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "A",
+  "q": "A company disagrees with an additional assessment raised by the tax authority. Described in general terms, what is the normal sequence of steps?",
+  "o": [
+   "Pay nothing and ignore the assessment",
+   "Write an objection to the tax authority within the allowed time, then appeal to the tax tribunal if unresolved, then to the courts on further appeal",
+   "Appeal directly to the court before any objection",
+   "Ask the tax authority to cancel the assessment orally"
+  ],
+  "a": 1,
+  "e": "The usual process is a written objection stating the grounds, a review by the authority, then an appeal to the independent tax appeal tribunal, and, on points of law, to the courts. Time limits apply at each stage.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m005",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "B",
+  "q": "Assume depreciation, political donations and general provisions are not deductible, and interest income and the profit on a vehicle disposal are not trading income. Accounting profit is ₦60m after charging depreciation ₦12m, a political donation ₦3m and a general provision ₦5m, and after crediting interest income ₦4m and a vehicle disposal profit ₦2m. Capital allowances are ₦15m. What is the assessable trading profit?",
+  "o": [
+   "₦59m",
+   "₦65m",
+   "₦74m",
+   "₦89m"
+  ],
+  "a": 0,
+  "e": "60 + 12 + 3 + 5 = 80; less 4 and 2 = 74 adjusted profit; less capital allowances 15 = 59.",
+  "trap": "₦74m forgets the capital allowances.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m006",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "B",
+  "q": "Assume plant costing ₦20m qualifies for an initial allowance of 25% of cost and an annual allowance of 15% of cost, both given in the year of purchase; each later year gives 15% of cost until the cost is fully relieved. What is the tax written down value after two years?",
+  "o": [
+   "₦12m",
+   "₦8m",
+   "₦5m",
+   "₦9m"
+  ],
+  "a": 3,
+  "e": "Year 1: 5m + 3m = 8m, leaving 12m. Year 2: 3m, leaving 9m.",
+  "trap": "The initial allowance is given only once.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m007",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "B",
+  "q": "Assume trading losses may be carried forward, but the relief in any year is limited to 50% of that year assessable profit, and income tax is 30%. Assessable profit before loss relief is ₦50m and the loss brought forward is ₦30m. What is the tax payable?",
+  "o": [
+   "₦6.0m",
+   "₦7.5m",
+   "₦15.0m",
+   "₦4.5m"
+  ],
+  "a": 1,
+  "e": "The limit is 50% x 50 = 25m, which is less than the loss of 30m. Taxable profit is 50 - 25 = 25m; tax = 25 x 30% = 7.5m. The remaining 5m of loss is carried forward.",
+  "trap": "Using the full loss gives ₦6.0m.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m008",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "B",
+  "q": "Assume that where income tax on assessable profit is lower than a minimum tax of 0.5% of gross turnover, the minimum tax is payable instead. A company has assessable profit of ₦4m, income tax of 30% and turnover of ₦900m. What is the tax payable?",
+  "o": [
+   "₦1.2m",
+   "₦4.5m",
+   "₦3.3m",
+   "₦5.7m"
+  ],
+  "a": 1,
+  "e": "Income tax is 4 x 30% = 1.2m. Minimum tax is 900 x 0.5% = 4.5m, which is higher, so 4.5m is payable.",
+  "trap": "The two amounts are not added together.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m009",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "B",
+  "q": "Assume expenses are deductible only if wholly, exclusively and necessarily incurred in earning the profits and not of a capital nature. Which of the following is NOT deductible?",
+  "o": [
+   "Legal fees for collecting trade debts",
+   "Legal fees on buying freehold land for a new warehouse",
+   "Repairs to existing machinery",
+   "Salaries of factory supervisors"
+  ],
+  "a": 1,
+  "e": "Legal costs of acquiring a capital asset form part of its cost and are not deductible; they may qualify for allowance or form part of a gain.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m010",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "B",
+  "q": "Assume income tax is 30% of assessable profit and a special levy of 4% of assessable profit is also payable. Withholding tax credits of ₦16m may be set only against income tax, with any excess carried forward. Assessable profit is ₦50m. What total is payable now?",
+  "o": [
+   "₦1.0m",
+   "₦15.0m",
+   "₦2.0m",
+   "₦17.0m"
+  ],
+  "a": 2,
+  "e": "Income tax = 50 x 30% = 15m, fully covered by the 16m credit (1m excess carried forward). The levy = 50 x 4% = 2m cannot be offset against the credit, so 2m is payable.",
+  "trap": "Netting the credit against the total (17 - 16 = 1m) ignores the restriction.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m011",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "C",
+  "q": "Assume personal income tax bands: first ₦800,000 at 0%, next ₦2,200,000 at 15%, next ₦9,000,000 at 18%, above that at 21%. What is the tax on chargeable income of ₦5,000,000?",
+  "o": [
+   "₦690,000",
+   "₦750,000",
+   "₦900,000",
+   "₦1,050,000"
+  ],
+  "a": 0,
+  "e": "0 on the first 800,000; 15% x 2,200,000 = 330,000; 18% x (5,000,000 - 3,000,000) = 360,000. Total 690,000.",
+  "trap": "Applying one band to the whole amount is wrong.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m012",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "C",
+  "q": "Assume pension contributions of 8% of gross salary are deductible, and rent relief is 20% of rent paid capped at ₦500,000. An employee earns ₦6,000,000 and pays rent of ₦900,000. What is the chargeable income?",
+  "o": [
+   "₦5,520,000",
+   "₦4,620,000",
+   "₦5,340,000",
+   "₦5,100,000"
+  ],
+  "a": 2,
+  "e": "Pension 8% x 6,000,000 = 480,000. Rent relief = 20% x 900,000 = 180,000 (below the cap). Chargeable = 6,000,000 - 480,000 - 180,000 = 5,340,000.",
+  "trap": "Deducting the full rent gives 4,620,000.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m013",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "C",
+  "q": "Assume bank interest is taxed with 10% withholding tax (WHT) deducted at source and creditable against the individual tax liability. An individual received ₦900,000 net. What WHT credit is available?",
+  "o": [
+   "₦90,000",
+   "₦10,000",
+   "₦1,000,000",
+   "₦100,000"
+  ],
+  "a": 3,
+  "e": "Net 900,000 is 90% of gross, so gross = 1,000,000 and WHT = 100,000.",
+  "trap": "10% of the net amount (90,000) is the common error.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m014",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "C",
+  "q": "Assume partners A and B share profits after a salary of ₦2m to B and interest of 10% on capital (A ₦10m, B ₦5m), then 3:2. Partnership profit is ₦20m. What is A total share of profit?",
+  "o": [
+   "₦9.9m",
+   "₦12.0m",
+   "₦10.9m",
+   "₦11.5m"
+  ],
+  "a": 2,
+  "e": "Interest: A 1.0m, B 0.5m. Residual = 20 - 2 - 1.5 = 16.5m, shared 3:2: A 9.9m, B 6.6m. A total = 1.0 + 9.9 = 10.9m.",
+  "trap": "Dividing the whole ₦20m 3:2 gives 12.0m.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m015",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "C",
+  "q": "Assume benefits in kind are taxed at cost to the employer, except an employer car which is taxed at 5% of its cost each year. An employer pays ₦3m housing rent for an employee and provides a car that cost ₦14m. What is the total taxable benefit?",
+  "o": [
+   "₦3,000,000",
+   "₦17,000,000",
+   "₦3,700,000",
+   "₦700,000"
+  ],
+  "a": 2,
+  "e": "Housing 3,000,000 + car 5% x 14,000,000 = 700,000 gives 3,700,000.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m016",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "D",
+  "q": "Assume VAT is 7%. A business has standard-rated sales of ₦35m, zero-rated sales of ₦10m and exempt sales of ₦5m (all VAT-exclusive). Input VAT of ₦2.1m relates to standard and zero-rated supplies and ₦0.2m to exempt supplies. What is the VAT payable?",
+  "o": [
+   "₦150,000",
+   "₦2,450,000",
+   "₦550,000",
+   "₦350,000"
+  ],
+  "a": 3,
+  "e": "Output VAT = 35m x 7% = 2.45m. Recoverable input VAT = 2.1m (input tied to exempt supplies is not recoverable). Payable = 2.45 - 2.1 = 0.35m.",
+  "trap": "Deducting the exempt input VAT too gives 150,000.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m017",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "D",
+  "q": "Assume VAT at 7%. A VAT-inclusive price of ₦5,350,000 is charged for standard-rated goods. What is the VAT content?",
+  "o": [
+   "₦374,500",
+   "₦350,000",
+   "₦5,000,000",
+   "₦535,000"
+  ],
+  "a": 1,
+  "e": "VAT-exclusive price = 5,350,000 / 1.07 = 5,000,000, so VAT = 350,000 (equivalent to 7/107 of the inclusive price).",
+  "trap": "Taking 7% of the inclusive price gives 374,500, which overstates VAT.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m018",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "D",
+  "q": "Assume chargeable gains are taxed at 20%. An asset costing ₦30m, enhanced by ₦5m, is sold for ₦80m with selling costs of ₦2m. What is the tax on the gain?",
+  "o": [
+   "₦9.0m",
+   "₦8.6m",
+   "₦10.0m",
+   "₦9.6m"
+  ],
+  "a": 1,
+  "e": "Gain = 80 - 2 - 30 - 5 = 43m. Tax = 43 x 20% = 8.6m.",
+  "trap": "Leaving out the enhancement or selling cost overstates the gain.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m019",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "D",
+  "q": "Assume rollover relief defers the gain to the extent that sale proceeds are reinvested in qualifying assets, so the gain chargeable now is the lower of the gain and the proceeds not reinvested. An asset is sold for ₦80m, giving a gain of ₦43m, and ₦74m is reinvested. What gain is chargeable now?",
+  "o": [
+   "₦37m",
+   "₦43m",
+   "₦74m",
+   "₦6m"
+  ],
+  "a": 3,
+  "e": "Proceeds not reinvested = 80 - 74 = 6m, lower than the gain of 43m. So 6m is chargeable and 37m deferred.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m020",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "D",
+  "q": "Assume taxable supplies include zero-rated supplies, and input VAT on shared overheads is recoverable in proportion to taxable supplies. Standard-rated supplies are ₦40m, zero-rated ₦30m and exempt ₦30m. Overhead input VAT is ₦4m. How much is recoverable?",
+  "o": [
+   "₦2.8m",
+   "₦4.0m",
+   "₦1.2m",
+   "₦3.2m"
+  ],
+  "a": 0,
+  "e": "Taxable proportion = (40 + 30) / 100 = 70%. Recoverable = 4 x 70% = 2.8m.",
+  "trap": "Treating zero-rated supplies as exempt would give 1.6m.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m021",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "E",
+  "q": "Assume a company is resident if it is incorporated in the country or if its central management and control are exercised there. A company incorporated abroad has directors who meet in Lagos and take all key decisions. What is its status?",
+  "o": [
+   "Non-resident because it is incorporated abroad",
+   "Non-resident because it has no branch",
+   "Resident under the control test, and dual residence may arise, to be resolved under any applicable treaty",
+   "Resident only if it pays dividends in Nigeria"
+  ],
+  "a": 2,
+  "e": "The place where central management and control is exercised creates residence under the stated rule. Dual residence may follow, and a treaty tie-breaker normally decides.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m022",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "E",
+  "q": "Assume credit relief is limited to the lower of foreign tax paid and domestic tax on that foreign income, and the domestic rate is 30%. A company earns ₦40m abroad, taxed there at 12%. What additional domestic tax is payable?",
+  "o": [
+   "₦12.0m",
+   "₦4.8m",
+   "₦7.2m",
+   "₦0"
+  ],
+  "a": 2,
+  "e": "Domestic tax on the income = 12m; foreign tax = 4.8m, which is lower, so credit is 4.8m. Additional domestic tax = 12 - 4.8 = 7.2m.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m023",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "E",
+  "q": "Assume WHT of 10% applies to fees paid to a non-resident. A company agrees to pay a non-resident a net fee of ₦27m after WHT (the fee is grossed up). What WHT must it remit?",
+  "o": [
+   "₦2.7m",
+   "₦3.0m",
+   "₦27.0m",
+   "₦30.0m"
+  ],
+  "a": 1,
+  "e": "Net = 90% of gross, so gross = 27 / 0.9 = 30m and WHT = 3m.",
+  "trap": "Taking 10% of the net amount gives 2.7m and under-deducts.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m024",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "E",
+  "q": "Assume a Nigerian subsidiary sells 50,000 units to its foreign parent at ₦800 per unit. Comparable independent sales are at ₦1,000 per unit. By how much should taxable profit be increased under the arm length principle?",
+  "o": [
+   "₦10,000,000",
+   "₦3,000,000",
+   "₦40,000,000",
+   "₦50,000,000"
+  ],
+  "a": 0,
+  "e": "Adjustment = (1,000 - 800) x 50,000 = 10,000,000, as the comparable uncontrolled price indicates the arm length price.",
+  "trap": "The tax effect (at 30%, 3,000,000) is not the profit adjustment.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m025",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "E",
+  "q": "A distributor buys finished goods from its foreign parent and resells them to independent retailers without adding value. Which transfer pricing method is normally the most suitable?",
+  "o": [
+   "Cost plus method",
+   "Profit split method",
+   "Resale price method",
+   "Net asset method"
+  ],
+  "a": 2,
+  "e": "The resale price method starts from the price to independent customers and deducts an arm length gross margin; it suits distributors with no further processing.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m026",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "F",
+  "q": "Assume chargeable profit equals revenue less royalty, operating costs and capital allowances, and tax is 50%. Revenue is ₦500m, royalty is 12% of revenue, operating costs ₦170m and capital allowances ₦90m. What is the tax?",
+  "o": [
+   "₦90m",
+   "₦120m",
+   "₦135m",
+   "₦250m"
+  ],
+  "a": 0,
+  "e": "Royalty = 60m. Chargeable profit = 500 - 60 - 170 - 90 = 180m; tax = 90m.",
+  "trap": "Ignoring allowances gives 135m.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m027",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "F",
+  "q": "Assume each licence area is ring-fenced, so losses cannot be set against profits of another area. Tax is 50%. Block A has a chargeable profit of ₦100m and Block B a loss of ₦40m. What tax is payable?",
+  "o": [
+   "₦30m",
+   "₦50m",
+   "₦20m",
+   "₦80m"
+  ],
+  "a": 1,
+  "e": "No offset is allowed, so tax = 50% x 100 = 50m. Without ring-fencing it would be 50% x 60 = 30m. The loss is carried forward against Block B future profits.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-m028",
+  "type": "mcq",
+  "paper": "atx",
+  "topic": "F",
+  "q": "What is the main purpose of a significant economic presence rule in the context of the digital economy?",
+  "o": [
+   "To allow tax on non-resident digital providers earning from local users without physical presence",
+   "To exempt foreign digital companies from tax",
+   "To tax only locally incorporated companies",
+   "To replace value added tax"
+  ],
+  "a": 0,
+  "e": "Traditional rules need physical presence. A significant economic presence rule creates a taxable link where a non-resident has substantial users or revenue in the country.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-w001",
+  "type": "written",
+  "paper": "atx",
+  "topic": "A",
+  "title": "Unrecorded sales and tax audit findings",
+  "marks": 20,
+  "q": "Ogbomosho Beverages Ltd was selected for a tax audit of its 2024 return. The tax authority found that (i) cash sales of ₦30m were deliberately kept out of the books on the managing director's instruction, with the related costs already recorded, and (ii) ₦4m of the managing director's family holiday costs was charged to the company as staff welfare.\nAssume that: income tax is 30% of assessable profit; interest on underpaid tax is 1% per month, simple, for 8 months; an administrative penalty of 25% of the underpaid tax applies where tax is understated; and the audit assessment gives no other adjustments.\nRequired:\n(a) Distinguish tax avoidance from tax evasion, classify the two findings, and state the wider consequences for the directors. (5 marks)\n(b) Compute the additional tax, interest, penalty and total amount payable. (6 marks)\n(c) Describe in general terms the process the company may follow if it disagrees with the assessment. (5 marks)\n(d) Advise the company on lawful tax planning and on how to strengthen compliance and prepare for audits. (4 marks)",
+  "guide": [
+   {
+    "p": "Avoidance is lawful arrangement of affairs within the rules to reduce tax; evasion is deliberate concealment or misstatement, which is illegal",
+    "m": 2
+   },
+   {
+    "p": "The unrecorded sales are evasion because they were deliberately omitted",
+    "m": 1
+   },
+   {
+    "p": "The private expenses are not business costs and are disallowed; if deliberately disguised as welfare, it is also evasion",
+    "m": 1
+   },
+   {
+    "p": "Additional tax on unrecorded sales = 30m x 30% = ₦9.0m",
+    "m": 1
+   },
+   {
+    "p": "Additional tax on disallowed expenses = 4m x 30% = ₦1.2m",
+    "m": 1
+   },
+   {
+    "p": "Total underpaid tax = ₦10.2m",
+    "m": 1
+   },
+   {
+    "p": "Interest = 10.2m x 1% x 8 = ₦816,000",
+    "m": 1
+   },
+   {
+    "p": "Penalty = 25% x 10.2m = ₦2.55m",
+    "m": 1
+   },
+   {
+    "p": "Total payable = 10.2m + 0.816m + 2.55m = ₦13.566m",
+    "m": 1
+   },
+   {
+    "p": "Beyond financial penalties, directors and officers may face prosecution, and the company risks reputational harm and closer future scrutiny",
+    "m": 1
+   },
+   {
+    "p": "Objection: send a written notice of objection to the tax authority within the time allowed, stating the grounds",
+    "m": 2
+   },
+   {
+    "p": "The authority reviews the objection and may confirm, amend or cancel the assessment",
+    "m": 1
+   },
+   {
+    "p": "If unresolved, appeal to the tax appeal tribunal, and on points of law further to the courts; any undisputed tax should be paid",
+    "m": 2
+   },
+   {
+    "p": "Lawful planning uses disclosed transactions with commercial substance, such as timing of qualifying purchases and choice of financing",
+    "m": 1
+   },
+   {
+    "p": "Compliance: accurate records, tax health checks, internal controls and, where errors are found, voluntary correction",
+    "m": 2
+   },
+   {
+    "p": "Audit readiness: keep supporting documents, cooperate in the audit and respond within stated deadlines",
+    "m": 1
+   }
+  ],
+  "trap": "The costs of the unrecorded sales were already deducted, so the full ₦30m is additional profit.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-w002",
+  "type": "written",
+  "paper": "atx",
+  "topic": "B",
+  "title": "Company tax computation with loss and levy",
+  "marks": 20,
+  "q": "Sapele Plastics Ltd prepared accounts for the year ended 31 December 2025 showing profit before tax of ₦85m, after charging: depreciation ₦22m; political donations ₦2m; customer entertainment ₦3m; general provision for doubtful debts ₦5m; specific bad debts written off ₦2m; legal fees on buying freehold land ₦2.5m; fines ₦0.8m; loan interest ₦7m; and a donation to an approved charity ₦1m. It also credited dividend income ₦6m and a profit of ₦4m on selling an old machine. Turnover was ₦1,800m.\nAssume that: expenses are allowable only if wholly, exclusively and necessarily incurred for the trade and not capital; dividend income and gains on disposals are dealt with outside trading profit; capital allowances are 20% on a pool of plant and 25% on a pool of vehicles, applied to the tax written down value after adding additions and deducting disposal proceeds. Plant: opening value ₦40m, additions ₦60m, disposal proceeds ₦10m. Vehicles: opening value ₦12m, additions ₦8m. Loss brought forward is ₦50m, and loss relief in a year is limited to 50% of assessable profit before loss relief. Income tax is 30% and a levy of 4% of assessable profit applies. Withholding tax credits of ₦1.2m are available against income tax only. A minimum tax of 0.5% of turnover applies if higher than income tax.\nRequired:\n(a) Compute the adjusted trading profit. (8 marks)\n(b) Compute the capital allowances and assessable profit before loss relief. (4 marks)\n(c) Compute the loss relief, tax, levy and the total amount payable. (6 marks)\n(d) Explain the principles behind disallowing the general provision and the land legal fees. (2 marks)",
+  "guide": [
+   {
+    "p": "Add back depreciation of ₦22m, which is replaced by capital allowances",
+    "m": 1
+   },
+   {
+    "p": "Add back political donations 2m, customer entertainment 3m and fines 0.8m (total ₦5.8m)",
+    "m": 2
+   },
+   {
+    "p": "Add back the general provision of ₦5m (specific bad debts are allowed)",
+    "m": 1
+   },
+   {
+    "p": "Add back legal fees on buying land of ₦2.5m (capital)",
+    "m": 1
+   },
+   {
+    "p": "Deduct dividend income of ₦6m",
+    "m": 1
+   },
+   {
+    "p": "Deduct the profit on disposal of ₦4m",
+    "m": 1
+   },
+   {
+    "p": "Adjusted trading profit = ₦110.3m",
+    "m": 1
+   },
+   {
+    "p": "Plant pool: (40 + 60 - 10) x 20% = ₦18m",
+    "m": 2
+   },
+   {
+    "p": "Vehicles pool: (12 + 8) x 25% = ₦5m",
+    "m": 1
+   },
+   {
+    "p": "Total allowances ₦23m; assessable profit before loss relief = ₦87.3m",
+    "m": 1
+   },
+   {
+    "p": "Loss relief limited to 50% x 87.3 = ₦43.65m; assessable profit ₦43.65m; loss carried forward ₦6.35m",
+    "m": 2
+   },
+   {
+    "p": "Income tax 30% x 43.65 = ₦13.095m; levy 4% x 43.65 = ₦1.746m",
+    "m": 2
+   },
+   {
+    "p": "Minimum tax is 0.5% x 1,800 = ₦9.0m, lower than income tax, so it does not apply",
+    "m": 1
+   },
+   {
+    "p": "Payable = 13.095 - 1.2 + 1.746 = ₦13.641m",
+    "m": 1
+   },
+   {
+    "p": "A provision is not deductible until it is a specific loss that has actually arisen; capital costs of acquiring assets are not revenue expenses",
+    "m": 2
+   }
+  ],
+  "trap": "The withholding tax credit reduces income tax only, not the levy.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-w003",
+  "type": "written",
+  "paper": "atx",
+  "topic": "C",
+  "title": "Personal tax computation for an executive",
+  "marks": 20,
+  "q": "Chidi Okeke is employed as a manager by a Nigerian company. For 2025 his details are: salary N14,400,000 (basic N8,400,000, housing N3,600,000, transport N2,400,000); a company car that cost N10,000,000; consultancy fees N3,000,000 with allowable expenses of N800,000; rent received from a flat N4,000,000 with allowable expenses N1,000,000; bank interest received N450,000 after 10% withholding tax; dividends of N2,000,000 gross; and rent paid for his own home N1,500,000. His employer deducted PAYE of N3,200,000.\nAssume that: pension contribution is 8% of total salary and is deductible; the company car is a benefit taxed at 5% of cost; rent relief is 20% of rent paid, capped at N500,000; bank interest is taxable with the withholding tax creditable; dividends suffer 10% withholding tax which is final and are not otherwise taxed; and the tax bands on chargeable income are: first N1,000,000 at 0%, next N3,000,000 at 15%, next N6,000,000 at 20%, balance at 25%.\nRequired:\n(a) Compute Chidi's chargeable income, total tax, and the balance payable or refundable. (14 marks)\n(b) Explain Chidi's and his employer's responsibilities under the self-assessment and pay-as-you-earn systems, and suggest lawful ways to reduce his tax. (6 marks)",
+  "guide": [
+   {
+    "p": "Employment income = 14,400,000 + 5% x 10,000,000 = N14,900,000",
+    "m": 1
+   },
+   {
+    "p": "Pension = 8% x 14,400,000 = N1,152,000",
+    "m": 1
+   },
+   {
+    "p": "Rent relief = 20% x 1,500,000 = N300,000, below the N500,000 cap",
+    "m": 1
+   },
+   {
+    "p": "Consultancy profit = N2,200,000",
+    "m": 1
+   },
+   {
+    "p": "Rental profit = N3,000,000",
+    "m": 1
+   },
+   {
+    "p": "Interest grossed up = 450,000 / 0.9 = N500,000, with withholding tax N50,000 credit",
+    "m": 1
+   },
+   {
+    "p": "Dividends are excluded, as the N200,000 withholding tax is final",
+    "m": 1
+   },
+   {
+    "p": "Chargeable income = N19,148,000",
+    "m": 2
+   },
+   {
+    "p": "Tax: 450,000 + 1,200,000 + 25% x 9,148,000 (2,287,000) = N3,937,000",
+    "m": 3
+   },
+   {
+    "p": "Less PAYE 3,200,000 and withholding tax 50,000 = balance payable N687,000",
+    "m": 2
+   },
+   {
+    "p": "The employer must deduct and remit PAYE and report benefits; Chidi must file a self-assessment return for his other income and pay the balance on time",
+    "m": 2
+   },
+   {
+    "p": "Planning: additional pension contributions, claiming all valid reliefs, keeping records of expenses",
+    "m": 2
+   },
+   {
+    "p": "Late filing or non-disclosure leads to interest and penalties; keep supporting evidence for the audit",
+    "m": 2
+   }
+  ],
+  "trap": "The dividend is not added to chargeable income because the final withholding tax settles the liability.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-w004",
+  "type": "written",
+  "paper": "atx",
+  "topic": "D",
+  "title": "VAT return and disposal of a building",
+  "marks": 20,
+  "q": "Abuja Foods Ltd makes standard-rated, zero-rated (export) and exempt supplies. For one month its VAT-exclusive supplies were: standard-rated N120m, zero-rated exports N30m and exempt supplies N50m. Related input VAT: N4.8m on purchases wholly for taxable supplies (standard or zero-rated); N0.8m on purchases wholly for exempt supplies; N2.0m on shared overheads; and N0.4m on customer entertainment. Separately, the company made a sale of N10.8m VAT-inclusive to a customer in a different month's return.\nDuring the year the company also sold a building for N120m, with selling costs of N3m. The building was bought for N45m and improved at a cost of N10m. Within the qualifying period the company bought a new qualifying building for N100m.\nAssume that: VAT is 8%; taxable supplies include zero-rated supplies; shared input VAT is recoverable in proportion to taxable supplies; input VAT on entertainment is not recoverable; chargeable gains are taxed at 30%; and rollover relief defers the gain to the extent that proceeds are reinvested in qualifying assets, so the gain chargeable now is the lower of the gain and the proceeds not reinvested; the gain deferred reduces the base cost of the new asset.\nRequired:\n(a) Compute the VAT payable for the month and the VAT content of the VAT-inclusive sale. (9 marks)\n(b) Explain the difference between exempt and zero-rated supplies and the effect on input VAT recovery. (3 marks)\n(c) Compute the gain and tax on the building without relief and with rollover relief, and the base cost of the new building. (6 marks)\n(d) Outline the main VAT compliance duties of a registered business. (2 marks)",
+  "guide": [
+   {
+    "p": "Output VAT on standard-rated sales = 120m x 8% = ₦9.6m; zero-rated exports carry no output VAT but still allow input recovery",
+    "m": 2
+   },
+   {
+    "p": "Taxable proportion = (120 + 30) / 200 = 75%",
+    "m": 1
+   },
+   {
+    "p": "Input VAT on purchases wholly for taxable supplies, ₦4.8m, is recoverable",
+    "m": 1
+   },
+   {
+    "p": "Input VAT of ₦0.8m wholly for exempt supplies is not recoverable",
+    "m": 1
+   },
+   {
+    "p": "Shared overhead VAT recoverable = 2.0m x 75% = ₦1.5m",
+    "m": 1
+   },
+   {
+    "p": "Input VAT on entertainment of ₦0.4m is blocked",
+    "m": 1
+   },
+   {
+    "p": "VAT payable = 9.6 - (4.8 + 1.5) = ₦3.3m",
+    "m": 1
+   },
+   {
+    "p": "VAT in the inclusive sale = 10.8m x 8/108 = ₦0.8m",
+    "m": 1
+   },
+   {
+    "p": "Zero-rated supplies are taxable at 0%, allowing full input VAT recovery (typical for exports); exempt supplies are outside VAT, so related input VAT cannot be recovered and is a cost",
+    "m": 3
+   },
+   {
+    "p": "Gain without relief = 120 - 3 - 45 - 10 = ₦62m; tax = ₦18.6m",
+    "m": 2
+   },
+   {
+    "p": "With rollover: proceeds not reinvested 120 - 100 = ₦20m is chargeable now, tax = ₦6.0m",
+    "m": 2
+   },
+   {
+    "p": "Deferred gain = 62 - 20 = ₦42m, so the base cost of the new building = 100 - 42 = ₦58m",
+    "m": 1
+   },
+   {
+    "p": "Reinvestment must be in qualifying assets within the stated period; otherwise the deferred gain becomes chargeable",
+    "m": 1
+   },
+   {
+    "p": "VAT duties: register, charge VAT and issue valid invoices, keep records, and file returns and remit VAT on time",
+    "m": 2
+   }
+  ],
+  "trap": "The VAT-inclusive sale belongs to another return and is not added to this month output.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-w005",
+  "type": "written",
+  "paper": "atx",
+  "topic": "E",
+  "title": "Foreign income, residence and transfer pricing",
+  "marks": 20,
+  "q": "Eko Digital Ltd is incorporated in Nigeria. For 2025 it had a Nigerian trading profit of N200m; profit of N60m from a branch in Ghana, on which Ghanaian tax of 25% was paid; and a dividend of N20m (gross) from a foreign subsidiary after foreign withholding tax of 10%. It also paid N180m to a related company abroad for a software licence. Comparable licences between independent parties suggest an arm length price of N140m.\nIn addition, Savannah Services Ltd is incorporated in another country but its directors meet in Abuja and take all its key decisions.\nAssume that: a company is resident if incorporated in the country or if central management and control is exercised there; Nigerian tax is 30%; foreign tax credit is allowed separately on each source and is limited to the lower of foreign tax paid and Nigerian tax on that income, with any excess lost; and withholding tax of 10% applies on the licence payment, reduced to 5% if a treaty applies and the beneficial owner conditions are met.\nRequired:\n(a) Determine and explain Savannah's residence position. (3 marks)\n(b) Compute Eko's Nigerian tax payable after double tax relief and explain the relief method. Show the effect if the Ghanaian rate had been 35%. (9 marks)\n(c) Explain the arm length principle and the choice of method for the licence, compute the transfer pricing adjustment and tax effect, the withholding tax on the licence payment and the issues of double taxation and documentation. (8 marks)",
+  "guide": [
+   {
+    "p": "Savannah is resident in Nigeria under the central management and control test",
+    "m": 1
+   },
+   {
+    "p": "It may also be resident where it is incorporated, creating dual residence, which a treaty tie-breaker would normally resolve",
+    "m": 2
+   },
+   {
+    "p": "Relief by credit: the lower of foreign tax and Nigerian tax on the foreign income; the alternatives are exemption or deduction",
+    "m": 2
+   },
+   {
+    "p": "Nigerian tax before relief = (200 + 60 + 20) x 30% = ₦84m",
+    "m": 1
+   },
+   {
+    "p": "Branch credit = lower of 15m (25% x 60m) and 18m = ₦15m",
+    "m": 1
+   },
+   {
+    "p": "Dividend credit = lower of 2m and 6m = ₦2m",
+    "m": 1
+   },
+   {
+    "p": "Nigerian tax payable = 84 - 17 = ₦67m",
+    "m": 1
+   },
+   {
+    "p": "If the Ghanaian rate were 35%, foreign tax 21m exceeds Nigerian tax 18m, so credit is limited to ₦18m",
+    "m": 1
+   },
+   {
+    "p": "The excess 3m is unrelieved, and tax payable would be 84 - 18 - 2 = ₦64m",
+    "m": 1
+   },
+   {
+    "p": "Arm length principle: related parties should price transactions as independent parties would",
+    "m": 2
+   },
+   {
+    "p": "Comparable uncontrolled price is suitable for a licence, if comparable licences exist",
+    "m": 1
+   },
+   {
+    "p": "Adjustment = 180 - 140 = ₦40m disallowed; additional tax = ₦12m",
+    "m": 2
+   },
+   {
+    "p": "Withholding tax = 10% x 180 = ₦18m, or ₦9m if the treaty rate of 5% applies",
+    "m": 2
+   },
+   {
+    "p": "Economic double taxation may need relief through a corresponding adjustment or mutual agreement procedure; keep transfer pricing documentation",
+    "m": 2
+   }
+  ],
+  "trap": "Dividend credit is limited to the foreign withholding tax actually paid.",
+  "review": true
+ },
+ {
+  "id": "anan-atx-w006",
+  "type": "written",
+  "paper": "atx",
+  "topic": "F",
+  "title": "Petroleum blocks and the digital tax environment",
+  "marks": 20,
+  "q": "Kainji Energy Ltd holds two licence areas. For 2025: Block A revenue N900m, operating costs N300m, capital allowances N250m, and contributions of N20m to an approved decommissioning fund. Block B revenue N200m, operating costs N160m and capital allowances N80m. Royalty is payable on each block.\nAssume that: royalty is 12% of revenue and is deductible; chargeable profit is revenue less royalty, operating costs, capital allowances and decommissioning fund contributions; tax is 50% of chargeable profit; licence areas are ring-fenced; and a loss in a block carries forward against future profits of that block only.\nRequired:\n(a) Compute the tax payable, the loss carried forward, and compare the tax that would arise if the blocks were not ring-fenced. (9 marks)\n(b) Explain the reasons for ring-fencing and for decommissioning contributions being deductible. (3 marks)\n(c) Discuss, in general terms, current issues in tax policy: taxing digital activity of non-resident businesses, digital tax administration such as e-invoicing, and the balance between tax incentives and revenue. (8 marks)",
+  "guide": [
+   {
+    "p": "Royalty on Block A = 12% x 900 = ₦108m, and is deductible",
+    "m": 1
+   },
+   {
+    "p": "Block A chargeable profit = 900 - 108 - 300 - 250 - 20 = ₦222m",
+    "m": 2
+   },
+   {
+    "p": "Block A tax = 50% x 222 = ₦111m",
+    "m": 1
+   },
+   {
+    "p": "Block B royalty is 24m and its chargeable result is a loss of ₦64m",
+    "m": 2
+   },
+   {
+    "p": "Ring-fencing: no offset; the ₦64m loss is carried forward against future Block B profits; total tax payable ₦111m",
+    "m": 2
+   },
+   {
+    "p": "Without ring-fencing, the combined chargeable profit would be 158m and tax ₦79m, so ring-fencing costs the taxpayer ₦32m",
+    "m": 1
+   },
+   {
+    "p": "Ring-fencing protects revenue by preventing losses on new areas from sheltering profits on producing areas",
+    "m": 2
+   },
+   {
+    "p": "Decommissioning contributions to an approved fund are deductible so that money is available for end-of-life obligations",
+    "m": 1
+   },
+   {
+    "p": "Significant economic presence: allows tax on non-resident digital providers with significant users or revenue locally, but is hard to enforce and may conflict with treaties",
+    "m": 2
+   },
+   {
+    "p": "E-invoicing and digital reporting give real-time data, reduce leakages and ease audits, but require system investment and taxpayer training",
+    "m": 2
+   },
+   {
+    "p": "Incentives attract investment but can erode the tax base; policy needs cost-benefit review, sunset dates and attention to minimum effective tax",
+    "m": 2
+   },
+   {
+    "p": "Businesses should plan for reform transitions by updating systems, contracts and compliance procedures",
+    "m": 2
+   }
+  ],
+  "trap": "Do not net the Block B loss against Block A profit under ring-fencing.",
+  "review": true
+ }
+]

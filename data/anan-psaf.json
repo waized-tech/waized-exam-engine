@@ -1,0 +1,860 @@
+[
+ {
+  "id": "anan-psaf-m001",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "A",
+  "q": "Under the framework developed by the International Public Sector Accounting Standards Board, which of the following entities would normally apply IFRS rather than IPSAS?",
+  "o": [
+   "A federal ministry funded through appropriation",
+   "A government business enterprise, such as a state-owned power company that sells electricity and is expected to make a profit",
+   "A local government council",
+   "A statutory agency funded by budget transfers"
+  ],
+  "a": 1,
+  "e": "IPSASs are designed for public sector entities other than government business enterprises. A government business enterprise is a commercial entity that is expected to be self-financing and make a profit, so it normally applies IFRS. How a country applies this split must be confirmed in its own rules.",
+  "trap": "Not every state-owned entity applies IFRS. The test is whether the entity is a commercially run, profit-oriented business or is financed mainly by appropriation.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m002",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "A",
+  "q": "A state's original expenditure budget was ₦500 million, the final budget after approved amendments was ₦540 million, and actual expenditure was ₦510 million. In its financial statements under IPSAS 24, the state must present:",
+  "o": [
+   "Only the final budget and actual amounts",
+   "Only the actual amounts and prior-year comparatives",
+   "Only the variance between the original budget and actual amounts",
+   "The original budget, the final budget and actual amounts on a comparable basis, with explanations of material differences between the final budget and actual amounts and of changes from original to final budget"
+  ],
+  "a": 3,
+  "e": "IPSAS 24 requires a comparison of the original budget, the final budget and actual amounts on a comparable basis, and explanations of material differences between the final budget and actual, as well as of changes from original to final budget. Here the budget increased by ₦40 million and actual spending was ₦30 million (5.6%) below the final budget.",
+  "trap": "A comparison with the final budget alone hides how much the budget was changed during the year.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m003",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "A",
+  "q": "Which of the following best describes the role of the Financial Reporting Council of Nigeria in public sector financial reporting, in general terms?",
+  "o": [
+   "It is the body with statutory responsibility for developing and enforcing accounting and financial reporting standards, and its mandate extends to the public sector",
+   "It approves each state government's annual budget",
+   "It collects the revenue of the Federation",
+   "It appoints the Auditor-General for the Federation"
+  ],
+  "a": 0,
+  "e": "The Financial Reporting Council of Nigeria is the national standard-setting and enforcement body for financial reporting and, in general terms, its mandate covers public sector entities as well as companies. Budget approval belongs to the legislature, revenue collection to the revenue agencies and the appointment of the Auditor-General to the constitutional process.",
+  "trap": "Do not confuse the standard-setter with the legislature, the revenue agencies or the audit institution.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m004",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "A",
+  "q": "A state levies a development charge on income earned during the year, assessed and payable in the following year. Taxpayers earned income in the current year. Under accrual-basis IPSAS 23, when should the state recognise the revenue?",
+  "o": [
+   "When the cash is received next year",
+   "When the assessment notices are dispatched, whether or not the taxable event has occurred",
+   "When the taxable event has occurred and the criteria for recognising the asset are met, even though cash is received later",
+   "Evenly over the five years after the assessment"
+  ],
+  "a": 2,
+  "e": "IPSAS 23 deals with revenue from non-exchange transactions such as taxes. Revenue from taxation is recognised when the taxable event occurs and the asset recognition criteria are met, which includes the probable inflow of resources and a reliable measurement. Cash timing is not the test under accrual accounting.",
+  "trap": "The cash basis recognises revenue when cash is received, but accrual accounting does not.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m005",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "B",
+  "q": "Which of the following correctly shows the usual sequence of the budget cycle?",
+  "o": [
+   "Planning and call circular, preparation of the executive proposal, legislative approval and appropriation, execution and monitoring, audit and evaluation",
+   "Execution, approval, planning, audit",
+   "Audit, appropriation, planning, execution",
+   "Legislative approval, planning, audit, execution"
+  ],
+  "a": 0,
+  "e": "The cycle runs from planning and the budget call circular, through preparation of the executive proposal and its approval by the legislature as an appropriation, to execution and monitoring, and then to audit and evaluation, which feed into the next cycle.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m006",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "B",
+  "q": "In a state's medium-term expenditure framework, projected revenue is ₦4,200 billion and net borrowing is ₦1,100 billion, so the aggregate expenditure ceiling equals revenue plus borrowing. Debt service is ₦900 billion and recurrent spending (personnel and overheads) is ₦2,800 billion. How much is available for capital expenditure?",
+  "o": [
+   "₦1,400 billion",
+   "₦2,500 billion",
+   "₦1,600 billion",
+   "₦1,100 billion"
+  ],
+  "a": 2,
+  "e": "Aggregate ceiling = 4,200 + 1,100 = ₦5,300 billion. Capital = 5,300 - 900 - 2,800 = ₦1,600 billion. A top-down envelope ensures that sector bids are constrained by what the fiscal framework can afford.",
+  "trap": "₦2,500 billion forgets debt service, and ₦1,400 billion ignores both debt service and borrowing.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m007",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "B",
+  "q": "Assume that the financial regulations allow virement between items within a ministry's head only with written approval, and that the total virement into any item must not exceed 10% of that item's original appropriation. A ministry wants to vire ₦11 million into an item with an appropriation of ₦80 million. What is the position?",
+  "o": [
+   "The full ₦11 million may be vired, because virement is within the same head",
+   "No virement is allowed, because all virement is forbidden",
+   "The virement is allowed up to ₦10 million",
+   "Virement is allowed up to ₦8 million, and the balance of ₦3 million needs a supplementary appropriation or other approval by the legislature"
+  ],
+  "a": 3,
+  "e": "10% x ₦80 million = ₦8 million is the maximum virement under the assumed rule. The excess of ₦11 million - ₦8 million = ₦3 million is outside the delegated authority and can only be covered by further approval, for example a supplementary appropriation.",
+  "trap": "The cap is based on the item receiving the funds, not on the total of the head.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m008",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "B",
+  "q": "A budget item has an appropriation of ₦150 million. A supplementary appropriation of ₦20 million is approved, and a valid approved virement brings in a further ₦8 million. Expenditure on the item is ₦185 million. How much is unauthorised?",
+  "o": [
+   "₦35 million",
+   "₦7 million",
+   "₦15 million",
+   "Nil"
+  ],
+  "a": 1,
+  "e": "Authority = 150 + 20 + 8 = ₦178 million. Expenditure of ₦185 million exceeds it by ₦7 million, which is unauthorised and has to be reported and dealt with under the financial regulations.",
+  "trap": "₦35 million ignores the supplementary and the virement. ₦15 million ignores the virement.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m009",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "B",
+  "q": "A state's approved capital budget is ₦400 billion. ₦240 billion is released and ₦216 billion is spent. Which statement is correct?",
+  "o": [
+   "The release rate is 60%, utilisation of releases is 90%, and implementation of the approved budget is 54%",
+   "The release rate is 54%, utilisation is 90% and implementation is 60%",
+   "The release rate is 90%, utilisation is 60% and implementation is 54%",
+   "All three measures are 60%"
+  ],
+  "a": 0,
+  "e": "Release rate = 240/400 = 60%. Utilisation of releases = 216/240 = 90%. Implementation of the approved budget = 216/400 = 54%. The low implementation was caused mainly by the late and partial release of funds, not by slow spending of money received.",
+  "trap": "Always check the denominator: approved budget, released funds or spent funds.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m010",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "C",
+  "q": "A state ministry reports a cash surplus of ₦80 million. Cash received was ₦500 million, and cash paid was ₦420 million for operating costs. During the year, receivables increased by ₦40 million, payables increased by ₦25 million, and depreciation of ₦30 million was not charged. What is the accrual-basis surplus?",
+  "o": [
+   "₦80 million",
+   "₦95 million",
+   "₦25 million",
+   "₦65 million"
+  ],
+  "a": 3,
+  "e": "Accrual revenue = 500 + 40 = ₦540 million. Accrual expenses = 420 + 25 + 30 = ₦475 million. Surplus = ₦65 million. Receivables add to revenue earned, and payables and depreciation add to expenses incurred.",
+  "trap": "₦95 million forgets depreciation. ₦25 million ignores the increase in receivables.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m011",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "C",
+  "q": "A state ministry (the parent) has revenue of ₦1,200 million, grants of ₦150 million to an agency and other expenses of ₦900 million. The agency has revenue of ₦150 million from the grant and ₦90 million from its own sources, and expenses of ₦210 million. Ignoring all other items, what are the consolidated revenue and surplus?",
+  "o": [
+   "Revenue ₦1,440 million and surplus ₦180 million",
+   "Revenue ₦1,290 million and surplus ₦180 million",
+   "Revenue ₦1,290 million and surplus ₦150 million",
+   "Revenue ₦1,440 million and surplus ₦330 million"
+  ],
+  "a": 1,
+  "e": "On consolidation, the grant of ₦150 million is eliminated from the parent's expenses and from the agency's revenue. Consolidated revenue = 1,200 + 90 = ₦1,290 million. Consolidated expenses = 900 + 210 = ₦1,110 million. Surplus = ₦180 million, which equals the parent's surplus of 150 and the agency's surplus of 30.",
+  "trap": "Elimination reduces both revenue and expenses but does not change the surplus. Adding the two sets of figures gives revenue of ₦1,440 million.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m012",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "C",
+  "q": "A state hospital building costs ₦600 million. It has a residual value of ₦60 million and a useful life of 30 years, depreciated on a straight-line basis. What are the annual depreciation and the carrying amount after four years (IPSAS 17)?",
+  "o": [
+   "₦20 million and ₦520 million",
+   "₦18 million and ₦582 million",
+   "₦18 million and ₦528 million",
+   "₦20 million and ₦600 million"
+  ],
+  "a": 2,
+  "e": "Depreciable amount = 600 - 60 = ₦540 million. Annual depreciation = 540/30 = ₦18 million. Accumulated depreciation after four years = ₦72 million, so the carrying amount = 600 - 72 = ₦528 million.",
+  "trap": "₦20 million is cost divided by life, which ignores the residual value.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m013",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "C",
+  "q": "A state receives a grant of ₦200 million from a development partner. The agreement requires the state to return any amount not spent on a specified school programme. By year end, ₦120 million has been spent as required. How should the state account for the grant under IPSAS 23?",
+  "o": [
+   "Revenue of ₦120 million and a liability of ₦80 million",
+   "Revenue of ₦200 million and no liability",
+   "Revenue of ₦80 million and a liability of ₦120 million",
+   "Revenue of nil and a liability of ₦200 million"
+  ],
+  "a": 0,
+  "e": "A stipulation that requires unspent resources to be returned is a condition. The state recognises an asset and a liability when the grant is received, and reduces the liability and recognises revenue as the condition is satisfied. ₦120 million has been satisfied, so revenue is ₦120 million and the liability is 200 - 120 = ₦80 million. The unspent balance should not be reported as a free reserve.",
+  "trap": "Treating restricted money as general revenue overstates the surplus and the reserves.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m014",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "C",
+  "q": "A state government issues ₦10 billion of bonds on 1 April at a coupon of 12% a year, payable annually in arrears on 31 March. The financial year ends on 31 December. What interest should be accrued at 31 December in the first year?",
+  "o": [
+   "₦1,200 million",
+   "₦300 million",
+   "Nil, because nothing is paid in the year",
+   "₦900 million"
+  ],
+  "a": 3,
+  "e": "Annual interest = 10,000 x 12% = ₦1,200 million. Nine months have passed, so accrued interest = 1,200 x 9/12 = ₦900 million. It is a liability and an expense of the year under accrual accounting, although no cash has been paid.",
+  "trap": "₦1,200 million is a full year's interest. Under the cash basis the interest would not be shown until it is paid.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m015",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "C",
+  "q": "A state ministry holds drugs costing ₦50 million for free distribution to clinics. The current replacement cost is ₦46 million. Under IPSAS 12, at what amount should the drugs be measured at the reporting date?",
+  "o": [
+   "₦50 million at cost, because inventories are never reduced below cost",
+   "₦46 million, being the lower of cost and current replacement cost, because they are held for distribution at no charge",
+   "₦0, because they are given away",
+   "₦46 million, being the net realisable value"
+  ],
+  "a": 1,
+  "e": "IPSAS 12 requires inventories held for distribution at no charge or for a nominal charge to be measured at the lower of cost and current replacement cost, because net realisable value, which depends on a selling price, is not relevant. Here the lower amount is ₦46 million, so ₦4 million is written down.",
+  "trap": "Using net realisable value applies a test for inventories held for sale.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m016",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "D",
+  "q": "Assume that ₦2,500 million is paid into a distributable pool, that statutory transfers of ₦100 million are deducted first, and that the remainder is shared among the Federal Government, the states and the local governments in the ratio 50:30:20. How much do the states receive?",
+  "o": [
+   "₦750 million",
+   "₦480 million",
+   "₦720 million",
+   "₦600 million"
+  ],
+  "a": 2,
+  "e": "Distributable amount = 2,500 - 100 = ₦2,400 million. The states' share = 30% x 2,400 = ₦720 million. The shares are Federal ₦1,200 million, states ₦720 million and local governments ₦480 million. The ratio and the deduction are assumptions made for this question.",
+  "trap": "₦750 million applies the 30% to the amount before the deduction.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m017",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "D",
+  "q": "A state has debt of ₦420 billion, revenue of ₦280 billion and debt service of ₦63 billion. Assume that the state's borrowing policy limits debt to 200% of revenue and debt service to 20% of revenue. Which conclusion is correct?",
+  "o": [
+   "Debt is 150% of revenue, within the limit, but debt service is 22.5% of revenue, which breaches the limit",
+   "Both ratios are within the limits",
+   "Debt is 66.7% of revenue and debt service is 15% of revenue, so both are within the limits",
+   "Debt is 150% of revenue, which breaches the limit, and debt service is 22.5%, which is within it"
+  ],
+  "a": 0,
+  "e": "Debt/revenue = 420/280 = 150%, below 200%. Debt service/revenue = 63/280 = 22.5%, above 20%. A state can look safe on the stock of debt and still be under strain on servicing, which is a cash flow issue.",
+  "trap": "Always divide by revenue, not by debt.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m018",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "D",
+  "q": "A state issued a US$200 million Eurobond when the exchange rate was ₦1,500 per US dollar. When the principal is repaid, the rate is ₦1,900 per US dollar. How much more in naira does the state pay compared with the naira value at issue?",
+  "o": [
+   "₦300 billion",
+   "₦380 billion",
+   "₦8 billion",
+   "₦80 billion"
+  ],
+  "a": 3,
+  "e": "Naira value at issue = 200 million x 1,500 = ₦300 billion. At repayment = 200 million x 1,900 = ₦380 billion. The extra cost = ₦80 billion. The state earns naira revenue but owes dollars, so currency depreciation increases the cost of external debt.",
+  "trap": "₦380 billion is the total repayment, not the additional cost.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m019",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "D",
+  "q": "A state must repay a ₦6 billion bond in three years. It will pay equal amounts at the end of each of the next three years into a sinking fund earning 10% a year. What is the annual contribution?",
+  "o": [
+   "₦2,000.00 million",
+   "₦1,812.69 million",
+   "₦2,412.69 million",
+   "₦4,507.89 million"
+  ],
+  "a": 1,
+  "e": "The future value factor for three annual payments at 10% = (1.1^3 - 1)/0.10 = 3.31. Annual payment = 6,000/3.31 = ₦1,812.69 million. The fund's earnings supply the balance of the ₦6 billion over what is paid in.",
+  "trap": "₦2,000 million ignores the return on the fund. ₦4,507.89 million is the present value of the lump sum.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m020",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "D",
+  "q": "A state's budget shows revenue of ₦280 billion, recurrent spending of ₦300 billion, capital spending of ₦90 billion and borrowing of ₦110 billion. Under the golden rule, borrowing should be used only to finance capital spending. How much of the borrowing in effect finances recurrent spending?",
+  "o": [
+   "Nil, because borrowing is less than total revenue",
+   "₦110 billion",
+   "₦20 billion",
+   "₦90 billion"
+  ],
+  "a": 2,
+  "e": "Revenue is ₦280 billion against recurrent spending of ₦300 billion, so there is a recurrent deficit of ₦20 billion. Total spending is 390, financed by 280 of revenue and 110 of borrowing. Capital spending is only 90, so ₦20 billion of the borrowing (110 - 90) finances recurrent spending, in breach of the rule.",
+  "trap": "The test compares borrowing with capital spending, not with revenue.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m021",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "E",
+  "q": "Which of the following best describes the role of the public accounts committees of the National Assembly after the Auditor-General for the Federation has reported?",
+  "o": [
+   "They examine the audit report, hear the accounting officers of the audited entities, and make recommendations for corrective action and sanctions",
+   "They carry out the audit of all ministries themselves",
+   "They approve the budgets of all ministries",
+   "They prosecute officers directly in court"
+  ],
+  "a": 0,
+  "e": "The public accounts committees provide legislative oversight. They study the Auditor-General's reports, query and hear the accounting officers, and recommend actions. Their effectiveness depends on follow-up by the executive and enforcement of the recommendations.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m022",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "E",
+  "q": "Which type of audit is designed to establish whether public money was spent only for the purposes appropriated and in line with the applicable laws and regulations?",
+  "o": [
+   "Performance (value for money) audit",
+   "An audit of opening balances only",
+   "Compliance (regularity) audit",
+   "A control self-assessment by management"
+  ],
+  "a": 2,
+  "e": "A compliance or regularity audit tests whether transactions followed the authority given by the appropriation, the financial regulations and procurement rules. A performance audit asks whether the money was spent economically, efficiently and effectively.",
+  "trap": "An entity can pass a compliance audit and still fail a performance audit.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m023",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "E",
+  "q": "An auditor tests a sample of ₦600 million of capital payments from a population of ₦2,400 million. Exceptions of ₦78 million are found in the sample. Assume that materiality is ₦120 million. What is the projected exception for the population, and what does it mean?",
+  "o": [
+   "₦78 million, which is below materiality of ₦120 million",
+   "₦312 million, which exceeds materiality of ₦120 million, so it is a significant matter",
+   "₦13 million, which is below materiality",
+   "₦120 million, which equals materiality"
+  ],
+  "a": 1,
+  "e": "Error rate = 78/600 = 13%. Projected exceptions = 13% x 2,400 = ₦312 million, which is more than the ₦120 million materiality. The sample result must be extrapolated, and the auditor should consider extending tests and reporting the finding.",
+  "trap": "The sample amount alone understates the likely problem in the population.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m024",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "E",
+  "q": "Which reporting line best supports the independence of the internal audit function of a ministry?",
+  "o": [
+   "To the Director of Finance, whose department it audits",
+   "To the head of procurement",
+   "To the Treasurer, but only for payment matters",
+   "To the audit committee or the accounting officer, with unrestricted access to records and staff"
+  ],
+  "a": 3,
+  "e": "Independence requires that internal audit reports at a level which allows it to act without restriction and to be free from the influence of the units that it audits. A reporting line to the audited department weakens it.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m025",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "F",
+  "q": "A road project was planned at 120 km for ₦90 billion. The actual result is 100 km for ₦85 billion. Which conclusion is correct?",
+  "o": [
+   "The project shows economy, because total spending fell by ₦5 billion",
+   "The project is efficient, because actual spending was below budget",
+   "Efficiency has worsened: cost per kilometre rose from ₦750 million to ₦850 million, an increase of about 13.3%",
+   "Effectiveness is proven because 100 km were built"
+  ],
+  "a": 2,
+  "e": "Planned cost per km = 90,000/120 = ₦750 million. Actual = 85,000/100 = ₦850 million, an increase of 13.3%. Total spending fell only because less was built. Efficiency measures the cost per unit of output.",
+  "trap": "Looking only at total spending against budget hides the lower output.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m026",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "F",
+  "q": "Under a treasury single account arrangement, a state's agencies currently hold ₦30 billion of idle balances in commercial bank accounts that earn 2% a year, while the state borrows at 12% a year. Assume that consolidating the balances would let the state avoid borrowing the same amount. What is the annual benefit?",
+  "o": [
+   "₦3.0 billion",
+   "₦3.6 billion",
+   "₦0.6 billion",
+   "₦0.36 billion"
+  ],
+  "a": 0,
+  "e": "The state saves the borrowing cost of 12% but loses the 2% interest, a net saving of 10%. 10% x ₦30 billion = ₦3.0 billion a year. A treasury single account gives a consolidated view of cash and lets idle funds be used instead of borrowing.",
+  "trap": "₦3.6 billion ignores the interest that the idle balances now earn.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m027",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "F",
+  "q": "A state spends ₦900 million to drill 60 boreholes. Cases of waterborne disease in the served communities fall from 2,400 to 1,800 a year. Which analysis of the measures is correct?",
+  "o": [
+   "Output: ₦900 million; outcome: 60 boreholes",
+   "Output: 60 boreholes; input: a 25% fall in cases",
+   "Input: 60 boreholes; outcome: ₦15 million per borehole",
+   "Input: ₦900 million, giving 60 boreholes at ₦15 million each (output), and a 25% fall in disease cases (outcome)"
+  ],
+  "a": 3,
+  "e": "Inputs are the resources used (₦900 million). Outputs are the goods or services produced (60 boreholes, which cost 900/60 = ₦15 million each). Outcomes are the results for society (cases fall by 600, which is 600/2,400 = 25%).",
+  "trap": "Outcome measures are about the benefit to the community, not the quantity of assets built.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-m028",
+  "type": "mcq",
+  "paper": "psaf",
+  "topic": "F",
+  "q": "Which measure would most improve the transparency of public procurement?",
+  "o": [
+   "Publishing only the total annual procurement spend",
+   "Publishing procurement plans, tender notices, contract awards with the winners and values, and any variations, in an accessible and searchable form",
+   "Keeping contract details within the tenders board",
+   "Publishing only the completed projects"
+  ],
+  "a": 1,
+  "e": "Transparency requires information at each stage of procurement, from the plan to the award and the variations, in a form that citizens, civil society and auditors can use. Aggregate figures do not allow scrutiny of individual contracts.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-w001",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "A",
+  "title": "Budget reporting and the framework at Ekiwa State",
+  "marks": 20,
+  "q": "Ekiwa State is moving to accrual-basis IPSAS and must include a budget comparison in its financial statements. The following summary relates to the year just ended (₦ billion).\n\nRevenue: original budget 620, final budget 660, actual 590.\nRecurrent expenditure: original budget 380, final budget 400, actual 372.\nCapital expenditure: original budget 300, final budget 320, actual 204.\n\nThe commissioner for finance proudly announces that the state recorded a surplus of ₦14 billion against a planned deficit.\n\nRequired:\n(a) Explain the objectives of public sector financial reporting, what IPSAS 24 requires, and how the legal and regulatory framework (in general terms) supports reporting and accountability in Nigeria. (8 marks)\n(b) Calculate the changes from the original to the final budget, the variances between the final budget and actual amounts (in naira and as a percentage of the final budget) and the budget and actual results for the year. Interpret the commissioner's statement. (8 marks)\n(c) Explain the disclosures that should accompany the comparison and recommend improvements to the state's budgeting. (4 marks)",
+  "guide": [
+   {
+    "p": "Objectives: accountability for the resources entrusted to government and usefulness for decisions by citizens, the legislature, lenders and others",
+    "m": 2
+   },
+   {
+    "p": "IPSAS 24 requires the original budget, the final budget and actual amounts to be compared on a comparable basis",
+    "m": 2
+   },
+   {
+    "p": "The appropriation law is the legal authority to spend; the Fiscal Responsibility Act and the public finance rules require fiscal discipline and publication of budget information (in general terms)",
+    "m": 2
+   },
+   {
+    "p": "The Financial Reporting Council sets and enforces standards; the audit institutions and legislative committees review reports, creating accountability",
+    "m": 2
+   },
+   {
+    "p": "Changes from original to final budget: revenue up ₦40 billion, recurrent up ₦20 billion, capital up ₦20 billion, total expenditure up ₦40 billion (680 to 720)",
+    "m": 1
+   },
+   {
+    "p": "Revenue variance: 660 - 590 = ₦70 billion (10.6% shortfall)",
+    "m": 1
+   },
+   {
+    "p": "Recurrent: 400 - 372 = ₦28 billion under (7.0%); capital: 320 - 204 = ₦116 billion under (36.25%); total expenditure ₦144 billion under (20%)",
+    "m": 2
+   },
+   {
+    "p": "Planned deficit of ₦60 billion (620 - 680, and 660 - 720 in the final budget) against an actual surplus of ₦14 billion (590 - 576), a swing of ₦74 billion",
+    "m": 1
+   },
+   {
+    "p": "The surplus comes from under-spending on capital and not from efficiency; it signals poor budget implementation rather than prudence",
+    "m": 2
+   },
+   {
+    "p": "Budget credibility is weak: revenue was over-forecast and capital delivery was low",
+    "m": 1
+   },
+   {
+    "p": "Material differences between final budget and actual, and the reasons for changes from original to final, must be explained in the notes; a reconciliation to the accounting basis is needed if the budget basis differs",
+    "m": 2
+   },
+   {
+    "p": "Recommend realistic revenue forecasts, a cash plan with timely releases, and quarterly budget performance reports to the legislature",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates praise the surplus. The guide expects them to question its quality and to identify the budget credibility problem.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-w002",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "B",
+  "title": "Medium-term framework and budget execution",
+  "marks": 20,
+  "q": "Part 1. Ekiwa State is preparing a medium-term expenditure framework. Projected revenue is ₦640 billion and net borrowing is ₦90 billion. Debt service is ₦85 billion, personnel costs ₦310 billion and overheads ₦95 billion. Assume the state's rule is that capital expenditure must be at least 30% of total expenditure, and that total expenditure equals revenue plus borrowing.\n\nPart 2. The Ministry of Works had the following during the year (₦ million). Overhead: appropriation 150, actual expenditure 190. Capital: appropriation 600, supplementary appropriation approved 50, funds released 520, expenditure 468. The ministry made two virement requests into the overhead item: ₦12 million from personnel savings and ₦25 million from the capital head. Assume the financial regulations (i) allow virement into an item only with written approval, (ii) cap the total virement into any item at 10% of its appropriation, and (iii) do not allow virement from capital to recurrent heads. The ₦12 million was properly approved.\n\nRequired:\n(a) Explain the medium-term expenditure framework and how it links to the annual budget. Calculate the capital envelope and test it against the 30% rule. (8 marks)\n(b) For the Ministry of Works, determine the authorised overhead expenditure and the unauthorised amount, and explain what should be done about it. Compute the capital release rate, the utilisation of releases and the implementation rate, and interpret them. (12 marks)",
+  "guide": [
+   {
+    "p": "MTEF links policy, planning and budgeting through a macro-fiscal framework, sector strategies and expenditure ceilings over three years, and it guides the annual budget",
+    "m": 3
+   },
+   {
+    "p": "Total expenditure = 640 + 90 = ₦730 billion",
+    "m": 1
+   },
+   {
+    "p": "Recurrent = 310 + 95 = ₦405 billion",
+    "m": 1
+   },
+   {
+    "p": "Capital envelope = 730 - 85 - 405 = ₦240 billion; 32.9% of total expenditure, above the assumed 30% floor",
+    "m": 3
+   },
+   {
+    "p": "The ₦25 million from capital to recurrent is not allowed; the ₦12 million is within the 10% cap of ₦15 million",
+    "m": 2
+   },
+   {
+    "p": "Authorised overhead = 150 + 12 = ₦162 million; unauthorised = 190 - 162 = ₦28 million",
+    "m": 2
+   },
+   {
+    "p": "Treatment: report the unauthorised expenditure, seek ratification or a supplementary appropriation where legally possible, and hold the accounting officer accountable under the financial regulations",
+    "m": 2
+   },
+   {
+    "p": "Capital authority = 600 + 50 = ₦650 million",
+    "m": 1
+   },
+   {
+    "p": "Release rate = 520/650 = 80%; utilisation of releases = 468/520 = 90%",
+    "m": 2
+   },
+   {
+    "p": "Implementation of the authorised capital budget = 468/650 = 72%",
+    "m": 1
+   },
+   {
+    "p": "Interpretation: late and partial releases, procurement delays and weak cash planning drive the low implementation, which hurts budget credibility",
+    "m": 1
+   },
+   {
+    "p": "Recommend cash plans, monthly performance reporting and tighter control of overruns",
+    "m": 1
+   }
+  ],
+  "trap": "Candidates accept the ₦25 million virement because it is within the same ministry. The guide expects the rule against capital to recurrent virement to be applied.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-w003",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "C",
+  "title": "Accrual statements and consolidation for a state",
+  "marks": 20,
+  "q": "The Ekiwa State Government's cash-basis report for the year shows cash receipts of ₦1,250 million from taxes and transfers and cash payments of ₦1,080 million, all for operating purposes, giving a cash surplus of ₦170 million. The following information is relevant (₦ million).\n- Taxes receivable at year end were ₦100 million more than at the start.\n- Revenue received in advance increased by ₦20 million.\n- Payables increased by ₦45 million and prepayments by ₦15 million.\n- Depreciation of ₦130 million has not been recorded.\n- A loan of ₦1,200 million was taken on 1 April at 9% a year. Interest is paid annually in arrears on 31 March and none has been paid yet. The year ends on 31 December.\n\nThe state government also controls the Ekiwa Water Board. Using the accrual figures for the state government calculated in (a), the government's accrual expenses include a grant of ₦200 million to the Board. The Board's revenue is the grant of ₦200 million and ₦60 million from its own sources, and its expenses are ₦245 million.\n\nRequired:\n(a) Calculate the state government's accrual-basis surplus for the year and explain the difference from the cash surplus. (10 marks)\n(b) Prepare the consolidated revenue, expenses and surplus of the state government and the Board. (5 marks)\n(c) Explain the benefits and limitations of accrual reporting for government, and how restricted funds and reserves should be shown. (5 marks)",
+  "guide": [
+   {
+    "p": "Revenue: 1,250 + 100 receivable - 20 received in advance = ₦1,330 million",
+    "m": 2
+   },
+   {
+    "p": "Expenses before depreciation and interest: 1,080 + 45 payables - 15 prepayments = ₦1,110 million",
+    "m": 2
+   },
+   {
+    "p": "Depreciation of ₦130 million is added as an expense of the year",
+    "m": 1
+   },
+   {
+    "p": "Accrued interest: 1,200 x 9% x 9/12 = ₦81 million",
+    "m": 2
+   },
+   {
+    "p": "Accrual expenses = 1,110 + 130 + 81 = ₦1,321 million",
+    "m": 1
+   },
+   {
+    "p": "Accrual surplus = 1,330 - 1,321 = ₦9 million, against a cash surplus of ₦170 million; the cash basis ignores receivables, payables, depreciation and accrued interest and so overstates the position",
+    "m": 2
+   },
+   {
+    "p": "Eliminate the grant of ₦200 million from consolidated revenue and expenses",
+    "m": 2
+   },
+   {
+    "p": "Consolidated revenue = 1,330 + 60 = ₦1,390 million",
+    "m": 1
+   },
+   {
+    "p": "Consolidated expenses = 1,321 + 245 - 200 = ₦1,366 million",
+    "m": 1
+   },
+   {
+    "p": "Consolidated surplus = ₦24 million, which equals the government's 9 plus the Board's 15 (260 - 245)",
+    "m": 1
+   },
+   {
+    "p": "Benefits: complete picture of assets and liabilities, full cost of services and better accountability and stewardship",
+    "m": 2
+   },
+   {
+    "p": "Limitations: costs, estimates and valuations that need judgement, and skills; transition issues such as valuing assets and opening balances",
+    "m": 1
+   },
+   {
+    "p": "Restricted grants and funds are shown separately, and conditional receipts stay as liabilities until conditions are met (IPSAS 23), so that they are not treated as free reserves",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates forget to eliminate the intra-group grant or to accrue interest for nine months only.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-w004",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "D",
+  "title": "Debt sustainability at Ekiwa State",
+  "marks": 20,
+  "q": "At the end of the year the Ekiwa State Government has the following debt: domestic bonds ₦150 billion, bank loans ₦90 billion and a US$120 million external loan, translated at ₦1,500 per US dollar. Revenue for the year was: statutory allocation ₦190 billion, value added tax share ₦30 billion and internally generated revenue ₦60 billion. Debt service for the year was ₦63 billion. Assume that the state's debt policy limits are: debt to 200% of revenue, debt service to 20% of revenue, and internally generated revenue to be at least 25% of total revenue.\n\nThe naira then falls to ₦1,800 per US dollar. The state also plans to retire a ₦60 billion domestic bond in five years by paying equal amounts at the end of each year into a sinking fund that earns 8% a year.\n\nRequired:\n(a) Calculate the total debt, the debt to revenue ratio, the debt service ratio and the share of internally generated revenue, and assess the state's position against the policy limits. (8 marks)\n(b) Calculate the effect of the exchange rate fall on the debt and the debt ratio, and discuss how the state can manage currency risk and borrow prudently. (6 marks)\n(c) Calculate the annual sinking fund contribution and discuss how the debt should be managed, reported and disclosed. (6 marks)",
+  "guide": [
+   {
+    "p": "Total debt = 150 + 90 + (US$120 million x 1,500 = 180) = ₦420 billion",
+    "m": 1
+   },
+   {
+    "p": "Debt to revenue = 420/280 = 150%, within the 200% limit",
+    "m": 1
+   },
+   {
+    "p": "Debt service ratio = 63/280 = 22.5%, above the 20% limit",
+    "m": 2
+   },
+   {
+    "p": "Internally generated revenue = 60/280 = 21.4%, below the 25% requirement",
+    "m": 1
+   },
+   {
+    "p": "Transfers (190 + 30 = 220) are 78.6% of revenue, so the state depends heavily on the federation's revenue",
+    "m": 2
+   },
+   {
+    "p": "Conclusion: the stock of debt looks acceptable but servicing capacity is under strain, and the revenue base is narrow",
+    "m": 1
+   },
+   {
+    "p": "Exchange rate effect: the external loan becomes 120 million x 1,800 = ₦216 billion, an increase of ₦36 billion",
+    "m": 1
+   },
+   {
+    "p": "Total debt becomes ₦456 billion, which is 162.9% of revenue",
+    "m": 1
+   },
+   {
+    "p": "Currency risk arises because the state's revenue is in naira and the loan is in dollars",
+    "m": 1
+   },
+   {
+    "p": "Strategies: favour naira funding, borrow externally only for projects with foreign exchange earnings or savings, hedge or lengthen maturities, and coordinate borrowing with the debt management office",
+    "m": 2
+   },
+   {
+    "p": "Golden rule and fiscal responsibility limits: borrow mainly for capital investment and within the legal limits",
+    "m": 1
+   },
+   {
+    "p": "Sinking fund: payment = 60 / [(1.08^5 - 1)/0.08] = 60 / 5.8666",
+    "m": 2
+   },
+   {
+    "p": "Annual contribution = ₦10.23 billion",
+    "m": 1
+   },
+   {
+    "p": "Purpose: avoids refinancing risk and builds repayment discipline; the fund should be invested in safe assets",
+    "m": 1
+   },
+   {
+    "p": "Report borrowings as liabilities with interest accrued, and publish debt data and disclosures so that the legislature and the public can monitor them",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates overlook translating the external loan before adding it to the debt stock.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-w005",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "E",
+  "title": "Audit findings in a federal agency",
+  "marks": 20,
+  "q": "The Auditor-General for the Federation audits the accounts of the Federal Agency for Rural Infrastructure. Capital payments for the year total ₦2,400 million. The auditors test a sample of payments worth ₦600 million and report the following exceptions in the sample: payments with no supporting documents, ₦36 million; payments made without the required approval, ₦24 million; and items paid at prices well above market, ₦18 million. Assume that materiality is set at 5% of the capital payments.\n\nThe agency's internal audit unit reports to the Director of Finance and did not report these matters. The agency says that the findings are 'just documentation issues'.\n\nRequired:\n(a) Explain the types of public sector audit and how the Auditor-General's findings reach the legislature and are followed up. (6 marks)\n(b) Calculate the error rate in the sample, the projected exceptions for the population and compare it with materiality. Classify the three exceptions and comment on the agency's response. (8 marks)\n(c) Evaluate the weaknesses in accountability that the case reveals and recommend improvements. (6 marks)",
+  "guide": [
+   {
+    "p": "Types of audit: financial, compliance (regularity) and performance (value for money)",
+    "m": 2
+   },
+   {
+    "p": "The Auditor-General audits the public accounts and reports to the National Assembly",
+    "m": 1
+   },
+   {
+    "p": "The public accounts committees examine the report, hear the accounting officers and recommend corrective action",
+    "m": 2
+   },
+   {
+    "p": "The executive should respond and the recommendations should be followed up and enforced",
+    "m": 1
+   },
+   {
+    "p": "Total exceptions = 36 + 24 + 18 = ₦78 million, so the error rate = 78/600 = 13%",
+    "m": 2
+   },
+   {
+    "p": "Projected exceptions = 13% x 2,400 = ₦312 million",
+    "m": 2
+   },
+   {
+    "p": "Materiality = 5% x 2,400 = ₦120 million, so the projected amount is well above it and is significant",
+    "m": 1
+   },
+   {
+    "p": "Classification: unsupported payments are a documentation and internal control weakness; unapproved payments are non-compliance with authority; overpricing is a procurement and value for money issue",
+    "m": 2
+   },
+   {
+    "p": "Comment: 'just documentation' is not acceptable, as missing documents mean the payments cannot be verified; the projection is an estimate and needs further testing",
+    "m": 1
+   },
+   {
+    "p": "Internal audit is not independent because it reports to the Director of Finance; it should report to the accounting officer or an audit committee with free access",
+    "m": 2
+   },
+   {
+    "p": "Control improvements: pre-payment checks, segregation of duties, approval limits and procurement compliance checks",
+    "m": 2
+   },
+   {
+    "p": "Accountability measures: publication of audited accounts, timely responses to queries, public hearings, whistleblowing channels and sanctions for non-compliance",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates give the sample exceptions as the total problem. The guide expects the projection to the population.",
+  "review": true
+ },
+ {
+  "id": "anan-psaf-w006",
+  "type": "written",
+  "paper": "psaf",
+  "topic": "F",
+  "title": "Value for money and treasury reform",
+  "marks": 20,
+  "q": "A federal agency was funded ₦36 billion to build 120 primary health centres, with a target of serving 600,000 patients in the first year. It built 96 centres at a total cost of ₦33.6 billion, and the centres served 456,000 patients. The audit report suggests that building costs per centre rose because of price escalation and variations, and that the centres are under-used because of the lack of staff and drugs.\n\nSeparately, the agency maintains 24 accounts in commercial banks, which held an average idle balance of ₦4.2 billion during the year and earned 1.5% interest. The government is borrowing at 14% a year. Assume that the idle balances could have replaced borrowing of the same amount.\n\nRequired:\n(a) Analyse the project in terms of economy, efficiency and effectiveness, with calculations of the completion rate, spending against budget, cost per centre and cost per patient. (10 marks)\n(b) Explain the treasury single account concept and calculate the annual cost to government of the idle balances. (5 marks)\n(c) Recommend transparency and performance measures that would improve public financial management. (5 marks)",
+  "guide": [
+   {
+    "p": "Completion rate = 96/120 = 80%",
+    "m": 1
+   },
+   {
+    "p": "Spending against budget = 33.6/36 = 93.3%",
+    "m": 1
+   },
+   {
+    "p": "Cost per centre: planned ₦300 million (36,000/120) against actual ₦350 million (33,600/96), an increase of 16.7%",
+    "m": 2
+   },
+   {
+    "p": "Patients served = 456,000/600,000 = 76% of the target",
+    "m": 1
+   },
+   {
+    "p": "Cost per patient: planned ₦60,000 against actual ₦73,684 (33.6 billion/456,000), an increase of 22.8%",
+    "m": 2
+   },
+   {
+    "p": "Conclusion: spending was lower than budget but output and results were lower still, so efficiency has worsened and effectiveness is weak; economy cannot be judged without comparing input prices",
+    "m": 2
+   },
+   {
+    "p": "Investigate the causes: price escalation, variations, delays, and the lack of staff and drugs, which limit the use of the centres",
+    "m": 1
+   },
+   {
+    "p": "TSA concept: government cash is held in a single account structure at the central bank, giving a consolidated view of cash and control over payments",
+    "m": 1
+   },
+   {
+    "p": "Benefits: removes idle balances, reduces borrowing costs, improves cash forecasting and reduces the risk of misuse",
+    "m": 2
+   },
+   {
+    "p": "Cost of idle balances = ₦4.2 billion x (14% - 1.5%) = ₦525 million a year",
+    "m": 2
+   },
+   {
+    "p": "Transparency: publish budgets, quarterly implementation reports, project data and procurement information (open contracting)",
+    "m": 2
+   },
+   {
+    "p": "Performance measures: input, output and outcome indicators with targets in the medium-term framework, and performance-based budgeting",
+    "m": 2
+   },
+   {
+    "p": "Independent monitoring and citizen feedback on project delivery",
+    "m": 1
+   }
+  ],
+  "trap": "Candidates praise the project because spending was below budget. The guide expects them to compare the cost with the output.",
+  "review": true
+ }
+]

@@ -1,0 +1,859 @@
+[
+ {
+  "id": "anan-ama-m001",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "A",
+  "q": "A Nigerian beverage company's 'Zest' brand has a 24% share of a market growing at 2% a year. The largest competitor has a 16% share. Treating a relative market share above 1.0 as high and growth below 10% as low, how is Zest classified in the Boston Consulting Group matrix, and what is the usual advice?",
+  "o": [
+   "Cash cow (relative share 1.5): maintain the position and use surplus cash to support other products",
+   "Star (relative share 1.5): invest heavily to defend growth",
+   "Dog (relative share 0.67): divest",
+   "Question mark (relative share 1.5): invest or withdraw"
+  ],
+  "a": 0,
+  "e": "Relative share = 24 / 16 = 1.5, which is high, and growth of 2% is low. High share in a low-growth market is a cash cow: it generates more cash than it needs and funds other products.",
+  "trap": "Inverting the ratio (16/24 = 0.67) wrongly gives a low relative share.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m002",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "A",
+  "q": "A Lagos bottling company spends an extra ₦15 million a year inspecting incoming raw materials (inbound logistics). Warranty claims and returns (after-sales service) fall by ₦22 million and production rework falls by ₦4 million. In value chain analysis this is best described as:",
+  "o": [
+   "A cost increase of ₦15 million that should be avoided",
+   "A linkage in which extra cost in one activity is justified, giving a net saving of ₦7 million",
+   "A support activity that has no effect on other activities",
+   "A linkage between activities: extra cost in one activity reduces costs in others, giving a net saving of ₦11 million"
+  ],
+  "a": 3,
+  "e": "Value chain linkages mean that spending more in one activity can cut costs elsewhere. Net saving = 22 + 4 - 15 = ₦11 million.",
+  "trap": "Counting only the warranty saving gives ₦7 million and ignores the rework saving.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m003",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "A",
+  "q": "A Port Harcourt distributor sells to a retail chain at list sales of ₦12,000,000. The chain receives a 5% trade discount. Goods cost 65% of list sales. Cost-to-serve is 40 deliveries at ₦45,000 each and 25 orders processed at ₦12,000 each. What is the customer profit?",
+  "o": [
+   "₦4,200,000",
+   "₦3,600,000",
+   "₦1,500,000",
+   "₦2,100,000"
+  ],
+  "a": 2,
+  "e": "Profit = 12,000,000 - discount 600,000 - cost of goods 7,800,000 - deliveries 1,800,000 - order processing 300,000 = ₦1,500,000.",
+  "trap": "Ignoring the discount gives ₦2,100,000; ignoring cost-to-serve gives ₦3,600,000.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m004",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "A",
+  "q": "Which of the following is most characteristic of strategic management accounting rather than traditional management accounting?",
+  "o": [
+   "Preparing monthly variance reports against standard cost",
+   "Estimating a competitor's cost structure and capacity from its published accounts to anticipate its pricing response",
+   "Calculating product cost for inventory valuation",
+   "Reconciling the cost ledger to the financial ledger"
+  ],
+  "a": 1,
+  "e": "Strategic management accounting has an external, forward-looking focus on competitors, customers and markets. The other options are internal, historical, control or valuation tasks.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m005",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "B",
+  "q": "A factory has setup costs of ₦2,400,000 driven by 80 setups and inspection costs of ₦1,800,000 driven by 300 inspections. Product P is made in batches totalling 2,000 units and uses 25 setups and 90 inspections. What is the activity-based overhead per unit of P?",
+  "o": [
+   "₦375",
+   "₦1,290",
+   "₦645",
+   "₦270"
+  ],
+  "a": 2,
+  "e": "Rates: setup 2,400,000 / 80 = ₦30,000; inspection 1,800,000 / 300 = ₦6,000. P: 25 x 30,000 + 90 x 6,000 = 1,290,000. Per unit = 1,290,000 / 2,000 = ₦645.",
+  "trap": "Using only one pool gives ₦375 or ₦270.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m006",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "B",
+  "q": "The market price for a new appliance is ₦120,000. The company requires a mark-up of 25% on cost. Its current estimated cost is ₦104,500. What cost reduction is needed to meet the target cost?",
+  "o": [
+   "₦14,500",
+   "₦15,500",
+   "₦24,000",
+   "₦8,500"
+  ],
+  "a": 3,
+  "e": "Target cost = 120,000 / 1.25 = ₦96,000. Cost gap = 104,500 - 96,000 = ₦8,500.",
+  "trap": "Treating 25% as a margin on price gives a target of ₦90,000 and a gap of ₦14,500.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m007",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "B",
+  "q": "A product is expected to sell 60,000 units over its life. Design and development cost ₦24,000,000, launch and marketing ₦6,000,000, variable production cost is ₦3,500 per unit and decommissioning at the end of life costs ₦3,000,000. What is the whole-life cost per unit?",
+  "o": [
+   "₦4,000",
+   "₦4,050",
+   "₦3,500",
+   "₦550"
+  ],
+  "a": 1,
+  "e": "Non-production life-cycle costs = 24 + 6 + 3 = ₦33 million. Per unit = 33,000,000 / 60,000 = ₦550. Add variable cost ₦3,500 to give ₦4,050.",
+  "trap": "Leaving out decommissioning gives ₦4,000.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m008",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "B",
+  "q": "A product sells for ₦900 and uses materials of ₦400. It takes 0.5 hours on the bottleneck machine. Under throughput accounting labour is a fixed cost. Total factory cost (labour and overheads) is ₦3,000,000 for 2,400 bottleneck hours available. What is the throughput accounting ratio (TPAR) for the product?",
+  "o": [
+   "0.80",
+   "1.25",
+   "0.56",
+   "0.50"
+  ],
+  "a": 0,
+  "e": "Return per bottleneck hour = (900 - 400) / 0.5 = ₦1,000. Cost per factory hour = 3,000,000 / 2,400 = ₦1,250. TPAR = 1,000 / 1,250 = 0.80, which is below 1, so the product does not cover its factory cost per hour.",
+  "trap": "Deducting labour from throughput gives 0.56; inverting gives 1.25.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m009",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "B",
+  "q": "A firm uses backflush accounting with trigger points at purchase of materials and at completion of finished goods. Standard cost per unit is ₦2,200 (materials ₦1,250, conversion ₦950). In the period 4,000 units were completed and 3,600 sold, and conversion costs incurred were ₦3,900,000. Which statement is correct at the period end?",
+  "o": [
+   "Finished goods ₦500,000; conversion costs under-absorbed ₦100,000",
+   "Finished goods ₦880,000; conversion costs over-absorbed ₦100,000",
+   "Finished goods ₦880,000; conversion costs under-absorbed ₦100,000",
+   "Finished goods ₦380,000; conversion costs under-absorbed ₦100,000"
+  ],
+  "a": 2,
+  "e": "Finished goods = (4,000 - 3,600) x 2,200 = ₦880,000. Conversion absorbed on completion = 4,000 x 950 = 3,800,000 against 3,900,000 incurred, so ₦100,000 is under-absorbed.",
+  "trap": "Valuing the 400 units at materials only gives ₦500,000.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m010",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "B",
+  "q": "Why do low-volume, complex products often appear more profitable under traditional labour-hour absorption than under activity-based costing?",
+  "o": [
+   "Because ABC ignores direct costs",
+   "Because traditional costing uses too many cost pools",
+   "Because they consume a disproportionate share of batch-level and product-sustaining costs that volume-based absorption spreads over high-volume products",
+   "Because ABC allocates all overhead on units produced"
+  ],
+  "a": 2,
+  "e": "Setups, scheduling and design changes are driven by batches and product complexity, not volume. Volume-based absorption under-costs low-volume products and over-costs high-volume ones.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m011",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "C",
+  "q": "A material is limited to 12,000 kg. A earns ₦600 contribution per unit, uses 2 kg, demand 3,000 units. B earns ₦720, uses 3 kg, demand 2,000 units. C earns ₦480, uses 1.5 kg, demand 2,500 units. What is the maximum contribution?",
+  "o": [
+   "₦3,240,000",
+   "₦3,420,000",
+   "₦3,600,000",
+   "₦3,540,000"
+  ],
+  "a": 3,
+  "e": "Contribution per kg: A 300, B 240, C 320. Make C 2,500 units (3,750 kg), A 3,000 units (6,000 kg), leaving 2,250 kg for 750 units of B. Contribution = 1,200,000 + 1,800,000 + 540,000 = ₦3,540,000.",
+  "trap": "Ranking by contribution per unit (B first) gives ₦3,240,000.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m012",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "C",
+  "q": "Payoffs (in ₦ million) for two options in three states with probabilities 0.3, 0.5 and 0.2 are: Expand 40, 15, -20; Maintain 18, 14, 10. Which statement is correct?",
+  "o": [
+   "Both expected value and maximin favour Expand",
+   "Expected value favours Maintain at ₦15.5 million",
+   "Expected value favours Expand (₦15.5 million against ₦14.4 million) but maximin favours Maintain",
+   "Maximin favours Expand because its best payoff is ₦40 million"
+  ],
+  "a": 2,
+  "e": "EV Expand = 12 + 7.5 - 4 = 15.5; EV Maintain = 5.4 + 7 + 2 = 14.4. Maximin picks the best of the worst outcomes: Maintain (10) against Expand (-20).",
+  "trap": "Choosing by the best payoff is maximax, not maximin.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m013",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "C",
+  "q": "Using the payoffs and probabilities in the previous question (Expand 40, 15, -20; Maintain 18, 14, 10; probabilities 0.3, 0.5, 0.2, in ₦ million), what is the expected value of perfect information?",
+  "o": [
+   "₦7.1 million",
+   "₦6.0 million",
+   "₦21.5 million",
+   "₦1.1 million"
+  ],
+  "a": 1,
+  "e": "With perfect information choose the best option in each state: 40, 15 and 10. EV = 12 + 7.5 + 2 = 21.5. EVPI = 21.5 - 15.5 (best EV without information) = ₦6.0 million.",
+  "trap": "Subtracting the lower EV of 14.4 gives 7.1.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m014",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "C",
+  "q": "Selling price is ₦5,000, variable cost ₦3,200 and fixed costs ₦36,000,000. Budgeted sales are 24,000 units. By what percentage could the selling price fall, other things unchanged, before budgeted profit is zero?",
+  "o": [
+   "16.7%",
+   "9.4%",
+   "20.0%",
+   "6.0%"
+  ],
+  "a": 3,
+  "e": "Budget profit = 24,000 x 1,800 - 36,000,000 = ₦7,200,000. Budget revenue = 120,000,000. Price can fall by 7.2 / 120 = 6.0%.",
+  "trap": "16.7% is the margin of safety in units; 20% is the fixed cost sensitivity.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m015",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "C",
+  "q": "A firm maximises 12,000S + 15,000P (naira contribution) subject to machine hours 2S + 3P <= 1,200, labour hours 4S + 2P <= 1,600, and P <= 300. What is the maximum contribution?",
+  "o": [
+   "₦4,800,000",
+   "₦6,300,000",
+   "₦6,600,000",
+   "₦4,500,000"
+  ],
+  "a": 2,
+  "e": "The binding constraints at the optimum are machine and labour: S = 300, P = 200 (check: 600 + 600 = 1,200; 1,200 + 400 = 1,600). Contribution = 3,600,000 + 3,000,000 = ₦6,600,000. Other corners give less: (400,0) 4.8m; (150,300) 6.3m; (0,300) 4.5m.",
+  "trap": "Compare every corner point, not just the one on the demand limit.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m016",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "C",
+  "q": "For the linear programme in the previous question (maximise 12,000S + 15,000P; machine hours 2S + 3P <= 1,200; labour hours 4S + 2P <= 1,600; P <= 300), what is the shadow price of one machine hour?",
+  "o": [
+   "₦750",
+   "₦4,500",
+   "₦12,000",
+   "₦15,000"
+  ],
+  "a": 1,
+  "e": "Both machine and labour are binding. Solve the dual: 2a + 4b = 12,000 and 3a + 2b = 15,000. This gives a = ₦4,500 per machine hour and b = ₦750 per labour hour. Check: 1,200 x 4,500 + 1,600 x 750 = 6,600,000.",
+  "trap": "The shadow price is the extra contribution from one more hour, not a product contribution.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m017",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "D",
+  "q": "A division has operating profit of ₦48 million on capital employed of ₦300 million. The group cost of capital is 14%. It can invest ₦40 million to earn ₦6 million a year. Which statement is correct?",
+  "o": [
+   "A manager judged on ROI would reject the project, because divisional ROI would fall from 16% to about 15.9%, although residual income would rise by ₦0.4 million",
+   "Both ROI and residual income would rise, so both measures support the project",
+   "Residual income would fall by ₦0.4 million, so the project should be rejected under both measures",
+   "The project should be accepted under ROI because 15% is above the cost of capital, but rejected under residual income"
+  ],
+  "a": 0,
+  "e": "ROI before = 48/300 = 16%; after = 54/340 = 15.88%. RI before = 48 - 42 = 6.0; after = 54 - 47.6 = 6.4, an increase of ₦0.4 million. The project return of 15% beats 14%, so it adds value, but ROI would discourage it: a goal-congruence problem.",
+  "trap": "ROI can make managers reject projects that exceed the cost of capital but fall below the current ROI.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m018",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "D",
+  "q": "Division S makes a component at variable cost ₦1,400 and has capacity of 10,000 units. It sells 7,000 units externally at ₦2,600. Division B wants 4,000 units internally. What is the minimum average transfer price per unit for the 4,000 units?",
+  "o": [
+   "₦1,400",
+   "₦2,000",
+   "₦2,600",
+   "₦1,700"
+  ],
+  "a": 3,
+  "e": "Spare capacity is 3,000 units, transferred at variable cost 1,400. The other 1,000 units displace external sales, costing 2,600 each (1,400 variable plus 1,200 lost contribution). Average = (3,000 x 1,400 + 1,000 x 2,600) / 4,000 = 6,800,000 / 4,000 = ₦1,700.",
+  "trap": "Using variable cost alone ignores the opportunity cost of lost external sales.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m019",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "D",
+  "q": "A company classifies three measures on its balanced scorecard: (i) average days from order to delivery; (ii) net promoter score from customers; (iii) percentage of staff certified on the new ERP system. Which classification is correct?",
+  "o": [
+   "(i) customer; (ii) internal business process; (iii) learning and growth",
+   "(i) internal business process; (ii) customer; (iii) learning and growth",
+   "(i) financial; (ii) customer; (iii) internal business process",
+   "(i) internal business process; (ii) learning and growth; (iii) customer"
+  ],
+  "a": 1,
+  "e": "Order-to-delivery time measures internal process efficiency. Net promoter score captures customer satisfaction and loyalty. Staff certification measures capability: learning and growth.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m020",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "D",
+  "q": "A state hospital sets each budget as last year's budget plus 8%. Departments inflate requests and spend to the limit in November. Which change best targets the cause, and what is its main drawback?",
+  "o": [
+   "Rolling budgets; they cannot be flexed",
+   "Zero-based budgeting; it is time-consuming and can encourage a short-term focus",
+   "A fixed annual budget with no revision; it removes all slack",
+   "Rewarding managers for spending exactly to budget; it is simple to operate"
+  ],
+  "a": 1,
+  "e": "Incremental budgeting carries forward past inefficiency and rewards inflated bids. Zero-based budgeting requires each activity to be justified from scratch, but takes time and may favour short-term benefits.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m021",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "D",
+  "q": "A division's operating profit is ₦120 million. Assume tax of 30%, capital employed of ₦500 million and a cost of capital of 12%. What is the economic value added (EVA)?",
+  "o": [
+   "₦60 million",
+   "₦84 million",
+   "₦30 million",
+   "₦24 million"
+  ],
+  "a": 3,
+  "e": "NOPAT = 120 x 0.70 = 84. Capital charge = 500 x 12% = 60. EVA = 84 - 60 = ₦24 million.",
+  "trap": "Deducting the capital charge from pre-tax profit gives ₦60 million.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m022",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "E",
+  "q": "Standard input per batch is 60 kg of X at ₦500 and 40 kg of Y at ₦800, giving 90 kg of output. Actual input was 7,900 kg of X and 4,500 kg of Y, producing 10,800 kg. What are the material mix and yield variances?",
+  "o": [
+   "Mix ₦138,000 adverse; yield ₦248,000 favourable",
+   "Mix ₦110,000 adverse; yield nil",
+   "Mix ₦138,000 favourable; yield ₦248,000 adverse",
+   "Mix ₦248,000 adverse; yield ₦138,000 favourable"
+  ],
+  "a": 2,
+  "e": "Standard input for 10,800 kg is 12,000 kg; actual input is 12,400 kg. Yield = (12,000 - 12,400) x 620 = 248,000 A. Actual input at standard mix is X 7,440 and Y 4,960. Mix = (7,440 - 7,900) x 500 + (4,960 - 4,500) x 800 = 138,000 F. Together they equal the 110,000 A usage variance.",
+  "trap": "Mix and yield add to total usage; check the sum.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m023",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "E",
+  "q": "A standard material price of ₦900 per kg was set at budget. Because of exchange-rate changes the market price at purchase was ₦980, and the company paid ₦970 for 20,000 kg. What are the planning and operational price variances?",
+  "o": [
+   "Planning ₦1,600,000 adverse; operational ₦200,000 favourable",
+   "Planning ₦1,400,000 adverse; operational nil",
+   "Planning ₦200,000 favourable; operational ₦1,600,000 adverse",
+   "Planning ₦1,600,000 adverse; operational ₦200,000 adverse"
+  ],
+  "a": 0,
+  "e": "Planning = (900 - 980) x 20,000 = 1,600,000 A. Operational = (980 - 970) x 20,000 = 200,000 F. Together 1,400,000 A, the traditional price variance.",
+  "trap": "The buyer beat the market price, so the operational variance is favourable.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m024",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "E",
+  "q": "Budgeted sales: P 3,000 units (standard contribution ₦800) and Q 2,000 units (₦1,500). Actual sales: P 2,400 and Q 2,800. What are the sales mix and sales quantity variances?",
+  "o": [
+   "Mix ₦216,000 favourable; quantity ₦504,000 favourable",
+   "Mix ₦504,000 adverse; quantity ₦216,000 favourable",
+   "Mix ₦720,000 favourable; quantity nil",
+   "Mix ₦504,000 favourable; quantity ₦216,000 favourable"
+  ],
+  "a": 3,
+  "e": "Budget average contribution = (2,400,000 + 3,000,000) / 5,000 = 1,080. Quantity = (5,200 - 5,000) x 1,080 = 216,000 F. Mix: actual at budget mix is P 3,120 and Q 2,080, so mix = (2,400 - 3,120) x 800 + (2,800 - 2,080) x 1,500 = 504,000 F. Total 720,000 F.",
+  "trap": "The shift to higher-contribution Q gives a favourable mix.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m025",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "E",
+  "q": "Budgeted labour time was 4 hours a unit at ₦1,200 an hour. A new machine means the realistic (ex-post) standard is 3.5 hours. Actual output was 12,000 units using 43,500 hours. What are the planning and operational efficiency variances?",
+  "o": [
+   "Planning ₦7,200,000 favourable; operational efficiency ₦1,800,000 adverse",
+   "Planning ₦5,400,000 favourable; operational nil",
+   "Planning ₦1,800,000 adverse; operational ₦7,200,000 favourable",
+   "Planning ₦7,200,000 favourable; operational ₦5,400,000 favourable"
+  ],
+  "a": 0,
+  "e": "Planning = (4 - 3.5) x 12,000 x 1,200 = 7,200,000 F. Operational = (12,000 x 3.5 - 43,500) x 1,200 = (42,000 - 43,500) x 1,200 = 1,800,000 A. Net 5,400,000 F, the same as against the original standard.",
+  "trap": "Judging against the original standard hides a poor operational performance.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m026",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "F",
+  "q": "A palm oil mill buys 500 tonnes of material at ₦40,000 a tonne. 12% of the input leaves as waste. Processing costs are ₦10 million (allocated by mass) and waste disposal costs ₦0.9 million. Under material flow cost accounting, what is the total cost of waste?",
+  "o": [
+   "₦3.6 million",
+   "₦3.3 million",
+   "₦4.5 million",
+   "₦0.9 million"
+  ],
+  "a": 2,
+  "e": "Waste = 60 tonnes. Material cost 20,000,000 x 12% = 2.4m; processing 10m x 12% = 1.2m; disposal 0.9m. Total = ₦4.5 million. MFCA makes the full cost of waste visible, not just disposal.",
+  "trap": "Omitting disposal gives 3.6; omitting processing gives 3.3.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m027",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "F",
+  "q": "A bank analyses millions of mobile transactions as they occur to flag suspicious activity within seconds. Which characteristic of big data does the speed requirement mainly illustrate?",
+  "o": [
+   "Volume",
+   "Variety",
+   "Veracity",
+   "Velocity"
+  ],
+  "a": 3,
+  "e": "Velocity is the speed at which data is generated and must be processed. Volume is the amount of data; variety is the mix of formats.",
+  "trap": "The huge number of transactions is volume, but the need for real-time analysis is velocity.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-m028",
+  "type": "mcq",
+  "paper": "ama",
+  "topic": "F",
+  "q": "A Nigerian brewery compares its warehouse picking process with that of a leading online retailer in a different industry. This is best described as:",
+  "o": [
+   "Internal benchmarking",
+   "Competitor benchmarking",
+   "Functional (process) benchmarking",
+   "Statutory benchmarking"
+  ],
+  "a": 2,
+  "e": "Functional benchmarking compares a process with the best practice of organisations in other industries, so confidentiality problems are fewer and ideas are more novel.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-w001",
+  "type": "written",
+  "paper": "ama",
+  "topic": "A",
+  "title": "Adaeze Foods: customer profitability and strategic positioning",
+  "marks": 20,
+  "q": "Adaeze Foods Ltd, Aba, sells biscuits to three customer groups. All figures are in ₦ million for the year unless stated.\n\nSupermarket chain (SC): list sales 100, trade discount 12%. Wholesalers (WH): list sales 150, discount 8%. Distributors (DS): list sales 50, discount 3%.\nCost of goods is 58% of list sales for every customer. Each delivery costs ₦60,000 and each order processed costs ₦5,000. Deliveries: SC 200, WH 150, DS 300. Orders: SC 360, WH 100, DS 600. The financing cost of credit is 4.0%, 2.0% and 0.5% of net sales (after discount) for SC, WH and DS respectively.\n\nRequired:\n(a) Prepare a customer profitability statement for the three groups, showing profit and profit as a percentage of net sales. (8 marks)\n(b) Contrast this with the view given by gross profit after discount, and explain how it illustrates strategic management accounting. (4 marks)\n(c) Recommend, with reasons, actions for the distributors and the supermarket chain, and state the strategic factors to consider before dropping any customer. (6 marks)\n(d) State two limitations of customer profitability analysis. (2 marks)",
+  "guide": [
+   {
+    "p": "Net sales after trade discount: SC 88, WH 138, DS 48.5",
+    "m": 1
+   },
+   {
+    "p": "Cost of goods: SC 58, WH 87, DS 29",
+    "m": 1
+   },
+   {
+    "p": "Delivery costs: SC 12, WH 9, DS 18",
+    "m": 1
+   },
+   {
+    "p": "Order processing: SC 1.8, WH 0.5, DS 3.0",
+    "m": 1
+   },
+   {
+    "p": "Credit financing: SC 3.52, WH 2.76, DS 0.2425",
+    "m": 1
+   },
+   {
+    "p": "Customer profit: SC 12.68, WH 38.74, DS loss of 1.7425; total 49.6775",
+    "m": 2
+   },
+   {
+    "p": "Profit as % of net sales: SC 14.4%, WH 28.1%, DS -3.6%",
+    "m": 1
+   },
+   {
+    "p": "Gross profit after discount shows DS best (40.2% against 34.1% and 37.0%) because cost-to-serve is hidden in overheads; customer analysis shows DS loss-making (cost-to-serve about 43.8% of net sales)",
+    "m": 2
+   },
+   {
+    "p": "Strategic management accounting looks across the whole value chain, including distribution and finance, with a customer and market focus",
+    "m": 2
+   },
+   {
+    "p": "DS: minimum order values, delivery charges or consolidated delivery schedules, collection points or sub-distributors, review discount",
+    "m": 2
+   },
+   {
+    "p": "SC: high discount and long credit; renegotiate terms but weigh buyer power and the brand visibility and volume it brings",
+    "m": 2
+   },
+   {
+    "p": "Before dropping a customer: fixed costs may not fall, market reach, competitor entry, lifetime value, economies of scale",
+    "m": 2
+   },
+   {
+    "p": "Limitations: allocation of cost-to-serve rests on assumptions; snapshot of one year; avoidable costs differ from allocated costs",
+    "m": 1
+   },
+   {
+    "p": "Clear overall recommendation reached with judgement",
+    "m": 1
+   }
+  ],
+  "trap": "Do not call DS a loss-maker without checking which costs are avoidable.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-w002",
+  "type": "written",
+  "paper": "ama",
+  "topic": "B",
+  "title": "Arewa Plastics: activity-based costing and target costing",
+  "marks": 20,
+  "q": "Arewa Plastics Ltd, Kano, makes buckets, basins and chairs. Overheads are ₦16,800,000: setups ₦5,600,000, material handling ₦3,200,000, inspection ₦2,400,000 and machine running ₦5,600,000.\n\nProduct | Units | Direct cost/unit | Price/unit | Machine hours/unit | Batches | Movements | Inspections\nBuckets | 20,000 | ₦900 | ₦1,300 | 0.5 | 40 | 80 | 60\nBasins | 10,000 | ₦1,300 | ₦2,100 | 0.8 | 40 | 120 | 100\nChairs | 5,000 | ₦3,000 | ₦4,500 | 2.0 | 60 | 200 | 140\n\nCurrent costing absorbs all overhead on machine hours. Setups are driven by batches, material handling by movements, inspection by inspections and machine running by machine hours.\n\nRequired:\n(a) Calculate overhead per unit and unit profit for each product under (i) the current method and (ii) activity-based costing. (8 marks)\n(b) Explain the differences and their pricing implications. (4 marks)\n(c) The company plans a table: 4,000 units, direct cost ₦3,900, 1.6 machine hours per unit, 30 batches, 80 movements, 50 inspections in total, using the ABC rates above. Market price is ₦6,000 and the required margin is 25% of selling price. Calculate the target cost, estimated cost and cost gap, and suggest how to close it. (6 marks)\n(d) State two limitations of ABC. (2 marks)",
+  "guide": [
+   {
+    "p": "ABC rates: setup ₦40,000 per batch, handling ₦8,000 per movement, inspection ₦8,000, machine running ₦200 per hour",
+    "m": 2
+   },
+   {
+    "p": "Overhead assigned: buckets ₦4.72m, basins ₦4.96m, chairs ₦7.12m (total ₦16.8m)",
+    "m": 2
+   },
+   {
+    "p": "ABC overhead per unit: ₦236, ₦496, ₦1,424",
+    "m": 1
+   },
+   {
+    "p": "Current rate ₦600 per machine hour: ₦300, ₦480, ₦1,200 per unit",
+    "m": 1
+   },
+   {
+    "p": "Unit profit under ABC ₦164, ₦304, ₦76; current method ₦100, ₦320, ₦300",
+    "m": 2
+   },
+   {
+    "p": "Chairs are under-costed by the current method (many batches, movements and inspections for few units); buckets are over-costed",
+    "m": 2
+   },
+   {
+    "p": "Chairs earn only about 1.7% on price under ABC: review price, redesign, longer runs; but overhead only falls if activities are cut",
+    "m": 2
+   },
+   {
+    "p": "Target cost = 6,000 less 25% margin = ₦4,500",
+    "m": 1
+   },
+   {
+    "p": "Table overhead from ABC rates ₦880 per unit; estimated full cost ₦4,780",
+    "m": 2
+   },
+   {
+    "p": "Cost gap ₦280 per unit, ₦1,120,000 in total",
+    "m": 1
+   },
+   {
+    "p": "Close the gap by value engineering, fewer batches or inspections, supplier negotiation and a cross-functional team",
+    "m": 2
+   },
+   {
+    "p": "Limitations: cost and effort of data collection, arbitrary drivers, fixed capacity costs not truly variable",
+    "m": 2
+   }
+  ],
+  "trap": "Show how overhead per unit is built from each cost pool.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-w003",
+  "type": "written",
+  "paper": "ama",
+  "topic": "C",
+  "title": "Niger Delta Feeds: linear programming and expected value",
+  "marks": 20,
+  "q": "Niger Delta Feeds Ltd makes poultry feed (P) and fish feed (F), measured in tonnes. Contribution is ₦40,000 per tonne of P and ₦50,000 per tonne of F. Each tonne of P needs 2 tonnes of maize and 1 mixing hour; each tonne of F needs 1 tonne of maize and 2 mixing hours. Weekly resources are 800 tonnes of maize and 700 mixing hours. Fish feed demand is limited to 300 tonnes a week.\n\nRequired:\n(a) Formulate the linear programme. (3 marks)\n(b) Solve it graphically, listing the corner points of the feasible region and the optimal plan and contribution. Identify any slack. (6 marks)\n(c) Calculate the shadow prices of maize and mixing hours, and state the range over which the maize shadow price holds. (4 marks)\n(d) A supplier offers extra maize at ₦8,000 per tonne above the current price. The probabilities of delivery are 100 tonnes (0.5), 200 tonnes (0.3) and nil (0.2). Evaluate the offer using expected values and comment on its limitations. (5 marks)\n(e) State two limitations of linear programming. (2 marks)",
+  "guide": [
+   {
+    "p": "Objective: maximise 40P + 50F (in ₦000)",
+    "m": 1
+   },
+   {
+    "p": "Constraints: 2P + F <= 800 (maize); P + 2F <= 700 (mixing); F <= 300; P, F >= 0",
+    "m": 2
+   },
+   {
+    "p": "Graph: maize line meets axes at P = 400, F = 800; mixing at P = 700, F = 350; demand F = 300; shade the feasible region",
+    "m": 2
+   },
+   {
+    "p": "Corner points: (0,0), (400,0), (300,200), (100,300), (0,300)",
+    "m": 1
+   },
+   {
+    "p": "Contribution at corners: 0; ₦16m; ₦22m; ₦19m; ₦15m, so the optimum is P = 300, F = 200, ₦22,000,000",
+    "m": 2
+   },
+   {
+    "p": "Slack: maize and mixing fully used; fish demand has 100 tonnes slack",
+    "m": 1
+   },
+   {
+    "p": "Shadow prices from 2a + b = 40,000 and a + 2b = 50,000: maize ₦10,000 per tonne, mixing ₦20,000 per hour (check: 800 x 10,000 + 700 x 20,000 = ₦22m)",
+    "m": 3
+   },
+   {
+    "p": "Maize shadow price holds while the supply is between 500 and 1,400 tonnes",
+    "m": 1
+   },
+   {
+    "p": "Expected extra maize = 0.5 x 100 + 0.3 x 200 = 110 tonnes; net gain ₦2,000 per tonne gives expected benefit of ₦220,000",
+    "m": 3
+   },
+   {
+    "p": "Accept the offer on expected value, but note a one-off decision, a possible nil delivery and the need to test risk attitude",
+    "m": 1
+   },
+   {
+    "p": "Limitations: linearity, certainty, divisibility, one objective",
+    "m": 2
+   },
+   {
+    "p": "Clear conclusion on the plan and the offer",
+    "m": 1
+   }
+  ],
+  "trap": "Remember to treat the premium as a cost per extra tonne when using the shadow price.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-w004",
+  "type": "written",
+  "paper": "ama",
+  "topic": "D",
+  "title": "Eko Metals Group: divisional performance and transfer pricing",
+  "marks": 20,
+  "q": "Eko Metals Group has two divisions and a group cost of capital of 15%. Rolling Division (R) has operating profit ₦180 million and capital employed ₦900 million. Fabrication Division (F) has operating profit ₦84 million and capital employed ₦600 million.\n\nR can invest ₦100 million to earn ₦17 million a year. F can invest ₦60 million to earn ₦10 million a year. Managers are rewarded on divisional ROI.\n\nR makes steel coil at variable cost ₦480,000 per tonne. Capacity is 40,000 tonnes and external demand is 30,000 tonnes at ₦620,000. F needs 14,000 tonnes a year and can buy equivalent coil externally at ₦600,000; its final product earns more than this per tonne. Assume the units are in tonnes and all amounts are annual.\n\nRequired:\n(a) Calculate ROI and residual income for each division. Show how each manager would react to the investment on an ROI basis, and whether the group would gain. (8 marks)\n(b) Calculate the minimum and maximum transfer prices for the 14,000 tonnes and the group gain from internal transfer. (7 marks)\n(c) Discuss how the price might be agreed and the behavioural issues. (5 marks)",
+  "guide": [
+   {
+    "p": "ROI: R 20%, F 14%; residual income: R ₦45m, F -₦6m",
+    "m": 2
+   },
+   {
+    "p": "R project: return 17%; divisional ROI falls to 19.7% (197/1,000) so rejected on ROI, though RI rises by ₦2m",
+    "m": 2
+   },
+   {
+    "p": "F project: ROI rises to 14.24% (94/660), accepted; RI rises by ₦1m",
+    "m": 2
+   },
+   {
+    "p": "ROI encourages rejection of projects above the cost of capital in high-ROI divisions: poor goal congruence",
+    "m": 1
+   },
+   {
+    "p": "RI aligns divisional decisions with the group's cost of capital; limitations are size bias and choice of the cost of capital",
+    "m": 1
+   },
+   {
+    "p": "Minimum price is marginal cost plus opportunity cost",
+    "m": 1
+   },
+   {
+    "p": "Spare capacity 10,000 tonnes at ₦480,000; 4,000 tonnes displace external sales at ₦620,000; minimum average ₦520,000 per tonne",
+    "m": 3
+   },
+   {
+    "p": "Maximum price is F's external purchase price of ₦600,000",
+    "m": 1
+   },
+   {
+    "p": "Range ₦520,000 to ₦600,000; group gain ₦80,000 x 14,000 = ₦1,120 million",
+    "m": 2
+   },
+   {
+    "p": "At the market price of ₦620,000, F would refuse; negotiate within the range, arbitration or dual pricing by head office",
+    "m": 2
+   },
+   {
+    "p": "At ₦560,000 the gain is split equally, ₦560 million each, which supports goodwill",
+    "m": 2
+   },
+   {
+    "p": "Behavioural: autonomy, imposed prices, fairness of the split, information asymmetry on costs",
+    "m": 1
+   }
+  ],
+  "trap": "Quote the opportunity cost explicitly: it is the lost external contribution.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-w005",
+  "type": "written",
+  "paper": "ama",
+  "topic": "E",
+  "title": "Ogun Paints: material mix, yield and price variances",
+  "marks": 20,
+  "q": "Ogun Paints Ltd makes emulsion paint. The standard input for one batch of 120 kg is 30 kg titanium dioxide (T) at ₦2,000, 60 kg resin (R) at ₦1,000 and 30 kg extender (E) at ₦400, with a normal loss of 10% of input. Actual output was 21,600 kg.\n\nActual input: T 7,000 kg at ₦2,100; R 11,500 kg at ₦1,040; E 6,500 kg at ₦380. A supply disruption meant the realistic price of T at the time of purchase was ₦2,150 per kg; other standard prices were unchanged and realistic.\n\nRequired:\n(a) Calculate the material mix variance (in total and by material), the yield variance, the planning price variance on T, and the operational price variances for all three materials. Reconcile the total with actual cost against standard cost for the actual output. (12 marks)\n(b) Interpret the results and advise management. (8 marks)",
+  "guide": [
+   {
+    "p": "Standard input for 21,600 kg output = 24,000 kg (T 6,000, R 12,000, E 6,000); standard cost ₦26,400,000 (₦1,100 per kg of input)",
+    "m": 1
+   },
+   {
+    "p": "Mix variance in total ₦600,000 adverse (actual input 25,000 kg at standard mix: T 6,250, R 12,500, E 6,250)",
+    "m": 2
+   },
+   {
+    "p": "Mix by material: T ₦1,500,000 A, R ₦1,000,000 F, E ₦100,000 A",
+    "m": 1
+   },
+   {
+    "p": "Yield variance: (24,000 - 25,000) x ₦1,100 = ₦1,100,000 adverse",
+    "m": 2
+   },
+   {
+    "p": "Planning price variance on T: (2,000 - 2,150) x 7,000 = ₦1,050,000 adverse",
+    "m": 2
+   },
+   {
+    "p": "Operational price variances: T ₦350,000 F, R ₦460,000 A, E ₦130,000 F, net ₦20,000 F",
+    "m": 2
+   },
+   {
+    "p": "Reconciliation: actual cost ₦29,130,000 less standard ₦26,400,000 = ₦2,730,000 A = 600,000 + 1,100,000 + 1,050,000 - 20,000",
+    "m": 2
+   },
+   {
+    "p": "Mix: more of the costly T and less resin; may be deliberate for quality or forced by shortage, and should be judged together with yield",
+    "m": 2
+   },
+   {
+    "p": "Planning variance is outside the control of production and purchasing and belongs with planning; operational variances assess buying performance",
+    "m": 2
+   },
+   {
+    "p": "Ex-post standards can be abused to excuse poor performance, so revisions need justification and approval",
+    "m": 1
+   },
+   {
+    "p": "Yield: actual loss 13.6% against a normal 10%; investigate spillage, evaporation, quality and operator error",
+    "m": 1
+   },
+   {
+    "p": "Mix variance is meaningful only if inputs are substitutable and the mix is controllable",
+    "m": 1
+   },
+   {
+    "p": "Actions: investigate T usage, hedge or renegotiate import prices, update standards",
+    "m": 1
+   }
+  ],
+  "trap": "Do not compute yield on actual input; use standard input for actual output.",
+  "review": true
+ },
+ {
+  "id": "anan-ama-w006",
+  "type": "written",
+  "paper": "ama",
+  "topic": "F",
+  "title": "Edo Palm Products: environmental management accounting",
+  "marks": 20,
+  "q": "Edo Palm Products Ltd processed 10,000 tonnes of fresh fruit bunches at ₦60,000 per tonne (₦600 million). Product output was 7,200 tonnes and 2,800 tonnes left as waste (empty bunches and effluent). Energy and processing costs were ₦240 million (allocate by mass). Effluent treatment and disposal cost ₦42 million.\n\nOther environmental costs: staff training on cleaner production ₦6 million; environmental monitoring ₦4 million; community compensation for a pollution incident ₦18 million.\n\nA biomass boiler would cost ₦150 million and save ₦48 million a year for 5 years. The cost of capital is 15% and the 5-year annuity factor at 15% is 3.352.\n\nRequired:\n(a) Using material flow cost accounting, calculate the cost of waste and of product, and compare with conventional reporting. (7 marks)\n(b) Classify the other environmental costs together with effluent treatment into prevention, detection, internal failure and external failure, and comment. (3 marks)\n(c) Evaluate the boiler by NPV and payback, and discuss non-financial factors. (4 marks)\n(d) Advise how benchmarking and big data could help reduce waste. (6 marks)",
+  "guide": [
+   {
+    "p": "Waste is 2,800 of 10,000 tonnes (28%)",
+    "m": 1
+   },
+   {
+    "p": "Waste share of material cost ₦168m",
+    "m": 1
+   },
+   {
+    "p": "Waste share of processing cost ₦67.2m",
+    "m": 1
+   },
+   {
+    "p": "With disposal ₦42m, total cost of waste ₦277.2m",
+    "m": 1
+   },
+   {
+    "p": "Product cost ₦604.8m; total ₦882m reconciles to ₦600m + 240m + 42m",
+    "m": 1
+   },
+   {
+    "p": "Conventional accounting shows only the ₦42m disposal; the true cost of waste is about 31.4% of total cost, pointing to yield improvement",
+    "m": 2
+   },
+   {
+    "p": "Classification: prevention ₦6m; detection ₦4m; internal failure ₦42m; external failure ₦18m; total ₦70m",
+    "m": 2
+   },
+   {
+    "p": "Failure costs are 86% of the total and prevention and detection only 14.3%: shift spending towards prevention",
+    "m": 1
+   },
+   {
+    "p": "NPV = 48 x 3.352 - 150 = +₦10.896 million, so acceptable",
+    "m": 2
+   },
+   {
+    "p": "Payback 150 / 48 = 3.125 years",
+    "m": 1
+   },
+   {
+    "p": "Non-financial: licence to operate, reputation, carbon and regulatory risk, and sensitivity of the annual savings",
+    "m": 1
+   },
+   {
+    "p": "Benchmarking: yield, energy and waste per tonne against leading mills (functional or competitor) to find best practice",
+    "m": 2
+   },
+   {
+    "p": "Big data: sensor data by batch for real-time yield control, predictive maintenance and supplier fruit quality; challenges are data quality, cost, skills, security and data protection",
+    "m": 3
+   },
+   {
+    "p": "Link measures into the balanced scorecard and reporting with a clear recommendation",
+    "m": 1
+   }
+  ],
+  "trap": "Do not stop at disposal cost; waste also carries material and processing cost.",
+  "review": true
+ }
+]

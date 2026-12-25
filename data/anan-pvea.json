@@ -1,0 +1,962 @@
+[
+ {
+  "id": "anan-pvea-m001",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "A",
+  "q": "Bisi, an accountant at a Lagos distribution company, refuses to backdate a contract so that her employer can qualify for a tender, even though the owner argues that backdating would save 30 jobs. Bisi says that falsifying a document is wrong whatever the outcome. Which ethical approach best describes her reasoning?",
+  "o": [
+   "Utilitarianism, because the jobs outweigh the falsification",
+   "Deontology, because the act is judged by duty and principle rather than by its consequences",
+   "Ethical egoism, because she is protecting her own reputation",
+   "Cultural relativism, because business customs differ"
+  ],
+  "a": 1,
+  "e": "Deontology judges an act by whether it conforms to a moral duty or rule. Bisi treats falsification as wrong in itself, so the good consequences of saving jobs do not change her answer.",
+  "trap": "Students choose utilitarianism because jobs are mentioned. A utilitarian would weigh the consequences; Bisi refuses to weigh them.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m002",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "A",
+  "q": "A state agency accountant must pick one of two ways to use a limited grant. Option X gives 500 beneficiaries a benefit of 8 units each. Option Y gives 5,000 beneficiaries a benefit of 2 units each. Which option would a utilitarian choose?",
+  "o": [
+   "Option X, because each beneficiary gains more",
+   "Option X, because the most deserving are served first",
+   "Either option, because utilitarianism ignores numbers of people",
+   "Option Y, because total welfare of 10,000 units exceeds 4,000 units"
+  ],
+  "a": 3,
+  "e": "Utilitarianism favours the option that produces the greatest total good. Option X gives 500 x 8 = 4,000 units; Option Y gives 5,000 x 2 = 10,000 units, so Y is chosen.",
+  "trap": "Comparing the benefit per person instead of the total benefit.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m003",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "A",
+  "q": "Before deciding whether to sign off a doubtful accrual, an ANAN member asks herself, \"What would an honest, fair and courageous professional do here, and what kind of accountant do I want to be?\" Which approach to ethics is she using?",
+  "o": [
+   "Virtue ethics, which focuses on the character of the decision maker",
+   "Deontology, which focuses on a fixed list of rules",
+   "Utilitarianism, which focuses on the total benefit",
+   "Legal positivism, which focuses on what the statute allows"
+  ],
+  "a": 0,
+  "e": "Virtue ethics asks what a person of good character would do and stresses traits such as honesty, fairness and courage rather than rules or outcomes alone.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m004",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "A",
+  "q": "A company uses a lawful arrangement to delay paying small suppliers for many months although it holds enough cash, knowing that some suppliers may collapse. The accountant is asked to run the arrangement. Which statement is most appropriate?",
+  "o": [
+   "It is acceptable because it is lawful",
+   "It is unethical only if a regulator prosecutes it",
+   "Legal compliance is the minimum standard, so the accountant should still weigh fairness and the harm to suppliers",
+   "Ethics applies only to acts that the law forbids"
+  ],
+  "a": 2,
+  "e": "Ethics goes beyond legal compliance. An act can be lawful and still unfair or harmful, and an accountant is expected to use judgement about justice and the effect on others.",
+  "trap": "Treating ethics and law as the same thing.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m005",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "A",
+  "q": "Which statement best reflects the accountant's responsibility to act in the public interest?",
+  "o": [
+   "The accountant's only duty is to the client or employer who pays the fee",
+   "The accountant must consider the interests of the wider community, such as lenders, investors, employees and the state, who rely on the accountant's work",
+   "Public interest is the job of regulators, not of individual accountants",
+   "Public interest matters only for accountants in the public sector"
+  ],
+  "a": 1,
+  "e": "The profession's value to society rests on trust. Accountants in practice, in industry and in the public sector are expected to act with regard to the interests of those who rely on their work, not only those of the person paying.",
+  "trap": "Thinking that loyalty to the client or employer overrides every other duty.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m006",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "B",
+  "q": "A finance manager is told by the managing director to leave a large contingent liability out of the information pack sent to a lender, because disclosure \"would worry the bank\". The manager complies. Which fundamental principle has been breached most directly?",
+  "o": [
+   "Confidentiality",
+   "Professional competence and due care",
+   "Integrity",
+   "Objectivity"
+  ],
+  "a": 2,
+  "e": "Integrity means being straightforward and honest and not being associated with information that is materially false or misleading, or that omits matters where the omission would mislead.",
+  "trap": "Choosing confidentiality because the information is sensitive. The problem is the misleading omission, not disclosure of private information.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m007",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "B",
+  "q": "A sole practitioner in Kano is asked to advise a client on a cross-border tax structure, an area she has never worked in and has no training for. Which response best complies with the principle of professional competence and due care?",
+  "o": [
+   "Decline the work, or accept it only after obtaining the necessary training or involving a competent expert, and tell the client about the limits",
+   "Accept the work and learn as she goes, because the client trusts her",
+   "Accept the work but charge a lower fee to reflect her inexperience",
+   "Accept the work and copy a template found on the internet"
+  ],
+  "a": 0,
+  "e": "The principle requires an accountant to take on only work she can do competently and with diligence. Where she lacks competence she must obtain the skills or expert help, or decline.",
+  "trap": "Believing that a lower fee or the client's trust removes the competence duty.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m008",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "B",
+  "q": "At a social dinner, an accountant tells a friend that a client company is about to buy a rival, naming the price being discussed. The friend works for a stockbroker. Which principle has been breached?",
+  "o": [
+   "Objectivity",
+   "Professional behaviour",
+   "Integrity",
+   "Confidentiality"
+  ],
+  "a": 3,
+  "e": "Confidentiality prohibits disclosing information acquired through professional work without proper authority, and prohibits using it to anyone's advantage. Inadvertent or social disclosure is still disclosure, and here the risk of misuse is clear.",
+  "trap": "Thinking that confidentiality applies only to formal disclosures such as to a regulator.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m009",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "B",
+  "q": "A practising accountant advertises that his firm is \"the only firm in Kano able to guarantee zero tax\" and that rival firms are \"dishonest and incompetent\". Which fundamental principle is most directly at stake?",
+  "o": [
+   "Confidentiality",
+   "Professional behaviour",
+   "Professional competence",
+   "Objectivity"
+  ],
+  "a": 1,
+  "e": "Professional behaviour requires compliance with law and avoiding conduct that discredits the profession. Misleading or exaggerated claims and disparagement of others damage the profession's reputation.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m010",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "B",
+  "q": "A financial controller's close friend owns a building contractor and asks that a capital project be awarded to him without comparing other quotations. Which fundamental principle is most directly under threat?",
+  "o": [
+   "Confidentiality",
+   "Professional competence and due care",
+   "Objectivity",
+   "Professional behaviour"
+  ],
+  "a": 2,
+  "e": "Objectivity means not letting bias, conflict of interest or the undue influence of others override professional judgement. Favouring a friend without a fair comparison compromises it.",
+  "trap": "Choosing integrity alone and missing that the principle most under pressure is objectivity.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m011",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "C",
+  "q": "A firm of accountants prepares the year-end adjustments and financial statements of a manufacturing client and then audits the same statements. Which category of threat arises most directly?",
+  "o": [
+   "Familiarity",
+   "Intimidation",
+   "Advocacy",
+   "Self-review"
+  ],
+  "a": 3,
+  "e": "A self-review threat arises when a professional must evaluate a judgement or service that he or his firm has previously provided. Auditing statements the firm prepared fits this exactly.",
+  "trap": "Naming a self-interest threat because the firm earns fees from both services. The primary issue is review of its own work.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m012",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "C",
+  "q": "An audit firm has total annual fees of ₦80,000,000, of which ₦12,000,000 comes from one audit client. What proportion is this, and which threat is most directly raised by the firm's reliance on that client?",
+  "o": [
+   "15%, a self-interest threat",
+   "15%, a familiarity threat",
+   "12%, a self-interest threat",
+   "6.7%, an intimidation threat"
+  ],
+  "a": 0,
+  "e": "12,000,000 / 80,000,000 = 15%. Financial dependence on a client's fees can lead the firm to favour its own interests when making judgements, which is a self-interest threat.",
+  "trap": "Dividing the total fees by the client's fees (which gives about 6.7) instead of the client's fees by the total.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m013",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "C",
+  "q": "The managing director of an audit client tells the engagement partner that if the firm insists on a larger impairment provision, the audit will be put out to tender and the firm's other work will be removed. Which category of threat is this?",
+  "o": [
+   "Advocacy",
+   "Intimidation",
+   "Self-review",
+   "Familiarity"
+  ],
+  "a": 1,
+  "e": "An intimidation threat arises when an accountant is deterred from acting objectively because of actual or perceived pressure, including threats to remove the work.",
+  "trap": "Choosing self-interest. The loss of fees is the consequence; the category is intimidation because the pressure comes from the client.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m014",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "C",
+  "q": "An audit senior has led the fieldwork on the same client for nine consecutive years, is a close friend of the finance director and tends to accept explanations without testing them. Which threat and safeguard fit best?",
+  "o": [
+   "Advocacy; ask the senior to give more evidence in the client's favour",
+   "Self-review; make the senior prepare the statements instead",
+   "Familiarity; rotate the senior off the engagement and add a review by someone not close to the client",
+   "Intimidation; ask the finance director to apologise"
+  ],
+  "a": 2,
+  "e": "Long association and close personal ties create a familiarity threat, where the accountant becomes too sympathetic to the client's interests. Rotation of senior staff and an independent review are typical safeguards.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m015",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "C",
+  "q": "An accounting firm that audits a company is asked to negotiate on the company's behalf with a tax authority in a disputed assessment and to speak to investors encouraging them to buy the company's shares. Which threat is most clearly created?",
+  "o": [
+   "Self-review",
+   "Familiarity",
+   "Intimidation",
+   "Advocacy"
+  ],
+  "a": 3,
+  "e": "An advocacy threat arises when a professional promotes a client's position to the point that objectivity is, or appears to be, compromised. Representing the client against a third party fits this.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m016",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "C",
+  "q": "Under the conceptual framework approach, once an accountant has identified a circumstance that may threaten compliance with a fundamental principle, what is the next step?",
+  "o": [
+   "Evaluate whether the threat is at an acceptable level",
+   "Resign immediately without further analysis",
+   "Apply any safeguard available without assessing it",
+   "Tell the client's competitors"
+  ],
+  "a": 0,
+  "e": "The framework steps are: identify threats, evaluate their significance (whether they are at an acceptable level), and address them by eliminating them, applying safeguards or declining or ending the engagement.",
+  "trap": "Applying safeguards without first evaluating how significant the threat is.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m017",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "C",
+  "q": "An accountant has identified a threat to objectivity and finds that no available safeguard can reduce it to an acceptable level. What must the accountant do?",
+  "o": [
+   "Proceed, but mention the concern informally to a colleague",
+   "Proceed if the client says it is content",
+   "Eliminate the circumstances creating the threat, or decline or end the engagement or role",
+   "Proceed but reduce the fee to reflect the risk"
+  ],
+  "a": 2,
+  "e": "Where threats cannot be eliminated or reduced to an acceptable level, the accountant must decline or discontinue the specific professional activity, service or relationship, or resign from the engagement.",
+  "trap": "Believing that client consent or a lower fee solves a threat that cannot be reduced.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m018",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "D",
+  "q": "The spouse of an audit engagement partner buys shares in a listed audit client. The partner argues that his judgement is unaffected. Which statement best describes the problem?",
+  "o": [
+   "There is no problem, because independence of mind is all that matters",
+   "Independence in appearance is also needed: a reasonable and informed third party could conclude that the firm's objectivity is compromised",
+   "The problem arises only if the shares are sold at a profit",
+   "The problem arises only if the client is a listed company"
+  ],
+  "a": 1,
+  "e": "Independence has two aspects: independence of mind and independence in appearance. Even if the partner is honest, a reasonable and informed third party could question the firm's objectivity, so the interest must be dealt with.",
+  "trap": "Thinking that an honest state of mind is enough without regard to how the situation looks.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m019",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "D",
+  "q": "A firm is asked by two competing contractors, each bidding for the same local government road contract, to review its bid price. The firm has not yet accepted either engagement. What is the best approach?",
+  "o": [
+   "Accept both and tell neither, to protect the fee",
+   "Accept both and use the first client's data to help the second",
+   "Accept the larger fee only, and never mention the other approach to anyone",
+   "Identify the conflict, and accept only if both clients give informed consent and effective separation of teams and information can be maintained; otherwise decline one or both"
+  ],
+  "a": 3,
+  "e": "Acting for competing clients creates a conflict of interest. It can be managed with disclosure, informed consent, separate teams and confidentiality arrangements; where that is not possible the firm must decline.",
+  "trap": "Accepting on the basis of fee size or concealing the other engagement.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m020",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "D",
+  "q": "A court order requires a firm to produce working papers about a former client's dealings. Which statement about confidentiality is correct?",
+  "o": [
+   "Disclosure is permitted, but only to the extent required by the order and after considering legal advice where appropriate",
+   "The firm must refuse, because confidentiality is absolute",
+   "The firm may also give the client's other files to the court, to be helpful",
+   "The firm may share the papers with the press"
+  ],
+  "a": 0,
+  "e": "Confidentiality is not absolute. Disclosure is permitted when required by law or a court order, but should be limited to what is required and the accountant should take advice if unsure.",
+  "trap": "Believing that confidentiality can never give way, or that a legal demand lets the firm disclose everything.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m021",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "D",
+  "q": "A client offers the audit team a fully paid holiday abroad for themselves and their families after a successful audit. What should the engagement partner do?",
+  "o": [
+   "Accept it only for the partner",
+   "Accept it if the team members share the cost of flights",
+   "Decline it, because the benefit is far from trivial and creates a self-interest threat that cannot be reduced to an acceptable level",
+   "Accept it and tell the audit committee after the trip"
+  ],
+  "a": 2,
+  "e": "Inducements that are not trivial and inconsequential create self-interest and familiarity threats. A lavish holiday is not trivial, so it should be declined and the offer reported to those in charge of governance as appropriate.",
+  "trap": "Thinking that disclosure after the event or partial cost sharing cures the problem.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m022",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "D",
+  "q": "A payroll officer emails the complete staff payroll, with bank details and national identity numbers, to her personal email account so that she can work from home. Which view is most accurate?",
+  "o": [
+   "No breach occurs because she is an employee of the company",
+   "A breach occurs only if she publishes the data",
+   "It risks breaching confidentiality and the duties of data protection law, because the personal data is moved outside the company's controlled systems without authority",
+   "It is a breach only if the staff are told"
+  ],
+  "a": 2,
+  "e": "Personal data must be handled securely and only for authorised purposes. Sending it to a personal account without authority exposes it to loss and misuse and conflicts with confidentiality and data protection obligations such as those in the Nigeria Data Protection Act 2023.",
+  "trap": "Assuming that an employee may handle data as she likes because she has authorised access.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m023",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "D",
+  "q": "An accountant leaves a firm to join a competitor and wants to use the former employer's confidential client list and fee information to win clients. Which statement is correct?",
+  "o": [
+   "This is acceptable because he no longer works for the firm",
+   "The duty of confidentiality continues after the relationship ends, so he must not use the information",
+   "He may use the list if he gives some of the clients a discount",
+   "He may use the list if the clients are in a different city"
+  ],
+  "a": 1,
+  "e": "The duty of confidentiality continues after the end of the employment or engagement. Using confidential information for personal advantage or that of a new employer is a breach.",
+  "trap": "Thinking that confidentiality ends when the employment ends.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m024",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "E",
+  "q": "A cashier with heavy personal debts takes small sums from daily takings in a business with weak supervision and tells himself, \"I am only borrowing it and will repay after the festive season.\" Which element of the fraud triangle is represented by his statement?",
+  "o": [
+   "Pressure",
+   "Opportunity",
+   "Rationalisation",
+   "Concealment"
+  ],
+  "a": 2,
+  "e": "The fraud triangle has three elements: pressure (debts), opportunity (weak supervision) and rationalisation (the story the person tells himself to justify the act). \"I am only borrowing it\" is rationalisation.",
+  "trap": "Selecting pressure because the debts are mentioned. The question asks about the cashier's statement.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m025",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "E",
+  "q": "An accountant at a bank branch notices that a customer repeatedly pays cash into several accounts in amounts just below the level that triggers routine reporting, and then transfers the money abroad. What is the appropriate action?",
+  "o": [
+   "Ignore it, because each deposit is legitimate on its own",
+   "Report the suspicion through the bank's internal reporting channel to the compliance officer so that a suspicious transaction report can be considered, without alerting the customer",
+   "Ask the customer to explain and warn that the matter may be reported",
+   "Close the customer's accounts without telling anyone"
+  ],
+  "a": 1,
+  "e": "Splitting deposits to stay below reporting limits is a recognised red flag. Under the Money Laundering (Prevention and Prohibition) Act 2022 staff are expected to report suspicions through the internal channel to the compliance officer, who deals with the Nigerian Financial Intelligence Unit, and must not tip the customer off.",
+  "trap": "Confronting the customer first, which risks tipping off.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m026",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "E",
+  "q": "After the compliance officer files a suspicious transaction report on a customer, the customer asks a branch accountant, \"Have you people reported me to anyone?\" What should the accountant do?",
+  "o": [
+   "Not disclose the report or any suspicion, and follow the bank's guidance for handling such questions",
+   "Confirm the report so that the customer can seek legal help",
+   "Deny that any report was made, and advise the customer to move the funds",
+   "Tell the customer that the report was filed but ask him to keep it secret"
+  ],
+  "a": 0,
+  "e": "Disclosing that a report has been made or is being considered, in a way that may prejudice an investigation, is tipping off and is prohibited. Staff should not confirm or deny and should refer the matter as guided by compliance.",
+  "trap": "Thinking that honesty to the customer requires confirming the report.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m027",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "E",
+  "q": "A finance officer finds evidence that the managing director has been approving payments to a supplier owned by a relative at prices well above market. Which action is the most appropriate first step?",
+  "o": [
+   "Go straight to the newspapers",
+   "Confront the managing director privately and demand repayment",
+   "Delete the files to avoid being blamed",
+   "Preserve the evidence and report to the audit committee or board chair, since the MD is implicated, seeking advice on protection as a whistleblower"
+  ],
+  "a": 3,
+  "e": "Where the person to whom a concern would normally go is implicated, it should be raised with the next level of governance such as the audit committee or board chair. Evidence should be kept safe and advice sought; external disclosure is considered only when internal routes fail or are unsuitable.",
+  "trap": "Reporting to the person involved, or going public before using proper internal routes.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m028",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "E",
+  "q": "A professional accountant in a quoted company discovers that the company has been paying undisclosed bribes to a public official to secure contracts. In general terms, what does the Code expect in response to such non-compliance with laws and regulations?",
+  "o": [
+   "To ignore it, because it is not part of the accountant's own work",
+   "To expose it at once to the public",
+   "To seek to understand the matter, raise it with the appropriate level of management or governance so it can be addressed, and consider whether further action is needed in the public interest",
+   "To investigate it fully alone and recover the money"
+  ],
+  "a": 2,
+  "e": "The IESBA Code's approach to non-compliance with laws and regulations is to understand the matter, address it with management or those charged with governance, and then consider further action, including disclosure where appropriate, having regard to the public interest and legal advice.",
+  "trap": "Assuming the only choices are silence or immediate public exposure.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m029",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "E",
+  "q": "A store clerk in a family business diverted ₦450,000 of cash receipts every month for eight months. Which description is correct?",
+  "o": [
+   "Error, because the monthly amounts are small",
+   "Fraud (misappropriation of assets) totalling ₦3,600,000",
+   "Fraud (misappropriation of assets) totalling ₦3,450,000",
+   "Fraudulent financial reporting totalling ₦3,600,000"
+  ],
+  "a": 1,
+  "e": "Intentional theft of cash is fraud involving misappropriation of assets. 450,000 x 8 = 3,600,000. Fraudulent financial reporting means deliberately misstating the financial statements, which is a different category.",
+  "trap": "Treating a repeated intentional act as an error because each amount is small.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m030",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "F",
+  "q": "Which of the following is NOT within the typical powers of a professional accounting body's disciplinary committee?",
+  "o": [
+   "Reprimanding the member",
+   "Suspending the member's membership",
+   "Sentencing the member to a term of imprisonment",
+   "Removing the member's name from the register"
+  ],
+  "a": 2,
+  "e": "Professional bodies discipline members through sanctions such as reprimand, suspension or removal from the register. Imprisonment is a criminal penalty that only a court can impose.",
+  "trap": "Confusing professional discipline with criminal punishment.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m031",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "F",
+  "q": "A complaint is made against an ANAN member. The disciplinary panel intends to decide the case without telling the member what is alleged or giving him a chance to reply. Which principle is being ignored?",
+  "o": [
+   "The right to a fair hearing, a principle of natural justice",
+   "The rule of precedent",
+   "The principle of double jeopardy",
+   "The principle of confidentiality of clients"
+  ],
+  "a": 0,
+  "e": "Natural justice requires that a person be told of the allegations and be given a fair opportunity to respond before an impartial panel decides. A decision made without these steps is open to challenge.",
+  "trap": "Mixing up fair hearing with other legal concepts.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m032",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "F",
+  "q": "A member of ANAN is convicted by a court of an offence involving dishonesty. Which statement is most accurate?",
+  "o": [
+   "No further action is possible, because the courts have already dealt with the matter",
+   "The professional body may take disciplinary action separately, because the conduct may bring the profession into disrepute",
+   "Disciplinary action can be taken only if the member agrees",
+   "Disciplinary action applies only to members in public practice"
+  ],
+  "a": 1,
+  "e": "Disciplinary proceedings by a professional body are separate from criminal proceedings and have a different purpose: protecting the public and the reputation of the profession. A conviction for dishonesty is normally a serious disciplinary matter.",
+  "trap": "Thinking that a court case replaces professional discipline.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m033",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "F",
+  "q": "Which statement best describes the relationship between ANAN and the Financial Reporting Council of Nigeria?",
+  "o": [
+   "The FRC is a department of ANAN",
+   "The FRC replaces the need for any professional body",
+   "They are the same body under different names",
+   "ANAN regulates the professional conduct of its members, while the FRC is a national regulator concerned with financial reporting and governance standards, so both can be relevant to one matter"
+  ],
+  "a": 3,
+  "e": "A professional body disciplines its own members under its enabling law, while a national regulator such as the FRC oversees matters such as financial reporting and governance for relevant entities. Their roles are different but can overlap.",
+  "trap": "Treating the two bodies as one or as one reporting to the other.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-m034",
+  "type": "mcq",
+  "paper": "pvea",
+  "topic": "F",
+  "q": "An accountant faces a significant ethical dilemma at work and cannot resolve it quickly. Which approach is most defensible?",
+  "o": [
+   "Follow the boss's instruction and trust that it is lawful",
+   "Rely on gut feeling and not record anything",
+   "Record the facts, apply the conceptual framework, consult appropriately (a senior person, the ethics officer, the professional body or a legal adviser) and document the decision",
+   "Wait, in the hope that the problem goes away"
+  ],
+  "a": 2,
+  "e": "A structured approach is expected: gather the facts, identify the principles and threats, consider alternatives, consult where appropriate and document the reasoning and decision. This protects both the public and the accountant.",
+  "trap": "Treating an instruction from a superior as a complete defence.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-w001",
+  "type": "written",
+  "paper": "pvea",
+  "topic": "A",
+  "title": "Ethical theory applied to withheld statutory deductions",
+  "marks": 20,
+  "q": "Adaeze is the chief accountant of a family-owned manufacturing company in Aba with 40 employees. Each month the company deducts ₦6,000,000 in total from salaries for income tax and pension contributions. Because of a cash squeeze, the managing director instructs her to hold back these deductions for the next three months and use them to pay suppliers and avoid retrenching staff. He says this is the \"kindest\" option because it saves jobs, and promises to remit everything \"later\".\n\nRequired:\n(a) Calculate the amount that would be withheld by the end of the three months and identify the stakeholders affected. (3 marks)\n(b) Analyse Adaeze's dilemma using utilitarian, deontological, virtue and rights-and-justice perspectives. (10 marks)\n(c) Advise Adaeze on what she should do, and explain the difference between legal compliance and ethical conduct in this case. (7 marks)",
+  "guide": [
+   {
+    "p": "Identifies stakeholders: employees, the tax authority, the pension fund and administrator, owners, suppliers, lenders and Adaeze herself",
+    "m": 1
+   },
+   {
+    "p": "Amount withheld ₦18,000,000 (6,000,000 x 3 months)",
+    "m": 1
+   },
+   {
+    "p": "Utilitarian view: weigh total consequences, jobs saved in the short term against penalties, loss of employees' pensions, damage to trust and possible collapse of the business",
+    "m": 3
+   },
+   {
+    "p": "Deontological view: the deductions are held on behalf of others and must be remitted; using them as a means to another end is wrong whatever the outcome; test whether the rule could be applied by everyone",
+    "m": 3
+   },
+   {
+    "p": "Virtue ethics: honesty, justice, courage and integrity; what a person of good character would do",
+    "m": 2
+   },
+   {
+    "p": "Rights and justice: employees' right to their pension benefits and the state's right to tax; fair treatment of creditors and workers",
+    "m": 2
+   },
+   {
+    "p": "Conclusion: Adaeze should decline to delay remittances; the deductions are not the company's money",
+    "m": 2
+   },
+   {
+    "p": "Alternatives: negotiate with suppliers and lenders, seek short-term finance, agree a transparent payment plan with the tax authority and the pension administrator, present options to the board",
+    "m": 2
+   },
+   {
+    "p": "Escalate to the board or owners with a written paper, document the instruction and consult ANAN or a legal adviser if the instruction is repeated",
+    "m": 1
+   },
+   {
+    "p": "Accountants have a duty to the public interest beyond the employer's wishes",
+    "m": 1
+   },
+   {
+    "p": "Consequence for Adaeze: complicity in non-compliance would risk her integrity, her professional standing and disciplinary action",
+    "m": 1
+   },
+   {
+    "p": "Legal compliance is the minimum standard; ethics asks further questions of fairness, honesty and harm; here the act is both unlawful and unethical",
+    "m": 1
+   }
+  ],
+  "trap": "Students argue only for the consequences (jobs saved) and forget that the deductions belong to others. Each theory must be applied to the facts and then a clear conclusion given.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-w002",
+  "type": "written",
+  "paper": "pvea",
+  "topic": "B",
+  "title": "Fundamental principles: overstated receivables and an unfamiliar tax request",
+  "marks": 20,
+  "q": "Musa is a sole practitioner in Kaduna. His client, Arewa Agro Mills Ltd, asks him to prepare financial statements to support a bank loan application. Trade receivables are ₦48,000,000, of which ₦12,000,000 is owed by customers that were liquidated over two years ago. The managing director insists that no provision should be made, saying, \"If you do not help me with the loan, I will move all my work to another firm.\"\n\nIn the same meeting the managing director also asks Musa to advise on a cross-border transfer pricing arrangement. Musa has never worked on transfer pricing and has no training in it.\n\nRequired:\n(a) State and explain the five fundamental principles of the IESBA Code. (7 marks)\n(b) Calculate the proportion of receivables that is unlikely to be recovered and explain how the principles apply to the receivables issue. (6 marks)\n(c) Advise Musa on the actions he should take regarding both requests. (7 marks)",
+  "guide": [
+   {
+    "p": "Integrity: being straightforward and honest and not being associated with misleading information",
+    "m": 2
+   },
+   {
+    "p": "Objectivity: not allowing bias, conflict of interest or undue influence to override professional judgement",
+    "m": 2
+   },
+   {
+    "p": "Professional competence and due care: maintaining knowledge and skill and acting diligently in line with standards",
+    "m": 2
+   },
+   {
+    "p": "Confidentiality: not disclosing or using information acquired without authority",
+    "m": 1
+   },
+   {
+    "p": "Professional behaviour: complying with the law and avoiding conduct that discredits the profession",
+    "m": 1
+   },
+   {
+    "p": "25% of receivables is unrecoverable (12,000,000 / 48,000,000)",
+    "m": 1
+   },
+   {
+    "p": "Integrity and objectivity are engaged: statements without a provision would be misleading; the threat of losing the work is an intimidation and self-interest threat",
+    "m": 2
+   },
+   {
+    "p": "Explain to the managing director why a provision or write-off is required under the reporting framework, and record the discussion",
+    "m": 2
+   },
+   {
+    "p": "If the managing director refuses, decline to prepare or be associated with the statements or withdraw; take legal advice on confidentiality before any disclosure to the bank",
+    "m": 2
+   },
+   {
+    "p": "Competence: he should not accept the transfer pricing work unless he can gain the competence",
+    "m": 1
+   },
+   {
+    "p": "Options: obtain training, involve a qualified expert or refer the work, and tell the client the limits of his expertise",
+    "m": 2
+   },
+   {
+    "p": "Supervision and review of any work delegated to others",
+    "m": 1
+   },
+   {
+    "p": "Seek advice from ANAN or a legal adviser where he is unsure",
+    "m": 1
+   }
+  ],
+  "trap": "Do not treat the client's threat to leave as a business problem only. It is an intimidation threat and, with the fee, a self-interest threat, and neither excuses a misleading set of statements.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-w003",
+  "type": "written",
+  "paper": "pvea",
+  "topic": "C",
+  "title": "Threats and safeguards at an Ibadan audit firm",
+  "marks": 20,
+  "q": "Oyo Assurance and Co, a firm in Ibadan with total annual fees of ₦150,000,000, audits Kwara Foods Plc, a quoted company, for fees of ₦36,000,000 a year. The following matters have arisen.\n\n1. The firm's staff prepared the trial balance adjustments and the draft financial statements, at management's request.\n2. The spouse of the engagement partner has recently bought shares in Kwara Foods Plc.\n3. The audit senior's brother is the company's chief financial officer.\n4. The managing director has said that the audit will be put out to tender if the firm insists on a large write-down of inventory.\n5. The firm has been asked to represent the company before a tax tribunal in a disputed assessment.\n\nRequired:\n(a) Identify the category of threat arising in each of the five matters and calculate the percentage of the firm's fees that comes from this client. (10 marks)\n(b) Recommend appropriate safeguards or actions for each matter. (8 marks)\n(c) Explain how the conceptual framework approach should guide the firm's decisions. (2 marks)",
+  "guide": [
+   {
+    "p": "Matter 1 is a self-review threat: the firm audits statements it prepared",
+    "m": 2
+   },
+   {
+    "p": "Matter 2 is a self-interest threat: a financial interest held by the partner's close family",
+    "m": 1
+   },
+   {
+    "p": "Fee dependence 24% (36,000,000 / 150,000,000) and the related self-interest and intimidation concern",
+    "m": 1
+   },
+   {
+    "p": "Matter 3 is a familiarity threat from the close family relationship",
+    "m": 2
+   },
+   {
+    "p": "Matter 4 is an intimidation threat from the pressure over the write-down",
+    "m": 2
+   },
+   {
+    "p": "Matter 5 is an advocacy threat from representing the client against a third party",
+    "m": 2
+   },
+   {
+    "p": "Matter 1 safeguards: stop preparing the statements for this quoted client, or have separate teams and a second partner review; management must take responsibility for the statements",
+    "m": 2
+   },
+   {
+    "p": "Matter 2: the shares must be disposed of, or the partner removed from the engagement",
+    "m": 2
+   },
+   {
+    "p": "Fee dependence: reduce reliance, have a pre- or post-issuance independent review and inform those charged with governance",
+    "m": 1
+   },
+   {
+    "p": "Matter 3: remove the senior from the engagement or rotate the team",
+    "m": 1
+   },
+   {
+    "p": "Matter 4: raise with the audit committee, do not yield, and document the discussion",
+    "m": 1
+   },
+   {
+    "p": "Matter 5: decline the advocacy role for an audit client",
+    "m": 1
+   },
+   {
+    "p": "Conceptual framework: identify, evaluate and address threats; if they cannot be reduced to an acceptable level, decline or resign",
+    "m": 2
+   }
+  ],
+  "trap": "Students list safeguards without first naming the threat category. The category must be stated for each matter, and it should be linked to the facts given.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-w004",
+  "type": "written",
+  "paper": "pvea",
+  "topic": "D",
+  "title": "Competing bidders: conflict of interest and confidentiality",
+  "marks": 20,
+  "q": "Nile Advisory, a small accounting firm in Abuja, is asked by Bidder A, a construction company, to review its pricing model for a state road tender for a fee of ₦5,000,000. A week later, Bidder B, a competitor for the same tender, asks the firm to review its own bid for a fee of ₦7,500,000. A partner of the firm, who has already seen A's detailed cost structure, remarks that the firm \"cannot afford to turn away ₦12,500,000 of fees\". Bidder B's managing director also asks informally whether the firm knows \"how low A is likely to go\".\n\nRequired:\n(a) Explain independence of mind and independence in appearance, and explain why the firm faces a conflict of interest. (6 marks)\n(b) Advise the firm on how to deal with the two requests, including the circumstances in which it should decline. (8 marks)\n(c) Explain the duty of confidentiality and when disclosure of confidential information is permitted. (6 marks)",
+  "guide": [
+   {
+    "p": "Conflict of interest: the clients' interests are directly opposed and the firm's loyalty and objectivity to each may be compromised",
+    "m": 2
+   },
+   {
+    "p": "Combined fees ₦12,500,000 (5,000,000 + 7,500,000) create a self-interest pressure to accept both",
+    "m": 1
+   },
+   {
+    "p": "Independence of mind (unbiased judgement) compared with independence in appearance (how a reasonable and informed third party would see it)",
+    "m": 2
+   },
+   {
+    "p": "Threats arising include self-interest and the risk of breach of confidentiality",
+    "m": 1
+   },
+   {
+    "p": "Identify and evaluate the conflict before accepting either engagement",
+    "m": 1
+   },
+   {
+    "p": "Safeguards: disclose to both clients and obtain informed written consent",
+    "m": 2
+   },
+   {
+    "p": "Separate teams and information barriers, with the partner who has seen A's data excluded from B's work",
+    "m": 2
+   },
+   {
+    "p": "Never use A's information to help B; refuse B's request about A's price",
+    "m": 2
+   },
+   {
+    "p": "If the conflict cannot be managed, decline one engagement or both, and not just continue",
+    "m": 2
+   },
+   {
+    "p": "The duty of confidentiality continues after the engagement ends",
+    "m": 1
+   },
+   {
+    "p": "Disclosure is permitted with the client's consent, when required by law or a court order, or where the law allows disclosure for a professional duty or right",
+    "m": 2
+   },
+   {
+    "p": "Personal data must be handled in line with the Nigeria Data Protection Act 2023",
+    "m": 1
+   },
+   {
+    "p": "Document the decisions and consult the firm's ethics partner or ANAN",
+    "m": 1
+   }
+  ],
+  "trap": "Students say conflicts can be solved by disclosure alone. Disclosure must be matched by consent and real separation, and if neither is possible the firm must decline.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-w005",
+  "type": "written",
+  "paper": "pvea",
+  "topic": "E",
+  "title": "Procurement fraud, money laundering and whistleblowing in an SME",
+  "marks": 20,
+  "q": "You are the internal auditor of Arewa Builders Ltd, a Kaduna construction SME. You find that six batches of steel bars were bought from Supplier X at ₦4,200,000 a batch when the market price for similar batches was ₦3,500,000. Supplier X is owned by the wife of the procurement manager. Part of each payment was later moved from Supplier X's account to personal accounts held by the procurement manager. The procurement manager is a close relative of the managing director, and no competing quotations were obtained.\n\nRequired:\n(a) Explain the likely fraud triangle, classify the fraud, calculate the total overpayment and identify the control weaknesses. (9 marks)\n(b) Advise on the steps you should take, including the handling of any money-laundering suspicion and whistleblowing. (11 marks)",
+  "guide": [
+   {
+    "p": "Pressure or incentive: personal financial gain or a lifestyle need of the procurement manager",
+    "m": 1
+   },
+   {
+    "p": "Opportunity: weak controls, no competing quotations and no oversight of a related-party supplier",
+    "m": 1
+   },
+   {
+    "p": "Rationalisation: the manager may think he is entitled to the money or that the company will not miss it",
+    "m": 1
+   },
+   {
+    "p": "Classification: procurement fraud involving misappropriation of assets through collusion with a related party",
+    "m": 2
+   },
+   {
+    "p": "Overpayment ₦700,000 a batch (4,200,000 - 3,500,000) and ₦4,200,000 over six batches",
+    "m": 1
+   },
+   {
+    "p": "Control weaknesses: no competitive tendering, no segregation of duties, no related-party declarations, weak supervision of payments",
+    "m": 2
+   },
+   {
+    "p": "Preserve and document the evidence quietly, and do not confront the people involved",
+    "m": 1
+   },
+   {
+    "p": "Because the managing director is connected, report to the board or audit committee chair rather than only to the MD",
+    "m": 2
+   },
+   {
+    "p": "Whistleblowing: use internal channels first; consider external disclosure if these fail and the public interest requires it, with legal advice",
+    "m": 2
+   },
+   {
+    "p": "Money laundering: the movement of proceeds through personal accounts is a red flag; report it through the compliance or reporting officer, or to the Nigerian Financial Intelligence Unit as required under the Money Laundering (Prevention and Prohibition) Act 2022",
+    "m": 2
+   },
+   {
+    "p": "Do not tip off the suspects about the report or the investigation",
+    "m": 1
+   },
+   {
+    "p": "Seek protection against retaliation and keep the whistleblower's identity confidential where possible; recover losses and strengthen controls after the investigation",
+    "m": 2
+   },
+   {
+    "p": "NOCLAR: understand the matter, address it with those in governance and consider further action in the public interest",
+    "m": 2
+   }
+  ],
+  "trap": "Do not tell the managing director first. He is connected to the suspect, so the report should go to the next level of governance.",
+  "review": true
+ },
+ {
+  "id": "anan-pvea-w006",
+  "type": "written",
+  "paper": "pvea",
+  "topic": "F",
+  "title": "Public sector accountant: payment without certification and professional discipline",
+  "marks": 20,
+  "q": "Ngozi, a member of ANAN, is treasurer of a local government council. The council awarded a road contract of ₦80,000,000. The Chairman instructs her to pay a 30% mobilisation fee at once, although there is no approved certificate, no confirmed budget appropriation and the contractor has not provided the required guarantee. Ngozi makes the payment after the Chairman warns that she may be redeployed. A civil society organisation later complains to ANAN about her conduct.\n\nRequired:\n(a) Calculate the amount paid and explain the ethical responsibilities of a public sector accountant, and how Ngozi's conduct fell short. (8 marks)\n(b) Describe the stages of a professional disciplinary process, the principles of natural justice that apply and the sanctions that may be imposed. (8 marks)\n(c) Explain the purpose of professional regulation and the roles of other bodies that may become involved. (4 marks)",
+  "guide": [
+   {
+    "p": "Public sector accountants owe duties of stewardship, accountability, transparency and the public interest as well as the rule of law",
+    "m": 2
+   },
+   {
+    "p": "Failures: paying without appropriation, certification or guarantee shows failings of integrity, competence and due care, and professional behaviour",
+    "m": 2
+   },
+   {
+    "p": "Amount paid ₦24,000,000 (30% x 80,000,000)",
+    "m": 1
+   },
+   {
+    "p": "A superior's order is not a defence; the threat of redeployment is intimidation; she should refuse or object in writing and escalate to the council, the audit function or the relevant oversight body",
+    "m": 2
+   },
+   {
+    "p": "Disciplinary process: receipt of complaint and preliminary screening",
+    "m": 1
+   },
+   {
+    "p": "Investigation and a decision on whether there is a case to answer",
+    "m": 1
+   },
+   {
+    "p": "Notice of the allegations in writing to the member",
+    "m": 1
+   },
+   {
+    "p": "Natural justice: fair hearing, chance to respond and be represented, impartial panel",
+    "m": 2
+   },
+   {
+    "p": "Decision with reasons, and a right of appeal",
+    "m": 2
+   },
+   {
+    "p": "Sanctions: reprimand, fine, suspension, removal from the register, publication of the outcome",
+    "m": 2
+   },
+   {
+    "p": "Factors: seriousness, intent, cooperation, previous record and harm caused; the member must cooperate with the investigation",
+    "m": 1
+   },
+   {
+    "p": "Purpose of regulation: protect the public, maintain trust in the profession and deter misconduct",
+    "m": 1
+   },
+   {
+    "p": "Other bodies: anti-corruption and law enforcement agencies such as the EFCC for criminal aspects, and regulators such as the Financial Reporting Council of Nigeria in general; processes are separate from ANAN discipline",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates often defend the treasurer by saying that she was obeying orders. Obedience to a superior is not a defence for a professional who breaks the fundamental principles or the law.",
+  "review": true
+ }
+]

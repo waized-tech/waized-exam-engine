@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "acca-fa-m001",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Which pair are the fundamental qualitative characteristics of useful financial information in the IFRS Conceptual Framework?",
+  "o": [
+   "Relevance and faithful representation",
+   "Comparability and understandability",
+   "Timeliness and verifiability",
+   "Prudence and materiality"
+  ],
+  "a": 0,
+  "e": "The two fundamental characteristics are relevance and faithful representation. Comparability, verifiability, timeliness and understandability are enhancing characteristics that make useful information more useful.",
+  "trap": "Comparability and understandability are enhancing, not fundamental, characteristics.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m002",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Which of the following is an enhancing qualitative characteristic of useful financial information?",
+  "o": [
+   "Faithful representation",
+   "Timeliness",
+   "Relevance",
+   "Materiality"
+  ],
+  "a": 1,
+  "e": "Timeliness is an enhancing characteristic: information is more useful if it is available to users in time to influence their decisions. Faithful representation and relevance are fundamental; materiality is an entity-specific aspect of relevance.",
+  "trap": "Materiality is often listed with the enhancing characteristics, but it is an aspect of relevance.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m003",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "The directors of Adaeze Fabrics Ltd decided before the year end to wind up the company in four months' time because its only major customer has gone. How should the year-end financial statements be prepared?",
+  "o": [
+   "On the going concern basis, because the company is still trading at the year end",
+   "On the going concern basis, provided the intended winding up is described in a note",
+   "On the accruals basis only, which makes no assumption about the future",
+   "Not on the going concern basis, because management intends to cease trading, so a basis suited to a winding up is needed"
+  ],
+  "a": 3,
+  "e": "Financial statements are normally prepared assuming the entity will continue in operation for the foreseeable future. If management intends to liquidate or cease trading, that assumption is no longer valid and a different basis (such as break-up values) must be used and disclosed.",
+  "trap": "Still trading at the year end is not enough. The test is whether management intends, or has no alternative but, to cease trading.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m004",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Kano Haulage Ltd 'sells' a lorry for ₦5,000,000 to a finance company, but agrees to buy it back after one year for ₦5,500,000 and keeps using it throughout. Which idea means the company should not record a sale?",
+  "o": [
+   "Accruals",
+   "Materiality",
+   "Comparability",
+   "Substance over form"
+  ],
+  "a": 3,
+  "e": "Faithful representation requires the economic substance of a transaction to be shown, not merely its legal form. The company keeps the lorry and will repurchase it at a higher price, so the ₦500,000 difference is in substance the cost of borrowing, not a sale profit.",
+  "trap": "Legal form (a sale document) is not the test. Look at who keeps the risks and benefits.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m005",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Kolade Ltd delivered goods worth ₦900,000 to a customer on 28 December and received the cash on 10 January. The year end is 31 December. In which period is the revenue reported under the accruals basis?",
+  "o": [
+   "The year ended 31 December, because the goods were delivered and control passed in that year",
+   "The following year, because the cash was received then",
+   "Half in each year",
+   "The year in which the customer approves the invoice for payment"
+  ],
+  "a": 0,
+  "e": "The accruals basis recognises the effects of transactions when they occur, not when cash is received or paid. The sale was made in December, so the revenue belongs to the year ended 31 December and a receivable of ₦900,000 is recognised.",
+  "trap": "Cash received after the year end does not delay recognition of a sale already made.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m006",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Which of the following is a liability of a business at the reporting date?",
+  "o": [
+   "An order placed with a supplier for goods not yet delivered",
+   "Goods received on credit from a supplier and not yet paid for",
+   "The cost of a planned expansion that the directors expect to approve next year",
+   "A loyal customer base built up over many years"
+  ],
+  "a": 1,
+  "e": "A liability is a present obligation to transfer an economic resource as a result of past events. Goods already received on credit create exactly that. An unfulfilled order or a plan is a future intention, not a present obligation.",
+  "trap": "A mere commitment to buy in future is not a present obligation.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m007",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Zainab Foods Ltd spends ₦2,000,000 training its sales staff. Why is this spending normally not recognised as an asset?",
+  "o": [
+   "Training has no benefit to the company",
+   "The amount is never material",
+   "Assets must always be physical items",
+   "The company does not control the future benefits, because the staff are free to leave"
+  ],
+  "a": 3,
+  "e": "An asset is a present economic resource controlled by the entity. A trained workforce is not controlled, because employees can leave, so training is normally expensed when incurred.",
+  "trap": "Control, not benefit, is what is missing. The training may well be beneficial.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m008",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Which of the following is NOT identified in the Conceptual Framework as a primary user of general purpose financial statements?",
+  "o": [
+   "Existing investors",
+   "Potential lenders",
+   "Other creditors",
+   "The entity's own management"
+  ],
+  "a": 3,
+  "e": "The primary users are existing and potential investors, lenders and other creditors, who cannot demand information tailored to their needs. Management can obtain whatever internal information it requires, so it is not a primary user.",
+  "trap": "Management uses the accounts heavily, but it has access to internal reports and so is not a primary user.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m009",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Which statement best describes the role of the International Accounting Standards Board (IASB)?",
+  "o": [
+   "It develops and issues IFRS Accounting Standards; each country decides whether to require them and how to enforce them",
+   "It audits the financial statements of listed companies worldwide",
+   "It fines companies that do not follow IFRS Accounting Standards",
+   "It prepares the consolidated accounts of multinational groups"
+  ],
+  "a": 0,
+  "e": "The IASB is an independent standard-setter. It writes the standards, but legal requirements to use them and the enforcement of compliance are matters for national law and national regulators such as securities regulators.",
+  "trap": "The IASB has no power to enforce standards itself.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m010",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Which of the following is NOT one of the fundamental ethical principles for professional accountants?",
+  "o": [
+   "Integrity",
+   "Profitability",
+   "Confidentiality",
+   "Professional competence and due care"
+  ],
+  "a": 1,
+  "e": "The fundamental principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour. Profitability is a business aim, not an ethical principle.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m011",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "The finance director of Obi Plastics Ltd tells the accountant, Chika, to raise the year-end inventory figure by ₦400,000 with no supporting count so that a bank loan condition is met. Which fundamental principle is most directly threatened if she agrees?",
+  "o": [
+   "Confidentiality",
+   "Professional competence and due care",
+   "Integrity",
+   "None, because the instruction came from a director"
+  ],
+  "a": 2,
+  "e": "Integrity requires honesty and straightforward dealing. Deliberately overstating inventory to mislead the bank would breach it. A senior colleague's instruction does not remove the accountant's own duty.",
+  "trap": "Being told to do it by a superior is not a defence.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m012",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "Which statement about materiality is correct?",
+  "o": [
+   "An item is material if it exceeds ₦1,000,000",
+   "An item is material if leaving it out or misstating it could reasonably influence decisions that primary users make from the statements",
+   "Only items in the statement of financial position can be material",
+   "An item is material only if the auditor has queried it"
+  ],
+  "a": 1,
+  "e": "Materiality depends on the nature or size of an item in the context of a particular entity. It is an entity-specific aspect of relevance and has no fixed monetary threshold.",
+  "trap": "There is no universal monetary cut-off. The same amount may be material to a small business and trivial to a large one.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m013",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "A",
+  "q": "At a dinner party, Tunde, an accountant, mentions that one of his clients is about to lose its largest contract. Which fundamental principle has he breached?",
+  "o": [
+   "Objectivity",
+   "Confidentiality",
+   "Professional competence",
+   "Integrity"
+  ],
+  "a": 1,
+  "e": "Confidentiality means not disclosing information acquired through professional work to third parties without proper authority, and not using it for personal advantage.",
+  "trap": "Do not confuse confidentiality (not revealing information) with integrity (honest dealing).",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m014",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "A sole trader's assets at the year end are ₦2,300,000 and liabilities ₦900,000. His capital at the start of the year was ₦1,000,000 and his drawings were ₦200,000. No further capital was introduced. What was his profit for the year?",
+  "o": [
+   "₦400,000",
+   "₦800,000",
+   "₦600,000",
+   "₦1,400,000"
+  ],
+  "a": 2,
+  "e": "Closing capital = assets - liabilities = 1,400,000. Profit = closing capital - opening capital + drawings = 1,400,000 - 1,000,000 + 200,000 = 600,000.",
+  "trap": "Forgetting to add back drawings gives 400,000. Subtracting drawings gives 200,000 in a different version of the same error.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m015",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "A sole trader takes goods that cost ₦35,000 from inventory for his own use. Which entry records this?",
+  "o": [
+   "Dr Drawings ₦35,000, Cr Purchases ₦35,000",
+   "Dr Purchases ₦35,000, Cr Drawings ₦35,000",
+   "Dr Drawings ₦35,000, Cr Sales ₦35,000",
+   "Dr Capital ₦35,000, Cr Cash ₦35,000"
+  ],
+  "a": 0,
+  "e": "The owner has withdrawn value from the business, so drawings are debited. The goods leave inventory at cost, which is recorded by crediting purchases.",
+  "trap": "Goods taken at cost are credited to purchases, not to sales.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m016",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "A business buys office furniture for ₦250,000 on credit from Kings Furniture. Which journal is correct?",
+  "o": [
+   "Dr Purchases ₦250,000, Cr Kings Furniture ₦250,000",
+   "Dr Furniture ₦250,000, Cr Kings Furniture ₦250,000",
+   "Dr Kings Furniture ₦250,000, Cr Furniture ₦250,000",
+   "Dr Furniture ₦250,000, Cr Bank ₦250,000"
+  ],
+  "a": 1,
+  "e": "Furniture is a non-current asset (debit) and the business now owes the supplier (credit payables). The purchases account is only for goods bought for resale.",
+  "trap": "Purchases is for items bought to resell, not for non-current assets.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m017",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "Which error would NOT be revealed by extracting a trial balance?",
+  "o": [
+   "A payment omitted from both the cash book and the ledger account",
+   "A sale posted to the debit of the sales account instead of the credit",
+   "A cash receipt entered in the cash book but not posted to the ledger",
+   "A purchase of ₦45,000 recorded as ₦4,500 in the payables account only"
+  ],
+  "a": 0,
+  "e": "A transaction omitted completely from both sides leaves total debits equal to total credits, so the trial balance still agrees. The other errors each leave only one side changed, or change both sides in the same direction, so the totals differ.",
+  "trap": "Agreement of the trial balance does not prove the records are correct.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m018",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "In a month, a business made sales of ₦2,000,000 and purchases of ₦1,200,000, both before sales tax. Sales tax is charged at 10% on both. What is the net sales tax payable to the tax authority?",
+  "o": [
+   "₦200,000",
+   "₦120,000",
+   "₦320,000",
+   "₦80,000"
+  ],
+  "a": 3,
+  "e": "Output tax on sales is 200,000 and input tax on purchases is 120,000. The business pays the difference of 80,000.",
+  "trap": "Paying only the output tax ignores the input tax that the business can set off.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m019",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "An invoice for goods totals ₦720,000 including sales tax at 20%. How much of the total is sales tax?",
+  "o": [
+   "₦120,000",
+   "₦144,000",
+   "₦600,000",
+   "₦36,000"
+  ],
+  "a": 0,
+  "e": "The total is 120% of the net price, so net = 720,000 / 1.2 = 600,000 and sales tax = 120,000 (or 720,000 x 20/120).",
+  "trap": "Taking 20% of the gross amount gives 144,000. The tax is 20% of the net amount.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m020",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "A business runs a petty cash imprest of ₦80,000. At month end the vouchers are: transport ₦24,000, postage ₦12,500 and refreshments ₦22,500. How much cash is needed to restore the imprest?",
+  "o": [
+   "₦21,000",
+   "₦59,000",
+   "₦80,000",
+   "₦139,000"
+  ],
+  "a": 1,
+  "e": "Spending was 24,000 + 12,500 + 22,500 = 59,000. Under the imprest system the amount reimbursed equals the amount spent, which brings the float back to 80,000 (cash in hand 21,000 + 59,000).",
+  "trap": "The cash left (21,000) is not the amount to be restored.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m021",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "Which book of prime entry would first record a credit note received from a supplier?",
+  "o": [
+   "Sales returns day book",
+   "Purchases day book",
+   "Purchases returns day book",
+   "Cash book"
+  ],
+  "a": 2,
+  "e": "A credit note received reduces what is owed to a supplier for goods returned, so it is first listed in the purchases returns day book.",
+  "trap": "The sales returns day book is for credit notes the business issues to its customers.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m022",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "A business pays a supplier ₦194,000 in full settlement of ₦200,000 owed. Which entry is correct?",
+  "o": [
+   "Dr Payables ₦194,000, Cr Bank ₦194,000",
+   "Dr Payables ₦194,000, Dr Discount received ₦6,000, Cr Bank ₦200,000",
+   "Dr Payables ₦200,000, Cr Bank ₦194,000, Cr Discount allowed ₦6,000",
+   "Dr Payables ₦200,000, Cr Bank ₦194,000, Cr Discount received ₦6,000"
+  ],
+  "a": 3,
+  "e": "The whole ₦200,000 debt is cleared (debit payables). Cash paid is 194,000 and the 6,000 saved is a discount received, which is income (credit).",
+  "trap": "Discount received is from a supplier; discount allowed is given to a customer.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m023",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "A business sells goods on credit for ₦300,000 plus sales tax at 15%. Which entry is correct?",
+  "o": [
+   "Dr Receivables ₦345,000, Cr Sales ₦300,000, Cr Sales tax ₦45,000",
+   "Dr Receivables ₦300,000, Cr Sales ₦300,000",
+   "Dr Receivables ₦345,000, Cr Sales ₦345,000",
+   "Dr Sales tax ₦45,000, Dr Receivables ₦300,000, Cr Sales ₦345,000"
+  ],
+  "a": 0,
+  "e": "The customer owes 345,000 in total. The sale is 300,000 and the 45,000 tax collected is a liability owed to the tax authority, so it is credited to the sales tax account and not to sales.",
+  "trap": "Sales tax collected is not income of the business.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m024",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "Which of the following normally has a debit balance in the trial balance?",
+  "o": [
+   "Discount received",
+   "Drawings",
+   "Allowance for receivables",
+   "Retained earnings"
+  ],
+  "a": 1,
+  "e": "Drawings reduce the owner's equity, so they have a debit balance. Discount received, the allowance for receivables and retained earnings are normally credit balances.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m025",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "B",
+  "q": "Which transaction reduces both assets and liabilities?",
+  "o": [
+   "Buying inventory on credit",
+   "Selling inventory for cash at a profit",
+   "Paying a supplier by cheque",
+   "The owner paying capital into the bank"
+  ],
+  "a": 2,
+  "e": "Paying a payable by cheque reduces the bank balance (asset) and the amount owed (liability). Buying inventory on credit raises both; the other two raise assets and equity.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m026",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "At the year end Orji Stores holds three items: A (cost ₦120,000, net realisable value ₦150,000), B (cost ₦90,000, net realisable value ₦70,000) and C (cost ₦60,000, net realisable value ₦55,000). At what total value should inventory be reported?",
+  "o": [
+   "₦270,000",
+   "₦275,000",
+   "₦245,000",
+   "₦265,000"
+  ],
+  "a": 2,
+  "e": "IAS 2 requires inventory at the lower of cost and net realisable value, item by item: A 120,000, B 70,000, C 55,000, total 245,000.",
+  "trap": "Total cost (270,000) or total NRV (275,000) ignores the item-by-item comparison. Writing down only C gives 265,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m027",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "An item of inventory has a selling price of ₦80,000. Further costs of ₦12,000 are needed to complete it and selling costs of ₦8,000 are expected. What is its net realisable value?",
+  "o": [
+   "₦80,000",
+   "₦68,000",
+   "₦72,000",
+   "₦60,000"
+  ],
+  "a": 3,
+  "e": "NRV is the estimated selling price less the estimated costs of completion and costs necessary to make the sale: 80,000 - 12,000 - 8,000 = 60,000.",
+  "trap": "Deducting only one of the two cost types gives 68,000 or 72,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m028",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "Bola Ltd imported goods with an invoiced price of ₦600,000 less a 10% trade discount. It also paid delivery to its warehouse of ₦18,000, import duty of ₦40,000 and a sales commission of ₦30,000. What is the cost of the goods for IAS 2 purposes?",
+  "o": [
+   "₦628,000",
+   "₦598,000",
+   "₦540,000",
+   "₦658,000"
+  ],
+  "a": 1,
+  "e": "Cost = 600,000 - 60,000 (discount) + 18,000 + 40,000 = 598,000. Selling commission is a selling cost, not a cost of bringing inventory to its location and condition.",
+  "trap": "Including the sales commission gives 628,000; forgetting the trade discount gives 658,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m029",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "A trader buys 100 units at ₦500 each in March and 200 units at ₦560 each in April, and sells 150 units in May. There was no opening inventory. What is the closing inventory value using the FIFO method?",
+  "o": [
+   "₦81,000",
+   "₦75,000",
+   "₦78,000",
+   "₦84,000"
+  ],
+  "a": 3,
+  "e": "Under FIFO the oldest units are sold first: 100 at 500 and 50 at 560. The remaining 150 units are all from April: 150 x 560 = 84,000.",
+  "trap": "75,000 uses the older price and is LIFO, which IAS 2 does not allow. 81,000 is the weighted average value and 78,000 is the FIFO cost of sales.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m030",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "Sunshine Ltd bought a machine. The supplier's price was ₦2,400,000; delivery cost ₦100,000; installation and testing ₦150,000; staff training ₦80,000; and a first-year maintenance contract ₦50,000. What is the cost to capitalise under IAS 16?",
+  "o": [
+   "₦2,780,000",
+   "₦2,730,000",
+   "₦2,650,000",
+   "₦2,500,000"
+  ],
+  "a": 2,
+  "e": "Cost includes the price and directly attributable costs of getting the asset ready for use: 2,400,000 + 100,000 + 150,000 = 2,650,000. Training and maintenance are expensed.",
+  "trap": "Training and maintenance are not part of the cost of the asset.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m031",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "Delta Ltd bought equipment for ₦1,200,000 on 1 October. It is depreciated straight line over five years with no residual value, with depreciation charged from the month of purchase. What is the charge for the year ended 31 December?",
+  "o": [
+   "₦240,000",
+   "₦20,000",
+   "₦60,000",
+   "₦80,000"
+  ],
+  "a": 2,
+  "e": "The annual charge is 1,200,000 / 5 = 240,000. The asset was held for 3 months of the year: 240,000 x 3/12 = 60,000.",
+  "trap": "240,000 is a full year; 80,000 results from counting four months.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m032",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "A building is carried at ₦800,000 and is revalued to ₦950,000. Which journal is correct under IAS 16 (revaluation model)?",
+  "o": [
+   "Dr Building ₦150,000, Cr Profit or loss ₦150,000",
+   "Dr Building ₦150,000, Cr Revaluation surplus ₦150,000",
+   "Dr Building ₦950,000, Cr Revaluation surplus ₦950,000",
+   "Dr Revaluation surplus ₦150,000, Cr Building ₦150,000"
+  ],
+  "a": 1,
+  "e": "The increase of 150,000 is added to the asset and credited to the revaluation surplus, which is reported in other comprehensive income and held in equity. It is not profit.",
+  "trap": "A revaluation gain does not go through profit or loss (unless it reverses an earlier loss on the same asset).",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m033",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "A property was bought for ₦1,000,000 and depreciated at ₦100,000 a year (ten years, no residual). After four years it was revalued to ₦900,000, with six years of life remaining. What is the depreciation charge for the fifth year?",
+  "o": [
+   "₦100,000",
+   "₦90,000",
+   "₦300,000",
+   "₦150,000"
+  ],
+  "a": 3,
+  "e": "After revaluation the carrying amount of 900,000 is depreciated over the remaining life of six years: 900,000 / 6 = 150,000.",
+  "trap": "Continuing at the old charge of 100,000 ignores the revaluation.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m034",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "A machine cost ₦1,000,000 and is depreciated at 10% a year on cost. At the start of the year accumulated depreciation was ₦400,000. The machine was sold on 1 July for ₦600,000, with depreciation charged up to the date of sale. What is the profit or loss on disposal?",
+  "o": [
+   "₦50,000 profit",
+   "Nil",
+   "₦200,000 profit",
+   "₦50,000 loss"
+  ],
+  "a": 0,
+  "e": "Depreciation for six months = 100,000 x 6/12 = 50,000, so accumulated depreciation is 450,000 and the carrying amount 550,000. Proceeds of 600,000 give a profit of 50,000.",
+  "trap": "Omitting the part-year depreciation gives nil. Using 400,000 as the carrying amount gives 200,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m035",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "In a year, Ezra Tech Ltd incurred research costs of ₦300,000, development costs of ₦200,000 before the IAS 38 recognition criteria were met, and development costs of ₦500,000 after they were all met. What amount should be capitalised as an intangible asset?",
+  "o": [
+   "₦500,000",
+   "₦1,000,000",
+   "₦700,000",
+   "₦800,000"
+  ],
+  "a": 0,
+  "e": "Research is always expensed. Development costs are capitalised only from the point at which all the criteria are met, so only the 500,000 is capitalised; 500,000 (300,000 + 200,000) is expensed.",
+  "trap": "Costs incurred before the criteria are met cannot be capitalised later.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m036",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "Court proceedings have been started against Mubi Ltd at the year end. The company's lawyers say it is probable the company will lose and pay damages, which are reliably estimated at ₦2,000,000. How should this be treated under IAS 37?",
+  "o": [
+   "Disclosed as a contingent liability only",
+   "No entry or disclosure",
+   "Recognised as a provision of ₦2,000,000",
+   "Recognised as a contingent asset"
+  ],
+  "a": 2,
+  "e": "A provision is recognised when there is a present obligation from a past event, an outflow is probable and a reliable estimate can be made. All three conditions are met, so 2,000,000 is charged and a provision recognised.",
+  "trap": "A contingent liability is for a possible, not a probable, outflow.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m037",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "Lawyers advise that it is possible, but not probable, that Nsukka Ltd will have to pay damages of ₦1,500,000 in a case brought by a customer. How should this be treated?",
+  "o": [
+   "Provide for ₦1,500,000",
+   "Provide for half, ₦750,000",
+   "Disclose a contingent liability in the notes",
+   "Ignore it completely"
+  ],
+  "a": 2,
+  "e": "If an outflow is only possible, no provision is made but the contingent liability is disclosed unless the likelihood is remote.",
+  "trap": "Provision for a probable outflow; disclosure for a possible one.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m038",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "On 1 November a customer pays Efe Learning Ltd ₦1,200,000 in advance for a 12-month online course that starts immediately. The year end is 31 December. What is the contract liability at the year end under IFRS 15?",
+  "o": [
+   "₦200,000",
+   "₦1,200,000",
+   "₦100,000",
+   "₦1,000,000"
+  ],
+  "a": 3,
+  "e": "Revenue is recognised as the service is provided: 1,200,000 x 2/12 = 200,000 for November and December. The unearned 1,000,000 remains a liability because the company still owes the customer 10 months of service.",
+  "trap": "Recording the full cash as revenue ignores that the performance obligation is not yet satisfied.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m039",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "Which event after the reporting period, before the financial statements are approved, is an adjusting event under IAS 10?",
+  "o": [
+   "A fire destroys the company's main warehouse",
+   "A customer who owed ₦300,000 at the year end is declared insolvent",
+   "The directors propose a dividend",
+   "The company issues new shares"
+  ],
+  "a": 1,
+  "e": "An adjusting event gives evidence of a condition that existed at the year end. The customer's insolvency shows the receivable was already impaired, so the debt is written off in the year-end accounts.",
+  "trap": "A fire after the year end did not exist at the year end, so it is non-adjusting.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m040",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "A flood on 20 January destroys inventory worth ₦2,000,000 at a company whose year end is 31 December. The financial statements have not yet been approved. How is this treated under IAS 10?",
+  "o": [
+   "Non-adjusting event: disclose the nature and estimated effect if material",
+   "Adjusting event: reduce year-end inventory by ₦2,000,000",
+   "Ignore it, because it is a new-year event",
+   "Create a provision at the year end"
+  ],
+  "a": 0,
+  "e": "The loss arose from an event after the year end, so the year-end figures are not changed. Because it is material, the nature of the event and its estimated financial effect are disclosed.",
+  "trap": "Adjust only for conditions that already existed at the year end.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m041",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "At the year end gross receivables are ₦1,040,000, of which ₦40,000 is to be written off as irrecoverable. An allowance of 5% is to be held on the remaining receivables. The existing allowance is ₦35,000. What is the total charge to profit or loss for the year in respect of receivables?",
+  "o": [
+   "₦90,000",
+   "₦57,000",
+   "₦15,000",
+   "₦55,000"
+  ],
+  "a": 3,
+  "e": "Remaining receivables are 1,000,000, so the new allowance is 50,000, an increase of 15,000. The total charge is the write-off of 40,000 plus 15,000 = 55,000.",
+  "trap": "Charging the whole new allowance (90,000) ignores the existing allowance. Applying 5% to 1,040,000 gives 57,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m042",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "Tola Ltd paid an annual insurance premium of ₦240,000 on 1 April, covering 12 months. The year end is 31 December. What is the prepayment at the year end?",
+  "o": [
+   "₦60,000",
+   "₦180,000",
+   "₦240,000",
+   "₦20,000"
+  ],
+  "a": 0,
+  "e": "At 31 December nine months (April to December) of the cover has expired, so three months remain: 240,000 x 3/12 = 60,000 is a prepayment. The charge for the year is 180,000.",
+  "trap": "180,000 is the expense for the year, not the amount carried forward.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m043",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "C",
+  "q": "Rent paid during the year was ₦450,000. At the start of the year ₦50,000 of rent was owing, and at the year end ₦70,000 was owing. What is the rent expense for the year?",
+  "o": [
+   "₦430,000",
+   "₦470,000",
+   "₦450,000",
+   "₦570,000"
+  ],
+  "a": 1,
+  "e": "Expense = cash paid - opening accrual + closing accrual = 450,000 - 50,000 + 70,000 = 470,000.",
+  "trap": "Reversing the accrual adjustments gives 430,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m044",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A sole trader had revenue of ₦2,000,000, opening inventory of ₦150,000, purchases of ₦1,100,000, closing inventory of ₦200,000 and other expenses of ₦400,000. What was the net profit?",
+  "o": [
+   "₦150,000",
+   "₦350,000",
+   "₦950,000",
+   "₦550,000"
+  ],
+  "a": 3,
+  "e": "Cost of sales = 150,000 + 1,100,000 - 200,000 = 1,050,000. Gross profit = 950,000; net profit = 950,000 - 400,000 = 550,000.",
+  "trap": "Ignoring closing inventory gives 350,000; adding it instead of deducting gives 150,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m045",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "Opening inventory was ₦120,000, purchases ₦800,000, carriage inwards ₦25,000, purchase returns ₦30,000 and closing inventory ₦140,000. What is the cost of sales?",
+  "o": [
+   "₦750,000",
+   "₦835,000",
+   "₦775,000",
+   "₦805,000"
+  ],
+  "a": 2,
+  "e": "Cost of sales = 120,000 + 800,000 + 25,000 - 30,000 - 140,000 = 775,000. Carriage inwards is part of cost of purchases; returns reduce it.",
+  "trap": "Omitting carriage inwards gives 750,000; ignoring the returns gives 805,000; adding the returns gives 835,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m046",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A company issues 500,000 ordinary shares of ₦1 each at ₦1.60 per share for cash. What amount is credited to share premium?",
+  "o": [
+   "₦800,000",
+   "₦500,000",
+   "₦300,000",
+   "Nil"
+  ],
+  "a": 2,
+  "e": "Cash received is 500,000 x 1.60 = 800,000. Share capital is credited with the nominal value of 500,000 and the excess of 300,000 is credited to share premium.",
+  "trap": "The nominal value goes to share capital; only the excess over nominal goes to share premium.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m047",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A company with 2,000,000 ordinary shares of ₦1 makes a one-for-four bonus issue out of its share premium account. Which statement is correct?",
+  "o": [
+   "Share capital increases by ₦500,000 and share premium falls by ₦500,000; total equity is unchanged",
+   "Cash increases by ₦500,000 and total equity rises by ₦500,000",
+   "Total equity increases by ₦500,000, because the number of shares has increased",
+   "Retained earnings increase by ₦500,000"
+  ],
+  "a": 0,
+  "e": "The company issues 2,000,000 / 4 = 500,000 new shares at no cost to shareholders. The reserve is capitalised: nominal 500,000 is added to share capital and taken from share premium. No cash moves and total equity is unchanged.",
+  "trap": "A bonus issue is a transfer within equity, not a new source of funds.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m048",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A company paid an ordinary dividend of ₦300,000 during the year. Where is it presented in the primary financial statements?",
+  "o": [
+   "As an expense in profit or loss",
+   "In the statement of changes in equity",
+   "In other comprehensive income",
+   "As part of cost of sales"
+  ],
+  "a": 1,
+  "e": "Dividends are distributions of profit to owners, not an expense. They are deducted from retained earnings in the statement of changes in equity.",
+  "trap": "Dividends do not reduce profit for the year.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m049",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "Gold Ltd issued ₦2,000,000 of 9% loan notes on 1 April. The year end is 31 December. What is the finance cost for the year?",
+  "o": [
+   "₦180,000",
+   "₦135,000",
+   "₦45,000",
+   "₦90,000"
+  ],
+  "a": 1,
+  "e": "Interest for a full year would be 2,000,000 x 9% = 180,000. The notes were outstanding for nine months, so the cost is 180,000 x 9/12 = 135,000.",
+  "trap": "180,000 is a full year. Interest accrues from the date of issue.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m050",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A company estimates its income tax for the year at ₦450,000. The tax liability for the previous year had been provided at ₦420,000 and was finally settled at ₦430,000. What is the tax charge in profit or loss for the year?",
+  "o": [
+   "₦450,000",
+   "₦440,000",
+   "₦430,000",
+   "₦460,000"
+  ],
+  "a": 3,
+  "e": "The previous year was under-provided by 10,000, which is charged in the current year in addition to the current estimate: 450,000 + 10,000 = 460,000. The liability at the year end is 450,000.",
+  "trap": "Subtracting the 10,000 (treating it as an over-provision) gives 440,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m051",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A company has share capital of ₦1,000,000, share premium of ₦200,000, a revaluation surplus of ₦150,000 and opening retained earnings of ₦600,000. Profit for the year was ₦250,000 and dividends paid were ₦100,000. What is total equity at the year end?",
+  "o": [
+   "₦2,200,000",
+   "₦2,100,000",
+   "₦1,950,000",
+   "₦2,300,000"
+  ],
+  "a": 1,
+  "e": "Closing retained earnings = 600,000 + 250,000 - 100,000 = 750,000. Equity = 1,000,000 + 200,000 + 150,000 + 750,000 = 2,100,000.",
+  "trap": "Failing to deduct the dividend gives 2,200,000; adding it gives 2,300,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m052",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A company reports profit for the year of ₦300,000, a revaluation gain on property of ₦120,000 and dividends paid of ₦80,000. What is its total comprehensive income?",
+  "o": [
+   "₦340,000",
+   "₦300,000",
+   "₦500,000",
+   "₦420,000"
+  ],
+  "a": 3,
+  "e": "Total comprehensive income = profit + other comprehensive income = 300,000 + 120,000 = 420,000. Dividends are a transaction with owners and are not included.",
+  "trap": "Dividends are not part of comprehensive income.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m053",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A trader's sales for the year were ₦2,000,000, earned at a gross margin of 25% of sales. Opening inventory was ₦200,000 and closing inventory ₦260,000. What were the purchases?",
+  "o": [
+   "₦1,440,000",
+   "₦1,500,000",
+   "₦1,660,000",
+   "₦1,560,000"
+  ],
+  "a": 3,
+  "e": "Gross profit = 500,000, so cost of sales = 1,500,000. Purchases = cost of sales + closing inventory - opening inventory = 1,500,000 + 260,000 - 200,000 = 1,560,000.",
+  "trap": "Treating 25% as a mark-up on cost gives 1,660,000; turning the inventory adjustment round gives 1,440,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m054",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A fire destroys a trader's inventory. Opening inventory was ₦300,000, purchases to the date of the fire ₦900,000 and sales ₦1,200,000. The trader earns a mark-up of 20% on cost. What was the inventory destroyed?",
+  "o": [
+   "₦200,000",
+   "₦240,000",
+   "Nil",
+   "₦300,000"
+  ],
+  "a": 0,
+  "e": "Cost of sales = 1,200,000 / 1.2 = 1,000,000. Inventory at the fire = 300,000 + 900,000 - 1,000,000 = 200,000.",
+  "trap": "Treating 20% as a margin on sales gives cost of sales of 960,000 and inventory of 240,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m055",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "D",
+  "q": "A company has a bank loan of ₦5,000,000, repayable in five equal annual instalments beginning in 12 months' time. How is it shown at the year end?",
+  "o": [
+   "Current liability ₦1,000,000; non-current liability ₦4,000,000",
+   "Current liability ₦5,000,000",
+   "Non-current liability ₦5,000,000",
+   "Current liability ₦4,000,000; non-current liability ₦1,000,000"
+  ],
+  "a": 0,
+  "e": "The instalment due within 12 months, 5,000,000 / 5 = 1,000,000, is a current liability. The balance of 4,000,000 is non-current.",
+  "trap": "The part of a long-term loan repayable within 12 months must be shown as current.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m056",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "The cash book of Femi Traders shows a debit balance of ₦210,000. It has not yet been adjusted for a dishonoured customer cheque of ₦18,000, a standing order of ₦12,000 and a direct credit from a customer of ₦25,000. What is the corrected cash book balance?",
+  "o": [
+   "₦241,000",
+   "₦155,000",
+   "₦205,000",
+   "₦223,000"
+  ],
+  "a": 2,
+  "e": "210,000 - 18,000 (dishonoured cheque, a reduction) - 12,000 + 25,000 = 205,000.",
+  "trap": "Adding the dishonoured cheque gives 241,000; omitting it gives 223,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m057",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "A business's bank statement shows an overdraft of ₦120,000. Cheques issued of ₦40,000 have not been presented and lodgements of ₦70,000 have not been credited by the bank. What is the balance in the cash book?",
+  "o": [
+   "Overdraft ₦90,000",
+   "Overdraft ₦10,000",
+   "Overdraft ₦150,000",
+   "Overdraft ₦230,000"
+  ],
+  "a": 0,
+  "e": "Start from -120,000. Unpresented cheques make the true position worse by 40,000 and uncredited lodgements improve it by 70,000: -120,000 - 40,000 + 70,000 = -90,000, an overdraft of 90,000.",
+  "trap": "Take care with signs. Unpresented cheques always reduce the balance, even when it is already an overdraft.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m058",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "A bank statement shows a credit balance of ₦420,000. Cheques paid out of ₦90,000 have not yet been presented and lodgements of ₦55,000 have not yet been credited. What is the balance in the adjusted cash book?",
+  "o": [
+   "₦565,000",
+   "₦455,000",
+   "₦385,000",
+   "₦475,000"
+  ],
+  "a": 2,
+  "e": "420,000 - 90,000 + 55,000 = 385,000.",
+  "trap": "Unpresented cheques are deducted from the bank statement balance and uncredited lodgements added.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m059",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "On 1 July, receivables were ₦800,000. During the year, credit sales were ₦3,100,000, cash received ₦2,900,000, goods returned ₦100,000, irrecoverable debts written off ₦60,000 and ₦30,000 was set off against amounts owed to the same party as a supplier (contra). What is the closing balance on the receivables control account?",
+  "o": [
+   "₦840,000",
+   "₦810,000",
+   "₦870,000",
+   "₦900,000"
+  ],
+  "a": 1,
+  "e": "800,000 + 3,100,000 - 2,900,000 - 100,000 - 60,000 - 30,000 = 810,000.",
+  "trap": "Omitting the contra gives 840,000; omitting both write-off and contra gives 900,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m060",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "On 1 January payables were ₦500,000. During the year, purchases on credit were ₦2,400,000, payments to suppliers ₦2,200,000, discounts received ₦40,000 and goods returned to suppliers ₦70,000. What is the closing balance on the payables control account?",
+  "o": [
+   "₦630,000",
+   "₦660,000",
+   "₦730,000",
+   "₦590,000"
+  ],
+  "a": 3,
+  "e": "500,000 + 2,400,000 - 2,200,000 - 40,000 - 70,000 = 590,000.",
+  "trap": "Leaving out the discounts gives 630,000, and leaving out the returns gives 660,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m061",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "Which of the following would NOT appear in the receivables ledger control account?",
+  "o": [
+   "Cash sales",
+   "Credit sales",
+   "Discounts allowed",
+   "Sales returns"
+  ],
+  "a": 0,
+  "e": "The control account summarises credit customers' accounts. Cash sales never create a receivable, so they do not pass through it.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m062",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "A cash receipt of ₦45,000 from a customer was debited to the bank account, but the credit entry to the customer's account was omitted. The difference was put in a suspense account. Which journal corrects the error?",
+  "o": [
+   "Dr Suspense ₦45,000, Cr Receivables ₦45,000",
+   "Dr Receivables ₦45,000, Cr Suspense ₦45,000",
+   "Dr Bank ₦45,000, Cr Suspense ₦45,000",
+   "Dr Suspense ₦45,000, Cr Bank ₦45,000"
+  ],
+  "a": 0,
+  "e": "The debit was made but the credit was missing, so the suspense account holds a credit of 45,000. Debiting suspense clears it, and the credit to the customer's account completes the entry.",
+  "trap": "The bank was already debited. Debiting it again would duplicate the error.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m063",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "Rent paid of ₦84,000 was correctly credited to the bank account but debited to the rent account as ₦48,000, and the difference was put in suspense. Which journal corrects it?",
+  "o": [
+   "Dr Suspense ₦36,000, Cr Rent expense ₦36,000",
+   "Dr Rent expense ₦36,000, Cr Suspense ₦36,000",
+   "Dr Rent expense ₦84,000, Cr Suspense ₦84,000",
+   "Dr Rent expense ₦36,000, Cr Bank ₦36,000"
+  ],
+  "a": 1,
+  "e": "Debits were short by 84,000 - 48,000 = 36,000, so suspense was debited 36,000. The correction debits rent for 36,000 and credits suspense to clear it. Profit falls by 36,000.",
+  "trap": "The cash was already paid correctly, so the bank account is not adjusted.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m064",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "A draft profit for the year is ₦1,000,000. It is then discovered that (i) the purchase of a machine for ₦200,000 was debited to repairs expense and (ii) an electricity bill of ₦30,000 for the year was not accrued. Ignoring depreciation, what is the corrected profit?",
+  "o": [
+   "₦1,170,000",
+   "₦830,000",
+   "₦1,230,000",
+   "₦770,000"
+  ],
+  "a": 0,
+  "e": "Capitalising the machine removes 200,000 from expenses, raising profit; the accrual adds a 30,000 expense, lowering it: 1,000,000 + 200,000 - 30,000 = 1,170,000.",
+  "trap": "Each correction has its own direction. Capital expenditure treated as an expense understates profit.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m065",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "Rent of ₦60,000 paid was debited to the electricity account. What type of error is this?",
+  "o": [
+   "Error of commission",
+   "Error of principle",
+   "Error of omission",
+   "Compensating error"
+  ],
+  "a": 0,
+  "e": "An error of commission is a transaction posted to the wrong account of the same class (here, one expense account instead of another). Totals and profit are unaffected overall, but the individual expense figures are wrong.",
+  "trap": "An error of principle involves posting to the wrong class of account, such as expense instead of asset.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m066",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "A delivery van costing ₦800,000 was debited to the motor expenses account. What is the effect on profit, before any depreciation, and the type of error?",
+  "o": [
+   "Profit understated by ₦800,000; error of principle",
+   "Profit overstated by ₦800,000; error of principle",
+   "Profit understated by ₦800,000; error of commission",
+   "No effect on profit; error of omission"
+  ],
+  "a": 0,
+  "e": "A non-current asset was treated as an expense (the wrong class of account), which is an error of principle. Expenses are overstated so profit is understated by 800,000 until corrected (Dr Vehicles, Cr Motor expenses).",
+  "trap": "Profit is understated, not overstated, because an asset was written off as an expense.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m067",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "E",
+  "q": "A cash sale of ₦75,000 was recorded by debiting sales and crediting the bank account. Which journal corrects the error?",
+  "o": [
+   "Dr Sales ₦75,000, Cr Bank ₦75,000",
+   "Dr Bank ₦150,000, Cr Sales ₦150,000",
+   "Dr Bank ₦75,000, Cr Sales ₦75,000",
+   "Dr Sales ₦150,000, Cr Bank ₦150,000"
+  ],
+  "a": 1,
+  "e": "The correct entry is Dr Bank, Cr Sales 75,000, but the opposite was posted. To reverse the wrong entry and post the right one needs twice the amount: Dr Bank 150,000, Cr Sales 150,000.",
+  "trap": "Posting only 75,000 would just cancel the error and leave the sale unrecorded.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m068",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Profit before tax is ₦600,000 after charging finance costs of ₦40,000 and depreciation of ₦150,000. Inventories increased by ₦80,000, receivables decreased by ₦40,000 and payables increased by ₦30,000. What is cash generated from operations (indirect method)?",
+  "o": [
+   "₦740,000",
+   "₦800,000",
+   "₦780,000",
+   "₦480,000"
+  ],
+  "a": 2,
+  "e": "600,000 + 40,000 (finance cost) + 150,000 (depreciation) - 80,000 + 40,000 + 30,000 = 780,000. Non-cash items and finance costs are added back, and working capital movements are adjusted.",
+  "trap": "An increase in inventory reduces cash; a decrease in receivables or an increase in payables increases it.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m069",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Profit before tax is ₦500,000, which includes a profit on disposal of non-current assets of ₦35,000. Depreciation was ₦120,000 and receivables increased by ₦60,000. What is cash generated from operations?",
+  "o": [
+   "₦595,000",
+   "₦525,000",
+   "₦645,000",
+   "₦285,000"
+  ],
+  "a": 1,
+  "e": "500,000 - 35,000 (profit on disposal is not an operating cash flow; the proceeds are investing) + 120,000 - 60,000 = 525,000.",
+  "trap": "The profit on disposal must be removed, not added.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m070",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Which of the following is a financing activity in a statement of cash flows?",
+  "o": [
+   "Purchase of equipment",
+   "Cash received from customers",
+   "Proceeds from issuing ordinary shares",
+   "Proceeds from selling an investment"
+  ],
+  "a": 2,
+  "e": "Financing activities change the size and composition of equity and borrowings, such as share issues and loan repayments. Equipment purchases and sales of investments are investing; receipts from customers are operating.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m071",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Which of the following is a cash equivalent under IAS 7?",
+  "o": [
+   "A 12-month fixed deposit",
+   "Shares in a listed company",
+   "A treasury bill with three months to maturity when acquired",
+   "Inventory that can be sold quickly"
+  ],
+  "a": 2,
+  "e": "Cash equivalents are short-term, highly liquid investments readily convertible to known amounts of cash with insignificant risk of changes in value, normally with an original maturity of three months or less.",
+  "trap": "The three months is measured from the date the investment was acquired.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m072",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Property, plant and equipment had a carrying amount of ₦1,500,000 at the start of the year and ₦1,800,000 at the end. Depreciation for the year was ₦300,000. There were no disposals or revaluations. What was the cash paid for new equipment?",
+  "o": [
+   "₦300,000",
+   "₦1,200,000",
+   "₦600,000",
+   "₦2,100,000"
+  ],
+  "a": 2,
+  "e": "Closing = opening + additions - depreciation, so additions = 1,800,000 - 1,500,000 + 300,000 = 600,000.",
+  "trap": "The net increase in carrying amount (300,000) understates additions because depreciation was also deducted.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m073",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "The income tax liability was ₦80,000 at the start of the year and ₦100,000 at the end. The tax charge in profit or loss was ₦150,000. How much tax was paid in the year?",
+  "o": [
+   "₦170,000",
+   "₦130,000",
+   "₦150,000",
+   "₦230,000"
+  ],
+  "a": 1,
+  "e": "Tax paid = opening liability + charge - closing liability = 80,000 + 150,000 - 100,000 = 130,000.",
+  "trap": "Using the charge for the year (150,000) ignores the movement in the liability.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m074",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "A company's retained earnings were ₦400,000 at the start of the year and ₦520,000 at the end. Profit for the year was ₦300,000 and there were no other movements. What dividend was paid?",
+  "o": [
+   "₦180,000",
+   "₦120,000",
+   "₦300,000",
+   "₦700,000"
+  ],
+  "a": 0,
+  "e": "Closing = opening + profit - dividends, so dividends = 400,000 + 300,000 - 520,000 = 180,000.",
+  "trap": "The increase in retained earnings (120,000) is profit less dividends, not the dividend.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m075",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "A company has revenue of ₦4,000,000, cost of sales of ₦2,600,000 and operating expenses of ₦800,000. What is its gross profit margin?",
+  "o": [
+   "65%",
+   "15%",
+   "53.8%",
+   "35%"
+  ],
+  "a": 3,
+  "e": "Gross profit = 4,000,000 - 2,600,000 = 1,400,000. Gross margin = 1,400,000 / 4,000,000 = 35%.",
+  "trap": "65% is cost of sales as a percentage of revenue. Gross profit divided by cost of sales is a mark-up, not a margin.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m076",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "A company has revenue of ₦5,000,000, gross profit of ₦2,000,000 and operating expenses of ₦1,350,000. What is its operating profit margin?",
+  "o": [
+   "40%",
+   "13%",
+   "27%",
+   "32.5%"
+  ],
+  "a": 1,
+  "e": "Operating profit = 2,000,000 - 1,350,000 = 650,000. Operating margin = 650,000 / 5,000,000 = 13%.",
+  "trap": "40% is the gross margin; 27% is operating expenses as a percentage of revenue.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m077",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "A company has profit before interest and tax of ₦450,000, equity of ₦1,500,000 and loan notes of ₦750,000. What is the return on capital employed?",
+  "o": [
+   "20%",
+   "30%",
+   "50%",
+   "60%"
+  ],
+  "a": 0,
+  "e": "ROCE = profit before interest and tax / (equity + long-term debt) = 450,000 / 2,250,000 = 20%.",
+  "trap": "Using equity only gives 30%. Capital employed includes long-term borrowings.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m078",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "A company has current assets of ₦900,000, of which inventory is ₦300,000, and current liabilities of ₦600,000. What is the current ratio?",
+  "o": [
+   "1.0 : 1",
+   "0.67 : 1",
+   "1.5 : 1",
+   "2.0 : 1"
+  ],
+  "a": 2,
+  "e": "Current ratio = current assets / current liabilities = 900,000 / 600,000 = 1.5 : 1.",
+  "trap": "1.0 : 1 excludes inventory and is the quick ratio. Inverting the ratio gives 0.67.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m079",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Inventory at the year end was ₦400,000, cost of sales was ₦2,920,000 and revenue was ₦4,000,000. Using a 365-day year, what is inventory days to the nearest tenth?",
+  "o": [
+   "36.5 days",
+   "7.3 days",
+   "49.3 days",
+   "50.0 days"
+  ],
+  "a": 3,
+  "e": "Inventory days = inventory / cost of sales x 365 = 400,000 / 2,920,000 x 365 = 50.0 days.",
+  "trap": "Using revenue gives 36.5 days. 7.3 is the inventory turnover in times, not days.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m080",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Credit sales for the year were ₦3,650,000, cost of sales ₦2,920,000 and year-end trade receivables ₦600,000. Using a 365-day year, what are receivables days?",
+  "o": [
+   "75 days",
+   "60 days",
+   "6.1 days",
+   "16.4 days"
+  ],
+  "a": 1,
+  "e": "Receivables days = receivables / credit sales x 365 = 600,000 / 3,650,000 x 365 = 60 days.",
+  "trap": "Dividing by cost of sales gives 75 days; receivables are measured against sales.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m081",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Cost of sales was ₦2,555,000, year-end trade payables were ₦350,000 and credit sales were ₦3,650,000. Using cost of sales as the measure of credit purchases and a 365-day year, what are payables days?",
+  "o": [
+   "50 days",
+   "35 days",
+   "7.3 days",
+   "70 days"
+  ],
+  "a": 0,
+  "e": "Payables days = payables / cost of sales x 365 = 350,000 / 2,555,000 x 365 = 50 days.",
+  "trap": "Using sales gives 35 days. Payables relate to purchases, so use cost of sales (or purchases).",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m082",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "A company has loan notes of ₦600,000 and equity of ₦1,800,000. Gearing is defined as debt / (debt + equity). What is its gearing?",
+  "o": [
+   "33.3%",
+   "25%",
+   "75%",
+   "30%"
+  ],
+  "a": 1,
+  "e": "Gearing = 600,000 / (600,000 + 1,800,000) = 600,000 / 2,400,000 = 25%.",
+  "trap": "Dividing debt by equity alone gives 33.3%, which is the debt-to-equity ratio and a different measure.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m083",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Which of the following is a limitation of ratio analysis?",
+  "o": [
+   "Ratios are always calculated from audited, forecast figures",
+   "Ratios based on historical cost figures may not reflect current values, and different accounting policies can make comparisons misleading",
+   "Ratios cannot be used to compare one year with another",
+   "Ratios give the reasons behind changes in performance"
+  ],
+  "a": 1,
+  "e": "Ratios use historical, summarised figures that can be affected by accounting policies, year-end timing and window dressing. They point to questions to ask but do not by themselves explain why performance changed.",
+  "trap": "A ratio shows what has changed, not why.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m084",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "A company's gross margin fell from 40% to 32% while its operating expenses as a percentage of revenue stayed the same. Which explanation is most consistent with this?",
+  "o": [
+   "An increase in head office rent",
+   "Selling prices were cut to win volume without any fall in purchase costs",
+   "A fall in the cost of purchases",
+   "A reduction in administrative salaries"
+  ],
+  "a": 1,
+  "e": "Gross margin depends on selling price and cost of sales only. Cutting prices, or buying at higher cost, reduces it. Rent and administrative salaries are operating expenses and would not affect the gross margin.",
+  "trap": "Check whether the cause belongs above or below the gross profit line.",
+  "review": true
+ },
+ {
+  "id": "acca-fa-m085",
+  "type": "mcq",
+  "paper": "fa",
+  "topic": "F",
+  "q": "Between two years a company's current ratio rose from 1.5 : 1 to 2.2 : 1, and its inventory days rose from 45 to 90. Which conclusion is most reasonable?",
+  "o": [
+   "Liquidity has clearly improved, so there is no cause for concern",
+   "Part of the improvement may be due to inventory building up, which may be slow to convert into cash",
+   "Sales must have doubled",
+   "The company must have paid its payables more quickly"
+  ],
+  "a": 1,
+  "e": "A higher current ratio looks better, but a doubling of inventory days suggests that more of the current assets are inventory, which is less liquid. The ratio should be looked at together with other measures such as the quick ratio and inventory days.",
+  "trap": "Do not interpret a ratio in isolation.",
+  "review": true
+ }
+]

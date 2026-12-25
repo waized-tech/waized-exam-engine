@@ -1,0 +1,490 @@
+[
+ {
+  "id": "acca-atx-w001",
+  "type": "written",
+  "paper": "atx",
+  "topic": "B",
+  "sect": "A",
+  "title": "Nair Digital: incorporation and profit extraction",
+  "marks": 50,
+  "q": "You are a tax manager at Whitfield Barlow LLP. Your client, Priya Nair (aged 41), has run a successful web design business as a sole trader for eight years. She is considering transferring the whole business, as a going concern, to a new company, Nair Digital Ltd, on the first day of the next tax year. She is married to Daniel, who has no income and no job. Priya has no income other than the business. The partner has asked you to prepare a letter to Priya covering the matters below.\n\nTax assumptions for this question (these are assumptions for the question, not current law; use only these figures). The personal allowance is GBP 12,500 and is available in full. Income tax on non-dividend income is 20% on the first GBP 37,500 of taxable income and 40% above that. Dividends: the personal allowance is set against non-dividend income first and then against dividends; the first GBP 500 of taxable dividends is taxed at 0% but still uses up basic rate band; the dividend ordinary rate is 8.75% and the dividend upper rate is 33.75%. Class 4 NIC is 6% on profits between GBP 12,500 and GBP 50,000 and 2% on profits above GBP 50,000 (ignore Class 2). Class 1 employee NIC is 8% on earnings between GBP 12,500 and GBP 50,000 and 2% above that; employer NIC is 15% on earnings above GBP 9,100 (ignore the employment allowance). Corporation tax is a flat 25% on all profits; salary and employer NIC are deductible. Capital gains tax (CGT) is 20% for Priya and the annual exempt amount is GBP 3,000. Business asset disposal relief is 10% on the first GBP 1,000,000 of qualifying gains. Ignore capital allowances, VAT, pensions and stamp taxes, and work to the nearest pound in your final figures.\n\nThe business. Profit for the year is expected to be GBP 100,000 before any remuneration to Priya and before employer NIC on it. If the company is formed, Priya will be its only employee and director. She would take a salary of GBP 12,500 and, in the comparison in part (a), the company would pay all of its post-tax profit to her as dividends.\n\nThe assets to be transferred include goodwill with a market value of GBP 180,000 and a nil cost, and the freehold office, which has a market value of GBP 220,000 and cost GBP 100,000. Ignore all other assets. Priya will receive either (i) shares worth GBP 400,000, or (ii) shares worth GBP 300,000 plus a credit of GBP 100,000 to a director's loan account, which she would like to withdraw over time because she wants to fund a house extension.\n\nPriya's household needs only GBP 40,000 a year before tax from the business. She is also thinking of giving Daniel 40% of the ordinary shares in the new company, so that dividends are shared and Daniel's allowances are used. The shares would carry the same rights as hers.\n\nRequired:\n(a) Calculate the total tax and NIC (including the company's corporation tax and employer NIC) payable for the year if Priya (i) stays as a sole trader and (ii) incorporates and takes a salary of GBP 12,500 with all post-tax profit paid out as dividends. Evaluate the results. (14 marks)\n(b) Calculate the position for the year if the company instead pays Priya total remuneration of GBP 40,000 (salary of GBP 12,500 and the balance as dividends), compare it with staying as a sole trader and explain the significance for Priya of the profit retained in the company. (10 marks)\n(c) Calculate the capital gains tax consequences of the transfer under options (i) and (ii), including the base cost of Priya's shares, and evaluate which option she should choose. (14 marks)\n(d) Draft the key points of the advice for the letter to Priya on the proposed gift of shares to Daniel and on other points she should consider before incorporating. (12 marks)\n\nProfessional skills marks are included in the allocation above for analysis and evaluation, commercial acumen, communication and the appropriate presentation of advice in a letter.\nTotal: 50 marks",
+  "guide": [
+   {
+    "p": "Sole trader: taxable income GBP 87,500 (100,000 less 12,500 allowance); income tax 7,500 (37,500 x 20%) plus 20,000 (50,000 x 40%) = GBP 27,500; Class 4 NIC 2,250 (37,500 x 6%) plus 1,000 (50,000 x 2%) = GBP 3,250; total GBP 30,750",
+    "m": 3
+   },
+   {
+    "p": "Company: salary of GBP 12,500 is covered by the personal allowance and equals the employee NIC threshold, so no income tax or employee NIC; employer NIC is GBP 510 (15% x (12,500 - 9,100)) and is deductible, giving profit before tax of GBP 86,990",
+    "m": 2
+   },
+   {
+    "p": "Corporation tax GBP 21,748 (25% x 86,990), leaving GBP 65,243 (65,242.50) available for dividends",
+    "m": 1
+   },
+   {
+    "p": "Dividend tax: first 37,500 of dividends within the basic rate band (500 at 0% then 37,000 x 8.75% = 3,237.50) and the remaining 27,742.50 at 33.75% = 9,363; total about GBP 12,601",
+    "m": 2
+   },
+   {
+    "p": "Total tax and NIC for the company route is about GBP 34,858 (corporation tax 21,748 + employer NIC 510 + dividend tax 12,601) against GBP 30,750 as a sole trader, so GBP 4,108 higher; Priya's net cash is about GBP 65,142 against GBP 69,250",
+    "m": 2
+   },
+   {
+    "p": "Evaluation: when all profit is extracted by a higher rate taxpayer, incorporation does not save tax at these rates because corporation tax of 25% followed by dividend tax of 33.75% gives an effective rate of about 50.3% (1 - 0.75 x 0.6625) against a sole trader's marginal rate of 42% (40% + 2% Class 4 NIC); the benefit of a company arises only if profits are retained or extracted at lower rates",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: evaluation and analysis: does not treat the comparison as decisive, recognises that the full-extraction case is unrealistic for Priya and that assumptions (flat 25% rate, no pension, no employment allowance) drive the result",
+    "m": 2
+   },
+   {
+    "p": "Company with total remuneration of GBP 40,000: dividends GBP 27,500; dividend tax (27,500 - 500) x 8.75% = GBP 2,362.50 because Priya is within the basic rate band; salary tax and employee NIC are nil",
+    "m": 2
+   },
+   {
+    "p": "Total tax and NIC under the company route GBP 24,620 (corporation tax 21,748 + employer NIC 510 + dividend tax 2,363) against GBP 30,750 as a sole trader: a saving of about GBP 6,130, with GBP 37,742.50 (65,242.50 - 27,500) of post-tax profit retained in the company",
+    "m": 3
+   },
+   {
+    "p": "The saving is a deferral rather than an exemption: retained profit has borne corporation tax at 25% (against a marginal 42% as a sole trader) but extraction later is taxed again (dividends or, on a sale or winding up, capital gains tax possibly at 10% with business asset disposal relief if conditions are met, subject to anti-avoidance rules); retained cash can be reinvested in the business",
+    "m": 2
+   },
+   {
+    "p": "A salary of GBP 12,500 is efficient: the cost of GBP 13,010 (salary plus employer NIC) is deductible, saving corporation tax of GBP 3,252.50 (25%), it uses the personal allowance with no employee NIC and it can preserve a National Insurance record, and, in general terms, it can protect his National Insurance record",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: commercial acumen: links the numbers to Priya's actual cash needs (GBP 40,000), her plans (extension, growth), compliance costs and the loss of privacy, and concludes whether incorporation is worthwhile in her circumstances",
+    "m": 2
+   },
+   {
+    "p": "Total gain on the transfer is GBP 300,000: goodwill 180,000 (nil cost) and office 120,000 (220,000 less 100,000); the business is transferred as a going concern wholly or partly for shares so incorporation relief applies",
+    "m": 2
+   },
+   {
+    "p": "Option (i), all shares: incorporation relief applies automatically, the whole GBP 300,000 gain is deferred and no CGT is payable now; the base cost of the shares is GBP 100,000 (market value 400,000 less the deferred gain 300,000)",
+    "m": 3
+   },
+   {
+    "p": "Option (ii), with GBP 100,000 non-share consideration: relief is restricted; the chargeable gain is 300,000 x 100,000/400,000 = GBP 75,000; after the GBP 3,000 annual exempt amount, CGT is 72,000 x 20% = GBP 14,400",
+    "m": 3
+   },
+   {
+    "p": "Deferred gain under option (ii) is GBP 225,000 (300,000 - 75,000), so the base cost of the GBP 300,000 shares is GBP 75,000",
+    "m": 1
+   },
+   {
+    "p": "Evaluation: option (ii) costs GBP 14,400 now but allows GBP 100,000 to be withdrawn tax-free as repayment of the loan; extracting the same amount as dividends at the upper rate would cost up to GBP 33,750 (100,000 x 33.75%); option (i) defers all tax but leaves cash locked in the company; a partial loan account credit may be the best compromise",
+    "m": 2
+   },
+   {
+    "p": "Priya could elect to disapply incorporation relief to use her annual exempt amount or business asset disposal relief, but this is unlikely to be beneficial here and goodwill transferred to a close company may not qualify; other taxes on incorporation (SDLT on the office, VAT on transfer of a going concern, capital allowances) should be flagged for separate advice",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: analysis and evaluation: weighs immediate tax cost against flexibility and future tax, and recommends a clear option with reasons",
+    "m": 2
+   },
+   {
+    "p": "Gift of 40% to Daniel: dividends of GBP 65,243 split 26,097 (Daniel) and 39,146 (Priya); Daniel's tax (26,097 - 12,500 allowance - 500) x 8.75% = about GBP 1,146; Priya's tax about GBP 3,793; total about GBP 4,939 against GBP 12,601, a saving of about GBP 7,662 in the full-extraction case",
+    "m": 3
+   },
+   {
+    "p": "Risks: an outright gift between spouses of ordinary shares with full rights is generally effective and is at no gain no loss, but HMRC may apply the settlements legislation if Daniel's rights are limited (for example shares carrying mainly a right to income) or if he does not truly benefit from the dividends; the gift must be unconditional and Priya cannot retain control of the income; also consider the loss of the shares on divorce",
+    "m": 3
+   },
+   {
+    "p": "Other points: salary and dividend mix and distributable profits; employer pension contributions are deductible with no NIC; an overdrawn director's loan account can lead to a tax charge for the company and a benefit in kind for Priya; compliance burden, accounts and filing, payroll and dividend paperwork",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication: presents the advice in a clear, structured letter in plain English for a non-specialist, states assumptions and limitations, and avoids over-promising",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: appropriate presentation: sets out a clear recommendation and next steps (for example incorporate with a modest salary, take only the dividends needed, consider the loan account and a genuine gift to Daniel after further advice)",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates often assume incorporation saves tax whatever the extraction, or forget that the loan account credit restricts incorporation relief and the share base cost.",
+  "review": true
+ },
+ {
+  "id": "acca-atx-w002",
+  "type": "written",
+  "paper": "atx",
+  "topic": "C",
+  "sect": "A",
+  "title": "Bennett Joinery: share gift and estate planning",
+  "marks": 50,
+  "q": "You are a tax adviser at Marlow Pryce LLP. Your client, Harold Bennett (aged 72), is a widower with two adult children, Oliver and Hannah. Harold has heart problems and is anxious about inheritance tax (IHT) and about keeping the family company in the family. He has asked for advice; you will write a memo to the partner, then a client letter.\n\nTax assumptions for this question (these are assumptions for the question, not current law; use only these figures). IHT: the nil rate band is GBP 325,000 and is available in full; the death rate is 40% and the rate on lifetime chargeable transfers is 20% on the excess over the nil rate band; ignore any residence nil rate band. The annual exemption is GBP 3,000 per tax year and Harold has not used the exemption for the current or the previous tax year, so GBP 6,000 is available against the share gift. Business property relief (BPR) is 100% on shares in an unquoted trading company held for at least two years; for a potentially exempt transfer (PET) it is available on Harold's death within seven years only if the donee still owns the shares, and the company is still a trading company, at that date. Taper relief reduces the tax on a PET that becomes chargeable: death 3 to 4 years after the gift 20%, 4 to 5 years 40%, 5 to 6 years 60%, 6 to 7 years 80%, and under 3 years nil. Gifts out of normal surplus income are exempt if they are regular, made from income and leave the donor's standard of living unchanged. CGT: 20% generally, 24% on gains on residential property, annual exempt amount GBP 3,000 (available separately for each disposal analysed), business asset disposal relief 10% on the first GBP 1,000,000 of gains. Gift relief (holdover) is available on gifts of shares in an unquoted trading company and on gifts to trusts, but not on a gift of a let residential property to an individual. Assets are revalued to market value on death with no CGT.\n\nFacts. Harold owns 80% of the ordinary shares of Bennett Joinery Ltd, an unquoted trading company, bought in 2006 for GBP 200,000 in total. He is a director. Oliver is a director and employee and works full time in the business. Harold wants to give 30% of the company to Oliver now. Values: Harold's 80% holding is worth GBP 1,600,000; his holding after the gift (50%) would be worth GBP 750,000; and the 30% holding being given has a value on its own of GBP 360,000. For CGT, the cost of the 30% holding is the same proportion of the total cost as it is of the 80% holding.\n\nHarold's other assets are his home (GBP 650,000), a residential flat let to tenants (market value GBP 400,000, cost GBP 150,000) and cash and investments (GBP 500,000). He has made no previous gifts. He has surplus income of about GBP 30,000 a year. He is thinking of giving the flat to Oliver as well, or to a discretionary trust for his grandchildren. Treat his death as occurring on the date stated in each part; ignore annual exemptions for the flat gift.\n\nRequired:\n(a) Calculate the CGT arising on the gift of the 30% shareholding to Oliver, with and without gift relief, and Oliver's base cost in each case. Evaluate whether holdover relief should be claimed. (11 marks)\n(b) Explain and calculate the IHT consequences of the gift of shares, including the position if BPR were lost and Harold died four and a half years after the gift. (12 marks)\n(c) Calculate Harold's IHT liability if he died now, and evaluate the IHT and CGT effects of giving the flat to Oliver (including the effect of dying within seven years) or to a trust, and of making gifts out of surplus income. (17 marks)\n(d) Prepare the key points of your recommendation in a memo to the partner, including other planning points. (10 marks)\n\nProfessional skills marks are included in the allocation above for analysis and evaluation, commercial acumen, scepticism, communication and appropriate presentation of advice.\nTotal: 50 marks",
+  "guide": [
+   {
+    "p": "Market value of the 30% holding GBP 360,000; cost is 30/80 x 200,000 = GBP 75,000; chargeable gain GBP 285,000",
+    "m": 3
+   },
+   {
+    "p": "Without gift relief: Harold qualifies for business asset disposal relief (director, significant holding, more than two years) so CGT is (285,000 - 3,000) x 10% = GBP 28,200 (it would be GBP 56,400 at 20%); Oliver's base cost would be GBP 360,000",
+    "m": 2
+   },
+   {
+    "p": "With gift relief (joint election): no CGT is payable now, the GBP 285,000 gain is deducted from Oliver's base cost, which becomes GBP 75,000 (360,000 - 285,000)",
+    "m": 2
+   },
+   {
+    "p": "Evaluation: paying GBP 28,200 now gives Oliver a GBP 360,000 base cost, whereas holdover leaves a gain of GBP 285,000 that would cost GBP 57,000 at 20% (GBP 28,500 only if Oliver himself qualifies for the 10% rate), so holdover defers tax and avoids a cash outlay, but pays no interest on the deferral and leaves the liability with Oliver",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: evaluation: concludes with a reasoned recommendation (probably claim holdover as no cash is raised and Oliver intends to keep the shares) and notes that if Harold kept the shares until death there would be no CGT at all because of the uplift to market value",
+    "m": 2
+   },
+   {
+    "p": "For IHT the transfer of value is the loss to Harold's estate (1,600,000 - 750,000 = GBP 850,000), not the GBP 360,000 value of the shares given, because Harold loses control of the company (his holding falls from 80% to 50%, below the 75% needed to pass special resolutions)",
+    "m": 2
+   },
+   {
+    "p": "A gift to an individual is a PET: no IHT is payable when the gift is made; it is chargeable only if Harold dies within seven years",
+    "m": 1
+   },
+   {
+    "p": "BPR at 100% (unquoted trading company, owned for more than two years) reduces the PET to nil on death within seven years, provided Oliver still owns the shares (or qualifying replacement) and the company still qualifies as a trading company on Harold's death",
+    "m": 3
+   },
+   {
+    "p": "If BPR were lost and Harold died 4.5 years after the gift: 850,000 less annual exemptions 6,000 = 844,000; less nil rate band 325,000 = 519,000 x 40% = GBP 207,600; taper relief of 40% reduces the tax to GBP 124,560, payable by Oliver",
+    "m": 3
+   },
+   {
+    "p": "For death within three years the tax would be GBP 207,600 with no taper relief",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: commercial acumen: advises that Oliver should keep the shares and the company stay trading until Harold has survived seven years, and considers protection such as term life insurance for a potential liability",
+    "m": 2
+   },
+   {
+    "p": "IHT if Harold died now: the 80% shareholding qualifies for 100% BPR; chargeable estate is home 650,000 + flat 400,000 + investments 500,000 = GBP 1,550,000, less nil rate band 325,000 = 1,225,000 x 40% = GBP 490,000",
+    "m": 3
+   },
+   {
+    "p": "The share gift saves no IHT because the shares are already relieved by BPR; the gift is justified by succession and commercial reasons; holding the shares until death would give the CGT uplift and the IHT relief together, so the main IHT planning must use the non-business assets",
+    "m": 2
+   },
+   {
+    "p": "Outright gift of the let flat (a PET): CGT is (250,000 - 3,000) x 24% = GBP 59,280 (no holdover for a gift to an individual); if Harold survives seven years the estate is 1,150,000 - 325,000 = 825,000 x 40% = GBP 330,000, saving IHT of GBP 160,000, a net saving of GBP 100,720 after CGT",
+    "m": 3
+   },
+   {
+    "p": "If Harold died within three years: PET tax (400,000 - 325,000) x 40% = GBP 30,000 uses the whole nil rate band, so the estate pays 40% x 1,150,000 = GBP 460,000; total GBP 490,000, the same as with no gift, so there is no IHT saving and the CGT of GBP 59,280 is wasted",
+    "m": 2
+   },
+   {
+    "p": "Death 5 to 6 years after the gift: taper relief reduces the PET tax to 12,000 (60% off), but the nil rate band has been used so the estate still pays GBP 460,000; total GBP 472,000, saving only GBP 18,000, less than the CGT cost",
+    "m": 1
+   },
+   {
+    "p": "Gift of the flat to a discretionary trust is a chargeable lifetime transfer: lifetime IHT is (400,000 - 325,000) x 20% = GBP 15,000, but holdover relief can defer the CGT of GBP 59,280; if Harold survives seven years the estate pays 330,000, giving total IHT of GBP 345,000 against GBP 490,000; however the trust's base cost is only GBP 150,000 and trust charges may arise",
+    "m": 2
+   },
+   {
+    "p": "Regular gifts of GBP 30,000 a year from surplus income would be exempt, saving IHT of GBP 12,000 a year (40% x 30,000), provided the three conditions are met and records are kept",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: analysis and scepticism: weighs a certain CGT cost now against an uncertain IHT saving (Harold is 72 with a heart condition), questions whether he would keep receiving the rent or use the flat, and quantifies the outcomes at different death dates",
+    "m": 2
+   },
+   {
+    "p": "Recommendation points: make the share gift with holdover relief if succession is the priority; keep other BPR assets until death; do not give the flat outright unless Harold is likely to survive seven years, or consider a trust only if the lifetime tax is acceptable; use surplus income gifts and annual exemptions",
+    "m": 3
+   },
+   {
+    "p": "Other planning: write a will that uses the nil rate band, consider life insurance written in trust to cover PET liabilities, keep records of gifts, and review if the rules or BPR change",
+    "m": 2
+   },
+   {
+    "p": "Gifts with reservation: if Harold continues to use the flat or keeps the rent after giving it away, the gift is ignored for IHT, so any gift must be genuine and the donor must pay a full market rent if he stays",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: communication: presents a memo to the partner in a clear structure (summary, calculations, options, risks, next steps) and states assumptions, the facts needed from Harold and the points for the client letter",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: appropriate presentation of advice: uses a table to compare death dates, and plain language that Harold can follow in the letter",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates compute IHT on the 360,000 value of shares given rather than the loss to the estate, and forget that a PET uses the nil rate band so a gift of non-business assets within seven years may save nothing.",
+  "review": true
+ },
+ {
+  "id": "acca-atx-w003",
+  "type": "written",
+  "paper": "atx",
+  "topic": "A",
+  "sect": "B",
+  "title": "Hale: evasion, avoidance and reporting duties",
+  "marks": 25,
+  "q": "You are a tax senior at Calder & Moss LLP. Your firm has prepared the self-assessment returns of Devon Hale, a self-employed plumber, for several years. You and your manager are meeting Devon about his current year return.\n\nDuring the meeting Devon says that he has received GBP 24,000 a year in cash for the last three years, including the current year, from letting a flat that he owns. This income has not been included in any return the firm has prepared and Devon does not want it included in this year's return either, saying that \"nobody will ever find out\". He also tells you that he has been approached by a promoter, Skyline Tax Planning, which offers a scheme under which GBP 60,000 of his plumbing profits would be paid to an offshore company and then received by Devon as a \"loan\", so that no income tax is payable on it. The promoter charges GBP 8,000, calls the scheme \"fully legal\" and says HMRC \"cannot challenge it\". Devon asks whether to go ahead.\n\nAssume the following (these are assumptions for the question, not current law). Devon pays income tax at 40% on all extra income. Interest on late tax is 7.5% a year, simple: the older omitted year's tax is two years late and the later year's one year late when corrected (ignore interest on the current year). For a deliberate and concealed omission the penalty is 50% of the unpaid tax with full, prompted disclosure and 100% without disclosure. If the scheme failed, Devon would pay the tax on GBP 60,000 at 40%, interest at 7.5% for two years, a penalty of 30% of that tax and would lose the fee of GBP 8,000.\n\nRequired:\n(a) Explain the difference between tax avoidance, tax evasion and legitimate tax planning, classify the two matters Devon has raised and evaluate the scheme, including the cost to Devon if it failed. (8 marks)\n(b) Calculate the tax, interest and penalties that Devon would face on the rental income omitted from the two earlier years if the error were corrected, showing a minimum and a maximum. (6 marks)\n(c) Explain your firm's professional and legal responsibilities in respect of the omitted rental income, including confidentiality, whether the firm can continue to act and what the firm should do about money laundering. (11 marks)\n\nProfessional skills marks are included in the allocation above for analysis, scepticism, communication and the appropriate presentation of advice.\nTotal: 25 marks",
+  "guide": [
+   {
+    "p": "Evasion is the deliberate omission or misrepresentation of income to reduce tax and is illegal (a criminal and civil matter); avoidance is arranging affairs within the letter of the law to obtain a tax advantage that parliament did not intend; planning (mitigation) uses reliefs and choices as intended. The cash rent is evasion",
+    "m": 2
+   },
+   {
+    "p": "The Skyline scheme is a marketed, contrived avoidance arrangement (offshore company and loan with no commercial purpose): likely to be challenged by HMRC under anti-avoidance rules (general anti-abuse rule and disclosure obligations on promoters in general terms); the promoter's claims that it is legal and cannot be challenged are not reliable and should not be accepted at face value",
+    "m": 2
+   },
+   {
+    "p": "Quantification: potential saving GBP 24,000 (60,000 x 40%) less fee GBP 8,000 = GBP 16,000; if the scheme failed Devon would pay the tax anyway but the extra cost is interest GBP 3,600 (24,000 x 7.5% x 2), penalty GBP 7,200 (30%) and the lost fee GBP 8,000 = GBP 18,800, more than the potential net gain of GBP 16,000, so the risk is not justified",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: evaluation and scepticism: challenges the promoter's claims, asks for the scheme details, notes that the firm may not be able to advise on or sign a return that relies on it, and recommends that Devon does not proceed",
+    "m": 1
+   },
+   {
+    "p": "Tax on omitted rent is GBP 9,600 a year (24,000 x 40%), so GBP 19,200 for the two earlier years; the current year's tax of GBP 9,600 is also due if the income is declared",
+    "m": 2
+   },
+   {
+    "p": "Interest: older year GBP 1,440 (9,600 x 7.5% x 2) plus later year GBP 720 (9,600 x 7.5% x 1) = GBP 2,160",
+    "m": 1
+   },
+   {
+    "p": "Penalty between GBP 9,600 (50% of 19,200) and GBP 19,200 (100%); total payable for the two earlier years between GBP 30,960 (19,200 + 2,160 + 9,600) and GBP 40,560 (19,200 + 2,160 + 19,200)",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: scepticism: treats the GBP 24,000 as a minimum, asks whether there are other undeclared sources or expenses claimed against the rent, and checks the figure against bank records",
+    "m": 1
+   },
+   {
+    "p": "Confidentiality: the firm must not disclose Devon's affairs to HMRC without his permission unless the law requires or permits it (for example money laundering reporting); client information is confidential but that duty does not protect the client's criminal conduct",
+    "m": 1
+   },
+   {
+    "p": "The firm should explain to Devon that the income must be declared and the earlier returns corrected, and that voluntary disclosure reduces penalties; the firm must not submit a return it knows is incorrect; if Devon refuses to correct the position, the firm must stop acting (and consider how to withdraw without tipping off), and must not simply stay silent about the earlier returns",
+    "m": 3
+   },
+   {
+    "p": "Money laundering: the proceeds of tax evasion are criminal property and the firm has a suspicion; the staff member must make an internal report to the firm's money laundering reporting officer, who decides whether to report to the National Crime Agency (and whether consent is needed before continuing to act)",
+    "m": 3
+   },
+   {
+    "p": "Tipping off: staff must not tell Devon of any report or investigation in a way that could prejudice it; also take care when ceasing to act; the reporting duty overrides confidentiality; keep records and consider the firm's own exposure for the earlier returns it prepared (ensure no negligence), and take advice from the firm's ethics or risk partner",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: communication and presentation: sets out a clear sequence (file note of the meeting, internal report, written advice to Devon on correcting the position and consequences) and addresses integrity, objectivity and professional behaviour as fundamental principles",
+    "m": 3
+   }
+  ],
+  "trap": "Candidates describe confidentiality as a bar to any action and forget that suspicion of evasion triggers an internal money laundering report and a duty not to tip off.",
+  "review": true
+ },
+ {
+  "id": "acca-atx-w004",
+  "type": "written",
+  "paper": "atx",
+  "topic": "D",
+  "sect": "B",
+  "title": "Alder group: group relief, gains and degrouping",
+  "marks": 25,
+  "q": "You are a tax senior at Hargreave & Co advising Alder Ltd, the parent of a trading group, this year.\n\nStructure. Alder Ltd owns 100% of Birch Ltd, 80% of Cedar Ltd and 70% of Dene Ltd. All are UK resident trading companies; profit and asset entitlements equal shareholdings. Trading results: Alder Ltd profit GBP 450,000; Birch Ltd loss GBP 150,000; Cedar Ltd profit GBP 90,000 (before the gain below); Dene Ltd loss GBP 60,000.\n\nAssume the following (these are assumptions for the question, not current law). Corporation tax is a flat 25% for every company; ignore marginal relief. Group relief needs a link of at least 75% (parent and subsidiary, or two subsidiaries of a common parent) and is limited to the claimant's profit. Transfers within a gains group (75% link) are at no gain no loss. Rollover relief treats the group as one trader, requires replacement within three years, and if only part of the proceeds is reinvested limits the chargeable gain to the proceeds not reinvested. A degrouping charge arises if a company leaves a group within six years of acquiring an asset from a group member and still holds it; the asset is treated as sold and reacquired at its market value when it was acquired. The substantial shareholding exemption applies to disposals of at least 10% of a trading company held for 12 months.\n\nGains. Two years ago Birch Ltd bought a warehouse for GBP 300,000 and transferred it to Cedar Ltd when its market value was GBP 500,000. This year Cedar Ltd sold it to an outsider for GBP 700,000. Alder Ltd bought a new factory for GBP 650,000 this year and will claim rollover relief.\n\nDegrouping. Alder Ltd is negotiating to sell all its shares in Cedar Ltd. Cedar Ltd holds an office building bought from Alder Ltd two years ago, when it cost Alder Ltd GBP 200,000 and was worth GBP 350,000; it is now worth GBP 420,000.\n\nRequired:\n(a) Explain which companies can exchange losses by group relief, and calculate the tax on trading profits with and without Birch Ltd's loss. (8 marks)\n(b) Calculate the chargeable gain on the warehouse and explain the effect of rollover relief on the tax payable and the factory's base cost. (9 marks)\n(c) Explain the tax consequences of the proposed sale of Cedar Ltd and advise on dealing with any charge. (8 marks)\n\nProfessional skills marks are included in the allocation above for evaluation, commercial acumen and communication.\nTotal: 25 marks",
+  "guide": [
+   {
+    "p": "Group relief group is Alder, Birch (100%) and Cedar (80%) because each is at least a 75% subsidiary; Dene (70%) is outside the group relief group, so Dene's GBP 60,000 loss cannot be surrendered to or claimed by the others and is carried forward against Dene's own future profits",
+    "m": 2
+   },
+   {
+    "p": "Without group relief: Alder tax 112,500 (450,000 x 25%) and Cedar tax 22,500 (90,000 x 25%) = GBP 135,000 on trading profits; Birch's loss would be carried forward",
+    "m": 2
+   },
+   {
+    "p": "With Birch's GBP 150,000 loss surrendered to Alder: Alder taxable profit 300,000, tax GBP 75,000, so total trading profits tax is 75,000 + 22,500 = GBP 97,500 and the saving is GBP 37,500 (150,000 x 25%)",
+    "m": 2
+   },
+   {
+    "p": "Claimant choice: the rate is the same for each company so the saving is the same whether Alder or Cedar claims; the loss can be surrendered only to the extent of the claimant's profit, and group relief would be preferred to carry-forward for faster cash relief",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: evaluation: compares group relief with carry-forward of the loss, considers the cash flow benefit, and notes any payment between companies for the group relief",
+    "m": 1
+   },
+   {
+    "p": "Birch transferred the warehouse to Cedar at no gain no loss, so Cedar's base cost remains GBP 300,000 (not 500,000)",
+    "m": 2
+   },
+   {
+    "p": "Gain on sale outside the group: 700,000 - 300,000 = GBP 400,000",
+    "m": 1
+   },
+   {
+    "p": "Rollover relief, treating the group as a single trader: replacement by Alder of a qualifying asset for GBP 650,000 within three years; proceeds not reinvested GBP 50,000 (700,000 - 650,000), so the chargeable gain is limited to GBP 50,000 and GBP 350,000 is rolled over; the base cost of the factory is reduced to GBP 300,000 (650,000 - 350,000)",
+    "m": 3
+   },
+   {
+    "p": "Tax: the gain of GBP 50,000 is added to Cedar's profit (90,000 + 50,000 = 140,000), tax GBP 35,000, of which GBP 12,500 relates to the gain, compared with GBP 100,000 of tax on the full gain without relief",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: evaluation: rollover relief only defers the gain; advises on conditions (time limit, qualifying assets, use in the trade), the lower base cost of the factory and the risk of a future charge when the factory is sold, and decides whether to claim in full or in part",
+    "m": 2
+   },
+   {
+    "p": "Cedar leaves the group within six years of acquiring the office from Alder and still holds it, so a degrouping charge arises: the office is treated as sold and reacquired at the market value at the time of transfer (GBP 350,000), giving a gain of GBP 150,000 (350,000 - 200,000), not GBP 220,000 based on today's value",
+    "m": 3
+   },
+   {
+    "p": "The charge falls on Cedar at 25% (GBP 37,500) but the gain is added to the consideration for Alder's shares (or a joint election allows it to be treated as Alder's), and if the substantial shareholding exemption applies (80% of a trading company held for over 12 months) the combined gain on the shares may be exempt, so the charge may be eliminated",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: commercial acumen: advises on alternatives (for example transferring the office to another group member before the sale at no gain no loss, subject to anti-avoidance and commercial reality; or negotiating the sale price and warranties) and communicates the advice clearly to the client",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates include Dene (70%) in the group relief group, or compute the degrouping gain using the current market value instead of the value when the asset was transferred.",
+  "review": true
+ },
+ {
+  "id": "acca-atx-w005",
+  "type": "written",
+  "paper": "atx",
+  "topic": "E",
+  "sect": "B",
+  "title": "Okafor: leaving the UK and double tax relief",
+  "marks": 25,
+  "q": "You are a tax adviser. Your client Imani Okafor, long UK resident, will from the start of the next tax year work full time in Dubai for three years on a salary of GBP 150,000 a year; Dubai levies no tax. She keeps her UK house, and her teenage daughter stays at school in the UK. She was in the UK over 90 days in each of the last two years and expects about 100 days a year, working fewer than 31. She owns a UK rental flat (profit GBP 18,000 a year) and a French flat (rental profit GBP 30,000).\n\nAssume these simplified rules (assumptions for the question, not current law). UK residence is automatic at 183 days or more. A person is automatically non-resident if she works full time overseas, spends fewer than 91 days in the UK and works in the UK on fewer than 31 days. Otherwise she is UK resident if her ties reach the number needed for her UK days: 16 to 45 days, 4 ties; 46 to 90 days, 3 ties; 91 to 120 days, 2 ties; 121 to 182 days, 1 tie; fewer than 16 days, non-resident. The ties are accommodation, family (child under 18 in the UK), 90-day (over 90 UK days in either of the last two years), work (40 or more UK working days) and country (more UK days than anywhere). If UK resident, Imani pays 45% on her salary and 40% on other income; if non-resident, UK tax only on UK income. Foreign tax credit is the lower of foreign and UK tax. Capital gains tax is 20% with a GBP 3,000 annual exempt amount; gains on assets sold while abroad are taxed in the year she returns if she is away for under five years.\n\nRequired:\n(a) Evaluate Imani's residence status in the first year on her current plan and how she could ensure non-residence. (10 marks)\n(b) Calculate the annual UK tax on her salary if she is UK resident and compare the non-resident position. (6 marks)\n(c) Explain the double tax relief on the French rent if she is UK resident and the French tax is (i) GBP 6,000 or (ii) GBP 15,000. (5 marks)\n(d) Explain the tax effect of selling a UK share portfolio, gain GBP 80,000, in the second year abroad before returning after three years. (4 marks)\n\nProfessional skills marks are included in the allocation above for analysis, evaluation, commercial acumen and communication.\nTotal: 25 marks",
+  "guide": [
+   {
+    "p": "Automatic tests: she is not automatically resident (100 days is below 183); she fails the full-time work overseas test because she expects to spend 100 days in the UK, which is not fewer than 91",
+    "m": 2
+   },
+   {
+    "p": "Ties: accommodation (UK house), family (child under 18) and 90-day (more than 90 days in each previous year) = 3 ties; no work tie (little UK work) and no country tie (she spends more days in Dubai); with 100 days the requirement is 2 ties, so she is UK resident on her current plan",
+    "m": 3
+   },
+   {
+    "p": "To be non-resident she could reduce UK time to fewer than 91 days (say 85) and keep UK working days below 31, so that the full-time work test applies automatically whatever her ties are",
+    "m": 2
+   },
+   {
+    "p": "Alternatively she could reduce her days to 45 or fewer (4 ties needed, she has 3), or remove a tie such as the UK house availability and stay below 91 days (2 ties against 3 needed at 85 days); removing a tie alone does not work at 100 days (2 ties needed)",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: commercial acumen: advises on keeping a day count, balancing family visits against tax, and leaving a margin for error; recommends the practical route",
+    "m": 1
+   },
+   {
+    "p": "If UK resident, salary is taxed at 45%: GBP 67,500 a year (150,000 x 45%), GBP 202,500 over three years, with no credit as Dubai levies no tax",
+    "m": 2
+   },
+   {
+    "p": "If non-resident, the salary and French rent are outside UK tax; only the UK rental profit is taxable: GBP 7,200 (18,000 x 40%) a year",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: analysis and evaluation: concludes that the tax at stake (GBP 67,500 a year) is far greater than the benefit of extra days, and highlights that the result depends on the facts and the assumptions",
+    "m": 2
+   },
+   {
+    "p": "Credit is the lower of the foreign tax and the UK tax on the same income; UK tax on 30,000 at 40% is GBP 12,000",
+    "m": 1
+   },
+   {
+    "p": "(i) French tax 6,000: credit GBP 6,000, UK tax GBP 6,000 (12,000 - 6,000); (ii) French tax 15,000: credit limited to GBP 12,000, so no UK tax is due and GBP 3,000 of foreign tax is unrelieved",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication: explains double tax relief clearly to a non-specialist client and recommends keeping evidence of foreign tax paid",
+    "m": 2
+   },
+   {
+    "p": "Gain of GBP 80,000 realised while non-resident would normally be outside UK CGT, but because Imani returns within five years it is taxed in the year of return: (80,000 - 3,000) x 20% = GBP 15,400",
+    "m": 2
+   },
+   {
+    "p": "Planning: avoid selling during the period or accept the charge, and note that UK property income stays taxable; leaving and arrival years may be split years",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates count the days only and ignore the ties, or forget that the full-time work test overrides the ties when the day limits are met.",
+  "review": true
+ },
+ {
+  "id": "acca-atx-w006",
+  "type": "written",
+  "paper": "atx",
+  "topic": "F",
+  "sect": "B",
+  "title": "Orchard Group: VAT group and partial exemption",
+  "marks": 25,
+  "q": "You are a tax adviser to the Orchard Group. Orchard Care Ltd makes standard-rated supplies of care equipment, Orchard Finance Ltd makes exempt financial supplies and Orchard Property Ltd owns buildings. All three are under common control and separately registered for VAT. The directors are considering a VAT group registration.\n\nAssume the following (these are assumptions for the question, not current law). The standard rate of VAT is 20%. Input tax directly attributable to taxable supplies is fully recoverable; input tax directly attributable to exempt supplies is irrecoverable. Residual input tax is recovered using the standard method: taxable supplies divided by total supplies (excluding VAT and intra-group supplies), rounded up to the nearest whole percentage point. Input tax attributable to exempt supplies (including the irrecoverable part of residual input tax) is recoverable in full if it does not exceed GBP 625 a month on average and also does not exceed 50% of total input tax; otherwise it is irrecoverable. Under the capital goods scheme, input tax on land and buildings costing GBP 250,000 or more (excluding VAT) is adjusted over ten years: each year one tenth of the input tax is multiplied by the change in the recovery percentage against that of the first year. Stamp duty on a purchase of shares is 0.5% of the price.\n\nGroup figures for the year (GBP): taxable supplies 6,000,000; exempt supplies 2,000,000 (both to outsiders); input tax attributable to taxable supplies 300,000; input tax attributable to exempt supplies 15,000; residual input tax 120,000, all incurred by Orchard Care Ltd.\n\nOrchard Care Ltd charges Orchard Finance Ltd a management fee of GBP 480,000 a year plus VAT. Within a VAT group, intra-group supplies are disregarded.\n\nOrchard Property Ltd bought a commercial building for GBP 1,000,000 plus standard-rate VAT. It recovers VAT at the group's recovery percentage in the first year; in a later year the percentage falls to 65%. Orchard Care Ltd will also buy all the shares in a target for GBP 2,000,000.\n\nRequired:\n(a) Calculate the VAT recoverable by the group for the year using the standard method and show whether the de minimis limit is met. (9 marks)\n(b) Evaluate the advantages and disadvantages of VAT group registration, including the effect on the irrecoverable VAT of the group. (8 marks)\n(c) Explain the capital goods scheme adjustment on the building, and calculate the stamp duty on the share purchase. (8 marks)\n\nProfessional skills marks are included in the allocation above for analysis, evaluation, commercial acumen and communication.\nTotal: 25 marks",
+  "guide": [
+   {
+    "p": "Recovery percentage: taxable 6,000,000 / total 8,000,000 = 75% (already a whole percentage)",
+    "m": 1
+   },
+   {
+    "p": "Residual input tax recoverable GBP 90,000 (120,000 x 75%); irrecoverable GBP 30,000",
+    "m": 2
+   },
+   {
+    "p": "Input tax attributable to exempt supplies: 15,000 + 30,000 = GBP 45,000 a year, GBP 3,750 a month, which exceeds GBP 625; total input tax is 435,000 so the 50% limit would be met (45,000/435,000 = 10.3%), but both limits must be met, so the de minimis test fails and the exempt input tax is irrecoverable",
+    "m": 3
+   },
+   {
+    "p": "Total recoverable input tax is GBP 390,000 (300,000 attributable to taxable supplies plus 90,000 residual); the standard method is applied over the year with an annual adjustment, and a special method could be agreed with HMRC if it gave an unfair result",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: evaluation: concludes that the test fails by a wide margin, so partial exemption restrictions apply to the group, and considers whether a special method would be fairer",
+    "m": 1
+   },
+   {
+    "p": "VAT group: the companies are treated as a single taxable person with one VAT return; supplies between members are disregarded, so no VAT is charged on the GBP 480,000 fee (VAT GBP 96,000)",
+    "m": 2
+   },
+   {
+    "p": "Without the group, Orchard Finance would suffer GBP 96,000 of irrecoverable VAT on the fee (it is exempt); total irrecoverable VAT: 15,000 + 96,000 = GBP 111,000 (Orchard Care recovers all of its residual input tax); with a VAT group irrecoverable VAT is GBP 45,000, so grouping saves about GBP 66,000",
+    "m": 3
+   },
+   {
+    "p": "Disadvantages: all members are jointly and severally liable for the group's VAT; partial exemption is calculated across the group, which can reduce recovery (GBP 30,000 of residual input tax is lost); administration of one return and the need to meet control conditions; HMRC may object to the registration (anti-avoidance)",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: analysis and commercial acumen: recommends VAT grouping as the saving of GBP 66,000 exceeds the cost, with the caveat about joint liability and the impact if the group structure changes; considers whether Orchard Property should be included",
+    "m": 2
+   },
+   {
+    "p": "Capital goods scheme applies because the building costs GBP 1,000,000 (above GBP 250,000): the input tax is GBP 200,000 (20%), of which GBP 150,000 (75%) is recovered in the first year",
+    "m": 2
+   },
+   {
+    "p": "Annual adjustment: 200,000/10 = GBP 20,000 a year x change in recovery percentage; recovery falls to 65%, so the adjustment is 20,000 x (65% - 75%) = GBP 2,000 repayable to HMRC for that year (with a similar credit if the recovery percentage rises)",
+    "m": 2
+   },
+   {
+    "p": "A sale or change of use of the building within the ten years (for example, if the option to tax is not made) may require further adjustments; an option to tax makes a sale taxable and preserves recovery",
+    "m": 1
+   },
+   {
+    "p": "Stamp duty on the shares is 0.5% x GBP 2,000,000 = GBP 10,000, payable by the buyer (Orchard Care Ltd); no VAT arises on the share purchase because it is exempt",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: communication: explains the capital goods scheme and the stamp duty clearly to the directors in plain language",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates test only one limb of the de minimis rule, or forget that intra-group fees are disregarded within a VAT group but that the exempt member still affects group recovery.",
+  "review": true
+ }
+]

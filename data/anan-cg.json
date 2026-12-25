@@ -1,0 +1,1037 @@
+[
+ {
+  "id": "anan-cg-m001",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "A",
+  "q": "Mr Okeke founded a bakery group and has now appointed his nephew as managing director while keeping 20% of the shares. Over two years the nephew buys three luxury vehicles for the company, hires relatives into well-paid posts and avoids reporting declining margins to the other shareholders. Which theory best explains the governance problem?",
+  "o": [
+   "Stewardship theory, because managers always act in the interest of the company",
+   "Transaction cost theory, because the firm should buy services from the market",
+   "Agency theory, because the manager (agent) is pursuing his own interests at the expense of the shareholders (principals) who lack full information",
+   "Stakeholder theory, because relatives are a stakeholder group"
+  ],
+  "a": 2,
+  "e": "Agency theory describes the conflict that arises when owners delegate decisions to a manager whose interests differ and who knows more than they do. Perquisites, nepotism and hiding poor results are classic symptoms of that conflict.",
+  "trap": "Choosing stewardship because the manager is a relative. Stewardship would predict that he acts selflessly, which the facts contradict.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m002",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "A",
+  "q": "A technology company's executives are long-serving, take pride in the firm's achievements, accept modest pay and say that their personal success is the same thing as the success of the company. The board therefore proposes to give them more discretion and fewer monitoring layers. Which theory supports the proposal?",
+  "o": [
+   "Resource dependence theory, which holds that directors exist only to bring in outside contacts",
+   "Agency theory, which assumes that managers should be closely monitored and tightly incentivised",
+   "Transaction cost theory, which compares the cost of market and internal transactions",
+   "Stewardship theory, which assumes that managers are motivated by achievement and identification with the organisation and so should be empowered"
+  ],
+  "a": 3,
+  "e": "Stewardship theory holds that managers can be intrinsically motivated and trustworthy, so governance should empower rather than constrain them. Agency theory would instead recommend heavier monitoring.",
+  "trap": "Selecting agency theory because the question mentions the board. The reasoning on trust and empowerment is the mark of stewardship.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m003",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "A",
+  "q": "The board of a food processor must decide whether to keep a loss-making packaging line that employs 120 workers in a poor host community. The chairman says: \"We will keep it for three more years because a stable community and a loyal workforce protect our licence to operate and will raise shareholder value in the long run.\" Which view of the company does this reflect?",
+  "o": [
+   "Pure shareholder primacy, which ignores every non-shareholder group",
+   "Pure stakeholder theory, in which all groups have equal claims regardless of the shareholders",
+   "The agency problem of overspending by managers",
+   "Enlightened shareholder value, in which stakeholder interests are considered because doing so serves the long-term interest of shareholders"
+  ],
+  "a": 3,
+  "e": "Enlightened shareholder value keeps shareholders as the ultimate beneficiaries but accepts that employee, community and other relationships must be managed to create long-term value. The chairman justifies the stakeholder consideration by reference to shareholder value.",
+  "trap": "Calling it pure stakeholder theory. Here the community is protected because of its benefit to shareholders, not as a claim in its own right.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m004",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "A",
+  "q": "A manufacturer in Ota used to buy all its cartons from one independent supplier. Each annual contract involved lengthy negotiation, the supplier twice raised prices after the manufacturer had tooled its lines to the supplier's size, and there were costly disputes over quality. The manufacturer then acquired the supplier. Which theory best explains the decision?",
+  "o": [
+   "Agency theory, because the supplier is the agent of the manufacturer's shareholders",
+   "Stewardship theory, because the suppliers had become more trustworthy",
+   "Transaction cost theory, because internalising the activity avoids the costs of negotiating, monitoring and hold-up risk in the market",
+   "Shareholder primacy, because a larger firm always earns higher returns"
+  ],
+  "a": 2,
+  "e": "Transaction cost theory says a firm organises an activity internally when the cost of using the market (searching, negotiating, enforcing and hold-up risk from asset-specific investment) exceeds the cost of coordination inside the firm.",
+  "trap": "Treating the acquisition as an agency issue. The decision is about the boundary of the firm and the cost of contracting.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m005",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "A",
+  "q": "A listed company spends ₦12m a year on external audit, ₦4m on a board-level risk review and ₦9m on a share-based incentive scheme designed to align managers with shareholders. Which statement about these costs is most accurate?",
+  "o": [
+   "They are agency costs: the audit and risk review are monitoring costs and the incentive scheme is a bonding cost, and some residual loss will remain",
+   "They are transaction costs of buying inputs from suppliers",
+   "They are signs of weak governance, because a well-governed company has no agency costs",
+   "They are stakeholder costs that must be written off immediately"
+  ],
+  "a": 0,
+  "e": "Agency costs consist of monitoring costs borne by principals, bonding costs incurred to assure the principal that the agent will act properly, and the residual loss that remains because monitoring and bonding are never perfect. Here the total outlay is ₦25m, and residual loss still exists.",
+  "trap": "Believing good governance eliminates agency costs. It only manages them at a cost that should be justified by the reduction in loss.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m006",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "A",
+  "q": "A quoted conglomerate has 40,000 small shareholders, the largest of whom holds under 1% of the shares. Few of them read the annual report or vote at meetings, and executives therefore make most decisions without effective challenge. Which feature of the separation of ownership and control does this best show?",
+  "o": [
+   "The disappearance of the agency problem because the firm is listed",
+   "A concentrated ownership structure in which one shareholder dominates",
+   "Complete alignment of owner and manager interests",
+   "A dispersed ownership structure in which individual owners find monitoring costly relative to their stake, so control passes in practice to managers"
+  ],
+  "a": 3,
+  "e": "When ownership is widely dispersed, each shareholder bears the full cost of monitoring but captures only a small fraction of the benefit, so most remain passive (rational apathy and free riding). Managers gain real control, which creates agency risk.",
+  "trap": "Assuming that a stock exchange listing by itself disciplines management.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m007",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "B",
+  "q": "A governance regime asks each company to state, for every principle, how the board has applied it in practice and what outcomes the practices have delivered, rather than to tick a checklist of detailed provisions. Which approach does this describe?",
+  "o": [
+   "A rules-based regime with fixed penalties",
+   "An apply-and-explain approach that focuses on application and outcomes of principles",
+   "A purely voluntary regime with no reporting",
+   "Comply or explain applied only to board size"
+  ],
+  "a": 1,
+  "e": "Apply-and-explain asks the company to demonstrate how the principles were applied and with what result. Comply-or-explain, by comparison, focuses on whether each specific provision was followed and, if not, why not.",
+  "trap": "Confusing the two by assuming that any code that requires reporting is comply-or-explain.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m008",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "B",
+  "q": "A mid-sized company satisfies every detailed rule in a prescriptive regime by creating committees that never meet and appointing a director who is on paper independent but is the chairman's close friend. A regulator complains of box-ticking. Which weakness of a rules-based approach does this illustrate?",
+  "o": [
+   "Rules are always too flexible to enforce",
+   "Rules are never useful for monitoring behaviour",
+   "Rules cannot apply to listed firms",
+   "Rules can be satisfied in form while the purpose of the rule is defeated, which encourages technical or creative compliance"
+  ],
+  "a": 3,
+  "e": "A rules-based approach gives certainty and easy enforcement, but companies can meet the letter while defeating the purpose. A principles-based approach asks the board to achieve the outcome and to justify its judgement.",
+  "trap": "Thinking the criticism is that rules are unclear. The problem here is that they are clear enough to be gamed.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m009",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "B",
+  "q": "An insurance company listed on the stock exchange is told by its finance director that the company need only follow the national corporate governance code, because that code is the \"highest\" document. Which advice is most appropriate?",
+  "o": [
+   "She is right, because sector regulators issue no governance rules",
+   "The company should follow only the sector regulator's rules and ignore the national code",
+   "The company should comply with company law, the national code and the insurance regulator's requirements together, because they are complementary layers of the framework",
+   "The company should follow whichever document is shortest"
+  ],
+  "a": 2,
+  "e": "A listed insurer operates inside several layers: company law (the Companies and Allied Matters Act), the national code issued through the Financial Reporting Council, capital-market rules from the Securities and Exchange Commission, and sector rules from the insurance regulator (NAICOM). The board must satisfy each applicable layer.",
+  "trap": "Treating one code as displacing the others.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m010",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "B",
+  "q": "A new merchant bank wishes to know which body is the primary regulator that issues governance requirements specific to banks, in addition to the national code and company law. Which body is it?",
+  "o": [
+   "The Central Bank of Nigeria",
+   "The National Insurance Commission",
+   "The Corporate Affairs Commission acting alone",
+   "The Nigerian Bar Association"
+  ],
+  "a": 0,
+  "e": "The Central Bank of Nigeria regulates banks and issues sector requirements (including a governance code for them) that apply on top of the national code and company law. NAICOM plays the equivalent role for insurers.",
+  "trap": "Choosing NAICOM because it also issues a sector code. It covers insurers, not banks.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m011",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "B",
+  "q": "A director defends a decision to give his private company a cheap contract by saying: \"No code forbids it, and the company reports only against the code.\" A shareholder replies that the matter is governed by the statute. Which view is correct?",
+  "o": [
+   "The director is right, because codes override legislation",
+   "Both are wrong, because only the stock exchange can discipline directors",
+   "The shareholder is right, because company law imposes duties of loyalty and good faith on directors whatever the code says, and the code is meant to complement the law",
+   "Both are right, because a company chooses either the law or the code"
+  ],
+  "a": 2,
+  "e": "Directors owe fiduciary duties under company law, including avoiding conflicts and not profiting from their position. Codes set good-practice standards on top of the law; they cannot relax the legal minimum.",
+  "trap": "Believing that silence in a code gives permission.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m012",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "C",
+  "q": "A company has a unitary board of five executive and four non-executive directors. After a failed acquisition, the non-executives argue that they cannot be blamed because the executives proposed the deal. Which statement is correct?",
+  "o": [
+   "Non-executives bear no responsibility because they are part-time",
+   "Only the executive directors are accountable, because they manage the business",
+   "Responsibility is divided by the number of directors who voted for the deal",
+   "All directors share collective responsibility under a unitary board, and non-executives are expected to challenge and scrutinise proposals"
+  ],
+  "a": 3,
+  "e": "A unitary board has one body in which executive and non-executive directors are jointly accountable for the decisions. The non-executive role is to bring independent challenge, so passive acceptance does not remove responsibility.",
+  "trap": "Thinking that non-executive status is a defence against liability.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m013",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "C",
+  "q": "The chairman of a listed manufacturer was previously its CEO, and he now also acts as executive chairman. He sets the board agenda, speaks for management and chairs the evaluation of the board. Which governance weakness is most evident, and what is the best remedy?",
+  "o": [
+   "Insufficient executive directors; appoint more of them",
+   "Concentration of power and weak independent oversight; separate the roles of chair and CEO and appoint a senior independent director",
+   "Too many board committees; abolish them",
+   "Excessive shareholder activism; restrict voting rights"
+  ],
+  "a": 1,
+  "e": "The chair leads the board and the CEO leads management. When the roles blur, the person who is being monitored controls the monitoring. Separating the roles and creating a channel for independent directors restores balance.",
+  "trap": "Believing that a strong combined leader is always efficient.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m014",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "C",
+  "q": "Assume the company's policy requires at least one third of the board to be independent non-executive directors. A board has 9 members, of whom 2 are independent. How many more independent directors are needed to comply?",
+  "o": [
+   "Three",
+   "Two",
+   "One",
+   "None, because 2 of 9 is close enough"
+  ],
+  "a": 2,
+  "e": "One third of 9 is 3 independent directors. The board has 2, so it needs 1 more (or could replace a non-independent director with an independent one).",
+  "trap": "Computing one third of the number of non-executives rather than of the whole board, or rounding down to accept the shortfall.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m015",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "C",
+  "q": "The board of a food company is assessing four non-executive directors. Which one's independence is most open to doubt?",
+  "o": [
+   "Dr Bello, who owns shares worth less than 0.1% of the company",
+   "Ms Ade, who has no business relationship with the company",
+   "Mr Sani, whose consulting firm earns most of its income from the company's contracts",
+   "Chief Eze, who has served on the board for a short period and is not employed by anyone connected to it"
+  ],
+  "a": 2,
+  "e": "Independence requires freedom from relationships that could compromise judgement. A material commercial dependence on the company creates a financial interest that may sway Mr Sani's decisions.",
+  "trap": "Looking only at share ownership and ignoring commercial ties.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m016",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "C",
+  "q": "A board has accepted that three of its directors will retire within 18 months, but it has no plan for who will replace them, and the CEO privately chooses candidates who are his friends. Which committee should lead a formal process to address this, and what should it do?",
+  "o": [
+   "The audit committee, by reviewing the financial statements",
+   "The remuneration committee, by fixing salaries",
+   "The risk committee, by approving the risk appetite",
+   "The nomination committee, by assessing the skills needed, planning succession and running a transparent selection process"
+  ],
+  "a": 3,
+  "e": "The nomination committee is responsible for reviewing board composition and skills, planning succession for directors and senior executives, and making a fair, merit-based recommendation. This limits CEO capture of appointments.",
+  "trap": "Assigning the task to the committee that happens to be most active.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m017",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "C",
+  "q": "For three years a board has evaluated itself by a questionnaire completed by directors and reviewed only by the chairman, who is also the CEO. The results are always \"satisfactory\". Which improvement would add most credibility?",
+  "o": [
+   "Stop evaluations, because they waste time",
+   "Ask the CEO to rate each director privately",
+   "Use an independent external facilitator periodically, and review individual director performance and committee performance with results reported to the nomination committee",
+   "Evaluate only the executive directors"
+  ],
+  "a": 2,
+  "e": "An external facilitator brings objectivity and removes the conflict created when the chairman or CEO reviews the board that oversees him. Evaluation should cover the board, committees and individual directors, with follow-up actions.",
+  "trap": "Accepting a self-review controlled by the person who benefits from a favourable result.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m018",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "C",
+  "q": "A board of nine directors is made up of men of similar age, all from the same profession and the same ethnic community. Following a poorly judged market entry, a consultant attributes the failure partly to groupthink. Which action best addresses the cause?",
+  "o": [
+   "Add more directors of the same profile to increase the headcount",
+   "Broaden diversity of skills, experience, gender and background through the nomination process, so that a wider range of views is heard",
+   "Reduce the board size to three",
+   "Replace non-executives with executives"
+  ],
+  "a": 1,
+  "e": "Diversity brings different perspectives and reduces the risk that the board will accept a shared assumption without challenge. It should be based on merit and applied through a transparent nomination process, not as tokenism.",
+  "trap": "Thinking diversity is only a matter of numbers rather than quality of challenge.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m019",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "D",
+  "q": "A finance company has capital that would allow it to absorb a maximum loss of ₦8bn in a year (its risk capacity). The board resolves that it will not knowingly pursue strategies that could cause an annual loss of more than ₦5bn. What does the ₦5bn figure represent?",
+  "o": [
+   "Risk capacity",
+   "Risk appetite, being the level of risk the board is willing to accept in pursuit of its objectives",
+   "Risk transfer",
+   "Residual risk after insurance"
+  ],
+  "a": 1,
+  "e": "Risk appetite is the amount and type of risk the board is prepared to take to achieve its strategy, and it should sit below risk capacity, the maximum the company can absorb. Here ₦5bn is below ₦8bn, leaving a safety margin of ₦3bn.",
+  "trap": "Confusing appetite (willingness) with capacity (ability to absorb).",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m020",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "D",
+  "q": "In a bank, the head of internal audit is asked by the managing director to design the new credit-approval controls and then to audit them. Under the three lines model, what is the principal concern?",
+  "o": [
+   "Controls should be designed by external auditors only",
+   "Internal audit should never audit credit",
+   "The first line should never be involved in credit decisions",
+   "Internal audit is a third-line assurance function, and designing controls would create a self-review threat to its independence and objectivity"
+  ],
+  "a": 3,
+  "e": "The first line owns and manages risk, the second line sets frameworks and monitors, and the third line (internal audit) gives independent assurance. If internal audit designs the controls it later assesses, it cannot objectively report on them.",
+  "trap": "Thinking internal audit may do any task the managing director assigns.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m021",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "D",
+  "q": "In a state-owned company, the head of internal audit is appointed, paid and appraised by the finance director, and the audit plan is approved by the finance director. Reports on procurement weaknesses are routinely softened. Which reporting arrangement would best protect the function?",
+  "o": [
+   "Report functionally to the audit committee (which approves the plan, budget and appointment or removal of the head) and administratively to a senior executive",
+   "Report only to the finance director to avoid delays",
+   "Report to the external auditor",
+   "Report to the procurement department"
+  ],
+  "a": 0,
+  "e": "Independent assurance requires a direct, functional line to the audit committee so that management cannot filter findings. Administrative support may come from an executive, but not control of the plan or the head's tenure.",
+  "trap": "Assuming that line management reporting is neutral for a function that audits that same management.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m022",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "D",
+  "q": "An audit committee of a listed company has four members: two independent non-executives, the finance director and the company's major shareholder representative who is on the board's payroll as a consultant. Which statement about its composition is most accurate?",
+  "o": [
+   "It is satisfactory, because management knowledge improves oversight",
+   "It is weak, because an audit committee oversees the financial reporting prepared by management and should consist of independent non-executives with adequate financial literacy, not the finance director",
+   "It is satisfactory so long as the finance director chairs it",
+   "It is weak only because it has four members rather than five"
+  ],
+  "a": 1,
+  "e": "The audit committee scrutinises management's reporting and controls, so its members should be non-executive and, in the majority, independent, with at least one member having financial expertise. Executives may attend by invitation but should not be members.",
+  "trap": "Equating knowledge of the accounts with suitability to oversee those who prepare them.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m023",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "D",
+  "q": "Assume the company's policy caps fees for non-audit services to its external auditor at 50% of the annual audit fee. The auditor charged ₦60m for the audit and ₦48m for tax, IT and actuarial consulting. Which conclusion is correct?",
+  "o": [
+   "Compliant, because 48 is less than 60",
+   "Compliant, because non-audit work is never a threat",
+   "Not compliant, because non-audit fees are 80% of the audit fee, and the size and type of the work create self-interest and self-review threats",
+   "Not compliant, because non-audit fees are 125% of the audit fee"
+  ],
+  "a": 2,
+  "e": "48 divided by 60 is 80%, which exceeds the 50% cap in the policy assumed. Large non-audit fees create a self-interest threat (dependence on the client) and, for work such as valuation, a self-review threat.",
+  "trap": "Comparing the fees in absolute terms (48 < 60) instead of as a percentage of the audit fee; or computing the ratio the wrong way round (60/48 = 125%).",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m024",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "D",
+  "q": "The external auditor of a company has qualified the opinion on inventory valuation. The managing director tells the board he wishes to replace the auditor at the next general meeting and obtain a more \"cooperative\" firm. What should the audit committee do?",
+  "o": [
+   "Support the replacement, because the board manages the business",
+   "Keep out of the matter, because auditor selection belongs to management",
+   "Ask the auditor to withdraw the qualification",
+   "Take charge of the issue by reviewing the reasons for the qualification, assess the auditor's independence and recommend to the board and shareholders on appointment or removal, to prevent opinion shopping"
+  ],
+  "a": 3,
+  "e": "The audit committee protects auditor independence by leading the relationship, reviewing the auditor's findings and recommending appointment or removal. A move to replace an auditor after a qualification is a red flag for opinion shopping.",
+  "trap": "Treating auditor appointment as a management decision.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m025",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "D",
+  "q": "A company has excellent written policies but its CEO routinely overrides purchase-approval limits to favour friends, and managers copy him. Which element of internal control has failed, and what limitation is exposed?",
+  "o": [
+   "The control environment (tone at the top), and the inherent limitation that controls can be bypassed by management override",
+   "The cash-flow forecast, and the limitation of rounding",
+   "The audit plan, and the limitation of timing",
+   "The dividend policy, and the limitation of liquidity"
+  ],
+  "a": 0,
+  "e": "The control environment sets the tone for how seriously controls are taken. Even well-designed controls can be overridden by senior management, so independent oversight by the board and the audit committee is needed.",
+  "trap": "Believing that having written policies is the same as having effective control.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m026",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "E",
+  "q": "A company pays its CEO a bonus equal to 40% of salary if the current year's profit exceeds budget. In the year, the CEO delays essential maintenance and cuts research spending to hit the target. Which design change would best address the weakness shown?",
+  "o": [
+   "Increase the annual bonus percentage",
+   "Pay a fixed salary only, whatever the performance",
+   "Link a significant part of pay to long-term, risk-adjusted measures with deferral into shares and a clawback provision",
+   "Replace profit with revenue as the only measure"
+  ],
+  "a": 2,
+  "e": "A single short-term profit measure encourages short-termism. Long-term incentives, deferral, a mix of financial and non-financial measures and clawback align pay with durable value and discourage manipulation.",
+  "trap": "Proposing a larger bonus on the same measure, which would worsen the incentive.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m027",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "E",
+  "q": "A company grants its MD 2,000,000 share options with an exercise price of ₦5, vesting immediately. The market price is ₦8. What is the intrinsic value of the grant, and what is the main governance concern?",
+  "o": [
+   "₦6m, and the concern is that immediate vesting rewards him without requiring any sustained performance or retention",
+   "₦16m, and the concern is the strike price",
+   "₦10m, and the concern is the cost of audit",
+   "₦6m, and there is no concern because options always align interests"
+  ],
+  "a": 0,
+  "e": "Intrinsic value is (8 - 5) x 2,000,000 = ₦6m. Options that vest immediately, with no performance condition and a low strike price, reward the recipient without proof of performance and invite short-term share-price focus.",
+  "trap": "Multiplying the market price by the number of options (₦16m) instead of using the gain over the exercise price.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m028",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "E",
+  "q": "At a listed company, the executive directors meet and vote on their own salary increases and bonus schemes, which are then reported to shareholders as having been approved by the board. Which principle of remuneration governance has been breached most clearly?",
+  "o": [
+   "The requirement for a fixed number of directors",
+   "The requirement that executive pay be decided through a formal, transparent process by a remuneration committee of independent non-executives, avoiding self-interest",
+   "The requirement that all employees receive equal pay",
+   "The requirement that the audit committee set salaries"
+  ],
+  "a": 1,
+  "e": "Directors must not set their own pay. A remuneration committee made up of independent non-executive directors, with advice from outside experts where needed, designs and approves the policy, and shareholders can scrutinise it.",
+  "trap": "Assuming board approval is enough when the approvers are the beneficiaries.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m029",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "E",
+  "q": "A director discloses that the warehouse the company intends to lease is owned by a company owned by his spouse, and the quoted rent is 20% above two independent valuations. Which course of action best reflects good governance?",
+  "o": [
+   "Approve the lease without further discussion because the director has disclosed",
+   "Approve the lease because the spouse is not a director",
+   "Hide the relationship from shareholders to avoid embarrassment",
+   "The director should abstain, the independent directors should review the terms against market evidence, and the transaction should be disclosed and, where required, approved by shareholders"
+  ],
+  "a": 3,
+  "e": "Disclosure alone does not cure a conflict. The conflicted director should leave the decision to independent directors, who should test the terms at arm's length (here the rent is above the market), and the related party transaction should be properly disclosed.",
+  "trap": "Thinking that declaring the interest satisfies the whole duty.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m030",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "E",
+  "q": "A company has a detailed code of ethics. Yet staff routinely accept gifts from suppliers, managers who report breaches are sidelined, and no one has been disciplined in five years. Which diagnosis is most accurate?",
+  "o": [
+   "The code is too short",
+   "The company has a compliance document but not an ethical culture: tone at the top, training and enforcement are missing",
+   "The suppliers should be changed",
+   "The code should be replaced by company law"
+  ],
+  "a": 1,
+  "e": "A code of ethics works only when leaders model it, staff are trained, there are channels to raise concerns and breaches are consistently punished. Otherwise it is a paper exercise.",
+  "trap": "Believing that adopting a code is sufficient evidence of ethical behaviour.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m031",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "E",
+  "q": "A CEO's total pay is ₦180m, and the median employee's pay is ₦3m. Last year the ratio was 40:1. Which conclusion is most sound?",
+  "o": [
+   "The ratio is now 60:1, and by itself it neither proves nor disproves unfair pay, but the remuneration committee should explain the rise against company performance and comparators",
+   "The ratio is now 6:1, so there is no concern",
+   "The ratio is now 540:1, so the CEO must resign",
+   "The ratio is irrelevant to governance"
+  ],
+  "a": 0,
+  "e": "180 divided by 3 equals 60, up from 40. A pay ratio is a useful signal of internal fairness, but it must be interpreted with performance, market comparators and the pay structure.",
+  "trap": "Dividing the wrong way round or multiplying the two figures.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m032",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "F",
+  "q": "A quarry operator pledges to reduce dust and noise in the host community, publishes its emissions, pays its workers above the minimum wage and reports on how its board oversees these matters. Which statement best distinguishes ESG from traditional CSR?",
+  "o": [
+   "ESG is only philanthropy, while CSR is risk management",
+   "ESG and CSR are identical in every respect",
+   "ESG integrates environmental, social and governance factors into strategy, risk management and reporting that investors can compare, while CSR often describes voluntary social initiatives",
+   "CSR applies only to listed firms"
+  ],
+  "a": 2,
+  "e": "CSR traditionally refers to voluntary contributions to society, such as donations and community projects. ESG embeds environmental, social and governance performance into strategy and measurable disclosures used by investors and other stakeholders.",
+  "trap": "Treating ESG as a charity programme.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m033",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "F",
+  "q": "A finance officer discovers that a manager has inflated supplier invoices and wants to report it. The company's policy requires reports to be made to the manager's own line superior. Which improvement to the whistleblowing policy is most important?",
+  "o": [
+   "Require staff to give their names and home addresses",
+   "Provide a confidential or anonymous channel to an independent person such as the audit committee chair, with a clear commitment to protect the reporter from retaliation and to investigate",
+   "Forbid reports to anyone outside the department",
+   "Reward only reports that prove to be true"
+  ],
+  "a": 1,
+  "e": "People will not report if the channel runs through those implicated or if they fear reprisal. The policy needs independent routes, confidentiality, protection, a defined investigation process and feedback.",
+  "trap": "Requiring proof before a report is made, which discourages good-faith reporting.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m034",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "F",
+  "q": "A pension fund holding 6% of a listed company's shares meets the chairman privately to express its concerns about pay, then votes against the remuneration report and publicly supports a resolution to appoint an additional independent director. Which concept does this describe?",
+  "o": [
+   "Shareholder activism, in which investors use their rights and influence to change company behaviour",
+   "Insider trading",
+   "Transaction cost reduction",
+   "Stakeholder capture"
+  ],
+  "a": 0,
+  "e": "Shareholder activism includes engagement with the board, voting against proposals and supporting resolutions that change governance or strategy. Institutional investors often escalate from private dialogue to public votes.",
+  "trap": "Calling the investor's behaviour improper interference.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m035",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "F",
+  "q": "A company's integrated report explains how its strategy, governance, performance and prospects lead to the creation of value over the short, medium and long term using financial, manufactured, human and natural resources. Which statement about integrated reporting is correct?",
+  "o": [
+   "It replaces the audited financial statements",
+   "It describes how an organisation creates value over time using various capitals and links financial and non-financial information",
+   "It is only about environmental measures",
+   "It is a marketing brochure with no need for materiality"
+  ],
+  "a": 1,
+  "e": "Integrated reporting is concise communication of how strategy, governance, performance and prospects create value over time, drawing on several forms of capital. It supplements, not replaces, the financial statements and should focus on material matters.",
+  "trap": "Treating it as a replacement for financial reporting.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m036",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "F",
+  "q": "Before announcing a major loss of a contract, a listed company's CFO briefs two favoured analysts in a private call the day before the market announcement. Which disclosure principle has been breached?",
+  "o": [
+   "The principle of equal and timely disclosure to all shareholders, which protects market fairness and transparency",
+   "The principle of auditor rotation",
+   "The principle of board diversity",
+   "The principle of risk appetite"
+  ],
+  "a": 0,
+  "e": "Transparency requires that material price-sensitive information be released to the market in a timely and even-handed way. Selective disclosure gives some people an advantage and may amount to insider dealing.",
+  "trap": "Seeing the call as ordinary investor relations.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-m037",
+  "type": "mcq",
+  "paper": "cg",
+  "topic": "F",
+  "q": "A company's sustainability report claims that its operations are \"carbon neutral\" but gives no basis for the measurement, omits emissions from its main supplier and was not reviewed by anyone independent. What is the main governance risk?",
+  "o": [
+   "Greenwashing, which misleads stakeholders and exposes the company to reputational and legal risk; the board should require evidence, scope and assurance",
+   "Overpricing of shares",
+   "Excess diversity on the board",
+   "Failure to pay tax"
+  ],
+  "a": 0,
+  "e": "Unsupported and selective sustainability claims can mislead stakeholders. Good governance demands clear definitions, complete boundaries, evidence and independent assurance of material disclosures.",
+  "trap": "Assuming voluntary reports do not need verification.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-w001",
+  "type": "written",
+  "paper": "cg",
+  "topic": "A",
+  "title": "Harmattan Plastics: ownership, control and governance theory",
+  "marks": 20,
+  "q": "Harmattan Plastics Limited is a family-owned manufacturer. The founder, Chief Adewale, holds 70% of the shares and his three adult children together hold the other 30%. He is ready to retire and the family has decided to appoint a professional chief executive from outside the family. To raise capital for a new plant, the family also plans to issue new shares to an outside investor so that the investor will own 25% of the enlarged company. The founder's daughter says that governance is unnecessary because \"we are one family and we trust each other\". Her brother argues that an outsider will need strict controls.\n\n(a) Using agency theory, explain the agency problems that are likely to arise at Harmattan after the new chief executive and the outside investor arrive, and the agency costs that the company may incur. Show the founder's shareholding after the new share issue. (10 marks)\n\n(b) Evaluate whether stewardship theory is a suitable basis for Harmattan's governance. Recommend, with justification, a governance framework for the company in the light of both theories. (10 marks)",
+  "guide": [
+   {
+    "p": "Agency relationship defined: shareholders (principals) delegate decisions to managers (agents) whose interests may diverge",
+    "m": 2
+   },
+   {
+    "p": "Information asymmetry and self-interest: the outside CEO knows more about operations than the owners and may pursue his own goals",
+    "m": 1
+   },
+   {
+    "p": "Likely manager problems: perquisites, empire building, excess risk-taking or risk aversion, short-term focus, reporting selectively",
+    "m": 2
+   },
+   {
+    "p": "Family-specific issues: relatives kept in management despite poor performance, informal decisions and weak records",
+    "m": 1
+   },
+   {
+    "p": "Agency costs identified: monitoring (audits, reporting), bonding (incentive contracts) and residual loss",
+    "m": 2
+   },
+   {
+    "p": "Principal-principal conflict: founder's holding after the issue is 70% x 75% = 52.5%, so he keeps control, and risks being able to favour family interests over the 25% investor (related-party dealings, dividend policy)",
+    "m": 2
+   },
+   {
+    "p": "Stewardship theory explained: managers motivated by achievement, loyalty and identification with the organisation, so should be empowered",
+    "m": 1
+   },
+   {
+    "p": "Relevance: family culture and long-term commitment support some stewardship behaviour among family members",
+    "m": 1
+   },
+   {
+    "p": "Limits of stewardship: cannot be assumed for an outside CEO with no family ties; the investor needs assurance beyond trust",
+    "m": 2
+   },
+   {
+    "p": "Recommendation of a hybrid framework combining agency-based safeguards with empowerment",
+    "m": 1
+   },
+   {
+    "p": "Board mechanisms: independent non-executive directors, an audit committee and separation of the chair and CEO",
+    "m": 2
+   },
+   {
+    "p": "Incentives: long-term performance-linked pay, deferred shares with clawback",
+    "m": 1
+   },
+   {
+    "p": "Family governance tools: shareholders' agreement, family charter or council, minority protections, independent approval of related-party transactions",
+    "m": 1
+   },
+   {
+    "p": "Justification and conclusion: costs of controls weighed against the loss prevented; the framework should be proportionate to the size of the business",
+    "m": 1
+   }
+  ],
+  "trap": "Candidates often describe the theories in general terms without applying them to the founder, the outsider CEO and the investor, or omit the calculation of the founder's diluted holding.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-w002",
+  "type": "written",
+  "paper": "cg",
+  "topic": "B",
+  "title": "Savannah Merchant Bank: codes and regulation",
+  "marks": 20,
+  "q": "Savannah Merchant Bank Plc is quoted on the stock exchange. Its latest governance report states in one paragraph that the bank \"complied with all the provisions of the applicable codes\". It gives no detail on how any principle was applied. On the provision on external board evaluation, the report says merely \"not applicable\". The capital-market regulator has written to ask for fuller disclosure, and a minority shareholder has asked the board whether the bank is subject to one code or several. The company secretary says that the national code is \"only a guideline\" and therefore the bank can ignore it where it is inconvenient.\n\n(a) Distinguish between (i) comply-or-explain and apply-and-explain approaches to code reporting, and (ii) principles-based and rules-based approaches to regulation. (8 marks)\n\n(b) Evaluate the bank's governance reporting and the company secretary's statement. Explain how the Companies and Allied Matters Act, the national code and the sector regulators fit together for a bank, and recommend how the board should improve its reporting. (12 marks)",
+  "guide": [
+   {
+    "p": "Comply-or-explain: the company reports whether it followed each specific provision and explains any departure",
+    "m": 2
+   },
+   {
+    "p": "Apply-and-explain: the company describes how it applied each principle and what outcomes resulted, with a focus on substance rather than tick-boxes",
+    "m": 2
+   },
+   {
+    "p": "Principles-based regulation: broad outcomes, board judgement, flexible and adaptable, but less certain and harder to enforce",
+    "m": 2
+   },
+   {
+    "p": "Rules-based regulation: detailed prescriptive requirements, certain and easy to enforce, but encourages box-ticking and creative compliance",
+    "m": 2
+   },
+   {
+    "p": "Evaluation: the one-paragraph statement is boilerplate; it gives shareholders no means to judge how principles were applied",
+    "m": 2
+   },
+   {
+    "p": "Evaluation: 'not applicable' for external evaluation is an unsupported claim; the explanation needs reasons and the alternative arrangement",
+    "m": 1
+   },
+   {
+    "p": "The company secretary is wrong to treat the code as optional where it is applicable; it is issued through the Financial Reporting Council and the regime expects genuine application or reasoned explanation",
+    "m": 2
+   },
+   {
+    "p": "Layers: company law (the Companies and Allied Matters Act) sets the legal minimum, including directors' duties and filings",
+    "m": 1
+   },
+   {
+    "p": "Layers: the national code adds good-practice principles; the capital-market regulator (SEC) sets listing and disclosure requirements",
+    "m": 1
+   },
+   {
+    "p": "Layers: the Central Bank of Nigeria issues sector requirements for banks that apply in addition to the national code",
+    "m": 1
+   },
+   {
+    "p": "The layers are complementary; the bank must satisfy all that apply and should seek regulatory guidance where they appear to differ",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: report principle by principle, describing practices, evidence and outcomes",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: give specific, reasoned explanations of any departure with the alternative adopted and how it achieves the principle's aim",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: board and audit committee review the report; consider independent assurance and engage the regulator and shareholders",
+    "m": 1
+   }
+  ],
+  "trap": "Students define the approaches without evaluating the actual report, or state that the national code is purely voluntary in every case.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-w003",
+  "type": "written",
+  "paper": "cg",
+  "topic": "C",
+  "title": "Plains Water Corporation: board structure and effectiveness",
+  "marks": 20,
+  "q": "Plains Water Corporation is a utility owned by a state government. Its board has 11 members: the Commissioner for Works (as chairman), the managing director (MD), six civil servants nominated by ministries, two representatives of professional bodies who are independent, and one community representative. The chairman regularly instructs staff on contracts directly. The MD's contract was recently renewed by the governor without any board discussion. The board has no committees; it has never evaluated its own performance. Customers complain of poor service and the auditor-general has commented on procurement irregularities. Assume the corporation's own governance policy requires at least one third of its directors to be independent non-executives.\n\n(a) Evaluate the board's composition and leadership, including the roles of chairman and MD, against good governance principles. Show whether the board satisfies the assumed independence requirement. (10 marks)\n\n(b) Recommend, with justification, the board committees, evaluation process and succession arrangements that would improve the corporation's governance. (10 marks)",
+  "guide": [
+   {
+    "p": "Unitary board principle: directors collectively accountable; board should provide strategic direction and challenge management",
+    "m": 1
+   },
+   {
+    "p": "Independence calculation: one third of 11 is 3.67, so at least 4 independent directors are needed; with 2 (or 3 if the community representative qualifies), the board falls short",
+    "m": 2
+   },
+   {
+    "p": "Chair is a political appointee and a serving official; the role is not independent of the owner and he interferes in management",
+    "m": 2
+   },
+   {
+    "p": "Role confusion: the chairman's direct instructions on contracts cut across the MD's authority and undermine accountability",
+    "m": 1
+   },
+   {
+    "p": "Appointments by ministries dominate; limited skills (finance, engineering, audit, legal), and nominees may represent the owner's interests only",
+    "m": 2
+   },
+   {
+    "p": "MD renewal by the governor bypasses the board; no process for assessing performance or succession",
+    "m": 1
+   },
+   {
+    "p": "Lack of committees means no focused oversight of audit, risk and procurement, consistent with the auditor-general's findings",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: appoint an independent chair or a separate non-executive chair with defined role; strengthen the proportion of independent directors with a transparent selection process",
+    "m": 2
+   },
+   {
+    "p": "Recommendation: establish audit, risk, nomination and remuneration/procurement committees with terms of reference and mostly non-executive membership",
+    "m": 2
+   },
+   {
+    "p": "Recommendation: annual board evaluation, with an external facilitator periodically, covering committees and individuals, and action plan",
+    "m": 2
+   },
+   {
+    "p": "Recommendation: formal succession plan for the MD and directors; the board (via the nomination committee) to recommend the MD's appointment and renewal on performance",
+    "m": 2
+   },
+   {
+    "p": "Balancing owner's legitimate interest (shareholder policy, public service mandate) with board autonomy through a written shareholder-board framework",
+    "m": 1
+   },
+   {
+    "p": "Justification: link recommended changes to service delivery, procurement integrity and public accountability",
+    "m": 1
+   }
+  ],
+  "trap": "Answers may state that state ownership makes governance reform impossible, or ignore the calculation of the independence shortfall.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-w004",
+  "type": "written",
+  "paper": "cg",
+  "topic": "D",
+  "title": "Lakeshore Assurance: risk, control and audit",
+  "marks": 20,
+  "q": "Lakeshore Assurance Plc is a quoted insurer. The auditor has just found that claims reserves were understated. Further facts: (i) the board has never approved a statement of risk appetite; (ii) the head of internal audit reports to the chief financial officer (CFO), who also approves the audit plan; (iii) the audit committee has five members, including the former CFO who left the company six months ago and a representative of the largest shareholder, and it meets twice a year; (iv) the external auditor also provided actuarial valuation advice and IT consulting, charging ₦60m for the audit and ₦48m for the other services. Assume the board's own policy caps non-audit fees at 50% of the audit fee.\n\n(a) Explain the three lines model and evaluate how Lakeshore's risk management and internal audit arrangements fall short of it. Explain the role of a risk appetite statement. (10 marks)\n\n(b) Evaluate the composition and functioning of the audit committee and the independence of the external auditor, showing the calculation against the fee policy, and recommend improvements. (10 marks)",
+  "guide": [
+   {
+    "p": "Three lines: first line (management) owns and manages risk and controls",
+    "m": 1
+   },
+   {
+    "p": "Three lines: second line (risk management and compliance, including the actuarial function) sets frameworks and monitors",
+    "m": 1
+   },
+   {
+    "p": "Three lines: third line (internal audit) gives independent assurance to the board and audit committee",
+    "m": 1
+   },
+   {
+    "p": "Weakness: no approved risk appetite, so management has no limits for reserving, underwriting or investment risk; board should define appetite below capacity",
+    "m": 2
+   },
+   {
+    "p": "Weakness: internal audit reports to and is controlled by the CFO, who is responsible for the reserves; independence is compromised; recommend functional reporting to the audit committee",
+    "m": 2
+   },
+   {
+    "p": "Weakness: weak second line - reserving judgements not challenged by an independent risk or actuarial review",
+    "m": 1
+   },
+   {
+    "p": "Risk culture and tone at the top; reserves understated indicates weak control environment and possible management override",
+    "m": 2
+   },
+   {
+    "p": "Audit committee membership: a former CFO six months out lacks independence and may review his own past work; shareholder representative has a conflict",
+    "m": 2
+   },
+   {
+    "p": "Functioning: two meetings a year is inadequate for a regulated insurer; needs more meetings, private sessions with auditors and internal audit, and sufficient financial expertise",
+    "m": 2
+   },
+   {
+    "p": "Auditor independence calculation: 48 / 60 = 80%, exceeding the assumed 50% cap, so policy is breached",
+    "m": 2
+   },
+   {
+    "p": "Threats: self-review (actuarial valuation of the same reserves being audited), self-interest (fee dependence), familiarity",
+    "m": 2
+   },
+   {
+    "p": "Recommendation: stop or restrict non-audit services; the committee pre-approves any permitted services and considers rotation or tendering of the audit",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: audit committee to review the reserves issue, oversee remediation, and report to the board and the regulator as required",
+    "m": 1
+   }
+  ],
+  "trap": "Candidates list the three lines without applying them to Lakeshore, or compute the fee ratio the wrong way round.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-w005",
+  "type": "written",
+  "paper": "cg",
+  "topic": "E",
+  "title": "Ironwood Building Products: remuneration and ethics",
+  "marks": 20,
+  "q": "Ironwood Building Products Plc is a listed company. The managing director (MD) earns a basic salary of ₦50m, a guaranteed annual bonus of ₦50m and a performance bonus of ₦30m based on that year's profit before tax, giving cash pay of ₦130m. He was also granted 3,000,000 share options at an exercise price of ₦4 when the market price was ₦7, vesting immediately. The remuneration committee has four members: two independent non-executives, the MD himself and the finance director. The company leases a warehouse from a firm owned by the chairman's brother at a rent that independent valuers say is 15% above the market. The leasing decision was approved by the board without any declaration. Staff report that gifts from suppliers are routinely accepted and that the company's code of ethics is not discussed.\n\n(a) Evaluate the MD's remuneration package and the remuneration committee against good practice for pay for performance. Calculate the proportion of cash pay that is guaranteed and the intrinsic value of the options at grant. (10 marks)\n\n(b) Advise the board on how the warehouse lease should have been handled, and recommend how the company could build an effective ethical culture. (10 marks)",
+  "guide": [
+   {
+    "p": "Guaranteed cash pay: (₦50m + ₦50m) / ₦130m = 76.9%; only ₦30m (23.1%) is linked to performance",
+    "m": 2
+   },
+   {
+    "p": "Intrinsic value of options: (7 - 4) x 3,000,000 = ₦9m, immediately vested without performance conditions",
+    "m": 2
+   },
+   {
+    "p": "Weakness: a guaranteed 'bonus' is not pay for performance; the reward is mostly independent of results",
+    "m": 1
+   },
+   {
+    "p": "Weakness: a single annual profit measure encourages short-termism and manipulation; no long-term, non-financial or risk measures",
+    "m": 2
+   },
+   {
+    "p": "Remuneration committee: the MD and finance director sit on it and are interested parties; should be wholly independent non-executives",
+    "m": 2
+   },
+   {
+    "p": "Recommended redesign: fixed pay at a market-benchmarked level, bonus on a balanced scorecard, long-term share awards with performance and vesting periods, deferral and clawback",
+    "m": 2
+   },
+   {
+    "p": "Disclosure and shareholder oversight: transparent remuneration report and shareholder vote on the policy",
+    "m": 1
+   },
+   {
+    "p": "Related-party transaction: the chairman's brother's company is a related party; the chairman should have declared his interest and abstained",
+    "m": 2
+   },
+   {
+    "p": "Terms should be tested at arm's length: independent valuation shows rent 15% above market, so the board should renegotiate or reject the lease",
+    "m": 1
+   },
+   {
+    "p": "Independent directors or a committee should approve; disclose in the annual report and seek shareholder approval where required",
+    "m": 1
+   },
+   {
+    "p": "Policy: maintain a register of interests and a related-party policy with a defined approval procedure",
+    "m": 1
+   },
+   {
+    "p": "Ethical culture: tone at the top - the board and management must model integrity",
+    "m": 1
+   },
+   {
+    "p": "Ethical culture: gifts and hospitality policy, training, regular communication and a confidential reporting channel",
+    "m": 1
+   },
+   {
+    "p": "Ethical culture: consistent enforcement, discipline and monitoring by the board or ethics committee",
+    "m": 1
+   }
+  ],
+  "trap": "Students merely describe options as a good thing for alignment of interests, without analysing the vesting terms or the conflict in the remuneration committee.",
+  "review": true
+ },
+ {
+  "id": "anan-cg-w006",
+  "type": "written",
+  "paper": "cg",
+  "topic": "F",
+  "title": "Hope Bridge Foundation: whistleblowing and accountability",
+  "marks": 20,
+  "q": "Hope Bridge Foundation is a non-governmental organisation that delivers flood-relief supplies and is funded mainly by donors. A finance officer discovered that the procurement officer inflated the invoices of a supplier by 25% on contracts worth ₦40m and reported it to the executive director, who is the chairman's cousin. The finance officer was told to \"keep quiet\" and was later suspended on an unrelated allegation. The foundation has no whistleblowing policy. The board, which meets once a year, has seven members, three of whom are relatives of the founder. The annual report is two pages long and gives no information about how funds were spent or what outcomes were achieved. A major donor has asked for a sustainability and accountability statement.\n\n(a) Design the main elements of an effective whistleblowing policy for the foundation, and advise the board on how it should respond to the case that has arisen. Calculate the amount by which the contracts were inflated. (10 marks)\n\n(b) Evaluate the foundation's disclosure and stakeholder accountability, and recommend how the board should improve transparency and sustainability reporting to donors and beneficiaries. (10 marks)",
+  "guide": [
+   {
+    "p": "Amount inflated: 25% x ₦40m = ₦10m",
+    "m": 1
+   },
+   {
+    "p": "Policy element: clear scope covering fraud, corruption, abuse and safety concerns, applying to staff, volunteers and contractors",
+    "m": 1
+   },
+   {
+    "p": "Policy element: confidential or anonymous channels to an independent recipient, such as a board member or audit committee chair, bypassing the executive director",
+    "m": 2
+   },
+   {
+    "p": "Policy element: protection against retaliation, with discipline for those who retaliate; good faith reporting protected",
+    "m": 2
+   },
+   {
+    "p": "Policy element: defined process for assessment, investigation by an independent person, timelines and feedback to the reporter",
+    "m": 1
+   },
+   {
+    "p": "Policy element: training, publicity, record keeping and periodic board review of reports",
+    "m": 1
+   },
+   {
+    "p": "Response to the case: the board should take over the matter, since the executive director is conflicted; appoint an independent investigator or forensic accountant",
+    "m": 2
+   },
+   {
+    "p": "Response: review the suspension to establish whether it was retaliation; protect the finance officer and recover losses; consider reporting to the donor and the authorities",
+    "m": 1
+   },
+   {
+    "p": "Board weaknesses: infrequent meetings and family dominance; no independent directors, no audit committee and conflicts of interest",
+    "m": 2
+   },
+   {
+    "p": "Disclosure weakness: two-page report with no financial and programme information; opaque to donors and beneficiaries",
+    "m": 2
+   },
+   {
+    "p": "Stakeholder analysis: donors, beneficiaries, staff, government and the host communities have legitimate claims to accountability",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: publish audited financial statements, a statement of use of funds, outcomes against objectives and governance arrangements",
+    "m": 2
+   },
+   {
+    "p": "Recommendation: adopt sustainability and impact reporting (environmental and social effects, safeguarding, beneficiary feedback) with a focus on material matters; independent assurance where possible",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: reconstitute the board with independent members, annual conflicts declarations and regular meetings; justify by donor trust and funding continuity",
+    "m": 1
+   }
+  ],
+  "trap": "Answers often discuss whistleblowing in the abstract without dealing with the conflict created by the executive director's family tie to the chairman.",
+  "review": true
+ }
+]

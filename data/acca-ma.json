@@ -1,0 +1,1328 @@
+[
+ {
+  "id": "acca-ma-m001",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "Which of the following statements about management accounting information is correct?",
+  "o": [
+   "It can include forecasts and non-financial data and is prepared to suit managers' needs",
+   "It must follow International Financial Reporting Standards",
+   "It must be audited and published each year",
+   "It is limited to historical transactions already recorded"
+  ],
+  "a": 0,
+  "e": "Management accounting information is for internal users, so its format and content are chosen to be useful. It can include forecasts and non-financial data. Standards, audit and publication apply to financial accounting.",
+  "trap": "Confusing management accounts with statutory financial statements, which are the ones governed by standards, audited and published.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m002",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "A branch manager in Kano receives the monthly sales analysis six weeks after the month end, by which time the promotions it relates to have finished. Which characteristic of good information is most obviously lacking?",
+  "o": [
+   "Accuracy",
+   "Timeliness",
+   "Completeness",
+   "Understandability"
+  ],
+  "a": 1,
+  "e": "Information must arrive in time to influence decisions. Late information may be perfectly accurate and complete but is of little use for control.",
+  "trap": "Choosing accuracy: the figures may be correct but still arrive too late to be used.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m003",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "A Lagos retail branch manager controls the branch's selling prices, staffing and running costs, but head office decides all spending on new equipment. The branch is best treated as a:",
+  "o": [
+   "Cost centre",
+   "Investment centre",
+   "Profit centre",
+   "Revenue centre"
+  ],
+  "a": 2,
+  "e": "The manager is responsible for both revenue and costs, so the branch is a profit centre. It would be an investment centre only if the manager also controlled capital investment and the asset base.",
+  "trap": "Choosing investment centre: that requires authority over capital investment, which head office keeps here.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m004",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "Which of the following sampling methods is NOT a random (probability) method?",
+  "o": [
+   "Simple random sampling",
+   "Systematic sampling",
+   "Stratified sampling",
+   "Quota sampling"
+  ],
+  "a": 3,
+  "e": "Quota sampling fills set numbers from each group using the interviewer's choice, so not every item has a known chance of selection. The others use random or rule-based selection.",
+  "trap": "Thinking any method that splits the population into groups is random; quota groups are filled by judgement, not by chance.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m005",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "An auditor wishes to select a systematic sample of 60 from 1,200 invoices, starting with invoice number 7. Which invoice is the fourth one selected?",
+  "o": [
+   "Invoice 87",
+   "Invoice 67",
+   "Invoice 80",
+   "Invoice 47"
+  ],
+  "a": 1,
+  "e": "The interval is 1,200 / 60 = 20. The selected invoices are 7, 27, 47, 67, so the fourth is 67.",
+  "trap": "Adding four intervals (7 + 4 x 20 = 87) instead of three, because the first item is already number 7.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m006",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "A construction firm in Abuja buys building-material price indices published by a government statistics office instead of collecting prices itself. This is an example of:",
+  "o": [
+   "Secondary data",
+   "Primary data",
+   "Internal data",
+   "Qualitative data"
+  ],
+  "a": 0,
+  "e": "Data collected by someone else for their own purpose, and then used by the firm, is secondary data. It is also external to the firm. Primary data would be collected directly by the firm for this purpose.",
+  "trap": "Calling it primary data because the firm uses it directly; what matters is who collected it and why.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m007",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "A supervisor receives a weekly report of machine breakdown hours for each production line. At which level of management is this information mainly used?",
+  "o": [
+   "Strategic",
+   "Tactical",
+   "Operational",
+   "Board level"
+  ],
+  "a": 2,
+  "e": "Short-term, detailed information about day-to-day activity supports operational control. Strategic information is longer-term and often external, and tactical information supports middle management.",
+  "trap": "Matching information to the wrong management level; operational information is detailed and frequent.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m008",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "Which of the following is a suitable cost unit for a road haulage company?",
+  "o": [
+   "The vehicle maintenance workshop",
+   "The annual fuel budget",
+   "The drivers' payroll department",
+   "A tonne-kilometre"
+  ],
+  "a": 3,
+  "e": "A cost unit is a unit of output to which costs are charged. For haulage, a tonne-kilometre (one tonne carried one kilometre) is a typical composite cost unit. The other options are cost centres or budget items.",
+  "trap": "Confusing a cost centre (a place where costs are collected) with a cost unit (a unit of output).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m009",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "Information should normally be produced only if:",
+  "o": [
+   "Its expected benefit exceeds the cost of producing it",
+   "It is required by company law",
+   "It is completely accurate",
+   "It can be produced very quickly"
+  ],
+  "a": 0,
+  "e": "Producing information has a cost. It is worth producing only when the value of better decisions it supports is greater than that cost.",
+  "trap": "Assuming more information, or perfectly accurate information, is always better regardless of its cost.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m010",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "The manager of a production cost centre should normally be held accountable only for costs that are:",
+  "o": [
+   "Fixed in the short term",
+   "Apportioned from head office",
+   "Incurred in the previous period",
+   "Controllable by that manager"
+  ],
+  "a": 3,
+  "e": "Responsibility accounting holds managers accountable for items they can influence. Apportioned head office charges and past costs are outside their control.",
+  "trap": "Holding managers responsible for apportioned costs, which they cannot influence.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m011",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "A",
+  "q": "A company wants to show how its total revenue is divided between its five product lines. Which type of chart is best suited to this?",
+  "o": [
+   "Line graph",
+   "Scatter diagram",
+   "Pie chart",
+   "Histogram"
+  ],
+  "a": 2,
+  "e": "A pie chart shows each component as a share of the whole. A line graph shows trends over time, a scatter diagram shows relationships between two variables, and a histogram shows a frequency distribution.",
+  "trap": "Using a line graph, which suits trends over time, not shares of a total.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m012",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "Each supervisor can oversee up to 20 machine operators and is paid ₦90,000 a month. A factory will employ 70 operators next month. What is the supervision cost for the month?",
+  "o": [
+   "₦315,000",
+   "₦360,000",
+   "₦270,000",
+   "₦450,000"
+  ],
+  "a": 1,
+  "e": "70 / 20 = 3.5, but supervisors are employed in whole units, so 4 are needed: 4 x 90,000 = 360,000. This is a step-fixed cost.",
+  "trap": "Using 3.5 supervisors (315,000) or rounding down to 3 (270,000); a step cost jumps in whole steps.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m013",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "A workshop's total costs were ₦86,000 at an output of 2,000 units and ₦117,500 at an output of 3,500 units. Using the high-low method, what is the estimated total cost at 3,000 units?",
+  "o": [
+   "₦63,000",
+   "₦129,000",
+   "₦107,000",
+   "₦101,750"
+  ],
+  "a": 2,
+  "e": "Variable cost per unit = (117,500 - 86,000) / (3,500 - 2,000) = 31,500 / 1,500 = 21. Fixed cost = 86,000 - (2,000 x 21) = 44,000. At 3,000 units: 44,000 + (3,000 x 21) = 107,000.",
+  "trap": "Omitting the fixed cost (63,000), or multiplying by the average cost per unit at the low level (129,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m014",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "A business pays a monthly electricity bill made up of a standing charge of ₦12,000 plus ₦8 for each unit used. What is the bill for a month in which 2,500 units are used?",
+  "o": [
+   "₦20,000",
+   "₦12,000",
+   "₦52,000",
+   "₦32,000"
+  ],
+  "a": 3,
+  "e": "This is a semi-variable cost: 12,000 + (2,500 x 8) = 12,000 + 20,000 = 32,000.",
+  "trap": "Charging only the variable element (20,000) or double counting it (52,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m015",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "A company had 200 units of a component in inventory valued at ₦50 each. It then bought 300 units at ₦70 each and issued 350 units to production. Using FIFO, what is the cost of the units issued?",
+  "o": [
+   "₦20,500",
+   "₦23,500",
+   "₦21,700",
+   "₦21,000"
+  ],
+  "a": 0,
+  "e": "FIFO issues the oldest stock first: 200 x 50 = 10,000, plus 150 x 70 = 10,500, giving 20,500. LIFO would give 300 x 70 + 50 x 50 = 23,500. Weighted average cost is 62 per unit, giving 21,700.",
+  "trap": "Using a weighted or simple average price instead of issuing the oldest layer first.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m016",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "A store had 400 kg of material valued at ₦30 per kg. It then received 600 kg at ₦40 per kg, and later issued 700 kg. Using the weighted average cost method (with the receipt before the issue), what is the value of closing inventory?",
+  "o": [
+   "₦12,000",
+   "₦10,800",
+   "₦9,000",
+   "₦10,500"
+  ],
+  "a": 1,
+  "e": "Total value = 400 x 30 + 600 x 40 = 12,000 + 24,000 = 36,000 for 1,000 kg, so the average cost is 36 per kg. Closing inventory = 300 kg x 36 = 10,800. FIFO would value it at 12,000 and LIFO at 9,000.",
+  "trap": "Using FIFO (12,000) or a simple average price of 35 (10,500) rather than the weighted average.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m017",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "Annual demand for a component is 12,500 units. Each order costs ₦40 to place and holding one unit for a year costs ₦4. What is the economic order quantity?",
+  "o": [
+   "50 units",
+   "500 units",
+   "1,000 units",
+   "250,000 units"
+  ],
+  "a": 1,
+  "e": "EOQ = square root of (2 x 12,500 x 40 / 4) = square root of 250,000 = 500 units.",
+  "trap": "Forgetting to divide by the holding cost (1,000), inverting the costs (50), or forgetting the square root (250,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m018",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "Annual demand is 10,000 units, the cost of placing an order is ₦80 and the holding cost is ₦10 per unit a year. The EOQ is 400 units. What is the total annual ordering cost plus holding cost when the EOQ is used?",
+  "o": [
+   "₦2,000",
+   "₦6,000",
+   "₦8,000",
+   "₦4,000"
+  ],
+  "a": 3,
+  "e": "Orders per year = 10,000 / 400 = 25, so ordering cost = 25 x 80 = 2,000. Average inventory = 400 / 2 = 200, so holding cost = 200 x 10 = 2,000. Total = 4,000. At the EOQ the two costs are equal.",
+  "trap": "Charging holding cost on the whole order quantity rather than on average inventory (6,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m019",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "An employee works 45 hours in a week: 40 basic hours at ₦600 an hour and 5 overtime hours paid at time and a half. The overtime arose from a general backlog of work, not from any particular job. How much of the week's pay is charged to direct labour cost?",
+  "o": [
+   "₦27,000",
+   "₦28,500",
+   "₦24,000",
+   "₦1,500"
+  ],
+  "a": 0,
+  "e": "Total pay = 40 x 600 + 5 x 900 = 24,000 + 4,500 = 28,500. When overtime arises from general pressure of work, the premium (5 x 300 = 1,500) is an indirect cost. Direct labour is all 45 hours at the basic rate: 45 x 600 = 27,000.",
+  "trap": "Treating the whole of the pay (28,500) as direct; the overtime premium is normally an overhead unless caused by a specific job.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m020",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "During the year a company had an average of 120 employees and 18 employees left. What is the labour turnover rate?",
+  "o": [
+   "18%",
+   "6.7%",
+   "15%",
+   "85%"
+  ],
+  "a": 2,
+  "e": "Labour turnover = leavers / average number employed = 18 / 120 = 15%.",
+  "trap": "Dividing the other way round (120 / 18 = 6.7) or using the retention rate (85%).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m021",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "Budgeted production overheads are ₦1,260,000 and budgeted machine hours are 18,000. Overheads are absorbed on machine hours. Actual overheads were ₦1,300,000 and actual machine hours were 17,500. What was the over- or under-absorption?",
+  "o": [
+   "Over-absorbed by ₦75,000",
+   "Under-absorbed by ₦40,000",
+   "Under-absorbed by ₦35,000",
+   "Under-absorbed by ₦75,000"
+  ],
+  "a": 3,
+  "e": "Absorption rate = 1,260,000 / 18,000 = 70 per hour. Absorbed = 17,500 x 70 = 1,225,000. Actual 1,300,000 minus absorbed 1,225,000 = 75,000 under-absorbed.",
+  "trap": "Comparing actual overhead with budgeted overhead (40,000) instead of with the overhead absorbed on actual hours.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m022",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "Annual rent of ₦480,000 is apportioned to three departments on the basis of floor area: X 600 square metres, Y 400 square metres and Z 200 square metres. How much rent is apportioned to Department Z?",
+  "o": [
+   "₦160,000",
+   "₦80,000",
+   "₦96,000",
+   "₦240,000"
+  ],
+  "a": 1,
+  "e": "Total area = 1,200 square metres. Z's share = 480,000 x 200 / 1,200 = 80,000.",
+  "trap": "Dividing the rent equally between the departments (160,000), or leaving Z out of the total area (96,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m023",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "A company produced 10,000 units and sold 8,000 in a year, with no opening inventory. Fixed production overheads were ₦500,000 and are absorbed on a budgeted output of 10,000 units. Profit under marginal costing was ₦300,000. What was the profit under absorption costing?",
+  "o": [
+   "₦200,000",
+   "₦300,000",
+   "₦400,000",
+   "₦800,000"
+  ],
+  "a": 2,
+  "e": "Inventory rose by 2,000 units. Absorption costing carries 2,000 x (500,000 / 10,000 = 50) = 100,000 of fixed overhead forward in closing inventory, so profit is 300,000 + 100,000 = 400,000.",
+  "trap": "Subtracting the inventory adjustment (200,000); when inventory increases, absorption profit is higher.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m024",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "A company had 1,500 units of opening inventory, produced 6,000 units and sold 7,500 units. Fixed production overhead is absorbed at ₦80 per unit. Profit under marginal costing was ₦240,000. What was the profit under absorption costing?",
+  "o": [
+   "₦120,000",
+   "₦360,000",
+   "₦240,000",
+   "A loss of ₦240,000"
+  ],
+  "a": 0,
+  "e": "Inventory fell by 1,500 units, so fixed overhead of 1,500 x 80 = 120,000 brought forward in opening inventory is charged to this period. Absorption profit = 240,000 - 120,000 = 120,000.",
+  "trap": "Adding the inventory adjustment (360,000); when inventory falls, absorption profit is lower than marginal profit.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m025",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "Job 47 used direct materials of ₦40,000 and 30 direct labour hours at ₦800 an hour. Production overheads are absorbed at ₦250 per direct labour hour. The company adds a mark-up of 20% on total cost. What is the selling price of the job?",
+  "o": [
+   "₦89,375",
+   "₦85,800",
+   "₦76,800",
+   "₦71,500"
+  ],
+  "a": 1,
+  "e": "Cost = 40,000 + (30 x 800 = 24,000) + (30 x 250 = 7,500) = 71,500. Price = 71,500 x 1.20 = 85,800.",
+  "trap": "Treating 20% as a margin on selling price (71,500 / 0.8 = 89,375), or leaving out the overhead (76,800).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m026",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "A batch of 500 units has a set-up cost of ₦30,000 and variable costs of ₦120 a unit. What is the cost per unit of the batch?",
+  "o": [
+   "₦180",
+   "₦120",
+   "₦60",
+   "₦240"
+  ],
+  "a": 0,
+  "e": "Batch cost = 30,000 + (500 x 120 = 60,000) = 90,000. Cost per unit = 90,000 / 500 = 180.",
+  "trap": "Ignoring the set-up cost (120) or double counting it (240).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m027",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "In a process, 1,000 units were started and all the materials were added at the start. At the period end 800 units were complete and 200 were still in progress, 50% converted. There was no loss and no opening work in progress. Materials cost ₦120,000 and conversion cost ₦90,000. What is the value of the closing work in progress?",
+  "o": [
+   "₦44,000",
+   "₦22,000",
+   "₦34,000",
+   "₦24,000"
+  ],
+  "a": 2,
+  "e": "Equivalent units: materials 1,000; conversion 800 + (200 x 50%) = 900. Cost per equivalent unit: materials 120,000 / 1,000 = 120; conversion 90,000 / 900 = 100. Closing WIP = (200 x 120) + (100 x 100) = 24,000 + 10,000 = 34,000.",
+  "trap": "Treating the closing work in progress as fully complete (44,000), or applying 50% to materials as well (22,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m028",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "A process had inputs costing ₦720,000 for 2,000 units. Normal loss is 10% of input and has no scrap value. Actual output was 1,700 units. What is the value of the abnormal loss?",
+  "o": [
+   "₦36,000",
+   "₦72,000",
+   "₦80,000",
+   "₦40,000"
+  ],
+  "a": 3,
+  "e": "Normal loss = 200 units, so expected output = 1,800 units. Cost per expected unit = 720,000 / 1,800 = 400. Abnormal loss = 1,800 - 1,700 = 100 units x 400 = 40,000. It is charged to profit or loss.",
+  "trap": "Using the cost per unit of input (720,000 / 2,000 = 360), which gives 36,000.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m029",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "B",
+  "q": "A private clinic in Enugu incurred total costs of ₦1,800,000 in a month. It had 750 bed-days available and 600 bed-days were occupied. What is the cost per occupied bed-day?",
+  "o": [
+   "₦2,400",
+   "₦3,000",
+   "₦2,700",
+   "₦1,800"
+  ],
+  "a": 1,
+  "e": "Service costing divides total cost by the chosen cost unit. Cost per occupied bed-day = 1,800,000 / 600 = 3,000. Using available bed-days gives 2,400, which measures cost per unit of capacity.",
+  "trap": "Dividing by the available bed-days (2,400) when the cost unit is the occupied bed-day.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m030",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "A bakery in Ibadan could sell everything it makes, but its ovens can run for only a limited number of hours each week. Which budget should be prepared first?",
+  "o": [
+   "The sales budget",
+   "The cash budget",
+   "The materials purchases budget",
+   "The production budget"
+  ],
+  "a": 3,
+  "e": "The principal budget factor is the factor that limits activity. Here it is oven capacity, so the production budget is prepared first and the other budgets are built around it.",
+  "trap": "Assuming the sales budget always comes first; it does only when sales demand is the limiting factor.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m031",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "A budget for 10,000 units shows sales of ₦1,000,000, variable costs of ₦600,000 and fixed costs of ₦250,000. Actual activity was 12,000 units. What is the flexed budget profit?",
+  "o": [
+   "₦150,000",
+   "₦180,000",
+   "₦230,000",
+   "₦480,000"
+  ],
+  "a": 2,
+  "e": "Price is 100 and variable cost is 60 per unit, so contribution is 40 per unit. Flexed profit = (12,000 x 40) - 250,000 = 480,000 - 250,000 = 230,000. Fixed costs do not change with activity.",
+  "trap": "Flexing the fixed costs as well (1,200,000 - 720,000 - 300,000 = 180,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m032",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "A company expects 30% of each month's sales to be received in cash in the month of sale and 70% in the following month. Sales were ₦200,000 in March and are budgeted at ₦300,000 in April. How much cash is budgeted to be received in April?",
+  "o": [
+   "₦230,000",
+   "₦270,000",
+   "₦300,000",
+   "₦90,000"
+  ],
+  "a": 0,
+  "e": "April receipts = 30% of April sales + 70% of March sales = 90,000 + 140,000 = 230,000.",
+  "trap": "Applying the percentages to the wrong months (30% of March + 70% of April = 270,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m033",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "A company starts a month with cash of ₦50,000. Receipts for the month are ₦230,000. Payments are: purchases ₦120,000, wages ₦60,000 and overheads ₦80,000, of which ₦15,000 is depreciation. What is the closing cash balance?",
+  "o": [
+   "₦20,000",
+   "₦35,000",
+   "A deficit of ₦15,000",
+   "₦245,000"
+  ],
+  "a": 1,
+  "e": "Depreciation is not a cash flow. Cash overheads = 80,000 - 15,000 = 65,000. Payments = 120,000 + 60,000 + 65,000 = 245,000. Closing cash = 50,000 + 230,000 - 245,000 = 35,000.",
+  "trap": "Including depreciation (20,000) or leaving out the opening balance (deficit of 15,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m034",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "Which of the following is the main advantage of a rolling budget?",
+  "o": [
+   "It removes the need to forecast",
+   "It requires each activity to be justified from zero in every period",
+   "It is updated regularly so there is always a full period of budget ahead based on recent conditions",
+   "It is quicker to prepare because figures are never revised"
+  ],
+  "a": 2,
+  "e": "A rolling budget is continually updated, for example by adding a new month as each month ends. It stays relevant but still requires forecasting and takes ongoing effort.",
+  "trap": "Confusing rolling budgets with zero-based budgets, which require justification from zero.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m035",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "Last year a department's actual expenditure was ₦5,300,000 against a budget of ₦5,000,000. Next year's budget is to be prepared on an incremental basis from last year's actual expenditure, allowing for 8% inflation and no change in activity. What is next year's budget?",
+  "o": [
+   "₦5,400,000",
+   "₦5,300,000",
+   "₦5,000,000",
+   "₦5,724,000"
+  ],
+  "a": 3,
+  "e": "Incremental budgeting adds an adjustment to the existing base. Here the base is the actual of 5,300,000: 5,300,000 x 1.08 = 5,724,000.",
+  "trap": "Starting from last year's budget (5,000,000 x 1.08 = 5,400,000) when the question says to use actual expenditure.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m036",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "Managers at a firm in Kaduna deliberately include extra allowances in their cost estimates so that targets will be easy to meet. This behaviour is known as:",
+  "o": [
+   "Budgetary slack",
+   "Zero-based budgeting",
+   "Incremental budgeting",
+   "Flexing the budget"
+  ],
+  "a": 0,
+  "e": "Building a cushion into a budget is called budgetary slack. It reduces the budget's value for planning and control.",
+  "trap": "Mixing up behavioural problems (slack) with budgeting methods.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m037",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "A company compares actual results with the budget each month and investigates the differences. Which purpose of budgeting does this mainly serve?",
+  "o": [
+   "Planning",
+   "Authorisation",
+   "Communication",
+   "Control"
+  ],
+  "a": 3,
+  "e": "Comparing actual results with the budget and investigating variances is budgetary control. Planning is setting the budget; authorisation is giving permission to spend.",
+  "trap": "Choosing planning, because the budget is a plan; the question describes monitoring.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m038",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "A company expects to sell 5,000 units next month. Finished goods inventory is 400 units at the start of the month and the company wants 700 units at the end. How many units must be produced?",
+  "o": [
+   "5,300 units",
+   "4,700 units",
+   "5,000 units",
+   "6,100 units"
+  ],
+  "a": 0,
+  "e": "Production = sales + closing inventory - opening inventory = 5,000 + 700 - 400 = 5,300 units.",
+  "trap": "Reversing the inventory adjustment (5,000 - 700 + 400 = 4,700) or adding both inventory figures (6,100).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m039",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "C",
+  "q": "Production next month is budgeted at 6,000 units, each needing 2.5 kg of material. Material inventory is 2,000 kg at the start and the target for the end is 1,500 kg. How many kilograms of material must be purchased?",
+  "o": [
+   "15,500 kg",
+   "15,000 kg",
+   "14,500 kg",
+   "18,500 kg"
+  ],
+  "a": 2,
+  "e": "Material needed = 6,000 x 2.5 = 15,000 kg. Purchases = usage + closing inventory - opening inventory = 15,000 + 1,500 - 2,000 = 14,500 kg.",
+  "trap": "Reversing the inventory adjustment (15,500) or ignoring inventory (15,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m040",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "The standard price of a material is ₦120 per kg. A company bought 5,000 kg and paid ₦630,000. What is the material price variance?",
+  "o": [
+   "₦30,000 favourable",
+   "₦30,000 adverse",
+   "₦600,000 adverse",
+   "₦630,000 adverse"
+  ],
+  "a": 1,
+  "e": "Standard cost of actual purchases = 5,000 x 120 = 600,000. Actual cost = 630,000. The difference of 30,000 is adverse because the company paid more than standard (actual price 126 per kg).",
+  "trap": "Getting the direction wrong, or quoting a total cost (600,000 standard, 630,000 actual) instead of the difference between them.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m041",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "A product has a standard material usage of 4 kg per unit at ₦120 per kg. In a month 1,200 units were made using 5,000 kg of material, which cost ₦126 per kg. What is the material usage variance?",
+  "o": [
+   "₦24,000 adverse",
+   "₦24,000 favourable",
+   "₦25,200 adverse",
+   "₦30,000 adverse"
+  ],
+  "a": 0,
+  "e": "Standard usage = 1,200 x 4 = 4,800 kg. Actual usage was 5,000 kg, so 200 kg more than standard. Valued at the standard price: 200 x 120 = 24,000 adverse.",
+  "trap": "Valuing the excess kilograms at the actual price (200 x 126 = 25,200); usage is valued at standard price. 30,000 is the price variance (5,000 x 6).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m042",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "The standard labour rate is ₦400 per hour. In a month, 5,500 hours were worked and the total labour cost was ₦2,310,000. The standard hours for the actual output were 5,000. What is the labour rate variance?",
+  "o": [
+   "₦110,000 favourable",
+   "₦100,000 adverse",
+   "₦110,000 adverse",
+   "₦200,000 adverse"
+  ],
+  "a": 2,
+  "e": "Actual rate = 2,310,000 / 5,500 = 420 per hour. The variance is (420 - 400) x 5,500 actual hours = 110,000 adverse. Equivalent: standard cost of actual hours is 5,500 x 400 = 2,200,000 compared with actual cost of 2,310,000.",
+  "trap": "Multiplying by standard hours (20 x 5,000 = 100,000); rate is applied to actual hours paid. 200,000 adverse is the efficiency variance.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m043",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "Each unit has a standard time of 3 labour hours at a standard rate of ₦500 per hour. In a month 800 units were made using 2,500 labour hours, paid at ₦550 per hour. What is the labour efficiency variance?",
+  "o": [
+   "₦50,000 favourable",
+   "₦50,000 adverse",
+   "₦55,000 adverse",
+   "₦125,000 adverse"
+  ],
+  "a": 1,
+  "e": "Standard hours for 800 units = 2,400. Actual hours = 2,500, so 100 hours more than standard. Valued at the standard rate: 100 x 500 = 50,000 adverse.",
+  "trap": "Valuing the excess hours at the actual rate (100 x 550 = 55,000); 125,000 is the rate variance (50 x 2,500).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m044",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "Each unit has a standard time of 2 hours with variable overhead at ₦150 per hour. In a month 1,000 units were made in 2,100 hours and actual variable overheads were ₦340,000. What is the variable overhead expenditure variance?",
+  "o": [
+   "₦25,000 favourable",
+   "₦15,000 adverse",
+   "₦40,000 adverse",
+   "₦25,000 adverse"
+  ],
+  "a": 3,
+  "e": "Expected cost for 2,100 actual hours = 2,100 x 150 = 315,000. Actual cost = 340,000. Expenditure variance = 25,000 adverse. The efficiency variance is (2,000 - 2,100) x 150 = 15,000 adverse, and the total is 300,000 - 340,000 = 40,000 adverse.",
+  "trap": "Reporting the efficiency variance (15,000) or the total variance (40,000) as the expenditure variance.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m045",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "Budgeted fixed production overheads are ₦600,000 for 10,000 units (a rate of ₦60 per unit). Actual fixed overheads were ₦640,000 and actual output was 9,500 units. What is the fixed overhead expenditure variance?",
+  "o": [
+   "₦70,000 adverse",
+   "₦30,000 adverse",
+   "₦40,000 favourable",
+   "₦40,000 adverse"
+  ],
+  "a": 3,
+  "e": "Expenditure variance = budgeted fixed overhead - actual fixed overhead = 600,000 - 640,000 = 40,000 adverse. Output does not affect it. The volume variance is (9,500 - 10,000) x 60 = 30,000 adverse, giving a total under-absorption of 70,000.",
+  "trap": "Comparing actual cost with the overhead absorbed (70,000), which combines expenditure and volume variances.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m046",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "A company sold 2,000 units at an actual price of ₦480. The standard selling price is ₦500 and the budgeted sales were 2,200 units. What is the sales price variance?",
+  "o": [
+   "₦40,000 adverse",
+   "₦40,000 favourable",
+   "₦44,000 adverse",
+   "₦20,000 adverse"
+  ],
+  "a": 0,
+  "e": "Sales price variance = (actual price - standard price) x actual units = (480 - 500) x 2,000 = 40,000 adverse.",
+  "trap": "Using budgeted units (20 x 2,200 = 44,000) instead of actual units sold.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m047",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "The standard selling price of a product is ₦500 and its standard contribution is ₦150 per unit. Budgeted sales were 2,200 units and actual sales were 2,000 units. What is the sales volume variance, using marginal costing?",
+  "o": [
+   "₦30,000 favourable",
+   "₦100,000 adverse",
+   "₦30,000 adverse",
+   "₦70,000 adverse"
+  ],
+  "a": 2,
+  "e": "Sales volume variance = (actual units - budgeted units) x standard contribution = (2,000 - 2,200) x 150 = 30,000 adverse.",
+  "trap": "Using the selling price (200 x 500 = 100,000) or the variable cost per unit of 350 (70,000) instead of the standard contribution.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m048",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "A company reports a favourable material price variance together with an adverse material usage variance. Which is the most likely explanation?",
+  "o": [
+   "Higher-skilled workers were used on the job",
+   "Cheaper, lower-quality material was bought and caused extra waste",
+   "Selling prices were raised during the period",
+   "Fixed overheads were higher than budgeted"
+  ],
+  "a": 1,
+  "e": "Material that costs less than standard may be of poorer quality, which increases scrap and usage. This is a typical interrelationship between price and usage variances.",
+  "trap": "Treating the variances as unrelated; changes in purchasing policy can affect usage.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m049",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "A favourable labour efficiency variance and an adverse labour rate variance arose in the same month. Which is the most likely explanation?",
+  "o": [
+   "Poorer-quality materials slowed production",
+   "Machines broke down frequently",
+   "Workers were given inadequate training",
+   "More skilled, higher-paid workers were used and they worked faster than standard"
+  ],
+  "a": 3,
+  "e": "Higher-grade workers cost more per hour (adverse rate) but may complete the work in fewer hours than standard (favourable efficiency). The other options would cause adverse efficiency variances.",
+  "trap": "Assuming adverse and favourable variances cannot be linked.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m050",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "Budgeted profit was ₦400,000. The following variances arose: sales volume ₦30,000 adverse, sales price ₦20,000 favourable, material price ₦15,000 adverse, material usage ₦10,000 favourable, labour rate ₦8,000 adverse and labour efficiency ₦12,000 adverse. What was the actual profit?",
+  "o": [
+   "₦365,000",
+   "₦435,000",
+   "₦305,000",
+   "₦400,000"
+  ],
+  "a": 0,
+  "e": "Start with budgeted profit and subtract adverse and add favourable variances: 400,000 - 30,000 + 20,000 - 15,000 + 10,000 - 8,000 - 12,000 = 365,000.",
+  "trap": "Reversing the signs (435,000) or treating every variance as adverse (305,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m051",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "A product's standard cost card shows 3 kg of material at ₦200 per kg, 2 labour hours at ₦450 per hour and variable overhead of ₦100 per labour hour. What is the standard variable cost of one unit?",
+  "o": [
+   "₦1,500",
+   "₦1,700",
+   "₦1,600",
+   "₦750"
+  ],
+  "a": 1,
+  "e": "Material 3 x 200 = 600; labour 2 x 450 = 900; variable overhead 2 x 100 = 200. Total = 1,700.",
+  "trap": "Omitting the variable overhead (1,500), charging it for one hour only (1,600), or adding the rates without the quantities (750).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m052",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "D",
+  "q": "A standard that assumes perfect working conditions, with no waste, idle time or machine breakdowns, is called:",
+  "o": [
+   "An attainable standard",
+   "A current standard",
+   "An ideal standard",
+   "A basic standard"
+  ],
+  "a": 2,
+  "e": "An ideal standard is based on perfect conditions and usually produces adverse variances, which can demotivate staff. An attainable standard allows for normal losses and inefficiency.",
+  "trap": "Choosing attainable standard, which includes allowances for normal waste and delays.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m053",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "A company made profit before interest and tax of ₦480,000 and paid interest of ₦60,000. Its capital employed is equity of ₦2,200,000 plus long-term loans of ₦800,000. What is the return on capital employed?",
+  "o": [
+   "14%",
+   "21.8%",
+   "19.1%",
+   "16%"
+  ],
+  "a": 3,
+  "e": "ROCE = profit before interest and tax / capital employed = 480,000 / (2,200,000 + 800,000) = 480,000 / 3,000,000 = 16%.",
+  "trap": "Using profit after interest (14%) or omitting the long-term loans from capital employed (21.8%).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m054",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "A company had revenue of ₦6,000,000, operating profit of ₦600,000 and capital employed of ₦2,500,000. What is its asset turnover (revenue / capital employed)?",
+  "o": [
+   "0.42 times",
+   "0.24 times",
+   "2.4 times",
+   "10 times"
+  ],
+  "a": 2,
+  "e": "Asset turnover = 6,000,000 / 2,500,000 = 2.4 times. Combined with a profit margin of 10%, this gives a return on capital employed of 24%.",
+  "trap": "Inverting the ratio (0.42), or using profit instead of revenue (0.24).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m055",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "A division earned a profit of ₦900,000 on capital employed of ₦5,000,000. The company's cost of capital is 12%. What is the division's residual income?",
+  "o": [
+   "₦600,000",
+   "₦300,000",
+   "₦792,000",
+   "₦1,500,000"
+  ],
+  "a": 1,
+  "e": "Imputed interest charge = 12% x 5,000,000 = 600,000. Residual income = 900,000 - 600,000 = 300,000.",
+  "trap": "Quoting the imputed interest (600,000) or applying the cost of capital to profit instead of capital employed.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m056",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "A division earns an ROI of 20% and the company's cost of capital is 12%. The divisional manager is offered a project expected to earn 15%. If the manager is judged on ROI alone, which statement is correct?",
+  "o": [
+   "The manager may reject the project because it lowers divisional ROI, even though it earns more than the cost of capital",
+   "The manager will accept it because 15% exceeds 12%",
+   "The company should reject it because 15% is below 20%",
+   "The manager will accept it because it increases divisional ROI"
+  ],
+  "a": 0,
+  "e": "Accepting a 15% project would pull the divisional ROI down from 20%, so an ROI-assessed manager may refuse it. Because 15% exceeds the 12% cost of capital, it would add residual income and benefit the company. This is a reason to use residual income.",
+  "trap": "Comparing the project with the division's average ROI instead of the company's cost of capital.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m057",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "A company reported revenue of ₦8,000,000, cost of sales of ₦5,200,000 and operating expenses of ₦1,600,000. What is the operating profit margin?",
+  "o": [
+   "35%",
+   "15%",
+   "20%",
+   "65%"
+  ],
+  "a": 1,
+  "e": "Operating profit = 8,000,000 - 5,200,000 - 1,600,000 = 1,200,000. Margin = 1,200,000 / 8,000,000 = 15%. The gross margin is 2,800,000 / 8,000,000 = 35%.",
+  "trap": "Quoting the gross margin (35%), which ignores operating expenses.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m058",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "Under the balanced scorecard, the number of training hours per employee would be classed as a measure within which perspective?",
+  "o": [
+   "Learning and growth",
+   "Financial",
+   "Customer",
+   "Internal business process"
+  ],
+  "a": 0,
+  "e": "Staff training and development relates to the organisation's ability to improve and innovate, which is the learning and growth (innovation) perspective.",
+  "trap": "Placing it in the internal process perspective because training happens inside the business.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m059",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "A state hospital negotiates a 10% discount on medical supplies of the same quality as before. Which element of value for money has improved?",
+  "o": [
+   "Efficiency",
+   "Effectiveness",
+   "Economy",
+   "Equity"
+  ],
+  "a": 2,
+  "e": "Economy means obtaining inputs of the right quality at the lowest cost. A discount on the same quality of supplies improves economy. Efficiency is outputs per unit of input; effectiveness is achieving objectives.",
+  "trap": "Choosing efficiency; efficiency concerns how well inputs are converted to outputs.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m060",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "A public clinic treated 5,000 patients in a month using 50 nurses. The number of patients treated per nurse (100) is a measure of:",
+  "o": [
+   "Economy",
+   "Effectiveness",
+   "Equity",
+   "Efficiency"
+  ],
+  "a": 3,
+  "e": "Efficiency compares outputs with inputs: 5,000 patients / 50 nurses = 100 patients per nurse. Effectiveness would compare results with objectives, such as the proportion of patients cured.",
+  "trap": "Choosing effectiveness; effectiveness measures achievement of objectives, not output per unit of input.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m061",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "A bank compares the loan-processing time of its Lagos branch with the average of its other branches. This is an example of:",
+  "o": [
+   "Competitive benchmarking",
+   "Functional benchmarking",
+   "Strategic benchmarking",
+   "Internal benchmarking"
+  ],
+  "a": 3,
+  "e": "Internal benchmarking compares units within the same organisation. Competitive benchmarking compares with competitors, and functional benchmarking with organisations in other industries that do similar functions.",
+  "trap": "Calling it competitive benchmarking; no outside organisation is involved.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m062",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "Division A makes a component with a variable cost of ₦40 and a full cost of ₦60. It sells externally at ₦80. Division A has spare capacity and Division B wishes to buy the component internally. What is the minimum transfer price Division A should accept?",
+  "o": [
+   "₦40",
+   "₦60",
+   "₦80",
+   "₦20"
+  ],
+  "a": 0,
+  "e": "With spare capacity there is no lost external sale, so the minimum price is the marginal (variable) cost of 40. The full cost includes fixed costs that are incurred whether or not the transfer takes place.",
+  "trap": "Using full cost (60) or the external price (80); neither is the minimum when capacity is spare.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m063",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "Division P is working at full capacity and can sell every unit it makes externally at ₦90. The variable cost is ₦55 and the full cost is ₦70 per unit. Division Q wishes to buy the same item internally. What is the minimum transfer price?",
+  "o": [
+   "₦55",
+   "₦90",
+   "₦70",
+   "₦35"
+  ],
+  "a": 1,
+  "e": "Minimum transfer price = marginal cost + opportunity cost. At full capacity each internal unit replaces an external sale, so the opportunity cost is the lost contribution: 90 - 55 = 35. The minimum is 55 + 35 = 90, which equals the market price.",
+  "trap": "Using the variable cost (55) or full cost (70) and ignoring the lost external contribution.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m064",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "E",
+  "q": "A division reports sales of ₦900,000, variable costs of ₦500,000, controllable fixed costs of ₦150,000 and apportioned head office costs of ₦100,000. What is the controllable profit?",
+  "o": [
+   "₦150,000",
+   "₦400,000",
+   "₦250,000",
+   "₦300,000"
+  ],
+  "a": 2,
+  "e": "Contribution = 900,000 - 500,000 = 400,000. Controllable profit = 400,000 - 150,000 = 250,000. Deducting the apportioned head office costs as well would give 150,000.",
+  "trap": "Deducting apportioned head office costs, which the divisional manager cannot control (150,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m065",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A firm holds 500 kg of a material bought for ₦200 per kg. It has no other use except resale as scrap at ₦120 per kg, and its current replacement price is ₦260. A job needs 300 kg. What is the relevant cost of the material for the job?",
+  "o": [
+   "₦60,000",
+   "₦36,000",
+   "₦78,000",
+   "₦42,000"
+  ],
+  "a": 1,
+  "e": "The material will not be replaced, so the opportunity cost is the scrap value forgone: 300 x 120 = 36,000. The historic cost (60,000) is sunk, and the replacement price (78,000) is relevant only if the material would have to be replaced.",
+  "trap": "Using historic cost (60,000) or replacement cost (78,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m066",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A job needs 100 hours of skilled labour. The skilled workers are fully used elsewhere, are paid ₦800 an hour, and the work they would otherwise do earns ₦400 an hour of contribution after paying their wages. What is the relevant cost of the labour for this job?",
+  "o": [
+   "₦80,000",
+   "₦40,000",
+   "₦0",
+   "₦120,000"
+  ],
+  "a": 3,
+  "e": "Relevant labour cost when labour is scarce = wages + contribution forgone elsewhere = 100 x (800 + 400) = 120,000.",
+  "trap": "Counting only the wages (80,000), which ignores the opportunity cost of the lost contribution.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m067",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A company has already spent ₦250,000 on a feasibility study for a project. The project is expected to bring future cash inflows of ₦900,000 and need future cash outflows of ₦700,000. What is the net relevant benefit of proceeding?",
+  "o": [
+   "₦200,000",
+   "A loss of ₦50,000",
+   "₦650,000",
+   "₦1,150,000"
+  ],
+  "a": 0,
+  "e": "The 250,000 already spent is a sunk cost and is ignored. Relevant benefit = 900,000 - 700,000 = 200,000.",
+  "trap": "Deducting the sunk cost (900,000 - 700,000 - 250,000 = a loss of 50,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m068",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A company makes a component for ₦180 variable cost plus ₦70 of apportioned fixed overheads, none of which would be saved if production stopped. A supplier offers it at ₦220. The company needs 2,000 units a year. What is the annual effect of making instead of buying?",
+  "o": [
+   "Buying saves ₦60,000",
+   "Buying saves ₦80,000",
+   "Making saves ₦80,000",
+   "Making saves ₦140,000"
+  ],
+  "a": 2,
+  "e": "Only the relevant (avoidable) costs matter. Making costs 180 per unit against 220 to buy, a saving of 40 per unit x 2,000 = 80,000. The apportioned fixed overhead of 70 is not saved by buying, so it is ignored.",
+  "trap": "Including the unavoidable fixed overhead (250 vs 220), which wrongly suggests buying saves 30 x 2,000 = 60,000. Buying saves 80,000 reverses the direction.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m069",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "Material is limited to 1,300 kg. Product A earns ₦36 contribution per unit and uses 3 kg; maximum demand is 300 units. Product B earns ₦40 per unit and uses 5 kg; maximum demand is 200 units. What is the maximum total contribution?",
+  "o": [
+   "₦11,600",
+   "₦18,800",
+   "₦14,000",
+   "₦10,800"
+  ],
+  "a": 2,
+  "e": "Contribution per kg: A = 12, B = 8, so A is made first. A: 300 units use 900 kg, contribution 10,800. The remaining 400 kg make 80 units of B, contribution 3,200. Total = 14,000.",
+  "trap": "Ranking by contribution per unit and making B first (11,600), or ignoring the material limit (18,800).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m070",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "Fixed costs are ₦960,000 a year. A product sells for ₦400 and has a variable cost of ₦240 per unit. What is the break-even point in units?",
+  "o": [
+   "4,000 units",
+   "2,400 units",
+   "9,600 units",
+   "6,000 units"
+  ],
+  "a": 3,
+  "e": "Contribution per unit = 400 - 240 = 160. Break-even units = 960,000 / 160 = 6,000.",
+  "trap": "Dividing fixed costs by the variable cost (4,000) or by the selling price (2,400).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m071",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A company budgets sales of 8,000 units. Its break-even point is 6,000 units. What is the margin of safety as a percentage of budgeted sales?",
+  "o": [
+   "33.3%",
+   "25%",
+   "75%",
+   "133%"
+  ],
+  "a": 1,
+  "e": "Margin of safety = (8,000 - 6,000) / 8,000 = 2,000 / 8,000 = 25% of budgeted sales.",
+  "trap": "Dividing by the break-even sales (2,000 / 6,000 = 33.3%) instead of budgeted sales.",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m072",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A company has a contribution to sales ratio of 35% and fixed costs of ₦1,400,000. It wants a profit of ₦350,000. What sales revenue is required?",
+  "o": [
+   "₦5,000,000",
+   "₦4,000,000",
+   "₦1,000,000",
+   "₦1,750,000"
+  ],
+  "a": 0,
+  "e": "Required contribution = 1,400,000 + 350,000 = 1,750,000. Sales = 1,750,000 / 0.35 = 5,000,000. Break-even sales alone would be 4,000,000.",
+  "trap": "Ignoring the target profit (4,000,000) or forgetting to divide by the ratio (1,750,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m073",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A product sells for ₦250 and has a variable cost of ₦150 a unit. Fixed costs are ₦500,000 and the target profit is ₦200,000. How many units must be sold?",
+  "o": [
+   "5,000 units",
+   "2,800 units",
+   "2,000 units",
+   "7,000 units"
+  ],
+  "a": 3,
+  "e": "Units = (fixed costs + target profit) / contribution per unit = (500,000 + 200,000) / 100 = 7,000.",
+  "trap": "Leaving out the target profit (5,000 units), or dividing by the selling price (2,800 units).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m074",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "The selling price of a product is ₦500 and the variable cost is ₦300. The price is cut by 10%, with no change in variable cost. What is the new contribution to sales ratio?",
+  "o": [
+   "33.3%",
+   "30%",
+   "40%",
+   "66.7%"
+  ],
+  "a": 0,
+  "e": "New price = 450, so contribution = 450 - 300 = 150. Ratio = 150 / 450 = 33.3%. The old ratio was 200 / 500 = 40%.",
+  "trap": "Subtracting 10 percentage points from the old ratio (30%) or using the variable cost ratio (66.7%).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m075",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A company sells products X and Y in the ratio 3 units of X to 2 units of Y. X has a contribution of ₦50 a unit and Y ₦75 a unit. Fixed costs are ₦420,000. How many units of Y must be sold to break even?",
+  "o": [
+   "4,200 units",
+   "2,800 units",
+   "7,000 units",
+   "5,600 units"
+  ],
+  "a": 1,
+  "e": "Average contribution per unit = (3 x 50 + 2 x 75) / 5 = 300 / 5 = 60. Total break-even units = 420,000 / 60 = 7,000, of which Y is 2/5 = 2,800 and X is 4,200.",
+  "trap": "Giving total units (7,000), the X units (4,200), or dividing by Y's contribution alone (5,600).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m076",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A company owns premises that it uses for its own business. It could rent them out for ₦600,000 a year. Annual depreciation on the premises is ₦200,000. For a decision on whether to keep using the premises, what is the relevant annual cost?",
+  "o": [
+   "₦200,000",
+   "₦800,000",
+   "₦600,000",
+   "₦0"
+  ],
+  "a": 2,
+  "e": "The relevant cost is the opportunity cost, the rent forgone of 600,000. Depreciation is a non-cash accounting charge and is not relevant.",
+  "trap": "Including depreciation (200,000) or adding it to the rent forgone (800,000).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m077",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "A special order for 1,000 units at ₦300 each is offered. The variable cost is ₦220 a unit. The factory has spare capacity, and fixed overheads are absorbed at ₦100 a unit. What is the effect on profit of accepting the order?",
+  "o": [
+   "Profit decreases by ₦20,000",
+   "Profit increases by ₦80,000",
+   "Profit increases by ₦300,000",
+   "Profit increases by ₦220,000"
+  ],
+  "a": 1,
+  "e": "With spare capacity, the relevant figures are revenue and variable cost: 1,000 x (300 - 220) = 80,000 extra contribution. The absorbed fixed overhead is not an extra cost, so it is ignored.",
+  "trap": "Deducting absorbed fixed overhead (300 - 220 - 100 = a loss of 20 per unit).",
+  "review": true
+ },
+ {
+  "id": "acca-ma-m078",
+  "type": "mcq",
+  "paper": "ma",
+  "topic": "F",
+  "q": "Product Z has revenue of ₦1,200,000, variable costs of ₦700,000, directly attributable fixed costs of ₦300,000 (avoidable if Z is discontinued) and apportioned general fixed costs of ₦350,000 (unavoidable). What would be the effect on company profit of discontinuing Z?",
+  "o": [
+   "Profit would rise by ₦150,000",
+   "Profit would fall by ₦500,000",
+   "Profit would rise by ₦350,000",
+   "Profit would fall by ₦200,000"
+  ],
+  "a": 3,
+  "e": "Z shows a reported loss of 1,200,000 - 700,000 - 300,000 - 350,000 = 150,000, but closing it would lose contribution of 500,000 and save only the avoidable 300,000: a net fall in profit of 200,000.",
+  "trap": "Closing the product because of the reported loss; the unavoidable apportioned costs would remain.",
+  "review": true
+ }
+]

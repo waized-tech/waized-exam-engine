@@ -1,0 +1,1258 @@
+[
+ {
+  "id": "acca-pm-m001",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "A",
+  "q": "A Nigerian cement producer competes by being the lowest-cost supplier in the market. Which approach to performance management is most consistent with this cost leadership strategy?",
+  "o": [
+   "Emphasis on brand-image surveys and premium pricing",
+   "Frequent redesign of products to follow customer fashions",
+   "Tight standard costing, with regular cost variance reports and cost per tonne targets",
+   "Judging success mainly by the number of new products launched"
+  ],
+  "a": 2,
+  "e": "Cost leadership depends on keeping unit costs below those of competitors, so cost standards, cost per unit targets and variance reports are the main controls. Brand, design and innovation measures belong to differentiation strategies.",
+  "trap": "Choosing measures that suit a differentiation strategy instead of a cost leadership one.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m002",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "A",
+  "q": "A private hospital in Abuja differentiates itself on quality of care and charges premium fees. Which pair of KPIs would best monitor this strategy?",
+  "o": [
+   "Patient satisfaction score and rate of hospital-acquired infections",
+   "Lowest cost per bed-day and administration cost as a percentage of revenue",
+   "Number of competing hospitals and the Monetary Policy Rate",
+   "Staff headcount and total salaries paid"
+  ],
+  "a": 0,
+  "e": "A differentiation strategy succeeds if customers see the service as better, so quality and satisfaction measures track it most directly. Cost measures still matter as a constraint but are not the primary indicator of success here.",
+  "trap": "Choosing cost measures, which fit a cost leadership strategy.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m003",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "A",
+  "q": "A group finance director wants a system that gives a summary of internal and external information on screen, with the ability to drill down to detail when a key figure looks unusual. Which type of system is this?",
+  "o": [
+   "Transaction processing system",
+   "Expert system",
+   "Management information system limited to routine fixed-format reports",
+   "Executive information system"
+  ],
+  "a": 3,
+  "e": "An executive information system gives senior managers summarised internal and external data with drill-down. A transaction processing system records day-to-day transactions, a routine MIS produces fixed reports, and an expert system applies rules to advise on a specific problem.",
+  "trap": "Choosing a routine MIS: it does not offer flexible drill-down or external data.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m004",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "A",
+  "q": "In Anthony's hierarchy of planning and control, which of the following is an example of strategic planning?",
+  "o": [
+   "Scheduling next week's production shifts",
+   "Deciding to enter the Ghanaian market with a new product range",
+   "Comparing monthly actual and budgeted travel expenses",
+   "Processing supplier invoices"
+  ],
+  "a": 1,
+  "e": "Strategic planning sets long-term objectives and the resources needed to reach them, such as entering a new market. Comparing actual with budget is management control, and scheduling shifts and processing invoices are operational control tasks.",
+  "trap": "Confusing long-term strategic decisions with routine management or operational control.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m005",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "A",
+  "q": "A company has revenue of N600m, operating profit of N90m and capital employed of N400m. What is its asset turnover?",
+  "o": [
+   "0.67 times",
+   "1.5 times",
+   "6.7 times",
+   "0.15 times"
+  ],
+  "a": 1,
+  "e": "Asset turnover = revenue / capital employed = 600 / 400 = 1.5 times. Together with a profit margin of 15% (90 / 600) this gives ROCE of 22.5% (15% x 1.5).",
+  "trap": "Dividing revenue by profit (6.7 times) or profit by revenue (0.15), instead of revenue by capital employed.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m006",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "A",
+  "q": "A regulator has high power over a listed company but little interest in its day-to-day affairs. Using Mendelow's matrix, how should the company normally treat this stakeholder?",
+  "o": [
+   "Make minimal effort",
+   "Keep informed",
+   "Manage closely as a key player",
+   "Keep satisfied"
+  ],
+  "a": 3,
+  "e": "High power with low interest places the stakeholder in the \"keep satisfied\" group: the company should make sure the stakeholder remains content, but need not engage in detailed communication. Key players have both high power and high interest.",
+  "trap": "Treating every powerful stakeholder as a key player; interest level matters too.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m007",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "A",
+  "q": "A company targets profit of N120m in three years. If it continues present strategies, profit is forecast at N85m. A planned cost-cutting programme is expected to add N10m. What profit gap must new strategies still fill?",
+  "o": [
+   "N25m",
+   "N35m",
+   "N45m",
+   "N10m"
+  ],
+  "a": 0,
+  "e": "Total gap = 120 - 85 = N35m. The cost-cutting programme closes N10m of it, leaving 35 - 10 = N25m to be filled by new strategies.",
+  "trap": "Stopping at the total gap (N35m) and forgetting the planned improvement.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m008",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "A",
+  "q": "Which of the following is a SUPPORT activity in Porter's value chain?",
+  "o": [
+   "Outbound logistics",
+   "Marketing and sales",
+   "Procurement",
+   "Operations"
+  ],
+  "a": 2,
+  "e": "The support activities are firm infrastructure, human resource management, technology development and procurement. Inbound logistics, operations, outbound logistics, marketing and sales, and service are the primary activities.",
+  "trap": "Confusing procurement (buying resources for all activities, a support activity) with inbound logistics (receiving and storing, a primary activity).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m009",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "B",
+  "q": "A cost pool for machine set-ups totals N1,260,000 a year and there are 180 set-ups. Product X needs 45 set-ups a year and 9,000 units of X are made. What set-up cost is charged to each unit of X under ABC?",
+  "o": [
+   "N140",
+   "N7,000",
+   "N315,000",
+   "N35"
+  ],
+  "a": 3,
+  "e": "Cost per set-up = 1,260,000 / 180 = N7,000. Product X takes 45 x 7,000 = N315,000, and spread over 9,000 units this is N35 per unit.",
+  "trap": "Dividing the whole pool by the units of X (N140), or stopping at the cost per set-up or the total for X.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m010",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "B",
+  "q": "Why does activity based costing often give a higher cost per unit for low-volume, complex products than absorption costing based on machine hours?",
+  "o": [
+   "Such products use more support activities per unit, such as set-ups and inspections, than a volume-based rate recognises",
+   "ABC ignores fixed overheads",
+   "ABC shares overheads equally between all products",
+   "ABC charges only direct costs to products"
+  ],
+  "a": 0,
+  "e": "ABC traces overheads to the activities that cause them. Complex low-volume products need many set-ups, movements and inspections per unit, so they absorb more cost than under a volume-based rate, which over-costs high-volume simple products.",
+  "trap": "Thinking that ABC removes fixed costs; it still absorbs all overheads, but on causal drivers.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m011",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "B",
+  "q": "A product sells for N2,400. The company requires a margin of 25% on selling price. The product currently costs N2,050 to make. What is the cost gap under target costing?",
+  "o": [
+   "N130",
+   "N250",
+   "N350",
+   "N600"
+  ],
+  "a": 1,
+  "e": "Target cost = 2,400 x 75% = N1,800. Cost gap = current cost 2,050 - target cost 1,800 = N250 per unit that must be removed.",
+  "trap": "Treating the 25% as a mark-up on cost (target N1,920, gap N130), or using the current profit (N350) or the required profit (N600).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m012",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "B",
+  "q": "A product is expected to sell 200,000 units over its life. Development cost is N40m, marketing is N30m, decommissioning is N10m and production costs are N500 per unit. What is the life-cycle cost per unit?",
+  "o": [
+   "N750",
+   "N850",
+   "N900",
+   "N500"
+  ],
+  "a": 2,
+  "e": "Total non-production lifetime cost = 40m + 30m + 10m = N80m. Spread over 200,000 units this is N400 per unit. Add N500 of production cost to give N900.",
+  "trap": "Leaving out marketing (N750) or decommissioning (N850), or counting only production cost (N500).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m013",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "B",
+  "q": "A product sells for N5,000 and uses materials costing N1,800. It needs 4 minutes on the bottleneck machine. Total factory conversion cost is N30,000 per bottleneck hour. What is the throughput accounting ratio (TPAR)?",
+  "o": [
+   "1.6",
+   "0.625",
+   "2.5",
+   "0.4"
+  ],
+  "a": 0,
+  "e": "Throughput per unit = 5,000 - 1,800 = N3,200. Throughput per bottleneck hour = 3,200 / 4 x 60 = N48,000. TPAR = 48,000 / 30,000 = 1.6. A ratio above 1 means the product earns more throughput than the factory cost of the time it uses.",
+  "trap": "Inverting the ratio (0.625), or using selling price instead of throughput (2.5).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m014",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "B",
+  "q": "Product M sells for N900 and uses materials of N400 and 5 minutes of a bottleneck resource. Product N sells for N700, uses materials of N250 and 3 minutes of the bottleneck. Which statement is correct?",
+  "o": [
+   "M ranks first as it has the higher throughput per unit (N500 against N450)",
+   "M ranks first as it has the higher selling price",
+   "N ranks first as it earns N150 of throughput per bottleneck minute against N100 for M",
+   "The two products rank equally at N100 per bottleneck minute"
+  ],
+  "a": 2,
+  "e": "Throughput per bottleneck minute: M = (900 - 400) / 5 = N100; N = (700 - 250) / 3 = N150. Products are ranked on throughput per unit of the scarce resource, so N comes first.",
+  "trap": "Ranking on throughput or price per unit instead of per unit of the bottleneck.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m015",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "B",
+  "q": "In a plant, 2,000 kg of materials costing N900,000 are put in and 15% of the input weight emerges as waste. Processing costs of N600,000 are shared in proportion to weight. Using material flow cost accounting, what total cost is attributed to the waste?",
+  "o": [
+   "N90,000",
+   "N135,000",
+   "N1,275,000",
+   "N225,000"
+  ],
+  "a": 3,
+  "e": "MFCA treats waste as a product with a cost. The waste carries 15% of the material cost and 15% of the processing cost: 15% x (900,000 + 600,000) = N225,000. The good output carries the other N1,275,000.",
+  "trap": "Counting only material (N135,000) or only processing (N90,000), which understates what the waste really costs.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m016",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "B",
+  "q": "At which stage of a product life cycle is the greatest proportion of the product's total lifetime cost normally committed, even though little cash has yet been spent?",
+  "o": [
+   "Production",
+   "Design and development",
+   "Maturity",
+   "Decline"
+  ],
+  "a": 1,
+  "e": "Design decisions largely fix materials, processes and running costs for the rest of the life. Life-cycle costing therefore stresses cost management at the design stage, where cost can be influenced most cheaply.",
+  "trap": "Looking at when cash is spent (production) rather than when the cost is determined (design).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m017",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "C",
+  "q": "A budget for 10,000 units shows variable costs of N6,000,000 and fixed costs of N2,500,000. Actual output was 11,200 units. What is the flexed budget total cost?",
+  "o": [
+   "N8,500,000",
+   "N6,720,000",
+   "N9,220,000",
+   "N9,520,000"
+  ],
+  "a": 2,
+  "e": "Variable cost per unit = N600. Flexed variable cost = 11,200 x 600 = N6,720,000. Fixed cost stays at N2,500,000. Flexed total = N9,220,000.",
+  "trap": "Flexing the fixed cost as well (N9,520,000), or omitting fixed cost (N6,720,000).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m018",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "C",
+  "q": "A company bought 9,000 kg of material for N10,620,000 and used 8,000 kg in production. The standard price is N1,150 per kg. What is the material price variance?",
+  "o": [
+   "N270,000 adverse",
+   "N240,000 adverse",
+   "N270,000 favourable",
+   "N30,000 adverse"
+  ],
+  "a": 0,
+  "e": "Actual price = 10,620,000 / 9,000 = N1,180 per kg. Price variance is normally calculated on the quantity purchased: 9,000 x 1,150 = 10,350,000 against actual 10,620,000 = N270,000 adverse.",
+  "trap": "Using the quantity used (N240,000) instead of the quantity purchased.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m019",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "C",
+  "q": "The standard labour time is 4 hours per unit at N900 per hour. In a month 2,500 units were made using 10,400 hours, paid at a total of N9,620,000. What is the labour efficiency variance?",
+  "o": [
+   "N360,000 favourable",
+   "N260,000 adverse",
+   "N620,000 adverse",
+   "N360,000 adverse"
+  ],
+  "a": 3,
+  "e": "Standard hours for 2,500 units = 10,000. Efficiency variance = (10,000 - 10,400) x N900 = N360,000 adverse. (The rate variance is 10,400 x 900 = 9,360,000 against 9,620,000 = N260,000 adverse.)",
+  "trap": "Mixing up the rate (N260,000) and efficiency variances, or adding them (N620,000).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m020",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "C",
+  "q": "A company uses marginal costing. Budgeted sales were 5,000 units and actual sales 5,400 units. Standard selling price is N2,000, standard variable cost N1,200 and standard absorption profit N500 per unit. What is the sales volume contribution variance?",
+  "o": [
+   "N200,000 favourable",
+   "N320,000 favourable",
+   "N320,000 adverse",
+   "N4,320,000 favourable"
+  ],
+  "a": 1,
+  "e": "Standard contribution = 2,000 - 1,200 = N800 per unit. Extra units = 5,400 - 5,000 = 400. Variance = 400 x 800 = N320,000 favourable.",
+  "trap": "Using the absorption profit per unit (N200,000), which is the figure for absorption costing, or using actual sales units (N4,320,000).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m021",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "C",
+  "q": "Standard mix per batch is 3 kg of X at N200 per kg and 2 kg of Y at N300 per kg. In a period, 3,300 kg of X and 1,700 kg of Y were used. What is the material mix variance?",
+  "o": [
+   "N30,000 adverse",
+   "N90,000 favourable",
+   "N30,000 favourable",
+   "N60,000 adverse"
+  ],
+  "a": 2,
+  "e": "Total input is 5,000 kg. In the standard 3:2 mix this would be 3,000 kg X and 2,000 kg Y. Mix variance = (3,000 - 3,300) x 200 + (2,000 - 1,700) x 300 = -60,000 + 90,000 = N30,000 favourable: the actual mix was cheaper.",
+  "trap": "Giving only one of the two material variances (N60,000 adverse for X, N90,000 favourable for Y).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m022",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "C",
+  "q": "A process has a standard input of 5 kg (3 kg X at N200 and 2 kg Y at N300) to make 4 kg of output. In a period 5,000 kg of input produced 3,800 kg of output. What is the material yield variance?",
+  "o": [
+   "N60,000 adverse",
+   "N48,000 adverse",
+   "N60,000 favourable",
+   "N30,000 adverse"
+  ],
+  "a": 0,
+  "e": "Standard cost of one kg of output = (3 x 200 + 2 x 300) / 4 = 1,200 / 4 = N300. Standard output from 5,000 kg of input is 4,000 kg, so the shortfall is 200 kg. Yield variance = 200 x 300 = N60,000 adverse.",
+  "trap": "Valuing the lost output at the standard cost per kg of input (N240), giving N48,000.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m023",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "C",
+  "q": "The standard material price is N500 per kg. Because of a market-wide price rise, the realistic price at the time of purchase was N540 per kg. The firm bought and used 6,000 kg at N560 per kg. What is the operational price variance?",
+  "o": [
+   "N240,000 adverse",
+   "N360,000 adverse",
+   "N120,000 favourable",
+   "N120,000 adverse"
+  ],
+  "a": 3,
+  "e": "Planning variance = (500 - 540) x 6,000 = N240,000 adverse (a change in the market, not managers). Operational variance = (540 - 560) x 6,000 = N120,000 adverse. Together they give the traditional total of N360,000 adverse.",
+  "trap": "Quoting the traditional total (N360,000) or the planning element (N240,000).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m024",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "C",
+  "q": "A sales manager who helps to set her own budget deliberately understates expected sales so that targets are easy to beat. This behaviour is best described as:",
+  "o": [
+   "Zero-based budgeting",
+   "Budgetary slack",
+   "Incremental budgeting",
+   "A rolling budget"
+  ],
+  "a": 1,
+  "e": "Budgetary slack is the deliberate overstatement of costs or understatement of revenue in a budget, so that targets are easier to achieve. It is a recognised risk of participative budgeting.",
+  "trap": "Mixing up behaviour (slack) with budgeting methods such as zero-based or incremental.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m025",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "C",
+  "q": "Budgeted profit is N12,000,000. Variances were: sales price N450,000 adverse; sales volume N600,000 favourable; material price N200,000 adverse; material usage N150,000 favourable; labour efficiency N120,000 adverse; fixed overhead N80,000 adverse. What was actual profit?",
+  "o": [
+   "N11,900,000",
+   "N12,100,000",
+   "N13,600,000",
+   "N10,400,000"
+  ],
+  "a": 0,
+  "e": "Favourable variances total 600,000 + 150,000 = 750,000 and adverse variances total 450,000 + 200,000 + 120,000 + 80,000 = 850,000. Net N100,000 adverse, so actual profit = 12,000,000 - 100,000 = N11,900,000.",
+  "trap": "Reversing the sign of the net variance (N12,100,000) or adding all the variances regardless of direction.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m026",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "C",
+  "q": "A favourable material price variance occurs together with adverse material usage and adverse labour efficiency variances. Which is the most likely explanation?",
+  "o": [
+   "A higher grade of material was bought",
+   "The workforce was over-trained",
+   "Cheaper, lower-quality material was bought, causing more waste and slower working",
+   "The standard time allowed was too tight, but material standards were correct"
+  ],
+  "a": 2,
+  "e": "Variances are often interrelated. Cheap, poor-quality material gives a favourable price variance but can cause more scrap (adverse usage) and extra handling and rework (adverse efficiency), so the saving may be outweighed by the extra costs.",
+  "trap": "Looking at each variance in isolation, instead of asking whether one decision caused several.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m027",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "D",
+  "q": "A firm is pricing a special order that needs 1,500 kg of Material K. It holds 2,000 kg bought at N800 per kg. K is used regularly in other production, its current replacement cost is N950 per kg and its resale value is N700 per kg. What is the relevant cost of the material for the order?",
+  "o": [
+   "N1,200,000",
+   "N1,050,000",
+   "N1,900,000",
+   "N1,425,000"
+  ],
+  "a": 3,
+  "e": "Because K is in regular use, using it for the order means it must be replaced, so the relevant cost is the replacement cost: 1,500 x 950 = N1,425,000. The historic cost of N800 is sunk, and resale value applies only if the material has no other use.",
+  "trap": "Using the historic cost (N1,200,000) or resale value (N1,050,000).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m028",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "D",
+  "q": "Product A has a contribution of N3,000 per unit and uses 4 machine hours. Product B has a contribution of N2,400 per unit and uses 2 machine hours. Maximum demand is 300 units of A and 400 of B. Only 1,400 machine hours are available. What is the maximum contribution?",
+  "o": [
+   "N1,410,000",
+   "N1,140,000",
+   "N1,860,000",
+   "N960,000"
+  ],
+  "a": 0,
+  "e": "Contribution per machine hour: A = 750, B = 1,200, so B is made first: 400 units use 800 hours, leaving 600 hours for 150 units of A. Contribution = 400 x 2,400 + 150 x 3,000 = 960,000 + 450,000 = N1,410,000.",
+  "trap": "Ranking by contribution per unit (A first) gives N1,140,000; ignoring the hours limit gives N1,860,000.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m029",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "D",
+  "q": "A firm makes products X and Y with contributions of N30,000 and N20,000 per unit. Labour constraint: x + y <= 80. Machine constraint: 2x + y <= 120. Neither x nor y can be negative. What is the maximum contribution?",
+  "o": [
+   "N1,800,000",
+   "N1,600,000",
+   "N2,000,000",
+   "N2,400,000"
+  ],
+  "a": 2,
+  "e": "The corner points of the feasible region are (0,0), (60,0), (40,40) and (0,80). Contribution is 1,800,000 at (60,0), 2,000,000 at (40,40) and 1,600,000 at (0,80). The maximum is N2,000,000 where both constraints bind (x = 40, y = 40).",
+  "trap": "Picking one axis point: (80,0) would give N2,400,000 but breaks the machine limit.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m030",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "D",
+  "q": "A firm sells products A and B in the constant ratio 3 : 2. Contribution is N1,800 per unit of A and N3,000 per unit of B. Fixed costs are N13,680,000. How many units of A must be sold to break even?",
+  "o": [
+   "2,400",
+   "3,600",
+   "6,000",
+   "7,600"
+  ],
+  "a": 1,
+  "e": "Average contribution per unit of the mix = (3 x 1,800 + 2 x 3,000) / 5 = N2,280. Break-even total = 13,680,000 / 2,280 = 6,000 units. Product A is 3/5 of these: 3,600 units.",
+  "trap": "Stopping at total units (6,000), or taking the B share (2,400).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m031",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "D",
+  "q": "A product sells for N5,000 with variable cost of N3,000 per unit. Fixed costs are N6,000,000 and budgeted sales are 4,000 units. What is the margin of safety as a percentage of budgeted sales?",
+  "o": [
+   "25.0%",
+   "33.3%",
+   "75.0%",
+   "40.0%"
+  ],
+  "a": 0,
+  "e": "Break-even = 6,000,000 / 2,000 = 3,000 units. Margin of safety = (4,000 - 3,000) / 4,000 = 25%.",
+  "trap": "Dividing by break-even units gives 33.3%; 75% is break-even as a share of budget; 40% is the contribution to sales ratio.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m032",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "D",
+  "q": "Demand is linear. At N12,000 per unit, 2,000 units can be sold, and every N2 reduction in price adds one unit of demand. Marginal cost is N4,000 per unit. What is the profit-maximising price?",
+  "o": [
+   "N4,000",
+   "N6,000",
+   "N10,000",
+   "N12,000"
+  ],
+  "a": 2,
+  "e": "The demand equation is P = a - bQ with b = 2, and a = 12,000 + 2 x 2,000 = 16,000. Marginal revenue = 16,000 - 4Q. Setting MR = MC: 16,000 - 4Q = 4,000, so Q = 3,000 and P = 16,000 - 2 x 3,000 = N10,000.",
+  "trap": "Setting price equal to marginal cost, or using the current price as the intercept (which gives N6,000).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m033",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "D",
+  "q": "A project has three possible outcomes: profit of N8m (probability 0.3), profit of N5m (probability 0.5) and a loss of N2m (probability 0.2). What is the expected value?",
+  "o": [
+   "N3.67m",
+   "N4.9m",
+   "N5.0m",
+   "N4.5m"
+  ],
+  "a": 3,
+  "e": "EV = 0.3 x 8 + 0.5 x 5 + 0.2 x (-2) = 2.4 + 2.5 - 0.4 = N4.5m.",
+  "trap": "Taking a simple average (N3.67m), omitting the loss (N4.9m) or choosing the most likely outcome (N5.0m).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m034",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "D",
+  "q": "A project has an NPV of N18m. The present value of its sales revenue is N150m and the present value of its material costs is N40m. By what percentage could sales revenue fall, all else equal, before the NPV becomes zero?",
+  "o": [
+   "9.5%",
+   "12.0%",
+   "16.4%",
+   "45.0%"
+  ],
+  "a": 1,
+  "e": "Sensitivity = NPV / PV of the variable being tested = 18 / 150 = 12%. A fall of 12% in the PV of sales would remove the whole NPV.",
+  "trap": "Using the wrong base: materials (45%), revenue less materials (16.4%) or revenue plus materials (9.5%).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m035",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "D",
+  "q": "Strategy X yields N100m in good conditions and N20m in poor conditions. Strategy Y yields N70m in good conditions and N50m in poor conditions. The probability of good conditions is 0.4. What is the maximum a firm should pay for perfect information?",
+  "o": [
+   "N12m",
+   "N18m",
+   "N70m",
+   "N6m"
+  ],
+  "a": 0,
+  "e": "EV of X = 0.4 x 100 + 0.6 x 20 = 52; EV of Y = 0.4 x 70 + 0.6 x 50 = 58, so Y is chosen without information. With perfect information the firm picks X when conditions are good and Y when poor: 0.4 x 100 + 0.6 x 50 = 70. Value of perfect information = 70 - 58 = N12m.",
+  "trap": "Comparing against the EV of the other strategy (N18m) or quoting the EV with perfect information (N70m).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m036",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "E",
+  "q": "A division has capital employed of N200m and operating profit of N40m (ROI 20%). The group cost of capital is 12%. The division can invest N50m in a project earning N8m a year. What is the effect of accepting the project on the division's residual income?",
+  "o": [
+   "A decrease of N2m",
+   "An increase of N2m",
+   "An increase of N8m",
+   "An increase of N6m"
+  ],
+  "a": 1,
+  "e": "Capital charge on the new investment = 50 x 12% = N6m. Residual income changes by 8 - 6 = +N2m, so the project adds value. ROI would fall from 20% to 19.2% (48 / 250), which is why an ROI-driven manager might reject it.",
+  "trap": "Ignoring the capital charge (N8m) or quoting only the charge (N6m).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m037",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "E",
+  "q": "A division has operating profit of N36m, non-current assets of N200m, current assets of N80m and current liabilities of N40m. What is its ROI based on capital employed (total assets less current liabilities)?",
+  "o": [
+   "12.9%",
+   "18.0%",
+   "15.0%",
+   "45.0%"
+  ],
+  "a": 2,
+  "e": "Capital employed = 200 + 80 - 40 = N240m. ROI = 36 / 240 = 15.0%.",
+  "trap": "Forgetting to deduct current liabilities (12.9%), or using only non-current assets (18%) or current assets (45%).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m038",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "E",
+  "q": "Division S is at full capacity, selling externally at N1,000 per unit. Its variable cost is N640 per unit, including N40 of delivery and packing that is not incurred on internal transfers. What is the minimum transfer price it should accept for transfers to Division T?",
+  "o": [
+   "N600",
+   "N640",
+   "N1,000",
+   "N960"
+  ],
+  "a": 3,
+  "e": "Minimum transfer price = marginal cost of an internal unit + opportunity cost. Marginal cost = 640 - 40 = N600. Lost contribution on an external sale = 1,000 - 640 = N360. Minimum = 600 + 360 = N960 (or market price less the saved selling cost: 1,000 - 40).",
+  "trap": "Using the full market price (N1,000), which ignores the saved N40, or marginal cost alone (N600 or N640).",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m039",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "E",
+  "q": "Division S has spare capacity and a variable cost of N600 per unit. Division T can buy the same item from outside at N1,100 per unit. From the viewpoint of the group, what is the effect of T buying from S?",
+  "o": [
+   "The group is better off by N500 per unit",
+   "The group is better off by N1,100 per unit",
+   "The group is better off by N600 per unit",
+   "There is no effect, as internal transfers cancel on consolidation"
+  ],
+  "a": 0,
+  "e": "The group gives up S's variable cost of N600 instead of paying N1,100 outside, so it gains 1,100 - 600 = N500 per unit, whatever transfer price is set between the divisions. The transfer price only decides how that gain is shared.",
+  "trap": "Believing the transfer price changes group profit: it moves profit between divisions, but the group gain comes from the resources saved.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m040",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "E",
+  "q": "Staff training hours per employee and staff turnover would normally be classified in which perspective of the balanced scorecard?",
+  "o": [
+   "Internal business process",
+   "Learning and growth",
+   "Customer",
+   "Financial"
+  ],
+  "a": 1,
+  "e": "The learning and growth perspective covers people, skills, systems and culture, which are the source of future capability. Training and turnover are standard measures there.",
+  "trap": "Choosing internal process, which covers how efficiently and how well operations run.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m041",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "E",
+  "q": "In the Fitzgerald and Moon building block model, which of the following is a RESULT dimension (rather than a determinant)?",
+  "o": [
+   "Quality of service",
+   "Flexibility",
+   "Competitiveness",
+   "Innovation"
+  ],
+  "a": 2,
+  "e": "The results dimensions are competitiveness and financial performance. The determinants (the things that drive the results) are quality of service, flexibility, resource utilisation and innovation.",
+  "trap": "Treating determinants such as quality or flexibility as results.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m042",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "E",
+  "q": "A clinic treated 4,800 patients using 1,920 nursing hours last year and 5,400 patients using 1,800 nursing hours this year. By what percentage did efficiency, measured as patients treated per nursing hour, improve?",
+  "o": [
+   "12.5%",
+   "6.25%",
+   "16.7%",
+   "20.0%"
+  ],
+  "a": 3,
+  "e": "Last year 4,800 / 1,920 = 2.5 patients per hour. This year 5,400 / 1,800 = 3.0. Improvement = 0.5 / 2.5 = 20%. Efficiency relates output to input, so both must be considered.",
+  "trap": "Looking at only one side: patients up 12.5% or hours down 6.25%.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m043",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "E",
+  "q": "A Nigerian bank studies how a leading airline handles customer complaints so that it can improve its own complaints process. This is best described as:",
+  "o": [
+   "Functional (generic) benchmarking",
+   "Internal benchmarking",
+   "Competitive benchmarking",
+   "Comparison with last year's results"
+  ],
+  "a": 0,
+  "e": "Functional or generic benchmarking compares a process with the best performer of that process, even in a different industry. Competitive benchmarking compares with direct competitors and internal benchmarking compares units of the same organisation.",
+  "trap": "Assuming benchmarking must be against direct competitors.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m044",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "F",
+  "q": "A retailer analyses card payments from its stores as they happen so that it can detect fraud within seconds. Which characteristic of big data is most prominent in this use?",
+  "o": [
+   "Volume",
+   "Velocity",
+   "Veracity",
+   "Variety"
+  ],
+  "a": 1,
+  "e": "Velocity is the speed at which data is generated and must be processed. Analysing transactions as they occur is a real-time (high velocity) use. Volume is the amount, variety the range of formats, and veracity the reliability of the data.",
+  "trap": "Choosing volume: the amount is not the point of the scenario, the speed is.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m045",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "F",
+  "q": "A bank combines past loan repayment histories with economic indicators to estimate which borrowers are most likely to default next year. This is an example of:",
+  "o": [
+   "Descriptive analytics",
+   "Diagnostic analytics",
+   "Prescriptive analytics",
+   "Predictive analytics"
+  ],
+  "a": 3,
+  "e": "Predictive analytics uses historic data and models to forecast what is likely to happen. Descriptive analytics summarises what happened, diagnostic explains why, and prescriptive recommends what action to take.",
+  "trap": "Choosing descriptive, which only summarises past results.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m046",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "F",
+  "q": "A dashboard shows red if actual cost exceeds budget by more than 10%, amber if it exceeds it by more than 5% up to 10%, and green otherwise. A region has a budgeted cost of N5.0m and an actual cost of N5.46m. What colour is shown?",
+  "o": [
+   "Green",
+   "Red",
+   "Amber",
+   "Cannot be determined without the prior-year cost"
+  ],
+  "a": 2,
+  "e": "Adverse variance = 5.46 - 5.00 = N0.46m, which is 0.46 / 5.0 = 9.2% of budget. This is above 5% but not above 10%, so the region is amber.",
+  "trap": "Comparing the N0.46m with the 10% threshold in the wrong way, or measuring against actual cost.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m047",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "F",
+  "q": "A firm emitted 3,600 tonnes of CO2 equivalent and had revenue of N4,500m. What is its emissions intensity per N1m of revenue?",
+  "o": [
+   "0.8 tonnes",
+   "1.25 tonnes",
+   "0.08 tonnes",
+   "8.0 tonnes"
+  ],
+  "a": 0,
+  "e": "Emissions intensity = emissions / revenue = 3,600 / 4,500 = 0.8 tonnes per N1m of revenue. Intensity measures allow comparison as the business grows.",
+  "trap": "Inverting the ratio (1.25) or slipping a decimal place.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m048",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "F",
+  "q": "A divisional accountant is told by their manager to postpone recording N15m of expenses until next month so that a bonus target is met. Which fundamental ethical principle is most directly threatened if the accountant complies?",
+  "o": [
+   "Confidentiality",
+   "Integrity",
+   "Professional competence and due care",
+   "Environmental stewardship"
+  ],
+  "a": 1,
+  "e": "Integrity means being straightforward and honest. Deliberately misstating when costs are recorded to hit a bonus target is dishonest reporting, and the accountant should refuse and escalate if necessary.",
+  "trap": "Choosing competence and due care: the issue is honesty, not lack of skill.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m049",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "F",
+  "q": "A telecom company uses subscribers' location data, collected for network planning, to sell targeted adverts without telling customers. Which concern is most directly raised?",
+  "o": [
+   "Veracity of the data",
+   "Excess storage cost",
+   "Lack of timeliness",
+   "Privacy and consent in the use of personal data"
+  ],
+  "a": 3,
+  "e": "Personal data should be used for the purpose for which it was collected, with consent and proper safeguards. Using it for a new purpose without informing customers raises privacy, legal and reputational issues.",
+  "trap": "Treating this as a data-quality problem when the question is about permitted use.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-m050",
+  "type": "mcq",
+  "paper": "pm",
+  "topic": "F",
+  "q": "The main purpose of an exception report is to:",
+  "o": [
+   "List every transaction for the period",
+   "Replace the budget",
+   "Draw management attention to items that deviate from a set tolerance",
+   "Show only favourable results"
+  ],
+  "a": 2,
+  "e": "Exception reporting filters information so managers see only items outside agreed limits, which supports management by exception and avoids information overload.",
+  "trap": "Thinking a fuller report is always better; exception reports are selective by design.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-w001",
+  "type": "written",
+  "paper": "pm",
+  "topic": "C",
+  "title": "Kaduna Feed Mills: sales, mix, yield, planning and operational variances",
+  "marks": 30,
+  "q": "Kaduna Feed Mills Ltd makes a poultry feed concentrate from three ingredients. It plans production in batches of 1,000 kg of input. The standard for one batch is:\n\nMaize 600 kg at ₦275 per kg\nSoya meal 300 kg at ₦500 per kg\nFish meal 100 kg at ₦900 per kg\nTotal standard input cost ₦405,000. Standard loss is 10% of input, so standard output is 900 kg per batch (a standard material cost of ₦450 per kg of output).\n\nOther standards: conversion costs (labour and overhead) ₦90 per kg of output; selling price ₦620 per kg. The budget for the month was output and sales of 100,000 kg. The company uses standard absorption costing. There were no opening or closing inventories of materials or finished goods, and all materials bought in the month were used.\n\nActual results for the month:\nOutput and sales: 105,300 kg, sold at an average price of ₦612 per kg.\nMaterials bought and used: maize 74,000 kg at ₦308 per kg; soya meal 34,000 kg at ₦495 per kg; fish meal 12,000 kg at ₦950 per kg.\nActual conversion costs: ₦9,720,000.\n\nAfter the standards were set, the market price of maize rose to ₦300 per kg and that of fish meal to ₦940 per kg because of naira depreciation (fish meal is partly imported). The price of soya meal did not change. Management accepts that these revised prices were the realistic (ex post) prices for the month.\n\nRequired:\n(a) Calculate the sales price variance and the sales volume profit variance. (3 marks)\n(b) Calculate the total material mix variance and the total material yield variance, using the original standard prices. (7 marks)\n(c) Calculate the material price planning variance and the material price operational variance for each material, and show that together they equal the total material price variance. (8 marks)\n(d) Prepare a statement that reconciles budgeted profit to actual profit. (4 marks)\n(e) Discuss the results, including the relationship between the mix and yield variances, the usefulness of planning and operational variances, and the sales variances. (8 marks)",
+  "guide": [
+   {
+    "p": "Standard profit ₦80 per kg (620 - 450 - 90); sales volume variance 5,300 kg x 80 = ₦424,000 favourable",
+    "m": 2
+   },
+   {
+    "p": "Sales price variance (620 - 612) x 105,300 = ₦842,400 adverse",
+    "m": 1
+   },
+   {
+    "p": "Standard cost per kg of input ₦405 and per kg of output ₦450; actual input at standard prices ₦48,150,000",
+    "m": 1
+   },
+   {
+    "p": "Mix variance: 120,000 kg actual input at standard mix and average cost ₦405 = 48,600,000 less 48,150,000 = ₦450,000 favourable (or by material: maize 550,000 A, soya 1,000,000 F)",
+    "m": 2
+   },
+   {
+    "p": "Standard output from actual input 108,000 kg against actual 105,300 kg: shortfall 2,700 kg x ₦450 = ₦1,215,000 adverse yield variance",
+    "m": 3
+   },
+   {
+    "p": "Total usage variance ₦765,000 adverse (mix F less yield A), cross-checked to standard cost of actual output 47,385,000",
+    "m": 1
+   },
+   {
+    "p": "Actual input at revised prices ₦50,480,000; actual cost ₦51,022,000",
+    "m": 1
+   },
+   {
+    "p": "Planning variances: maize 74,000 x 25 = ₦1,850,000 A; fish meal 12,000 x 40 = ₦480,000 A; soya nil; total ₦2,330,000 adverse",
+    "m": 3
+   },
+   {
+    "p": "Operational variances: maize 74,000 x 8 = ₦592,000 A; soya 34,000 x 5 = ₦170,000 F; fish meal 12,000 x 10 = ₦120,000 A; total ₦542,000 adverse",
+    "m": 3
+   },
+   {
+    "p": "Check: planning 2,330,000 + operational 542,000 = total material price variance ₦2,872,000 adverse",
+    "m": 1
+   },
+   {
+    "p": "Reconciliation layout: budgeted profit 100,000 x 80 = ₦8,000,000, then sales and cost variances shown with F and A",
+    "m": 2
+   },
+   {
+    "p": "Conversion cost variance 9,720,000 against 105,300 x 90 = 9,477,000 = ₦243,000 adverse; actual profit ₦3,701,600 (agrees to 64,443,600 - 51,022,000 - 9,720,000)",
+    "m": 2
+   },
+   {
+    "p": "Mix variance favourable but yield variance adverse: the cheaper mix (more maize, less soya) probably reduced yield; the two should be assessed together",
+    "m": 2
+   },
+   {
+    "p": "Net usage variance ₦765,000 adverse, so the mix change was not cost-effective; investigate quality and process losses before repeating it",
+    "m": 1
+   },
+   {
+    "p": "Planning variance ₦2.33m is mostly due to market and exchange rate changes, so is largely uncontrollable; the standards should be revised and managers should not be blamed",
+    "m": 2
+   },
+   {
+    "p": "Operational variance shows maize bought above the realistic price (purchasing performance) partly offset by favourable soya price; useful to judge managers fairly, but needs reliable ex post prices",
+    "m": 1
+   },
+   {
+    "p": "Sales: price cut cost ₦842,400 for extra volume worth ₦424,000, net ₦418,400 adverse, so the discounting did not pay; check whether the volume could have been won otherwise",
+    "m": 2
+   }
+  ],
+  "trap": "Using the traditional price variance only, which blames managers for the market price changes in the planning variance.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-w002",
+  "type": "written",
+  "paper": "pm",
+  "topic": "E",
+  "title": "Harmattan Beverages: divisional performance and transfer pricing",
+  "marks": 30,
+  "q": "Harmattan Beverages Group has two divisions. Each divisional manager receives a bonus based on divisional return on investment (ROI). The group cost of capital is 12% a year.\n\nBottles Division: operating profit ₦48m; capital employed ₦300m.\nDrinks Division: operating profit ₦66m; capital employed ₦440m.\n\nInvestment proposal: Drinks Division can invest ₦60m in a new filling line that would add ₦8.4m a year to its operating profit. Capital employed would rise by ₦60m.\n\nTransfer pricing: Bottles Division makes plastic bottles and has capacity for 500,000 bottles a year. The variable cost is ₦50 per bottle, of which ₦4 is delivery and packing that is not incurred on internal transfers. Bottles Division sells externally at ₦80 per bottle. Drinks Division needs 200,000 bottles a year. It can buy equivalent bottles from an outside supplier at ₦76 delivered. Fixed costs are not affected by transfers.\n\nConsider two situations:\nSituation 1: Bottles Division can sell only 300,000 bottles a year externally at ₦80.\nSituation 2: Bottles Division can sell 400,000 bottles a year externally at ₦80.\n\nRequired:\n(a) Calculate the ROI and the residual income (RI) of each division. (5 marks)\n(b) Calculate the effect of the Drinks Division investment on the division's ROI and RI. Explain how the divisional manager is likely to respond and whether the group's interests are served. (6 marks)\n(c) For each situation, calculate the minimum transfer price(s) Bottles Division should accept, the maximum price Drinks Division would pay, and the annual gain to the group from transferring internally rather than buying outside. (9 marks)\n(d) Evaluate the use of ROI and RI to appraise the divisions, and discuss the behavioural and external issues that arise from the transfer pricing arrangements. (10 marks)",
+  "guide": [
+   {
+    "p": "ROI: Bottles 48 / 300 = 16.0%; Drinks 66 / 440 = 15.0%",
+    "m": 2
+   },
+   {
+    "p": "RI: Bottles 48 - (300 x 12%) = ₦12.0m; Drinks 66 - (440 x 12%) = ₦13.2m",
+    "m": 2
+   },
+   {
+    "p": "Comment: Bottles has the higher ROI but Drinks the higher RI because it is larger; the measures can rank divisions differently",
+    "m": 1
+   },
+   {
+    "p": "Drinks ROI after investment (66 + 8.4) / (440 + 60) = 14.88%, down from 15.0%, so an ROI-driven manager would reject it",
+    "m": 2
+   },
+   {
+    "p": "RI effect: 8.4 - (60 x 12%) = +₦1.2m, taking RI to ₦14.4m; the project earns 14% which is above the 12% cost of capital",
+    "m": 2
+   },
+   {
+    "p": "Conclusion: the group should accept; ROI creates goal incongruence and under-investment, whereas RI supports the right decision",
+    "m": 2
+   },
+   {
+    "p": "Situation 1: spare capacity of 200,000, so minimum transfer price is marginal cost of an internal unit 50 - 4 = ₦46 (no opportunity cost)",
+    "m": 2
+   },
+   {
+    "p": "Maximum price Drinks would pay is the outside price ₦76; negotiating range 46 to 76; group gain (76 - 46) x 200,000 = ₦6.0m",
+    "m": 2
+   },
+   {
+    "p": "Situation 2: only 100,000 bottles spare; minimum price ₦46 for these; for the other 100,000 minimum = 46 + lost external contribution (80 - 50 = 30) = ₦76",
+    "m": 3
+   },
+   {
+    "p": "Group gain: first 100,000 x (76 - 46) = ₦3.0m; second 100,000 gain nil (76 - 76), so indifferent; total group gain ₦3.0m",
+    "m": 2
+   },
+   {
+    "p": "ROI weaknesses: rejects projects above the cost of capital but below current ROI; old depreciated assets flatter ROI; encourages short-termism",
+    "m": 2
+   },
+   {
+    "p": "RI strengths and limits: aligns with shareholder wealth, but is an absolute figure favouring large divisions, depends on the chosen cost of capital and on asset and profit definitions",
+    "m": 2
+   },
+   {
+    "p": "Transfer price at market price ₦80 would be refused by Drinks (outside price is ₦76); autonomy versus goal congruence; negotiation or intervention by head office",
+    "m": 2
+   },
+   {
+    "p": "Transfer prices move profit between divisions; a variable-cost price gives the supplier no profit, so consider dual pricing or two-part tariffs and assess managers on controllable profit",
+    "m": 2
+   },
+   {
+    "p": "External factors: exchange rates and inflation (imported resin, historic-cost assets), tax and regulation, and different local conditions affect comparability of divisions",
+    "m": 2
+   }
+  ],
+  "trap": "Setting the minimum transfer price at the full market price even when there is spare capacity, ignoring the saved selling costs.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-w003",
+  "type": "written",
+  "paper": "pm",
+  "topic": "B",
+  "title": "Eko Precision Tools: activity based costing and absorption costing",
+  "marks": 20,
+  "q": "Eko Precision Tools Ltd makes three products, A, B and C, in one factory in Lagos. Overheads of ₦15,600,000 a year are currently absorbed into products on a machine-hour basis. A consultant has analysed the overheads into four cost pools for an ABC system:\n\nMachine set-ups: ₦3,000,000; cost driver: number of set-ups\nMaterial handling: ₦3,600,000; cost driver: number of material movements\nQuality inspection: ₦2,760,000; cost driver: number of inspections\nMachine running: ₦6,240,000; cost driver: machine hours\n\nData for the year:\n                                        A        B        C\nUnits produced and sold              12,000    6,000    2,000\nMachine hours per unit                  2        3        5\nSet-ups                                10       20       30\nMaterial movements                     60       80      100\nInspections                            20       40       60\nDirect materials and labour per unit (₦) 1,800  2,600   3,400\nSelling price per unit (₦)          2,600    3,700    5,200\n\nRequired:\n(a) Calculate the overhead cost per unit and the profit per unit of each product using the current machine-hour absorption method. (4 marks)\n(b) Calculate the cost driver rates and the overhead cost per unit of each product using ABC. (6 marks)\n(c) Calculate the profit per unit of each product under ABC and compare the results with those in (a). (4 marks)\n(d) Discuss why the two methods give different results, what management might do with the ABC information, and the limitations of ABC. (6 marks)",
+  "guide": [
+   {
+    "p": "Absorption rate 15,600,000 / 52,000 machine hours = ₦300 per hour",
+    "m": 1
+   },
+   {
+    "p": "Overhead per unit under absorption: A ₦600, B ₦900, C ₦1,500",
+    "m": 1
+   },
+   {
+    "p": "Profit per unit under absorption: A ₦200, B ₦200, C ₦300; total profit ₦4,200,000",
+    "m": 2
+   },
+   {
+    "p": "Cost driver rates: set-up ₦50,000; movement ₦15,000; inspection ₦23,000; machine hour ₦120",
+    "m": 2
+   },
+   {
+    "p": "Total overhead by product: A ₦4,740,000; B ₦5,280,000; C ₦5,580,000 (sums to ₦15,600,000)",
+    "m": 2
+   },
+   {
+    "p": "ABC overhead per unit: A ₦395; B ₦880; C ₦2,790",
+    "m": 2
+   },
+   {
+    "p": "Profit per unit under ABC: A ₦405; B ₦220; C loss of ₦990",
+    "m": 2
+   },
+   {
+    "p": "Total profit is unchanged at ₦4,200,000: ABC changes only how overhead is shared between products",
+    "m": 1
+   },
+   {
+    "p": "Comparison: C is under-costed by ₦1,290 per unit and A over-costed by ₦205 under absorption; C turns from profitable to loss-making",
+    "m": 1
+   },
+   {
+    "p": "Reason for the difference: C is low volume and complex, using many set-ups, movements and inspections, but machine hours do not reflect this",
+    "m": 2
+   },
+   {
+    "p": "Uses: review the price of C (ABC full cost ₦6,190 against price ₦5,200, a shortfall of ₦990), redesign or simplify C, reduce activities, but consider long-run effects before dropping a product",
+    "m": 2
+   },
+   {
+    "p": "Limitations: cost and time to introduce, choosing cost drivers is subjective, some costs (facility-sustaining) still need arbitrary sharing, and costs fall only if activities are actually reduced",
+    "m": 2
+   }
+  ],
+  "trap": "Quoting ABC unit overheads without checking that they sum to the total overhead absorbed.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-w004",
+  "type": "written",
+  "paper": "pm",
+  "topic": "D",
+  "title": "Bola Furnishings: limiting factor and relevant costs",
+  "marks": 20,
+  "q": "Bola Furnishings Ltd makes chairs, tables and wardrobes in Ibadan. Skilled labour is scarce: only 3,800 skilled hours are available each month. Skilled labour is paid ₦2,500 per hour worked and is a variable cost. Monthly fixed costs are ₦9,000,000.\n\nPer unit:                     Chair     Table    Wardrobe\nSelling price (₦)          30,000    50,000    90,000\nMaterials (₦)               9,000    16,000    30,000\nSkilled hours                    3         5         8\nOther variable costs (₦)    1,500     2,500     5,000\nMaximum monthly demand (units)  600       300       250\n\n(a) Calculate the contribution per unit and per skilled hour of each product, determine the production plan that maximises monthly profit, and calculate that profit. (8 marks)\n\nA hotel group has offered ₦46,000 each for a one-off order of 30 extra tables, to be made in the same month with the same materials and labour as above. Further information:\n- The design work for the order, costing ₦250,000, has already been completed and paid for.\n- Fixed overhead of ₦6,000 per table is included in the company's normal absorption costing.\n- A supervisor will be paid a one-off bonus of ₦120,000 specifically for supervising the order.\n- Skilled hours are fully used in the plan in (a), so making the order means reducing production of the product that ranks lowest in the plan.\n\n(b) Calculate the relevant cost of the order, state whether it should be accepted, and calculate the lowest price per table at which the company would be indifferent. (8 marks)\n(c) Discuss the non-financial factors and the limitations of the limiting factor analysis in this situation. (4 marks)",
+  "guide": [
+   {
+    "p": "Contribution per unit: chair ₦12,000; table ₦19,000; wardrobe ₦35,000 (after skilled labour at ₦2,500 per hour)",
+    "m": 2
+   },
+   {
+    "p": "Contribution per skilled hour: chair ₦4,000; table ₦3,800; wardrobe ₦4,375",
+    "m": 2
+   },
+   {
+    "p": "Ranking: wardrobe, chair, table; total demand needs 5,300 hours against 3,800 available, so the constraint binds",
+    "m": 1
+   },
+   {
+    "p": "Plan: 250 wardrobes (2,000 hours) and 600 chairs (1,800 hours); no tables",
+    "m": 2
+   },
+   {
+    "p": "Contribution 8,750,000 + 7,200,000 = ₦15,950,000; less fixed costs ₦9,000,000 = profit ₦6,950,000",
+    "m": 1
+   },
+   {
+    "p": "Relevant variable cost of 30 tables: materials ₦480,000, labour ₦375,000, other ₦75,000 = ₦930,000",
+    "m": 2
+   },
+   {
+    "p": "Opportunity cost: 150 skilled hours taken from chairs (the lowest ranked product made) at ₦4,000 per hour = ₦600,000 (50 chairs x ₦12,000)",
+    "m": 2
+   },
+   {
+    "p": "Supervisor bonus ₦120,000 is relevant; design cost ₦250,000 is sunk and the absorbed fixed overhead is not incremental, so both are excluded",
+    "m": 2
+   },
+   {
+    "p": "Total relevant cost ₦1,650,000 against revenue ₦1,380,000: loss of ₦270,000, so reject; break-even price ₦55,000 per table",
+    "m": 2
+   },
+   {
+    "p": "Non-financial: relationship with the hotel group, chance of repeat business or reputation, effect on customers waiting for chairs",
+    "m": 1
+   },
+   {
+    "p": "Alternatives: overtime or temporary skilled labour at a premium, or subcontracting, which would change the relevant cost and could make the order worthwhile",
+    "m": 1
+   },
+   {
+    "p": "Limitations: single constraint only (several constraints need linear programming), assumes demand limits and costs are certain, and that hours can be switched freely between products",
+    "m": 2
+   }
+  ],
+  "trap": "Including the sunk design cost or absorbed fixed overhead, or forgetting the contribution forgone on displaced production.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-w005",
+  "type": "written",
+  "paper": "pm",
+  "topic": "E",
+  "title": "SwiftRoute Couriers: balanced scorecard, dashboards and data analytics",
+  "marks": 20,
+  "q": "SwiftRoute Couriers Ltd delivers parcels in Lagos, Ibadan and Abuja. Its strategy is to grow by winning e-commerce delivery contracts, based on being the most reliable operator in its cities. The board currently reviews only monthly revenue and operating profit, and the chief executive wants a balanced scorecard. All vans carry GPS devices that record location and stop times, and every parcel is scanned at pick-up and delivery.\n\n                                        This year      Last year\nDeliveries made                         840,000        700,000\nDeliveries made on time                 722,400        616,000\nRevenue (₦ million)                   3,360          2,800\nOperating profit (₦ million)          268.8          252.0\nCustomers at start of year              5,000          4,000\nOf these, customers lost in the year    650            400\nCustomer complaints                     4,200          2,800\nAverage employees                       1,000          1,000\nEmployees who left during the year      150            100\nRevenue from services launched in the last two years (₦ million) 504   280\n\nRequired:\n(a) Calculate, for each year where possible, revenue growth, operating margin, on-time delivery percentage, customer retention, complaints per 1,000 deliveries, staff turnover and new-service revenue as a percentage of revenue, and comment on what the figures show. (6 marks)\n(b) Design a balanced scorecard for the company: for each of the four perspectives, suggest objectives and measures that fit the strategy. (6 marks)\n(c) Explain how a performance dashboard and data analytics could improve the reporting of the scorecard. (4 marks)\n(d) Discuss the advantages and the possible problems of using a balanced scorecard. (4 marks)",
+  "guide": [
+   {
+    "p": "Revenue growth 20% (3,360 / 2,800); operating margin 8.0% (268.8 / 3,360) against 9.0% (252 / 2,800)",
+    "m": 2
+   },
+   {
+    "p": "On-time delivery 86% (722,400 / 840,000) against 88%; customer retention 87% (4,350 / 5,000) against 90% (3,600 / 4,000)",
+    "m": 1
+   },
+   {
+    "p": "Complaints 5.0 per 1,000 deliveries against 4.0; staff turnover 15% against 10%; new-service revenue 15% of revenue against 10%",
+    "m": 1
+   },
+   {
+    "p": "Comment: strong growth and innovation, but reliability, loyalty, complaints, staff retention and margin all worsened; these leading indicators suggest future profit is at risk",
+    "m": 2
+   },
+   {
+    "p": "Financial: profitable growth; measures such as revenue growth, operating margin, revenue per customer or ROCE",
+    "m": 1
+   },
+   {
+    "p": "Customer: reliable service and loyalty; on-time %, retention %, complaints per 1,000 deliveries, satisfaction score of e-commerce clients",
+    "m": 2
+   },
+   {
+    "p": "Internal business process: efficient, accurate delivery; first-attempt delivery rate, average delivery time, route efficiency and cost per delivery",
+    "m": 1
+   },
+   {
+    "p": "Learning and growth: skilled, stable staff and innovation; training hours, staff turnover, new-service revenue %, technology adoption",
+    "m": 2
+   },
+   {
+    "p": "Dashboard: few key measures with targets and traffic-light status, trends, drill-down to depot or route level, frequent updates from scan and GPS data",
+    "m": 2
+   },
+   {
+    "p": "Analytics: descriptive and diagnostic analysis of late deliveries by route, time or depot; predictive models for demand and route planning; need data quality, security and cost-benefit check",
+    "m": 2
+   },
+   {
+    "p": "Advantages: links measures to strategy, balances financial and non-financial, short and long term, shows cause and effect between perspectives",
+    "m": 1
+   },
+   {
+    "p": "Problems: too many measures or conflicting measures, difficulty setting targets and weightings, cost of data collection, staff acceptance and risk of gaming if linked to rewards",
+    "m": 3
+   }
+  ],
+  "trap": "Listing measures without linking them to the stated strategy or the data given.",
+  "review": true
+ },
+ {
+  "id": "acca-pm-w006",
+  "type": "written",
+  "paper": "pm",
+  "topic": "C",
+  "title": "Niger Delta Water: flexed budget and budgeting behaviour",
+  "marks": 20,
+  "q": "Niger Delta Water Ltd produces bottled water in cartons. The bottling plant is a cost centre. Its manager is paid a bonus if the plant's actual costs are below budget. The budget is prepared by the finance director by adding a percentage to last year's costs, and managers are told their targets. Managers say the targets are unrealistic. The plant manager has admitted that in the last month of each year he orders extra spares and supplies so that the whole budget is spent.\n\nThe original budget for the year was based on 200,000 cartons:\nMaterials ₦48,000,000; direct labour ₦30,000,000; variable overhead ₦10,000,000; fixed overhead ₦36,000,000. Total ₦124,000,000.\n\nActual results: 230,000 cartons produced. Materials ₦57,500,000; direct labour ₦36,225,000; variable overhead ₦11,040,000; fixed overhead ₦38,200,000. Total ₦142,965,000.\n\nRequired:\n(a) Prepare a flexed budget for the actual output and calculate the variance for each cost. Comment on the manager's performance compared with the original budget. (8 marks)\n(b) Evaluate incremental, zero-based and rolling budgeting and participative and imposed budgets, in the context of this company. (6 marks)\n(c) Explain the behavioural problems evident in the company's budgeting system and recommend improvements. (6 marks)",
+  "guide": [
+   {
+    "p": "Variable costs per carton: materials ₦240, labour ₦150, variable overhead ₦50 (total ₦440)",
+    "m": 1
+   },
+   {
+    "p": "Flexed budget for 230,000 cartons: materials ₦55,200,000; labour ₦34,500,000; variable overhead ₦11,500,000; fixed ₦36,000,000; total ₦137,200,000",
+    "m": 2
+   },
+   {
+    "p": "Variances: materials ₦2,300,000 A; labour ₦1,725,000 A; variable overhead ₦460,000 F; fixed overhead ₦2,200,000 A",
+    "m": 2
+   },
+   {
+    "p": "Total variance against flex ₦5,765,000 adverse (about 4.2%); against the original budget ₦18,965,000 adverse, of which ₦13,200,000 is the effect of 30,000 extra cartons x ₦440",
+    "m": 2
+   },
+   {
+    "p": "Comment: comparing with the static budget is misleading; the flexed comparison isolates controllable performance, and the fixed overhead overspend and materials and labour need investigation",
+    "m": 1
+   },
+   {
+    "p": "Incremental: quick and simple, stable, but carries forward past inefficiency and slack and gives no challenge",
+    "m": 1
+   },
+   {
+    "p": "Zero-based: each cost justified from scratch and ranked in decision packages, so waste is challenged; time-consuming and costly, needs skill, may encourage short-term thinking",
+    "m": 2
+   },
+   {
+    "p": "Rolling: budget updated regularly (for example quarterly) to keep a full period ahead, suiting volatile conditions such as inflation and naira changes; more effort and may reduce certainty",
+    "m": 1
+   },
+   {
+    "p": "Participative budgets build commitment and use local knowledge but risk slack and take time; imposed budgets give control and speed but demotivate and are seen as unrealistic",
+    "m": 2
+   },
+   {
+    "p": "Budgetary slack: managers may pad budgets, and imposed unrealistic targets can make them give up or manipulate results",
+    "m": 1
+   },
+   {
+    "p": "Spending to budget at year end (\"use it or lose it\") wastes resources and rewards a poor behaviour; bonus tied to cost alone ignores quality and output",
+    "m": 1
+   },
+   {
+    "p": "Controllability: managers should be held responsible for costs they control; fixed costs and market price changes may not be controllable, and the bonus design should reflect this",
+    "m": 1
+   },
+   {
+    "p": "Targets: too tight demotivates, too loose gives no challenge; the budget serves planning, control and motivation, and these purposes can conflict",
+    "m": 1
+   },
+   {
+    "p": "Recommendations: flexed budgets for control, participation with senior review of the proposed budgets, controllable-cost reporting, balanced measures (quality, output), and rolling forecasts",
+    "m": 2
+   }
+  ],
+  "trap": "Judging the manager by comparing actual cost for 230,000 cartons with the budget for 200,000 cartons.",
+  "review": true
+ }
+]

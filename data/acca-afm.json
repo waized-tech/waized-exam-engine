@@ -1,0 +1,446 @@
+[
+ {
+  "id": "acca-afm-w001",
+  "type": "written",
+  "paper": "afm",
+  "topic": "C",
+  "sect": "A",
+  "title": "Niger Delta Foods bid for Zaria Grain Mills",
+  "marks": 50,
+  "q": "Niger Delta Foods Plc (NDF) is a listed Nigerian food manufacturer. Its board is considering a recommended takeover offer for all the shares of Zaria Grain Mills Plc (ZGM), a listed flour and animal-feed miller with plants in Kaduna and Kano. You are a senior member of the NDF group finance team. The finance director (FD) has asked you to prepare a report for the next board meeting.\n\nMarket information (₦ million unless stated):\n- NDF: earnings after tax ₦1,600m; 800 million shares in issue; EPS ₦2.00; share price ₦30.00 (P/E ratio 15).\n- ZGM: earnings after tax ₦300m; 200 million shares in issue; EPS ₦1.50; share price ₦15.00 (P/E ratio 10); net debt ₦300m.\n- The average P/E ratio of listed flour-milling and animal-feed companies is 12.\n\nZGM stand-alone forecasts. Free cash flows to the firm, after tax and before financing, are expected to be ₦300m, ₦330m, ₦360m, ₦385m and ₦405m in years 1 to 5. After year 5 they are expected to grow at 4% a year for ever. ZGM's weighted average cost of capital is 14%. Discount factors at 14% for years 1 to 5 are 0.877, 0.769, 0.675, 0.592 and 0.519.\n\nSynergies. NDF's operations team estimates that combining procurement and distribution would save ₦100m a year after tax, starting in year 1 and continuing for ever without growth. Discount these savings at 14%. One-off integration costs of ₦140m after tax would arise at the start (time 0).\n\nThe proposed offer. NDF would offer ₦18.00 for each ZGM share (a 20% premium on the current price) in one of two forms: (i) a share exchange, issuing new NDF shares valued at the NDF share price of ₦30.00; or (ii) cash, financed by a new loan at 18% a year before tax. Corporate tax is 30%. For the EPS calculations, assume that ZGM's current earnings and the ₦100m after-tax synergies are included in full in combined earnings in the first year, ignore integration costs, assume that NDF's existing earnings and shares are otherwise unchanged, and that interest on the new loan is the only financing cost of the cash option.\n\nMatters raised internally.\n1. The chief executive officer (CEO) has asked you to 'make the strongest possible case' for ₦18.00 and has suggested that the synergy figure in the report be raised to ₦160m a year because the sales team 'thinks more is possible'. The operational due diligence supports only ₦100m. The CEO's annual bonus includes an element payable if an acquisition is completed in the year and lifts EPS by at least 5%.\n2. The company secretary has reported that the brother-in-law of one non-executive director bought 2 million ZGM shares (1% of ZGM's shares) four weeks ago at ₦14.20. That was two weeks after the NDF board first discussed a possible offer, in confidence.\n3. ZGM's chairman has replied that the ZGM board regards ₦18.00 as too low. ZGM is reported to be considering a management buy-out proposal from its executive directors, backed by a private equity investor, and other responses.\n\nRequired: prepare a report to the NDF board that:\n(a) Estimates the value of ZGM using the sector P/E ratio and the discounted cash flow method, estimates the value of ZGM to NDF including synergies, and evaluates whether ₦18.00 is acceptable and the maximum price NDF should consider. (20 marks)\n(b) Calculates the effect on NDF's EPS of each form of offer and evaluates the two forms of financing from the point of view of NDF shareholders and ZGM shareholders. (14 marks)\n(c) Discusses the ethical and governance issues raised by items 1 and 2 and recommends how you should respond. (10 marks)\n(d) Outlines two defences ZGM's board might use and the issues raised by a management buy-out, and advises how NDF should respond. (6 marks)\n\nTen of the 50 marks are for professional skills: analysis and evaluation, commercial acumen, scepticism, communication and ethical awareness.",
+  "guide": [
+   {
+    "p": "P/E method: 300 x 12 = ₦3,600m, which is ₦18.00 per share, a 20% premium on the current ₦15.00 (the market rates ZGM on a P/E of only 10)",
+    "m": 2
+   },
+   {
+    "p": "DCF: present value of years 1 to 5 = 300 x 0.877 + 330 x 0.769 + 360 x 0.675 + 385 x 0.592 + 405 x 0.519 = ₦1,198.0m",
+    "m": 3
+   },
+   {
+    "p": "Terminal value at year 5 = 405 x 1.04 / (0.14 - 0.04) = ₦4,212m; present value 4,212 x 0.519 = ₦2,186.0m",
+    "m": 3
+   },
+   {
+    "p": "Stand-alone enterprise value ₦3,384.0m; less net debt ₦300m gives equity value ₦3,084.0m, or ₦15.42 per share, close to the market price of ₦15.00, so the market is pricing ZGM roughly on its stand-alone cash flows",
+    "m": 3
+   },
+   {
+    "p": "Synergies: 100 / 0.14 = ₦714.3m; less integration costs ₦140m gives net synergies of ₦574.3m",
+    "m": 3
+   },
+   {
+    "p": "Value to NDF = 3,084.0 + 574.3 = ₦3,658.3m, or ₦18.29 per share. The offer of ₦18.00 (total ₦3,600m) leaves only ₦58.3m for NDF shareholders: the premium of ₦600m over ZGM's market value of ₦3,000m absorbs nearly all the net synergies of ₦574.3m. The maximum price is about ₦18.29 and NDF should aim to pay less",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: scepticism. The P/E value of ₦18.00 applies the sector multiple to a company the market rates at 10; the terminal value is about 65% of enterprise value and the synergies are assumed to last for ever, so growth, discount rate and synergy assumptions should be challenged and tested with sensitivities",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: commercial acumen. Advise a walk-away price at or below ₦18.29, pay away only part of the synergy value, and avoid the winner's curse if the bid becomes contested",
+    "m": 1
+   },
+   {
+    "p": "Share exchange: 18 / 30 = 0.6 NDF shares per ZGM share, so 120 million new shares and 920 million in total",
+    "m": 2
+   },
+   {
+    "p": "Combined earnings = 1,600 + 300 + 100 = ₦2,000m; EPS = 2,000 / 920 = ₦2.17, an increase of 8.7% on ₦2.00",
+    "m": 2
+   },
+   {
+    "p": "Cash offer: loan of ₦3,600m at 18% gives after-tax interest of 3,600 x 0.18 x 0.7 = ₦453.6m; earnings 2,000 - 453.6 = ₦1,546.4m; EPS = ₦1.93, a fall of 3.3%",
+    "m": 3
+   },
+   {
+    "p": "Why the share offer is accretive: the offer P/E (18 / 1.50 = 12) is below NDF's own P/E of 15. EPS accretion is not value creation; the test is whether synergies exceed the premium. The premium of ₦600m is slightly above the net synergies of ₦574.3m, and the extra value comes only from the DCF value being above the market price",
+    "m": 2
+   },
+   {
+    "p": "Cash versus shares: cash gives ZGM holders certainty and lets NDF keep all the synergy upside but raises gearing, interest cover and covenant risk, and is taxable for sellers; shares avoid new debt and let ZGM holders share the synergies and the risk, but dilute NDF holders and expose ZGM holders to NDF's price at completion",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: evaluation and recommendation. For example, a mix of cash and shares (or shares with a cash alternative), justified by EPS, gearing capacity and the likelihood of acceptance; and note that the CEO's bonus (5% EPS target) favours the share offer, which must not drive the choice",
+    "m": 2
+   },
+   {
+    "p": "Raising synergies to ₦160m against evidence of ₦100m would mislead the board: 160 / 0.14 = ₦1,142.9m would lift the value to NDF to ₦4,086.9m (₦20.43 per share) and justify a much higher price. This breaches integrity and objectivity; the figure must be evidence based",
+    "m": 2
+   },
+   {
+    "p": "The CEO's bonus (completion and EPS up by 5%) is a conflict of interest that biases the board towards overpaying and towards the share offer; the remuneration committee and independent directors should oversee the decision",
+    "m": 2
+   },
+   {
+    "p": "Possible insider dealing: a relative of a non-executive director bought ZGM shares after a confidential board discussion. It should be reported to the chairman and compliance officer, investigated without presuming guilt, the director excluded from further bid information, and legal advice taken on reporting to the regulator",
+    "m": 2
+   },
+   {
+    "p": "Actions: document the due diligence basis, refuse to present an unsupported figure, escalate to the audit committee chair if pressed, seek advice from the professional body, keep information confidential, and resign only as a last resort",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: ethical awareness and scepticism. Treat the director matter as a concern to be investigated, not a proven offence, and respond in a proportionate way that protects the company and the market",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication. A clear, balanced report that states the evidence-based figures and the limits of the analysis, diplomatic towards the CEO but firm on the facts",
+    "m": 1
+   },
+   {
+    "p": "Defences: persuade shareholders the offer undervalues ZGM (published forecasts or asset revaluation), seek a white knight or higher bidder, or lobby shareholders; NDF should respond with a clear, evidence-based case and avoid a bidding war above value",
+    "m": 2
+   },
+   {
+    "p": "Management buy-out: the executive directors hold inside information and have a conflict between their duty to shareholders and their own bid, so an independent valuation and board committee are needed; a highly geared buy-out may struggle to beat a price near ₦18.29",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: commercial acumen and judgement. Keep the ₦18.29 ceiling, weigh the cost and delay of a contested or hostile bid, and consider whether NDF should walk away",
+    "m": 2
+   }
+  ],
+  "trap": "Forgetting to deduct net debt from enterprise value, omitting integration costs, or treating EPS accretion as proof of value creation.",
+  "review": true
+ },
+ {
+  "id": "acca-afm-w002",
+  "type": "written",
+  "paper": "afm",
+  "topic": "B",
+  "sect": "A",
+  "title": "Kainji Packaging Ghana recycling plant",
+  "marks": 50,
+  "q": "Kainji Packaging Plc (KPP) is a listed Nigerian manufacturer of plastic packaging. The board is considering a four-year project to build and operate a plastic recycling plant in Tema, Ghana, through a wholly owned subsidiary. A sponsoring director regards the project as 'obviously good' because the Ghana cedi (GHS) is 'bound to strengthen'. You are a financial manager at KPP and the chief financial officer has asked you to appraise the project for the board investment committee.\n\nProject data (GHS millions unless stated):\n- Investment at time 0: plant GHS42m plus working capital GHS8m. The plant has no residual value for tax or any other purpose. Working capital of GHS8m (nominal) is recovered at the end of year 4.\n- Pre-tax operating cash flows, already stated in nominal cedi terms, at the end of years 1 to 4: 20, 22, 24 and 25.\n- Ghanaian corporate tax is 25%, paid in the year the profit arises. Tax-allowable depreciation on the plant is GHS10.5m a year for four years.\n- All after-tax operating cash flows are remitted to KPP at the end of each year as dividends, subject to a 10% withholding tax in Ghana. The release of working capital in year 4 is a return of capital and bears no withholding tax. Nigerian tax on foreign profits is 30%, with credit for Ghanaian corporate tax and withholding tax paid. You may assume that, if the total foreign tax in a year exceeds the Nigerian tax on the same taxable profit, no further Nigerian tax is due and no refund is given.\n\nExchange rates and discounting:\n- The spot rate is GHS1 = ₦110.00. Expected annual inflation is 12% in Ghana and 16% in Nigeria. Assume purchasing power parity holds. Calculate exchange rates to two decimal places.\n- The base-case (all-equity) required return for projects of this risk class, in naira, is 20% a year. Discount factors at 20% for years 1 to 4 are 0.833, 0.694, 0.579 and 0.482.\n\nFinancing:\n- A development finance institution has offered KPP a four-year loan of ₦3,000m at 9% a year, interest paid annually and capital repaid at the end of year 4. Without the concession, KPP would borrow at 17% a year before tax. Nigerian tax relief at 30% is available on interest and KPP has sufficient taxable profits.\n- An arrangement fee of 2% of the loan is paid at time 0 and is not tax deductible.\n- Discount the financing side effects at 17%. Discount factors at 17% for years 1 to 4 are 0.855, 0.731, 0.624 and 0.534 (sum 2.744).\n\nOther matters raised by the committee: the Ghanaian authorities have, on occasion, delayed the remittance of dividends by foreign-owned companies; KPP has no experience of operating in Ghana; and one member has asked whether sensitivity analysis or simulation would help the committee to judge the risk.\n\nRequired:\n(a) Calculate the expected exchange rates for years 1 to 4 and the base-case net present value of the project in naira, from the point of view of KPP. (16 marks)\n(b) Calculate the adjusted present value (APV) of the project, taking account of the concessionary loan and the arrangement fee, and comment on the result. (10 marks)\n(c) Recalculate the base-case NPV if the cedi stays at ₦110.00 throughout, calculate by what percentage the present value of the remitted inflows could fall before the base-case NPV becomes zero, explain what this shows, and discuss the risks of the project and how sensitivity analysis and simulation could help. (14 marks)\n(d) Advise the investment committee whether to proceed, in the form of a short memo, and identify further information you would need. (10 marks)\n\nTen of the 50 marks are for professional skills: analysis and evaluation, commercial acumen, scepticism, communication and ethical awareness.",
+  "guide": [
+   {
+    "p": "Expected exchange rates by purchasing power parity: 110 x (1.16 / 1.12)^t gives ₦113.93, ₦118.00, ₦122.21 and ₦126.58 per GHS for years 1 to 4",
+    "m": 3
+   },
+   {
+    "p": "Ghanaian tax and withholding tax: taxable profit = cash flow less 10.5 depreciation (9.5, 11.5, 13.5, 14.5); tax 2.375, 2.875, 3.375, 3.625; after-tax cash flows 17.625, 19.125, 20.625, 21.375; after 10% withholding tax 15.8625, 17.2125, 18.5625, 19.2375; add working capital GHS8m (no withholding tax) in year 4, giving remittances of 27.2375",
+    "m": 5
+   },
+   {
+    "p": "No extra Nigerian tax: Ghanaian tax plus withholding tax exceeds 30% of the taxable profit in each year (year 1: 2.375 + 1.7625 = 4.1375 against 0.30 x 9.5 = 2.85)",
+    "m": 1
+   },
+   {
+    "p": "Naira remittances: ₦1,807.2m, ₦2,031.1m, ₦2,268.5m, ₦3,447.7m; present values at 20%: ₦1,505.4m, ₦1,409.6m, ₦1,313.5m, ₦1,661.8m; total ₦5,890.3m",
+    "m": 4
+   },
+   {
+    "p": "Initial outlay GHS50m x 110 = ₦5,500m, so base-case NPV = 5,890.3 - 5,500 = +₦390.3m",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: scepticism. The result depends on purchasing power parity holding, on a 20% rate with no explicit allowance for Ghanaian country risk, and on full and timely remittance each year; the director's optimism about the cedi is not evidence, and cash flows should be judged from KPP's own (naira) perspective",
+    "m": 2
+   },
+   {
+    "p": "Loan: interest 9% x 3,000 = ₦270m a year, tax saving 30% = ₦81m, net ₦189m; at 17%: PV of net interest 189 x 2.744 = ₦518.6m and PV of capital repaid 3,000 x 0.534 = ₦1,602.0m, total ₦2,120.6m",
+    "m": 5
+   },
+   {
+    "p": "Subsidy benefit = 3,000 - 2,120.6 = ₦879.4m; arrangement fee 2% x 3,000 = ₦60m",
+    "m": 2
+   },
+   {
+    "p": "APV = 390.3 + 879.4 - 60 = about ₦1,210m",
+    "m": 1
+   },
+   {
+    "p": "Comment: the APV is positive, but the loan subsidy (₦879.4m) is more than twice the operating NPV (₦390.3m), which supplies only about 32% of the APV; the case depends on the concession being available for this project",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: evaluation. Question whether the concession is tied to this project, whether the subsidy should be treated as part of the project's value, and whether discounting the side effects at 17% is appropriate",
+    "m": 1
+   },
+   {
+    "p": "Cedi flat at ₦110: remittances ₦1,744.9m, ₦1,893.4m, ₦2,041.9m, ₦2,996.1m; present values ₦1,453.5m, ₦1,314.0m, ₦1,182.2m, ₦1,444.1m, total ₦5,393.9m; NPV = -₦106.1m",
+    "m": 2
+   },
+   {
+    "p": "Sensitivity: NPV / PV of remitted inflows = 390.3 / 5,890.3 = 6.6%, so a fall of about 6.6% in the present value of inflows removes the NPV. The margin is thin and the project depends on the cedi strengthening against the naira, as purchasing power parity predicts",
+    "m": 2
+   },
+   {
+    "p": "Limits of sensitivity analysis: one variable at a time, no probabilities, no correlations. Simulation would assign distributions to cash flows, inflation and the exchange rate, run many trials to produce a distribution of NPV, expected NPV and the probability of a negative NPV, but depends on the distributions and correlations assumed and can give a false sense of precision",
+    "m": 3
+   },
+   {
+    "p": "Risks and responses: remittance delays or blocking, political and tax changes, operating inexperience, economic exposure to the cedi; responses include local borrowing, a local partner, political risk insurance, phasing the investment and negotiating remittance terms",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: analysis and evaluation. Judge how realistic the purchasing power parity path is and show that the decision turns on the exchange rate, not on the plant",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: scepticism and commercial acumen. Test the sponsor's optimism, think about the correlation of the cedi and the naira with commodity and oil prices, and propose practical, lawful risk management (for example, transfer pricing must be on arm's-length terms)",
+    "m": 2
+   },
+   {
+    "p": "Recommendation: operating NPV is only ₦390.3m (negative at flat rates); proceed only if the concession is secured, the board accepts the exchange rate risk, and the remittance risk is mitigated. Do not accept on cedi optimism alone",
+    "m": 3
+   },
+   {
+    "p": "Real options in outline: option to delay until the political and exchange rate position is clearer, to expand if demand is strong, or to abandon and sell the plant; these add value not captured in the base NPV",
+    "m": 2
+   },
+   {
+    "p": "Further information: a discount rate that reflects country risk, a scenario with remittances blocked for two years, the terms and conditions of the loan, local competition and regulation, and the correlation of cedi movements with KPP's other cash flows",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication. A short, structured memo with a clear recommendation, key figures, assumptions and conditions, written for committee members who are not finance specialists",
+    "m": 3
+   }
+  ],
+  "trap": "Using the nominal rate with real cash flows, forgetting withholding tax or the working capital release, or ignoring that the APV is mostly the loan subsidy.",
+  "review": true
+ },
+ {
+  "id": "acca-afm-w003",
+  "type": "written",
+  "paper": "afm",
+  "topic": "D",
+  "sect": "B",
+  "title": "Calabar Cold Chain interest rate hedge",
+  "marks": 25,
+  "q": "Calabar Cold Chain Ltd (CCC) operates refrigerated warehouses and a frozen-fish import business. In four months' time CCC must borrow ₦4,000m for six months to fund the peak-season purchase of stock. The loan will carry interest at the six-month benchmark rate, set on the day the borrowing starts, plus a margin of 2% a year. Interest is paid at the end of the six months. The benchmark rate is currently 18%. The treasurer believes rates will rise over the next four months, but admits the view is uncertain. The board has said it will not accept a six-month interest bill above ₦450m.\n\nThe bank has offered CCC the following over-the-counter instruments (the treasurer must still confirm that the bank can make these available for naira, and at what credit limit):\n- A forward rate agreement (FRA) 4v10 on a notional ₦4,000m at 19.2%. If the benchmark rate on the settlement date is above 19.2% the bank pays CCC the difference; if it is below, CCC pays the bank.\n- An interest rate option (a cap) on the same notional amount with an exercise (guaranteed) rate of 19.0% and a premium of 0.5% of the notional amount, payable at the start of the borrowing period.\n- A fixed-for-floating interest rate swap in which CCC would pay a fixed 19.4% a year and receive the benchmark rate, quoted for terms of one year and longer.\n\nFor parts (a) and (b), use simple interest, treat a six-month period as half a year, and assume the FRA and option payments are received or paid at the end of the six months, ignoring discounting and compounding. Two benchmark rate outcomes on the borrowing date are to be considered: 22% and 17%. Express the annual cost as the interest cost over six months divided by ₦4,000m and multiplied by 2.\n\nRequired:\n(a) Calculate the six-month interest cost and the annualised rate to CCC, including the 2% margin, with no hedge and with the FRA, for each outcome. (8 marks)\n(b) Calculate the same for the interest rate option, including the premium, for each outcome. Calculate the benchmark rate at which the option and the FRA give the same cost, and state which strategies keep the interest bill within the board's limit. (7 marks)\n(c) Evaluate the FRA, the option and the swap for CCC, discuss the other risks of hedging, and recommend a strategy. (10 marks)\n\nFive of the 25 marks are for professional skills: analysis and evaluation, commercial acumen, scepticism and communication.",
+  "guide": [
+   {
+    "p": "No hedge: at 22% the interest is (22% + 2%) x 4,000 x 0.5 = ₦480m (24%), above the board's ₦450m limit; at 17% it is 19% x 4,000 x 0.5 = ₦380m (19%)",
+    "m": 2
+   },
+   {
+    "p": "FRA: at 22% the bank pays 4,000 x (22% - 19.2%) x 0.5 = ₦56m, net cost 480 - 56 = ₦424m; at 17% CCC pays 4,000 x (19.2% - 17%) x 0.5 = ₦44m, net cost 380 + 44 = ₦424m. Either way the cost is 424 / 4,000 x 2 = 21.2% (19.2% + 2%), fixed",
+    "m": 5
+   },
+   {
+    "p": "Professional skills: scepticism. The FRA locks in 21.2% whatever happens; if the treasurer's view is wrong and rates fall, CCC loses the benefit, so the hedge decision should rest on the board's risk appetite and not on a forecast",
+    "m": 1
+   },
+   {
+    "p": "Option at 22%: exercised, receipt 4,000 x (22% - 19%) x 0.5 = ₦60m, net interest 480 - 60 = ₦420m; add premium 0.5% x 4,000 = ₦20m, total ₦440m, 22.0% a year. At 17%: lapses, interest ₦380m plus premium ₦20m = ₦400m, 20.0%",
+    "m": 4
+   },
+   {
+    "p": "Break-even against the FRA: below 19% the option costs the benchmark rate + 2% + 1% (premium annualised), equal to the FRA's 21.2% when the benchmark is 18.2%. The option is cheaper than the FRA only if the rate is below 18.2%",
+    "m": 1
+   },
+   {
+    "p": "Limit of ₦450m: the FRA costs ₦424m and the option at most ₦440m, both within the limit; with no hedge the limit is breached if the benchmark exceeds 20.5% ((450 / 2,000) = 22.5% less the 2% margin)",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: analysis. The option sets a ceiling of 22.0% while leaving the gain if rates fall, at a price of ₦20m; explain to the board in plain terms that this is the cost of insurance",
+    "m": 1
+   },
+   {
+    "p": "FRA: certain cost at no premium, but a binding obligation: CCC gives up gains and must settle even if the loan is not needed, so it suits a borrowing that is certain. Option: protection with the benefit of falling rates, but an upfront premium; it suits a borrowing that is uncertain",
+    "m": 4
+   },
+   {
+    "p": "Swap: converts floating to fixed for a longer term, so it is less suited to a single six-month loan starting in four months; fixed rate of 19.4% compares with the FRA's 19.2% for the period. Other risks: basis risk (the loan's benchmark against the hedge's), counterparty credit risk, availability and documentation of naira instruments, and the need for a board-approved hedging policy that bars speculation",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: evaluation and recommendation. For example, if the borrowing is certain and the board is risk averse, the FRA gives a certain ₦424m inside the limit; if the borrowing may not proceed, or the board wants to keep the benefit of lower rates, buy the option; justify the choice against the ₦450m limit",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication. A clear summary for non-specialist directors giving the worst case, best case and cost of each choice",
+    "m": 1
+   }
+  ],
+  "trap": "Forgetting the 2% margin, or ignoring the option premium when comparing the option with the FRA.",
+  "review": true
+ },
+ {
+  "id": "acca-afm-w004",
+  "type": "written",
+  "paper": "afm",
+  "topic": "D",
+  "sect": "B",
+  "title": "Lekki Medical Supplies dollar payment",
+  "marks": 25,
+  "q": "Lekki Medical Supplies Ltd (LMS) imports diagnostic equipment. It has received an invoice for US$2.4 million, payable in six months' time. LMS has no US dollar income and no surplus naira cash. The treasurer is concerned that the naira could weaken before the payment date and wants to compare the hedging methods available.\n\nMarket data (naira per US$1 unless stated):\n- Spot rate: ₦1,480 to ₦1,500 (the bank buys US dollars at ₦1,480 and sells them at ₦1,500).\n- Six-month forward rate: ₦1,610 to ₦1,632.\n- Interest rates per year (assume the six-month rate is half the annual rate): naira deposit 17%, naira borrowing 21%; US dollar deposit 4%, US dollar borrowing 7%.\n- Over-the-counter currency option: the right, but not the obligation, to buy US$ at ₦1,610 in six months' time, at a premium of ₦28 per US$, payable now. LMS would borrow naira at 21% a year to pay the premium now and so the premium must be carried forward at the six-month rate of 10.5%.\n\nRequired:\n(a) Calculate the naira cost of settling the invoice using (i) a forward contract and (ii) a money market hedge, and recommend which of the two LMS should use. Also calculate what the money market hedge would cost if LMS had surplus naira cash earning 17% a year instead of having to borrow. (12 marks)\n(b) Calculate the total naira cost using the currency option if the spot rate in six months' time is (i) ₦1,550 and (ii) ₦1,650, and calculate the spot rate at which the option and the forward contract cost the same. (6 marks)\n(c) Discuss other ways in which LMS could manage the exposure, check the quoted forward rate against the interest rate data, and advise on the overall approach. (7 marks)\n\nFive of the 25 marks are for professional skills: analysis and evaluation, commercial acumen, scepticism and communication.",
+  "guide": [
+   {
+    "p": "Forward: 2.4m x 1,632 = ₦3,916.8m. Money market hedge: LMS should deposit now 2,400,000 / 1.02 = US$2,352,941 at 2% for six months; buy at ₦1,500 = ₦3,529.4m; borrow that in naira at 10.5% for six months, repaying 3,529.4 x 1.105 = ₦3,900.0m",
+    "m": 7
+   },
+   {
+    "p": "The money market hedge is cheaper by 3,916.8 - 3,900.0 = ₦16.8m (about 0.4%); with surplus cash earning 17%, the cost is 3,529.4 x 1.085 = ₦3,829.4m; recommend the money market hedge on cost, provided naira borrowing is available, with the forward as a simpler alternative",
+    "m": 4
+   },
+   {
+    "p": "Professional skills: commercial acumen. The saving is small against the size of the exposure, so also weigh simplicity, balance sheet effects of borrowing and depositing, borrowing limits and counterparty credit lines",
+    "m": 1
+   },
+   {
+    "p": "Premium ₦28 x 2.4m = ₦67.2m now, carried forward at 10.5% = ₦74.3m at settlement. At spot ₦1,550 (below the exercise price) the option lapses: 2.4 x 1,550 + 74.3 = ₦3,794.3m. At spot ₦1,650 the option is exercised at ₦1,610: 2.4 x 1,610 + 74.3 = ₦3,864m + 74.3 = ₦3,938.3m",
+    "m": 4
+   },
+   {
+    "p": "Break-even spot against the forward: (3,916.8 - 74.3) / 2.4 = about ₦1,601; the option is cheaper than the forward only if the spot rate at settlement is below this",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: analysis. The worst-case option cost of ₦3,938.3m is ₦21.5m above the forward and ₦38.3m above the money market hedge, the price of keeping the benefit if the naira strengthens",
+    "m": 1
+   },
+   {
+    "p": "Other methods: invoice in naira (passes the risk to the supplier, probably at a price), leading and lagging, netting against dollar receipts, matching with a US dollar loan, a currency swap for longer exposures",
+    "m": 2
+   },
+   {
+    "p": "Forward rate check: spot offer 1,500 x (1.105 / 1.02) = ₦1,625 by interest rate parity, against the bank's forward offer of ₦1,632. The ₦7 difference is the bank's margin, and the money market hedge replicates the forward without paying it, but only if LMS can borrow and deposit at the quoted rates",
+    "m": 1
+   },
+   {
+    "p": "Other issues: counterparty risk, availability of US dollars and exchange controls, documentation, over-hedging if the payment date is uncertain, and a board-approved policy that does not allow speculation",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: evaluation and scepticism. Decide whether to hedge fully: the invoice is certain so hedging protects margins, but the forward and money market hedge remove any gain; treat forecasts of the spot rate with caution",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication. Give the board the cost, certainty and flexibility of each route in a clear, short form",
+    "m": 1
+   }
+  ],
+  "trap": "Using the bid rate instead of the offer rate to buy dollars, or forgetting to halve the annual interest rates for six months.",
+  "review": true
+ },
+ {
+  "id": "acca-afm-w005",
+  "type": "written",
+  "paper": "afm",
+  "topic": "A",
+  "sect": "B",
+  "title": "Ijebu Feeds surplus cash distribution",
+  "marks": 25,
+  "q": "Ijebu Feeds Plc (IFP) is a listed manufacturer of poultry and fish feed with 1,200 million shares in issue. Profit after tax this year is ₦2,400m (EPS ₦2.00) and the dividend per share is ₦0.80 (dividend cover of 2.5). Dividends have grown steadily as IFP retains 60% of earnings and earns a 15% return on retained funds. The share price is ₦12.00 (ex-dividend).\n\nIFP has just received ₦1,800m, after tax, from the sale of a surplus property. The money is on deposit at 15% a year before tax, and the profit after tax of ₦2,400m already includes the deposit interest after tax at 30%. IFP's bank loan agreement says that total dividends paid in a year must not exceed 50% of that year's profit after tax. IFP also has a proposal to build a new feed mill costing ₦1,200m, which has a positive NPV of ₦210m at IFP's cost of capital.\n\nThe board is considering two ways of using the cash:\nOption A: a special dividend of ₦1.50 per share (₦1,800m), in addition to the ordinary dividend of ₦0.80.\nOption B: a buy-back of 150 million shares at the current price of ₦12.00 (₦1,800m).\nThe finance director has also suggested a third course, retaining the cash for the feed mill and other needs.\n\nAssume in your calculations that the cash is paid out at the start of the next year and that earnings other than the deposit interest are unchanged.\n\nThe executive directors have a bonus pool of ₦60m, payable if EPS next year is at least 4% higher than this year's ₦2.00. At a meeting, the executive directors told the board that they favour Option B because 'it will lift EPS and the shareholders will like that'. Some retail shareholders have written asking for a larger cash dividend, a trade union representing employees has asked for a share of the proceeds, and the bank has not yet been told about the proposal.\n\nRequired:\n(a) Estimate IFP's cost of equity using the dividend growth model, calculate the EPS under Options A and B, test Option A against the loan agreement, and explain the movement in EPS under Option B. (9 marks)\n(b) Evaluate the options, using dividend theory and the interests of the stakeholders. (8 marks)\n(c) Discuss the ethical and governance issues and make a recommendation to the board. (8 marks)\n\nFive of the 25 marks are for professional skills: analysis and evaluation, commercial acumen, scepticism, communication and ethical awareness.",
+  "guide": [
+   {
+    "p": "Growth g = retention x return = 0.6 x 15% = 9%; cost of equity = 0.80 x 1.09 / 12.00 + 0.09 = 16.27%",
+    "m": 2
+   },
+   {
+    "p": "Option A: total dividends 960 + 1,800 = ₦2,760m, which is 115% of profit and far above the covenant limit of 50% x 2,400 = ₦1,200m; headroom for an extra dividend is only 1,200 - 960 = ₦240m (₦0.20 per share), so Option A as proposed breaches the loan agreement",
+    "m": 2
+   },
+   {
+    "p": "Deposit interest lost = 1,800 x 15% x 0.7 = ₦189m, so earnings fall to ₦2,211m. Option A: EPS = 2,211 / 1,200 = ₦1.84 (-7.9%). Option B: shares 1,200 - 150 = 1,050m; EPS = 2,211 / 1,050 = ₦2.11 (+5.3%)",
+    "m": 3
+   },
+   {
+    "p": "EPS rises under Option B because the earnings yield on the shares (2.00 / 12.00 = 16.7%) is higher than the after-tax return on the cash (15% x 0.7 = 10.5%); total earnings fall by 7.9%, so shareholders are not better off through EPS alone",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: scepticism. The dividend growth model rests on a constant 9% for ever; a 16.27% cost of equity is only as reliable as the growth and price inputs, and EPS growth is an accounting measure that can be engineered",
+    "m": 1
+   },
+   {
+    "p": "Dividend irrelevance (Modigliani and Miller): with perfect markets a special dividend of ₦1.50 lowers the price to ₦10.50, and a buy-back at ₦12.00 leaves the price at (14,400 - 1,800) / 1,050 = ₦12.00, so shareholder wealth is unchanged by the form of distribution",
+    "m": 2
+   },
+   {
+    "p": "Real-world factors: tax on dividends and gains, clienteles (retail holders want income), transaction costs and signalling: a special dividend signals a one-off, a buy-back can signal that shares are undervalued or that investment opportunities are lacking",
+    "m": 2
+   },
+   {
+    "p": "Investment needs: the feed mill has a positive NPV of ₦210m, so funds should be kept for it; distributing cash and raising it again costs issue costs and signals poor planning, in line with the pecking order of finance",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: evaluation of stakeholders and a balanced alternative. For example, retain ₦1,200m for the feed mill and distribute ₦600m as a special dividend of ₦0.20 per share (₦240m, within the covenant headroom) plus a ₦360m buy-back of 30 million shares at ₦12.00; consider lenders, employees and shareholders",
+    "m": 2
+   },
+   {
+    "p": "Bonus conflict: Option B lifts EPS by 5.3%, over the 4% target, while total earnings fall by 7.9%. The directors' preference is influenced by their own bonus, so EPS-based pay encourages short-term manipulation; the remuneration committee should use value-based measures adjusted for buy-backs",
+    "m": 2
+   },
+   {
+    "p": "Covenant and lenders: a buy-back may be outside the literal wording but is in conflict with the spirit of the dividend limit; the bank should be told and consent or a waiver sought; acting honestly with lenders protects the company's reputation and credit access",
+    "m": 2
+   },
+   {
+    "p": "Governance: the independent directors, not the executives, should decide; the decision should be minuted; shareholder and regulatory approvals and disclosure for a buy-back must be checked under company law and listing rules",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: ethical awareness and communication. Advise the board that executives with a bonus interest should not vote on the form of distribution, and present a clear recommendation with reasons that all stakeholders can understand",
+    "m": 2
+   }
+  ],
+  "trap": "Forgetting that the lost deposit interest lowers earnings, or treating the rise in EPS under a buy-back as a rise in wealth.",
+  "review": true
+ },
+ {
+  "id": "acca-afm-w006",
+  "type": "written",
+  "paper": "afm",
+  "topic": "E",
+  "sect": "B",
+  "title": "Abuja Power solar cost of capital",
+  "marks": 25,
+  "q": "Abuja Power Services Plc (APS), a listed electricity distribution company, plans to diversify into solar mini-grids for small towns. The business risk of mini-grids is different from that of APS's existing activities, so the board wants the project appraised using a discount rate based on the risk of the new business and on the gearing at which the project will be financed.\n\nInformation:\n- A listed solar mini-grid company, Sunridge Energy Plc, is judged to have similar business risk. Its equity beta is 1.5 and its debt to equity ratio, at market values, is 0.4.\n- The risk-free rate of return is 14% and the market risk premium is 6%. Assume that debt is effectively risk-free (debt beta zero) and that APS can borrow at the risk-free rate of 14% before tax.\n- The tax rate is 30%, and the tax relief on interest is received in the year the interest is paid.\n- APS will finance the project so that debt is 20% of the total value of the project (debt to equity ratio 0.25).\n- The project costs ₦4,500m now and is expected to give perpetual after-tax operating cash flows of ₦1,000m a year, before financing effects and without growth.\n- As an alternative to a fixed gearing ratio, APS could raise a permanent loan of ₦1,500m at 14%. Issue costs would be 2% of the loan, paid now and not tax deductible. Assume that the tax relief on interest continues for ever and is discounted at the cost of debt.\n\nRequired:\n(a) Estimate the asset beta of the project, the equity beta at the target gearing, the cost of equity and the weighted average cost of capital (WACC), showing that the WACC is consistent with Modigliani and Miller's proposition with corporate tax. (10 marks)\n(b) Calculate the project's NPV (i) using the all-equity cost of capital, (ii) using the WACC at the target gearing, and (iii) by the adjusted present value (APV) method with the ₦1,500m permanent loan, explaining why the answers differ. (7 marks)\n(c) Discuss the limitations of the approach and advise the board on how far it can rely on the result. (8 marks)\n\nFive of the 25 marks are for professional skills: analysis and evaluation, commercial acumen, scepticism and communication.",
+  "guide": [
+   {
+    "p": "Asset beta = 1.5 / (1 + 0.4 x (1 - 0.3)) = 1.5 / 1.28 = 1.17 (1.1719)",
+    "m": 2
+   },
+   {
+    "p": "Equity beta at target gearing = 1.1719 x (1 + 0.25 x 0.7) = 1.1719 x 1.175 = 1.377; cost of equity = 14% + 1.377 x 6% = 22.26%",
+    "m": 3
+   },
+   {
+    "p": "After-tax cost of debt = 14% x 0.7 = 9.8%; WACC = 0.8 x 22.26% + 0.2 x 9.8% = 19.77%",
+    "m": 3
+   },
+   {
+    "p": "Check with Modigliani and Miller (tax): ungeared cost of equity = 14% + 1.1719 x 6% = 21.03%; WACC = 21.03% x (1 - 0.3 x 0.2) = 19.77%, the same as above",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: scepticism. The asset beta is based on a single proxy, and betas are estimates affected by thin trading and by the proxy's size and business mix",
+    "m": 1
+   },
+   {
+    "p": "All-equity value = 1,000 / 0.2103 = ₦4,754.8m; NPV = 4,754.8 - 4,500 = +₦254.8m. At the WACC, value = 1,000 / 0.1977 = about ₦5,058m; NPV about +₦558m",
+    "m": 4
+   },
+   {
+    "p": "APV = 254.8 + tax shield 0.3 x 1,500 = ₦450m - issue costs ₦30m = +₦674.8m",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: analysis. The WACC and APV results differ because the WACC method assumes debt of 20% of project value (about ₦1,012m), whereas the APV assumes a fixed ₦1,500m (one third of the cost); APV is more useful when the financing is not a constant proportion",
+    "m": 1
+   },
+   {
+    "p": "Modigliani and Miller with tax assumes perpetual debt, risk-free debt, no financial distress or agency costs and that the tax shield can always be used; in practice a higher gearing raises distress costs and the cost of debt, so the tax benefit has a limit and the result overstates the gain from debt",
+    "m": 2
+   },
+   {
+    "p": "Proxy and data issues: one listed company in a thin market, the asset beta needs to be averaged across proxies, debt beta is not zero in practice, the perpetuity, no-growth cash flows are simplifications, and the tax shield depends on APS having taxable profits and tax rules that allow the deduction",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: commercial acumen and communication. Explain to non-finance directors that more debt does not make capital cheaper for free because it raises the equity risk; the NPV margin is a modest 5.7% of cost (₦254.8m / ₦4,500m), so the decision should be tested with sensitivities and not just a single figure",
+    "m": 3
+   }
+  ],
+  "trap": "Forgetting the (1 - t) factor when ungearing or regearing the beta, or applying the WACC to a project in a different business without adjusting for its risk.",
+  "review": true
+ }
+]

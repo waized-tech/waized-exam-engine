@@ -1,0 +1,482 @@
+[
+ {
+  "id": "acca-sbr-w001",
+  "type": "written",
+  "paper": "sbr",
+  "topic": "B",
+  "sect": "A",
+  "title": "Lagoon Crest Holdings: step acquisition, translation and impairment pressure",
+  "marks": 50,
+  "q": "Lagoon Crest Holdings Plc is a Lagos-based listed conglomerate with a 31 December year end. You are the group financial reporting manager. The group financial controller is on leave, and the board has asked you for a briefing paper on three matters before the 2025 consolidated financial statements are approved. All amounts are in naira millions unless stated.\n\nExhibit 1 - Sahel Packaging Ltd\nUntil 30 June 2025 the group held 30% of Sahel Packaging Ltd, a Kano manufacturer, which was accounted for as an associate under the equity method. The carrying amount of that interest at 30 June 2025 was ₦2,700m. On 1 July 2025 the group paid ₦4,400m in cash for a further 40%, giving it 70% of the shares and control. On that date the fair value of the original 30% interest was ₦3,300m and the fair value of Sahel's identifiable net assets was ₦9,000m. The group measures non-controlling interest (NCI) at fair value, which was ₦3,000m for the 30% not owned. Legal and advisory fees of ₦120m on the purchase have been added to the cost of the investment in the parent's own records. Sahel earned a profit of ₦500m between 1 July and 31 December 2025 and paid no dividends. Ignore deferred tax and any depreciation on fair value adjustments.\n\nExhibit 2 - Accra Retail Ltd\nOn 1 January 2025 the group bought 100% of Accra Retail Ltd, a Ghanaian retailer whose functional currency is the Ghana cedi (GHS), for GHS 50m. The fair value of its identifiable net assets at that date was GHS 40m. Its profit for 2025 was GHS 10m, earned evenly through the year, and no dividends were paid. Exchange rates in naira per GHS 1 were: 1 January 2025, 100; 2025 average, 110; 31 December 2025, 124. The group's presentation currency is the naira. Goodwill is to be treated as an asset of the foreign operation.\n\nExhibit 3 - Impairment review of Sahel at 31 December 2025\nSahel is a single cash-generating unit. The carrying amount of its identifiable net assets was ₦9,500m, and the goodwill arising on the acquisition is carried in addition. The finance director's value in use model uses an expected 2026 cash flow of ₦696m growing at 6% a year in perpetuity, discounted at 12%, giving ₦11,600m and so 'no impairment'. The approved five-year budget and the group's external valuers both use long-term growth of 5% a year for the Nigerian packaging sector. Calculate value in use as next year's cash flow divided by the discount rate minus the growth rate.\n\nExhibit 4 - Covenant and the finance director's email\nDraft consolidated profit before tax is ₦4,950m. It does not yet include the remeasurement gain on Sahel, the expensing of the acquisition fees (they remain capitalised) or any impairment. The group's main bank loan requires consolidated profit before tax of at least ₦4,500m for the year; a breach lets the bank demand repayment. The finance director's annual bonus depends on consolidated profit before tax. His email to you says: 'Use the 6% growth rate, as the valuers are too gloomy and we cannot hand the bank a reason to call the loan. Leave the fees where they are because the auditors will not query a number that small. Let us keep this between us until the board meets.'\n\nRequired:\n(a) Explain the accounting under IFRS 3 and IFRS 10 for the acquisition of control of Sahel in stages and calculate (i) goodwill with NCI at fair value, (ii) the gain or loss on the original 30% interest, and (iii) the effect of the fees. State what goodwill would be if NCI were measured at its proportionate share of net assets. (14 marks)\n(b) Calculate the goodwill and the total exchange difference on Accra Retail that arise in the consolidated financial statements, and explain the IAS 21 treatment, including on a future disposal. (12 marks)\n(c) Calculate the impairment of Sahel under IAS 36 using the 5% growth rate, show how it is allocated between the group and the NCI, and evaluate the finance director's calculation. Show the effect on profit before tax against the covenant. (10 marks)\n(d) Advise, with reference to the fundamental ethical principles, how you should respond to the finance director's email as a professional accountant. (14 marks)\n\nProfessional skills marks (10 in total) for analysis and evaluation, scepticism, commercial acumen and communication are included in the marks above. (Total: 50 marks)",
+  "guide": [
+   {
+    "p": "IFRS 3: a business combination achieved in stages is accounted for at the date control is obtained (1 July 2025); Sahel is consolidated from that date at acquisition-date fair values; the associate interest is treated as disposed of and re-acquired at fair value",
+    "m": 3
+   },
+   {
+    "p": "Goodwill with NCI at fair value = 4,400 + 3,300 + 3,000 - 9,000 = ₦1,700m",
+    "m": 3
+   },
+   {
+    "p": "Gain on remeasuring the previously held 30% = 3,300 - 2,700 = ₦600m, recognised in profit or loss (any related OCI reclassified as if the interest were sold)",
+    "m": 2
+   },
+   {
+    "p": "Goodwill with NCI at proportionate share = 4,400 + 3,300 + (30% x 9,000 = 2,700) - 9,000 = ₦1,400m; the ₦300m difference (3,000 - 2,700) is goodwill attributable to the NCI",
+    "m": 2
+   },
+   {
+    "p": "Acquisition-related costs of ₦120m are expensed (not part of consideration), so the capitalised fees must be removed from the investment and charged to profit or loss",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: evaluation of the NCI choice - the fair value method gives higher goodwill and equity, exposes NCI to a share of later impairment, and the gain on gaining control is a non-cash remeasurement which management may be tempted to over-promote",
+    "m": 2
+   },
+   {
+    "p": "Translation method: functional currency is the cedi, so assets and liabilities are translated at the closing rate, income and expenses at the average rate (as an approximation of transaction rates) and equity at historical rates; differences go to OCI and a translation reserve",
+    "m": 2
+   },
+   {
+    "p": "Goodwill is GHS 10m (50 - 40) and is retranslated at the closing rate as an asset of the foreign operation (IAS 21): ₦1,000m at acquisition (10 x 100) becomes ₦1,240m (10 x 124), giving a gain of ₦240m in OCI",
+    "m": 2
+   },
+   {
+    "p": "Net assets: opening GHS 40m x 100 = ₦4,000m; profit GHS 10m x 110 = ₦1,100m; closing GHS 50m x 124 = ₦6,200m",
+    "m": 2
+   },
+   {
+    "p": "Exchange difference on net assets = 6,200 - 4,000 - 1,100 = ₦1,100m; total exchange gain in OCI = 1,100 + 240 = ₦1,340m, all attributable to the parent as the subsidiary is wholly owned",
+    "m": 3
+   },
+   {
+    "p": "On disposal of the foreign operation the cumulative translation reserve is reclassified from OCI to profit or loss as part of the gain or loss on disposal",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: commercial acumen - the translation gain is unrealised and sits in OCI, so it does not count towards the profit-based covenant; the group is exposed to naira/cedi volatility and should consider hedging the net investment and check whether the cedi economy is hyperinflationary",
+    "m": 2
+   },
+   {
+    "p": "Carrying amount of the cash-generating unit including goodwill = 9,500 + 1,700 = ₦11,200m (the whole goodwill is included because NCI is measured at fair value)",
+    "m": 2
+   },
+   {
+    "p": "Value in use at 5% growth = 696 / (12% - 5%) = ₦9,943m (rounded), against ₦11,600m at 6% growth",
+    "m": 2
+   },
+   {
+    "p": "Impairment = 11,200 - 9,943 = ₦1,257m, charged first against goodwill (leaving ₦443m); NCI bears 30% = ₦377.1m and the parent 70% = ₦879.9m",
+    "m": 2
+   },
+   {
+    "p": "Consolidated profit before tax = 4,950 - 120 (fees) + 600 (gain) = 5,430, which would pass the ₦4,500m covenant, but after the impairment it is 5,430 - 1,257 = ₦4,173m, a breach by ₦327m",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: scepticism - 6% growth exceeds the 5% long-term sector rate and IAS 36 does not allow growth beyond the long-term average without justification; headroom at 6% is only ₦400m (11,600 - 11,200) and value in use falls by about ₦1,657m for a one point growth change; the director's bonus and covenant give an incentive for bias",
+    "m": 3
+   },
+   {
+    "p": "Fundamental principles under threat: integrity, objectivity, professional competence and due care, and professional behaviour; threats are self-interest (bonus, job security) and intimidation by a senior colleague",
+    "m": 3
+   },
+   {
+    "p": "The accountant must not prepare or be associated with information known to be misleading: keep the fees expensed and use the supportable 5% growth rate; a request to hide the matter from the board and auditors must be refused",
+    "m": 2
+   },
+   {
+    "p": "Actions: document the instruction, raise it again with the finance director, then escalate to the audit committee or board chair, take advice from the professional body or legal counsel, ensure the auditors are not misled, and consider resignation if unresolved",
+    "m": 3
+   },
+   {
+    "p": "Directors are responsible for fair and faithful financial statements; a covenant breach has consequences for going concern assessment, disclosure and classification of the loan, and should be discussed openly with the bank",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: communication - a clear, factual and tactful briefing paper to the board with a table of the adjustments, the sources of each assumption and the profit effect",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: commercial acumen - constructive alternatives such as seeking a covenant waiver or reset from the bank before the year-end reporting, showing that credibility with lenders and investors is worth more than the avoided breach",
+    "m": 1
+   }
+  ],
+  "trap": "Do not let the covenant drive the answer. The numbers show goodwill is only impaired when the supportable growth rate is used; the 6% rate gives headroom of only ₦400m and is the incentive-driven figure.",
+  "review": true
+ },
+ {
+  "id": "acca-sbr-w002",
+  "type": "written",
+  "paper": "sbr",
+  "topic": "C",
+  "sect": "A",
+  "title": "Zuma Rock Consumer Group: revenue, convertible debt, lease, deferred tax and green claims",
+  "marks": 50,
+  "q": "Zuma Rock Consumer Group Plc is an Abuja-based listed manufacturer of food and cold-chain equipment with a year end of 30 June 2026. The audit committee has asked you, as senior reporting accountant, to review four transactions that the draft accounts treat in a simple way, and the draft sustainability statement, before it meets. Draft profit before tax is ₦6,400m. All amounts are in naira millions unless stated. The tax rate is 30%. Ignore any significant financing component and transaction costs.\n\nExhibit 1 - Cold-room contract\nOn 1 October 2025 the group signed a contract with a hotel chain for (i) cold-room equipment, (ii) installation and (iii) 36 months of maintenance, for a fixed total price of ₦810m paid in full on 1 October 2025. Stand-alone selling prices are ₦600m for the equipment, ₦150m for installation and ₦150m for maintenance. Installation is routine and other contractors could do it. The equipment was delivered and accepted on 1 October 2025. Installation was completed on 1 December 2025, when maintenance began; maintenance is provided evenly over 36 months. The draft accounts record the full ₦810m as revenue.\n\nExhibit 2 - Convertible loan notes\nOn 1 July 2025 the group issued ₦2,000m of 3-year 4% convertible loan notes at par, with interest paid each 30 June. At maturity the holders may convert into a fixed number of ordinary shares or take repayment at par. The market interest rate on similar debt without a conversion right was 10%. Discount factors at 10% are: year 1, 0.909; year 2, 0.826; year 3, 0.751. The draft accounts show a liability of ₦2,000m and an interest expense of ₦80m.\n\nExhibit 3 - Delivery fleet lease\nOn 1 July 2025 the group began a 5-year lease of delivery trucks, with payments of ₦240m on 30 June each year starting 30 June 2026. The incremental borrowing rate is 10% and the 5-year annuity factor is 3.791. The group paid ₦20m of initial direct costs and received a ₦30m incentive from the lessor, both on 1 July 2025. The draft accounts expense the ₦240m payment as rent.\n\nExhibit 4 - Deferred tax\nAt 30 June 2026 land was revalued from a carrying amount of ₦800m to ₦1,100m; the tax base stays at ₦800m and a gain on sale would be taxed at 30%. No deferred tax has been recorded. Separately, a subsidiary, Gombe Cold Stores, has unused tax losses of ₦200m. It has a history of losses and its forecast profits depend on an unsigned contract, but it has taxable temporary differences of ₦80m that will reverse next year. The finance director wants a deferred tax asset of ₦60m recognised in full.\n\nExhibit 5 - Draft sustainability statement\nThe headline claim is: 'We cut emissions by 22% and are on track to net zero.' Scope 1 and 2 emissions were 68,000 tonnes CO2e this year and 73,000 tonnes last year. Revenue was ₦48,000m this year and ₦40,000m last year. The 22% figure is emissions per ₦1m of revenue. Scope 3 emissions have not been measured, although industry studies suggest they are about 70% of a food manufacturer's footprint. The statement says it follows IFRS S1 and S2 but contains no scenario analysis or interim targets.\n\nRequired:\n(a) Explain the IFRS 15 accounting for Exhibit 1 and calculate revenue for the year and the contract liability at 30 June 2026, split between current and non-current. (10 marks)\n(b) Explain the accounting for Exhibit 2 and calculate the liability and equity components at issue, the finance cost for the year and the liability at 30 June 2026. (9 marks)\n(c) Calculate for Exhibit 3 the initial lease liability, the right-of-use asset, the depreciation and interest charges, and the lease liability at 30 June 2026. (8 marks)\n(d) Explain and calculate the deferred tax for Exhibit 4, stating where each amount is recognised. (6 marks)\n(e) Evaluate the headline claim in Exhibit 5, including greenwashing risk and the main requirements of IFRS S1 and S2. (12 marks)\n(f) Calculate revised profit before tax and write a short summary for the audit committee. (5 marks)\n\nProfessional skills marks (10 in total) for analysis and evaluation, scepticism, commercial acumen and communication are included in the marks above. (Total: 50 marks)",
+  "guide": [
+   {
+    "p": "Five-step model applied: equipment, installation and maintenance are distinct performance obligations (installation is routine and available from others; maintenance is a separate service)",
+    "m": 2
+   },
+   {
+    "p": "The ₦90m discount (900 - 810) is allocated pro rata to stand-alone selling prices: equipment ₦540m, installation ₦135m, maintenance ₦135m; equipment is recognised at a point in time on 1 October 2025 and installation on completion",
+    "m": 3
+   },
+   {
+    "p": "Maintenance is satisfied over time: 7 months (December to June) of 36, so 135 x 7/36 = ₦26.25m",
+    "m": 2
+   },
+   {
+    "p": "Revenue for the year = 540 + 135 + 26.25 = ₦701.25m (draft overstated by ₦108.75m); contract liability = 810 - 701.25 = ₦108.75m, of which ₦45m (135 x 12/36) is current and ₦63.75m non-current",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: analysis - explain to the committee why recognising the whole price at signing breaches the standard (cash received is not revenue) and that the deferred amount will emerge as revenue over the next three years",
+    "m": 1
+   },
+   {
+    "p": "IAS 32: the notes are a compound instrument; the liability is the present value of the cash flows at the 10% market rate for non-convertible debt and the equity component is the residual; a fixed number of shares for a fixed amount gives equity classification",
+    "m": 2
+   },
+   {
+    "p": "Liability at issue = 80 x 2.486 + 2,000 x 0.751 = 198.88 + 1,502 = ₦1,700.88m; equity component = 2,000 - 1,700.88 = ₦299.12m, not remeasured later",
+    "m": 3
+   },
+   {
+    "p": "Finance cost = 10% x 1,700.88 = ₦170.088m (draft ₦80m); liability at 30 June 2026 = 1,700.88 + 170.088 - 80 = ₦1,790.968m",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: commercial acumen - the draft overstates the liability at issue and understates finance cost; consider the effect on gearing, interest cover, EPS dilution and the covenant",
+    "m": 1
+   },
+   {
+    "p": "Initial lease liability = 240 x 3.791 = ₦909.84m; right-of-use asset = 909.84 + 20 - 30 = ₦899.84m",
+    "m": 4
+   },
+   {
+    "p": "Depreciation = 899.84 / 5 = ₦179.968m (straight line over the lease term); interest = 10% x 909.84 = ₦90.984m; lease liability at 30 June 2026 = 909.84 + 90.984 - 240 = ₦760.824m",
+    "m": 3
+   },
+   {
+    "p": "Total charge to profit or loss = 179.968 + 90.984 = ₦270.952m against ₦240m rent in the draft, reducing profit before tax by ₦30.952m",
+    "m": 1
+   },
+   {
+    "p": "Deferred tax liability on the revaluation = (1,100 - 800) x 30% = ₦90m, recognised in OCI against the revaluation surplus, not in profit or loss",
+    "m": 2
+   },
+   {
+    "p": "Deferred tax asset on losses is recognised only to the extent that taxable profit is probable; reversing taxable temporary differences of ₦80m support ₦24m (80 x 30%), credited to profit or loss; the remaining ₦36m (60 - 24) is not recognised and the unrecognised amount is disclosed",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: scepticism - challenge the finance director's wish to recognise ₦60m; a loss history and an unsigned contract are not convincing evidence, and a larger asset would raise profit",
+    "m": 1
+   },
+   {
+    "p": "Intensity falls from 73,000/40,000 = 1.825 to 68,000/48,000 = 1.417 tonnes per ₦1m, a fall of 22.4%; the claim is arithmetically right but absolute Scope 1 and 2 emissions fell only 6.8% (5,000 of 73,000) while revenue grew 20%",
+    "m": 3
+   },
+   {
+    "p": "Greenwashing risk: the claim is selective (intensity, not absolute), the 'net zero' wording is unsupported by interim targets, a transition plan or Scope 3 data, and could mislead investors, lenders and regulators, exposing the group to reputational, regulatory and legal risk",
+    "m": 2
+   },
+   {
+    "p": "IFRS S1 and S2: disclose material sustainability and climate-related risks and opportunities under governance, strategy, risk management and metrics and targets; S2 needs gross Scope 1, 2 and 3 emissions, climate scenario analysis, transition plan and targets, and information connected to the financial statements for the same period",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: evaluation - give a balanced view: the claim is not false but is misleading by selection; weigh the commercial value of green finance and investor trust against the risk of exposure",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: scepticism and communication - recommend presenting both intensity and absolute emissions, measuring or explaining the omission of Scope 3, removing or qualifying 'net zero' until a credible plan exists, and seeking assurance",
+    "m": 2
+   },
+   {
+    "p": "Revised profit before tax = 6,400 - 108.75 (revenue) - 90.088 (convertible, 170.088 - 80) - 30.952 (lease) = ₦6,170.21m; deferred tax affects tax and OCI, not profit before tax",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication - a concise memo to the committee with a table of adjustments, identifying which items go to profit or loss, OCI or equity, and the judgements (loss asset, green claims) needing a decision",
+    "m": 3
+   }
+  ],
+  "trap": "Deferred tax on the revaluation goes to OCI, not profit or loss, and the lease and convertible adjustments both reduce profit before tax. Check that finance cost on the convertible is 10% of the liability component, not of the ₦2,000m.",
+  "review": true
+ },
+ {
+  "id": "acca-sbr-w003",
+  "type": "written",
+  "paper": "sbr",
+  "topic": "D",
+  "sect": "B",
+  "title": "Bonny Offshore Services: share options and deferred tax",
+  "marks": 25,
+  "q": "Bonny Offshore Services Plc, a Port Harcourt oil services company, has a 31 December year end and pays tax at 30%. On 1 January 2024 it granted 50,000 share options to each of 40 senior managers. The options vest on 31 December 2026 if the manager is still employed on that date and the share price on that date is at least ₦200. The exercise price is ₦150, equal to the market price at the grant date. An option pricing model, which already takes the ₦200 share price target into account, gave a fair value of ₦45 per option at the grant date.\n\nManagers leaving: at 31 December 2024 three managers had left and the company expected three more to leave before 31 December 2026, so 34 managers were expected to vest. At 31 December 2025 four managers had left in total and one more was expected to leave, so 35 managers were expected to vest.\n\nShare prices were ₦180 at 31 December 2024 and ₦210 at 31 December 2025.\n\nTax: the company will receive a tax deduction when the options are exercised equal to the intrinsic value (market price less exercise price) multiplied by the number of options exercised. For deferred tax, measure the expected future deduction using the share price at each reporting date, and the proportion of the vesting period that has elapsed.\n\nThe chief executive, who is not an accountant, has told the audit committee: 'The options cost the company no cash, so no expense should be recognised. And if the share price target is missed, whatever we have charged should be reversed.'\n\nRequired:\n(a) Calculate the IFRS 2 charge for 2024 and 2025 and the balance on the share-based payment reserve at 31 December 2025, and explain the treatment of the leavers estimate and of the share price target. (10 marks)\n(b) Calculate the deferred tax asset at 31 December 2024 and 31 December 2025, and show how much of the 2025 movement is recognised in profit or loss and how much in equity. (9 marks)\n(c) Respond to the chief executive's comments and explain how the accounting would differ if the awards were cash-settled share appreciation rights. (6 marks)\n\nProfessional skills marks (5 in total) for analysis, scepticism, commercial acumen and communication are included in the marks above. (Total: 25 marks)",
+  "guide": [
+   {
+    "p": "Equity-settled award: measured at the grant-date fair value of the options (₦45), not remeasured later, and charged over the three-year vesting period with the credit to equity",
+    "m": 2
+   },
+   {
+    "p": "The number of managers expected to vest is re-estimated at each reporting date and the charge trued up on a cumulative basis, finishing on actual leavers",
+    "m": 1
+   },
+   {
+    "p": "The ₦200 share price target is a market condition already reflected in the ₦45 fair value, so the charge is recognised if the service condition is met even if the target is missed, and is not reversed",
+    "m": 2
+   },
+   {
+    "p": "2024 charge = 34 x 50,000 x 45 x 1/3 = ₦25,500,000",
+    "m": 2
+   },
+   {
+    "p": "2025 cumulative = 35 x 50,000 x 45 x 2/3 = ₦52,500,000, so 2025 charge = 52,500,000 - 25,500,000 = ₦27,000,000",
+    "m": 2
+   },
+   {
+    "p": "Share-based payment reserve at 31 December 2025 = ₦52,500,000 (plus ₦5,250,000 of deferred tax taken directly to equity, per part (b))",
+    "m": 1
+   },
+   {
+    "p": "IAS 12: the deferred tax asset is based on the expected future tax deduction (intrinsic value at the reporting date) for the services received to date, not on the accounting expense",
+    "m": 2
+   },
+   {
+    "p": "31 December 2024: (180 - 150) x 1,700,000 options x 1/3 = ₦17,000,000; asset = 30% x 17,000,000 = ₦5,100,000, all credited to profit or loss because the expected deduction is less than the cumulative expense (₦25,500,000)",
+    "m": 2
+   },
+   {
+    "p": "31 December 2025: (210 - 150) x 1,750,000 options x 2/3 = ₦70,000,000; asset = 30% x 70,000,000 = ₦21,000,000",
+    "m": 2
+   },
+   {
+    "p": "Tax on the cumulative expense = 30% x 52,500,000 = ₦15,750,000 in profit or loss, so the 2025 credit to profit or loss is 15,750,000 - 5,100,000 = ₦10,650,000 and ₦5,250,000 (21,000,000 - 15,750,000) goes to equity",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: analysis - explain why the excess of the expected deduction over the cumulative expense goes to equity: the extra tax benefit relates to the share price rise, an equity item, not to remuneration cost",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: scepticism and communication - tell the chief executive in plain terms that the award is remuneration paid in equity, so staff services consumed must be expensed; the cost is the dilution borne by shareholders; failing the market target does not reverse the charge, though failing the service condition would",
+    "m": 3
+   },
+   {
+    "p": "Cash-settled share appreciation rights would create a liability, remeasured at fair value at each reporting date until settlement, with changes in profit or loss; the expense is the fair value x proportion of service elapsed",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: commercial acumen - cash-settled awards make profit volatile with the share price and need cash at settlement, whereas equity-settled awards dilute shareholders but cost no cash",
+    "m": 1
+   }
+  ],
+  "trap": "Leavers are re-estimated each year but the market condition is not. Do not reverse the charge if the share price target is missed, and base the deferred tax asset on intrinsic value, not on the grant-date fair value.",
+  "review": true
+ },
+ {
+  "id": "acca-sbr-w004",
+  "type": "written",
+  "paper": "sbr",
+  "topic": "A",
+  "sect": "B",
+  "title": "Arewa Oilseeds: pressure to meet the profit forecast",
+  "marks": 25,
+  "q": "Arewa Oilseeds Plc is a listed Kano manufacturer of vegetable oil with a 31 December year end. You are the financial controller and a member of a professional accountancy body. On 12 January 2026, with the 2025 accounts nearly complete, the managing director (MD) calls you to his office. Draft profit before tax is ₦1,420m. The analysts' consensus forecast is ₦1,650m, and the MD's annual bonus is payable only if profit before tax reaches ₦1,650m. The MD holds a large number of shares and options in the company. He says: 'Every company manages its numbers. The auditors do not arrive until next week.' He asks for three changes:\n\n1. Treat ₦180m of routine repair and maintenance on the pressing plant, incurred in December 2025, as part of the cost of the plant rather than as an expense, 'because the plant will last longer'.\n2. Record as 2025 sales goods with a selling price of ₦250m that a distributor has ordered for delivery in March 2026. The goods are in the factory warehouse, are not separated from other inventory and are being used to fill other orders. The distributor has not asked the company to hold them. The gross margin on these goods is 30%.\n3. Release ₦90m of the ₦150m provision for a customer lawsuit as 'excess'. The case is continuing and the company's lawyers still expect the claim to succeed.\n\nRequired:\n(a) Calculate profit before tax if all three requests were accepted, and compare it with the forecast and the bonus threshold and with the draft figure. (4 marks)\n(b) Evaluate each request under IFRS, with reference to the Conceptual Framework. (9 marks)\n(c) Discuss the ethical issues for you as a professional accountant and recommend how you should respond. (12 marks)\n\nProfessional skills marks (5 in total) for analysis, scepticism, commercial acumen, communication and ethical awareness are included in the marks above. (Total: 25 marks)",
+  "guide": [
+   {
+    "p": "Profit if all accepted = 1,420 + 180 (repairs) + 75 (30% x 250 sales margin) + 90 (provision) = ₦1,765m, which is ₦115m above the ₦1,650m forecast and bonus threshold",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: analysis - without the changes profit of ₦1,420m is ₦230m short; the three items together add ₦345m, more than the gap, which shows that the changes are designed to reach the target and the MD's bonus",
+    "m": 2
+   },
+   {
+    "p": "Repairs: IAS 16 capitalises only costs that add future economic benefits or extend life; routine repairs and servicing are expensed as incurred, so the ₦180m remains an expense",
+    "m": 2
+   },
+   {
+    "p": "Sales: under IFRS 15 revenue is recognised only when control transfers; a bill-and-hold sale needs a substantive reason (customer request), goods identified separately as the customer's, ready for transfer, and no ability for the entity to use or redirect them; all are failed here, so no revenue or ₦75m profit in 2025 and the goods stay in inventory at cost under IAS 2",
+    "m": 3
+   },
+   {
+    "p": "Provision: IAS 37 requires the best estimate at each reporting date and reversal only if an outflow is no longer probable or new evidence changes the estimate; the lawyers still expect to lose, so releasing ₦90m is earnings management (a cookie jar reserve)",
+    "m": 2
+   },
+   {
+    "p": "Conceptual Framework: faithful representation requires neutral information free from bias, and prudence (caution under uncertainty) supports neutrality; selectively reducing expenses and bringing forward profit to hit a target is biased",
+    "m": 2
+   },
+   {
+    "p": "Fundamental principles at stake: integrity, objectivity, professional competence and due care, and professional behaviour",
+    "m": 2
+   },
+   {
+    "p": "Threats: self-interest (job, relationship with the MD) and intimidation from a senior director; the MD's own interest in the bonus and share options is a conflict",
+    "m": 2
+   },
+   {
+    "p": "Response: refuse in writing, document the request, escalate to the audit committee or board chair, take advice from the professional body or a lawyer, never mislead the auditors, and consider resignation if the matter is not resolved",
+    "m": 3
+   },
+   {
+    "p": "Directors, not the accountant alone, are responsible for fair financial statements; deliberately misstating profit to meet a forecast and trigger a bonus could mislead investors and attract regulatory and legal consequences for the company and the individuals",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication - reply to the MD in a calm, factual note that sets out the IFRS requirements for each request",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: commercial acumen - a later restatement or auditor qualification would damage the share price and credibility far more than missing the forecast; offer to help update market guidance instead",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: ethical awareness - recognise that 'everyone does it' and the timing before the audit are warning signs, and that the accountant's duty is to the public interest, not to the MD",
+    "m": 1
+   }
+  ],
+  "trap": "The three changes together add ₦345m against a gap of ₦230m. That pattern, and the timing before the audit, is the clue that the aim is to hit the bonus target.",
+  "review": true
+ },
+ {
+  "id": "acca-sbr-w005",
+  "type": "written",
+  "paper": "sbr",
+  "topic": "E",
+  "sect": "B",
+  "title": "Ogun Valley Agro: integrated report and green claims",
+  "marks": 25,
+  "q": "Ogun Valley Agro Plc is a listed Nigerian agro-processor with a 31 December year end. For the first time the board wants to publish an integrated report alongside its financial statements. The head of investor relations has drafted several claims. You are a senior accountant in the reporting team and have been asked to review the draft. All amounts are in naira millions unless stated.\n\nExtracts from the draft:\n- Revenue for 2025 was ₦32,000m. The draft shows 'green revenue' of ₦12,160m (38% of revenue) as a key performance measure. This includes ₦3,200m from bottled drinks sold in plastic bottles; the range is classed as green because the bottle cap is made from recycled plastic.\n- Scope 1 and 2 emissions were 31,000 tonnes CO2e in 2024 and 27,900 tonnes in 2025. During 2025 the group bought carbon credits equal to 6,000 tonnes from a broker. The draft says: 'Our net emissions fell by 29% and we are on the path to carbon neutrality by 2035.'\n- Scope 3 emissions from out-grower farms have not been measured. Water use rose by 12%.\n- A community claim about effluent discharge at the group's Abeokuta plant, which the legal team assess as possible but not probable to succeed, is not mentioned in the draft.\n\nRequired:\n(a) Explain the main concepts of integrated reporting, including the capitals and value creation, and how an integrated report differs from the financial statements. (8 marks)\n(b) Explain in general terms what IFRS S1 and IFRS S2 would require the group to disclose, and how this relates to the integrated report. (7 marks)\n(c) Evaluate the 'green revenue' and emissions claims, recalculating the measures, identifying greenwashing risks and recommending changes. (10 marks)\n\nProfessional skills marks (5 in total) for analysis, scepticism, commercial acumen and communication are included in the marks above. (Total: 25 marks)",
+  "guide": [
+   {
+    "p": "Six capitals: financial, manufactured, intellectual, human, social and relationship, and natural; they are stores of value that an organisation uses and affects",
+    "m": 2
+   },
+   {
+    "p": "Value creation over the short, medium and long term through the business model: inputs, activities, outputs and outcomes, with trade-offs between the capitals explained",
+    "m": 2
+   },
+   {
+    "p": "Guiding principles and content: strategic focus and future orientation, connectivity of information, stakeholder relationships, materiality, conciseness, reliability and completeness, and consistency and comparability",
+    "m": 2
+   },
+   {
+    "p": "Difference: financial statements give mainly backward-looking financial information for capital providers under IFRS; an integrated report is a concise, broader and forward-looking communication about how strategy, governance and performance create value",
+    "m": 2
+   },
+   {
+    "p": "IFRS S1 requires disclosure of material information on sustainability-related risks and opportunities that could affect cash flows, access to finance or cost of capital over the short, medium and long term",
+    "m": 2
+   },
+   {
+    "p": "Disclosures are structured around governance, strategy, risk management, and metrics and targets",
+    "m": 1
+   },
+   {
+    "p": "IFRS S2 covers climate: gross Scope 1, 2 and 3 emissions, climate-related risks and opportunities, scenario analysis and resilience, transition plans and, where net targets are used, how carbon credits are used",
+    "m": 2
+   },
+   {
+    "p": "Relationship: sustainability information is reported at the same time as, and connected to, the financial statements for the same entity and period; an integrated report may carry broader content for all stakeholders, so disclosures must be consistent across both",
+    "m": 2
+   },
+   {
+    "p": "Green revenue excluding the ₦3,200m bottled drinks = 12,160 - 3,200 = ₦8,960m, or 28% of revenue (not 38%)",
+    "m": 2
+   },
+   {
+    "p": "Emissions: net = 27,900 - 6,000 = 21,900, a 29.4% fall from 31,000; the gross fall is only 3,100 (10.0%), so credits account for about 66% (6,000 of 9,100) of the claimed reduction",
+    "m": 2
+   },
+   {
+    "p": "Greenwashing risks: a self-defined measure, reliance on offsets, no Scope 3 data, rising water use and the unmentioned effluent claim make the report unbalanced; risks of misleading investors and lenders, regulatory action, litigation and reputational harm",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: scepticism and analysis - probe the criteria for 'green' (a recycled cap does not make a plastic bottle product green), the quality and permanence of the credits, and the omitted claim, which should be considered for disclosure as a contingent liability under IAS 37 and for balance in the report",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: communication and commercial acumen - recommend a published definition of green revenue, reporting gross and net emissions separately, disclosing negative matters, board and assurance review, and note that credibility with investors and green lenders depends on balanced reporting",
+    "m": 2
+   }
+  ],
+  "trap": "The 29% net reduction includes 6,000 tonnes of purchased credits. The gross reduction is only 10.0%. A recycled cap does not make the whole bottled drink range green.",
+  "review": true
+ },
+ {
+  "id": "acca-sbr-w006",
+  "type": "written",
+  "paper": "sbr",
+  "topic": "D",
+  "sect": "B",
+  "title": "Niger Delta Marine: defined benefit plan and the discount rate",
+  "marks": 25,
+  "q": "Niger Delta Marine Services Plc is a Port Harcourt-based listed offshore services group with a 31 December year end. It runs a funded defined benefit pension plan. Data for the year ended 31 December 2025 (₦ million):\n\n- At 1 January 2025 the present value of the defined benefit obligation (DBO) was 1,800 and the fair value of plan assets was 1,500.\n- On 1 January 2025 the plan was amended to increase benefits for service already given; the benefits are already vested and the actuary measures the cost at 60. Assume the amendment took effect on 1 January so that interest runs on the amended DBO.\n- Current service cost for 2025 was 220. The company paid contributions of 200 and the plan paid benefits of 150. Assume contributions, benefits and service cost all arose on 31 December.\n- The discount rate was 10% at 1 January 2025 and 9% at 31 December 2025. The 9% is the yield on Nigerian government bonds, because there is no deep market in high quality corporate bonds.\n- At 31 December 2025 the actuary measured the DBO at 2,250 and the plan assets had a fair value of 1,640. The actuary reports that each one percentage point increase in the discount rate reduces the DBO by about 240.\n\nThe draft accounts include only the contributions of 200, expensed as staff costs. The finance director says: 'Our gearing covenant is tight. Use 10% again at the year end. The pension liability falls, the actuarial loss disappears and nobody will notice.'\n\nRequired:\n(a) Calculate the amounts for 2025 in profit or loss (service cost, past service cost and net interest), the remeasurement amounts in other comprehensive income (OCI), and the net defined benefit liability at 31 December 2025, with a reconciliation, and state the additional charge compared with the draft. (13 marks)\n(b) Explain which components are presented in profit or loss and in OCI, and whether OCI amounts are reclassified later. (4 marks)\n(c) Evaluate the finance director's request, including its effect on the numbers. (8 marks)\n\nProfessional skills marks (5 in total) for analysis, scepticism, commercial acumen and communication are included in the marks above. (Total: 25 marks)",
+  "guide": [
+   {
+    "p": "Current service cost of ₦220m is charged to profit or loss",
+    "m": 1
+   },
+   {
+    "p": "Past service cost of ₦60m (plan amendment, benefits already vested) is recognised immediately in profit or loss",
+    "m": 2
+   },
+   {
+    "p": "Net interest = 10% x (1,800 + 60) = 186 on the DBO less 10% x 1,500 = 150 on plan assets, so a net interest expense of ₦36m",
+    "m": 3
+   },
+   {
+    "p": "Total charge to profit or loss = 220 + 60 + 36 = ₦316m; the draft contributions expense of 200 is replaced, so the additional charge is ₦116m",
+    "m": 2
+   },
+   {
+    "p": "DBO: expected = 1,800 + 60 + 220 + 186 - 150 = ₦2,116m against actual 2,250, an actuarial loss of ₦134m in OCI",
+    "m": 2
+   },
+   {
+    "p": "Plan assets: expected = 1,500 + 150 + 200 - 150 = ₦1,700m against actual 1,640, a return below the interest amount of ₦60m (loss) in OCI; total OCI loss = 134 + 60 = ₦194m",
+    "m": 2
+   },
+   {
+    "p": "Net defined benefit liability = 2,250 - 1,640 = ₦610m; reconciliation 300 (opening) + 316 (profit or loss) + 194 (OCI) - 200 (contributions) = 610",
+    "m": 1
+   },
+   {
+    "p": "Service costs (current and past) are presented in profit or loss within employee costs (operating) and net interest in finance costs",
+    "m": 2
+   },
+   {
+    "p": "Remeasurements (actuarial gains and losses and return on assets above interest) are recognised in OCI and are not reclassified to profit or loss later (they may be transferred within equity); the net liability is shown in the statement of financial position, with disclosures of risks, assumptions and sensitivities",
+    "m": 2
+   },
+   {
+    "p": "The discount rate must reflect market yields at the reporting date on high quality corporate bonds, or government bonds where there is no deep corporate market; it is an observed market rate, not a free choice to meet a covenant",
+    "m": 2
+   },
+   {
+    "p": "Effect of 10%: DBO about 2,250 - 240 = ₦2,010m, net liability 2,010 - 1,640 = ₦370m (understated by ₦240m) and OCI would show a net gain of 46 (106 DBO gain less 60 asset loss) instead of a loss of 194",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: scepticism - the motive is the covenant and 'nobody will notice' is an ethical red flag; the actuary, the auditors and the sensitivity disclosures would reveal the change, and it would be a deliberate misstatement",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: commercial acumen - the obligation and the need for cash funding do not change; check the covenant definition, ask the bank to exclude non-cash remeasurements, and consider the effect on funding and dividends",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication - explain clearly and tactfully to the finance director and offer the alternatives",
+    "m": 1
+   }
+  ],
+  "trap": "The 9% year-end rate is a market observation. The loss on the DBO is partly the fall in discount rate, so reversing it to 10% to remove the loss would understate the liability by about ₦240m.",
+  "review": true
+ }
+]

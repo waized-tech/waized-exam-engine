@@ -1,0 +1,915 @@
+[
+ {
+  "id": "anan-itb-m001",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "A",
+  "q": "Which of the following is an example of system software?",
+  "o": [
+   "A payroll package used by the accounts department",
+   "An operating system such as Linux or Windows",
+   "A spreadsheet program",
+   "A stock control application"
+  ],
+  "a": 1,
+  "e": "System software manages the computer and runs other programs; an operating system is the main example. Payroll, spreadsheet and stock control programs are application software.",
+  "trap": "Do not confuse software that does a business task (application) with software that runs the machine (system).",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m002",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "A",
+  "q": "Which statement about RAM (random access memory) is correct?",
+  "o": [
+   "It permanently stores the operating system installation files",
+   "It is used to keep off-site backup copies",
+   "It is volatile, so its contents are lost when the power is switched off",
+   "It can only be read and never written to"
+  ],
+  "a": 2,
+  "e": "RAM is the working memory of the computer. It is volatile: data held in it disappears when power is lost, so work must be saved to storage such as a hard disk or SSD.",
+  "trap": "Students confuse RAM (temporary working memory) with the hard disk (permanent storage).",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m003",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "A",
+  "q": "A firm in Aba connects computers, printers and a file server inside one office building so that staff can share files and printers. This type of network is a:",
+  "o": [
+   "WAN",
+   "VPN",
+   "Extranet",
+   "LAN"
+  ],
+  "a": 3,
+  "e": "A local area network (LAN) covers a small area such as one building or compound. A wide area network (WAN) covers cities, states or countries.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m004",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "A",
+  "q": "Which device forwards data between different networks, for example between an office network and the internet, using IP addresses?",
+  "o": [
+   "Network switch",
+   "Hub",
+   "Router",
+   "Network interface card"
+  ],
+  "a": 2,
+  "e": "A router connects separate networks and decides the path for data using IP addresses. A switch connects devices inside the same LAN.",
+  "trap": "A switch works inside one network; a router links networks together.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m005",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "A",
+  "q": "A small firm in Ibadan uses accounting software through a web browser and pays a monthly subscription. The provider hosts and maintains the software. This is an example of:",
+  "o": [
+   "Infrastructure as a service (IaaS)",
+   "Platform as a service (PaaS)",
+   "An in-house legacy system",
+   "Software as a service (SaaS)"
+  ],
+  "a": 3,
+  "e": "In SaaS the user rents ready-made software over the internet. IaaS rents computing infrastructure and PaaS rents a platform for building applications.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m006",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "B",
+  "q": "Which of the following is a transaction processing system (TPS)?",
+  "o": [
+   "A supermarket checkout that records each sale and updates the stock records",
+   "A system that forecasts five-year market trends for directors",
+   "A report that shows variances to department heads each month",
+   "A tool that compares long-term investment options"
+  ],
+  "a": 0,
+  "e": "A TPS captures and records the routine day-to-day transactions of the business, such as sales at a checkout. The other options support management or strategic decisions.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m007",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "B",
+  "q": "Management information systems (MIS) mainly serve:",
+  "o": [
+   "Operational clerks entering transactions",
+   "Customers placing online orders",
+   "Middle managers, using summary and exception reports",
+   "External auditors only"
+  ],
+  "a": 2,
+  "e": "An MIS takes data from the transaction processing system and produces summary, comparison and exception reports for middle management to monitor and control operations.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m008",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "B",
+  "q": "Which statement about a computerised accounting system is correct?",
+  "o": [
+   "Input errors are impossible because the computer checks everything",
+   "Source documents no longer need to be checked before data is entered",
+   "It removes the need for internal controls",
+   "Ledger postings are automatic and the trial balance is produced quickly, but wrong input still produces wrong output"
+  ],
+  "a": 3,
+  "e": "Computerisation speeds up posting and reporting, but the quality of output depends on the quality of input (garbage in, garbage out). Controls over input are still needed.",
+  "trap": "Computers do not remove the need for checks on the data entered.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m009",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "B",
+  "q": "An enterprise resource planning (ERP) system differs from separate stand-alone packages mainly because it:",
+  "o": [
+   "Is always cheaper to install",
+   "Integrates modules such as sales, inventory and accounting around one shared database",
+   "Can only be used by banks",
+   "Works without any data entry"
+  ],
+  "a": 1,
+  "e": "ERP software links business functions through a common database, so data is entered once and is available to every module.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m010",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "B",
+  "q": "A bank updates a customer's balance at the moment a transfer is made. Which processing mode is this?",
+  "o": [
+   "Batch processing",
+   "Delayed processing",
+   "Real-time (online) processing",
+   "Manual processing"
+  ],
+  "a": 2,
+  "e": "In real-time processing each transaction is processed immediately, so records are always current. In batch processing, transactions are collected and processed together later, as is common for monthly payroll.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m011",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "C",
+  "q": "In a relational database, a primary key is a field that:",
+  "o": [
+   "Can be left blank in every record",
+   "Contains the largest value in the table",
+   "Uniquely identifies each record in the table",
+   "Is copied into every other table"
+  ],
+  "a": 2,
+  "e": "A primary key (for example a customer number) uniquely identifies each record. A foreign key in another table refers to it to link the tables.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m012",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "C",
+  "q": "Cells B2 to B5 contain sales of ₦40,000, ₦60,000, ₦20,000 and ₦80,000. What does =AVERAGE(B2:B5) return?",
+  "o": [
+   "₦200,000",
+   "₦50,000",
+   "₦60,000",
+   "₦40,000"
+  ],
+  "a": 1,
+  "e": "The total is 200,000 and there are 4 values, so the average is 200,000 / 4 = 50,000.",
+  "trap": "₦200,000 is the SUM, not the AVERAGE.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m013",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "C",
+  "q": "A spreadsheet formula contains the reference $B$1. When the formula is copied to another cell, the reference to B1:",
+  "o": [
+   "Moves down one row",
+   "Moves across one column",
+   "Becomes zero",
+   "Stays fixed on B1"
+  ],
+  "a": 3,
+  "e": "The dollar signs make the reference absolute, so it does not change when copied. A relative reference such as B1 would shift with the new position.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m014",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "C",
+  "q": "The main purpose of normalising a database is to:",
+  "o": [
+   "Reduce data redundancy and inconsistency",
+   "Increase the number of duplicate records",
+   "Make the data public",
+   "Encrypt the data"
+  ],
+  "a": 0,
+  "e": "Normalisation organises data into related tables so that each fact is stored once, reducing duplication and update errors.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m015",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "C",
+  "q": "Cell C2 contains 48000. What does the formula =IF(C2>=50000,\"Bonus\",\"None\") display?",
+  "o": [
+   "Bonus",
+   "48000",
+   "None",
+   "FALSE"
+  ],
+  "a": 2,
+  "e": "The test C2>=50000 is false because 48,000 is below 50,000, so the formula returns the second result, None.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m016",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "D",
+  "q": "In the CIA triad of information security, integrity means:",
+  "o": [
+   "Only authorised people can read the data",
+   "Data is accurate and cannot be changed without authorisation",
+   "Systems are available whenever they are needed",
+   "Data is stored at a second location"
+  ],
+  "a": 1,
+  "e": "Confidentiality is about who can read data, integrity about accuracy and protection from unauthorised change, and availability about access when needed.",
+  "trap": "Confidentiality (who can see) is often mixed up with integrity (can it be trusted).",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m017",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "D",
+  "q": "Staff receive an email that appears to come from their bank, asking them to click a link and enter their online banking password. This is:",
+  "o": [
+   "A firewall update",
+   "Data normalisation",
+   "A system backup",
+   "Phishing"
+  ],
+  "a": 3,
+  "e": "Phishing uses fake messages that look genuine to trick people into giving away login details or installing harmful software. Staff awareness training is a key control.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m018",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "D",
+  "q": "The 3-2-1 backup rule recommends:",
+  "o": [
+   "Three copies of the data on two different types of media, with one copy kept off-site",
+   "Three backups a day, two a week and one a month",
+   "Three passwords, two users and one administrator",
+   "Three servers, two routers and one switch"
+  ],
+  "a": 0,
+  "e": "Keeping several copies on different media, with one away from the main site, protects against theft, fire, flood and ransomware.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m019",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "D",
+  "q": "The principle of least privilege means that users should:",
+  "o": [
+   "Share one password to save time",
+   "Be given administrator rights by default",
+   "Have only the access needed to do their jobs",
+   "Have access to every file in their department"
+  ],
+  "a": 2,
+  "e": "Limiting each user to the minimum access needed reduces the damage from mistakes, fraud or a stolen account.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m020",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "D",
+  "q": "The Nigeria Data Protection Act 2023 provides for which body to oversee data protection in Nigeria?",
+  "o": [
+   "The Standards Organisation of Nigeria",
+   "The Nigeria Data Protection Commission (NDPC)",
+   "The Federal Road Safety Corps",
+   "The Nigerian Ports Authority"
+  ],
+  "a": 1,
+  "e": "The Nigeria Data Protection Act 2023 established the Nigeria Data Protection Commission (NDPC) as the regulator.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m021",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "D",
+  "q": "Which of the following is an example of two-factor authentication?",
+  "o": [
+   "A password and a security question that the user also knows",
+   "Two different passwords typed one after the other",
+   "A username and a password",
+   "A password and a one-time code sent to the user's phone"
+  ],
+  "a": 3,
+  "e": "Two-factor authentication combines two different types of proof, for example something you know (password) and something you have (phone receiving a code). A password and a security question are both things you know.",
+  "trap": "Two passwords or two secrets of the same type are not two factors.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m022",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "E",
+  "q": "Which channel lets a customer with a basic phone and no mobile data carry out a banking transaction by dialling a short code?",
+  "o": [
+   "A mobile banking app",
+   "Internet banking on a laptop",
+   "USSD banking",
+   "An online store"
+  ],
+  "a": 2,
+  "e": "USSD works on basic feature phones through the mobile network without needing internet data or an app.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m023",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "E",
+  "q": "A Kano retailer sells shoes through its website directly to individual shoppers. This is:",
+  "o": [
+   "Business-to-business (B2B) trade",
+   "Business-to-consumer (B2C) e-commerce",
+   "Consumer-to-consumer (C2C) trade",
+   "Business-to-government (B2G) trade"
+  ],
+  "a": 1,
+  "e": "B2C means a business selling to individual consumers. B2B is between businesses.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m024",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "E",
+  "q": "Which description best fits a blockchain?",
+  "o": [
+   "A spreadsheet stored on one manager's laptop",
+   "A type of antivirus program",
+   "A tool for sending bulk emails",
+   "A shared ledger in which records are grouped in linked blocks that are hard to alter afterwards"
+  ],
+  "a": 3,
+  "e": "A blockchain is a distributed ledger. Each block is linked to the previous one, so changing old records is difficult without the agreement of the network.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m025",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "E",
+  "q": "A cold-room in Lagos uses sensors that send temperature readings over the internet to the manager's phone. This is an example of:",
+  "o": [
+   "Phishing",
+   "Batch processing",
+   "The Internet of Things (IoT)",
+   "Data normalisation"
+  ],
+  "a": 2,
+  "e": "The Internet of Things refers to physical devices with sensors that collect and exchange data over a network.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m026",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "E",
+  "q": "A payment gateway report shows card and transfer receipts of ₦1,150,000 for the month, but the bank statement shows ₦1,200,000 from the same channels. What should be done first?",
+  "o": [
+   "Reconcile the two records and investigate the ₦50,000 difference",
+   "Post the difference to sales without checking",
+   "Change the bank statement to agree with the gateway",
+   "Ignore the difference because it is small"
+  ],
+  "a": 0,
+  "e": "Differences between the gateway and the bank must be investigated and reconciled; causes may include timing, fees, refunds or errors. 1,200,000 - 1,150,000 = 50,000.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m027",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "F",
+  "q": "IT governance is mainly concerned with:",
+  "o": [
+   "Buying the cheapest hardware available",
+   "Writing program code for staff",
+   "Replacing staff with machines",
+   "Making sure IT supports business objectives, delivers value and has its risks managed"
+  ],
+  "a": 3,
+  "e": "IT governance sets the structures, policies and responsibilities that align IT with the business and control IT risk.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m028",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "F",
+  "q": "The three main constraints a project manager must balance are:",
+  "o": [
+   "Hardware, software and network",
+   "Revenue, profit and tax",
+   "Scope, time and cost",
+   "People, places and prices"
+  ],
+  "a": 2,
+  "e": "The triple constraint is scope, time and cost. A change in one usually affects the others, and quality is at the centre.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m029",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "F",
+  "q": "A firm installs a paid accounting package on 10 computers but bought only 3 licences. This is mainly a breach of:",
+  "o": [
+   "Software copyright and licence terms",
+   "Segregation of duties",
+   "Data normalisation",
+   "The backup policy"
+  ],
+  "a": 0,
+  "e": "Using software beyond the licence terms is piracy and is illegal and unethical. It also exposes the firm to legal and security risks.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m030",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "F",
+  "q": "During parallel running of a new payroll system:",
+  "o": [
+   "The old system is switched off immediately",
+   "The old and new systems run together for a period and results are compared",
+   "Only one department uses the new system",
+   "Staff are trained only after go-live"
+  ],
+  "a": 1,
+  "e": "Parallel running is the safest changeover because results from the two systems can be compared, but it duplicates work and cost. Switching off at once is direct changeover.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-m031",
+  "type": "mcq",
+  "paper": "itb",
+  "topic": "F",
+  "q": "An IT auditor uses customer data seen during an assignment to promote a friend's business. Which ethical principle is mainly breached?",
+  "o": [
+   "Punctuality",
+   "Scalability",
+   "Objectivity only",
+   "Confidentiality"
+  ],
+  "a": 3,
+  "e": "Professionals must not use or disclose information obtained in the course of work for personal gain or for the benefit of others.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-w001",
+  "type": "written",
+  "paper": "itb",
+  "topic": "B",
+  "title": "Computerising the accounts of a distribution company",
+  "marks": 20,
+  "q": "Adeyemi Distributors, located in Apapa, Lagos, records sales, purchases and inventory in manual books and loose spreadsheets kept by different staff. The owner plans to install an integrated computerised accounting package with one shared database.\n\nRequired:\n(a) Explain four advantages of a computerised accounting system over the manual system. (8 marks)\n(b) Describe three methods of changing over to the new system and recommend, with a reason, the method for the accounting records. (6 marks)\n(c) State three input controls the company should apply when staff enter transactions. (6 marks)",
+  "guide": [
+   {
+    "p": "Advantage 1: faster processing and automatic posting to ledgers",
+    "m": 2
+   },
+   {
+    "p": "Advantage 2: calculations are consistent and accurate when data is correct",
+    "m": 2
+   },
+   {
+    "p": "Advantage 3: reports and trial balance available quickly and on demand",
+    "m": 2
+   },
+   {
+    "p": "Advantage 4: data is entered once and shared across modules, avoiding duplication",
+    "m": 2
+   },
+   {
+    "p": "Direct changeover: old system stopped and new one used immediately; risky",
+    "m": 1
+   },
+   {
+    "p": "Parallel running: both systems run together and outputs are compared; costly but safe",
+    "m": 1
+   },
+   {
+    "p": "Phased or pilot changeover: introduced module by module or branch by branch",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: parallel running (or phased) for the accounts",
+    "m": 1
+   },
+   {
+    "p": "Reason: allows results to be checked against the old records before relying on the new system",
+    "m": 2
+   },
+   {
+    "p": "Validation checks such as range, format and mandatory-field checks",
+    "m": 2
+   },
+   {
+    "p": "Control or batch totals compared with source documents",
+    "m": 2
+   },
+   {
+    "p": "Authorisation and review of input, with exception reports investigated",
+    "m": 2
+   }
+  ],
+  "trap": "Part (c) asks for CONTROLS over data entry. General statements such as \"buy a good computer\" earn nothing.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-w002",
+  "type": "written",
+  "paper": "itb",
+  "topic": "C",
+  "title": "Commission analysis in a spreadsheet",
+  "marks": 20,
+  "q": "Aba Footwear Supplies records monthly sales by sales representative in a spreadsheet. Names are in column A and sales for the month are in column B, starting in row 2:\n\nRow 2: Ada, ₦620,000\nRow 3: Bola, ₦480,000\nRow 4: Chike, ₦500,000\nRow 5: Dayo, ₦350,000\nRow 6: Emeka, ₦750,000\n\nThe commission rule is: 5% of sales if the representative's sales are ₦500,000 or more; otherwise 2% of sales. Commission is calculated in column C.\n\nRequired:\n(a) Write a formula for cell C2 that applies the rule and can be copied down to C6. Calculate the commission for each representative and the total commission. (8 marks)\n(b) Write formulas to find the average sales, the highest sales and the number of representatives who reached ₦500,000 or more, and state the results. (6 marks)\n(c) The ₦500,000 threshold and the two rates are to be placed in separate cells so that they can be changed easily. Explain how absolute references help. (3 marks)\n(d) State one reason why a database may be better than a spreadsheet if the business has thousands of customers. (3 marks)",
+  "guide": [
+   {
+    "p": "C2 formula such as =IF(B2>=500000,B2*5%,B2*2%)",
+    "m": 2
+   },
+   {
+    "p": "Ada ₦31,000",
+    "m": 1
+   },
+   {
+    "p": "Bola ₦9,600",
+    "m": 1
+   },
+   {
+    "p": "Chike ₦25,000 (exactly ₦500,000 qualifies)",
+    "m": 1
+   },
+   {
+    "p": "Dayo ₦7,000",
+    "m": 1
+   },
+   {
+    "p": "Emeka ₦37,500",
+    "m": 1
+   },
+   {
+    "p": "Total commission ₦110,100 using =SUM(C2:C6)",
+    "m": 1
+   },
+   {
+    "p": "Average =AVERAGE(B2:B6) gives ₦540,000",
+    "m": 2
+   },
+   {
+    "p": "Highest =MAX(B2:B6) gives ₦750,000",
+    "m": 2
+   },
+   {
+    "p": "Count =COUNTIF(B2:B6,\">=500000\") gives 3",
+    "m": 2
+   },
+   {
+    "p": "Put the threshold and rates in cells and refer to them with $ signs, such as $F$1",
+    "m": 1
+   },
+   {
+    "p": "When copied down, the references to the input cells stay fixed",
+    "m": 1
+   },
+   {
+    "p": "Changing one input cell updates all formulas; no need to edit each formula",
+    "m": 1
+   },
+   {
+    "p": "Database handles large volumes and many users at the same time efficiently",
+    "m": 1
+   },
+   {
+    "p": "Related tables avoid duplicated data and keep records consistent",
+    "m": 1
+   },
+   {
+    "p": "Better security, querying and reporting on large sets of records",
+    "m": 1
+   }
+  ],
+  "trap": "Chike sold exactly ₦500,000. The rule says \"or more\", so use >= and not >.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-w003",
+  "type": "written",
+  "paper": "itb",
+  "topic": "D",
+  "title": "Ransomware at an auto-parts company",
+  "marks": 20,
+  "q": "Eze Auto Parts Limited in Onitsha runs its sales and stock records on two office computers. All staff use one login and password, written on a note beside the computer. Files are kept in one shared folder that every staff member can open and change. The only backup is an external drive that stays plugged into the main computer. Last week a staff member opened an attachment in an email from an unknown sender, and the company's files became locked by ransomware. The computers also hold customers' names, phone numbers and addresses.\n\nRequired:\n(a) Identify four control weaknesses shown in the scenario and explain the risk of each. (8 marks)\n(b) Recommend three controls the company should introduce, explaining how each reduces risk. (6 marks)\n(c) Explain two responsibilities the company has as a holder of customers' personal data under the Nigeria Data Protection Act 2023. (4 marks)\n(d) State two immediate steps the company should take after discovering the incident. (2 marks)",
+  "guide": [
+   {
+    "p": "Weakness: backup kept on the same computer, so it can be locked or destroyed with the data",
+    "m": 2
+   },
+   {
+    "p": "Weakness: one shared login, so actions cannot be traced to individuals",
+    "m": 2
+   },
+   {
+    "p": "Weakness: staff opened an unknown attachment, showing no security awareness training",
+    "m": 2
+   },
+   {
+    "p": "Weakness: shared folder open to everyone, with no restriction of access",
+    "m": 2
+   },
+   {
+    "p": "Control: 3-2-1 backup with an off-site or offline copy",
+    "m": 1
+   },
+   {
+    "p": "How it helps: files can be restored without paying a ransom",
+    "m": 1
+   },
+   {
+    "p": "Control: individual accounts, strong passwords and least-privilege access",
+    "m": 1
+   },
+   {
+    "p": "How it helps: limits who can change data and makes users accountable",
+    "m": 1
+   },
+   {
+    "p": "Control: awareness training plus updated antivirus and software patches",
+    "m": 1
+   },
+   {
+    "p": "How it helps: reduces the chance that malicious email attachments succeed",
+    "m": 1
+   },
+   {
+    "p": "Responsibility: keep personal data secure with appropriate technical and organisational measures",
+    "m": 2
+   },
+   {
+    "p": "Responsibility: use data only for lawful, stated purposes and respect the rights of the individuals (or report breaches as the law requires)",
+    "m": 2
+   },
+   {
+    "p": "Step: disconnect affected computers from the network and stop the spread",
+    "m": 1
+   },
+   {
+    "p": "Step: restore from a clean backup and report the incident to the relevant authorities and affected customers as required",
+    "m": 1
+   }
+  ],
+  "trap": "The question asks for weaknesses IN THE SCENARIO. Generic lists of cyber threats do not earn the marks.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-w004",
+  "type": "written",
+  "paper": "itb",
+  "topic": "E",
+  "title": "Online store sales and payment reconciliation",
+  "marks": 20,
+  "q": "Hauwa Fashion House in Kano has opened an online store that accepts card and bank-transfer payments through a payment gateway. In one week there were 40 orders, each of ₦15,000. Assume the gateway charges 1.5% of the value of every transaction and does not return its fee when an order is refunded. Three of the orders were refunded to customers in full.\n\nRequired:\n(a) Calculate the total sales, the gateway fees, the refunds and the net amount the gateway should settle to the business for the week. (6 marks)\n(b) State four benefits to the business of selling online. (4 marks)\n(c) Identify four risks of trading online and state one control for each. (8 marks)\n(d) Explain why the business may also offer a USSD or POS option. (2 marks)",
+  "guide": [
+   {
+    "p": "Sales ₦600,000 (40 x 15,000)",
+    "m": 1
+   },
+   {
+    "p": "Gateway fees ₦9,000 (1.5% x 600,000)",
+    "m": 2
+   },
+   {
+    "p": "Refunds ₦45,000 (3 x 15,000)",
+    "m": 1
+   },
+   {
+    "p": "Net settlement ₦546,000 (600,000 - 9,000 - 45,000)",
+    "m": 2
+   },
+   {
+    "p": "Benefit: wider market beyond Kano, available any time",
+    "m": 1
+   },
+   {
+    "p": "Benefit: lower cost than running extra physical shops",
+    "m": 1
+   },
+   {
+    "p": "Benefit: automatic records of orders and payments",
+    "m": 1
+   },
+   {
+    "p": "Benefit: easier promotion through social media and customer data",
+    "m": 1
+   },
+   {
+    "p": "Risk: payment fraud or chargebacks; control: use a reputable gateway and verify orders",
+    "m": 2
+   },
+   {
+    "p": "Risk: hacking or data theft; control: encryption, strong passwords and updates",
+    "m": 2
+   },
+   {
+    "p": "Risk: non-delivery or wrong goods; control: order tracking and clear returns policy",
+    "m": 2
+   },
+   {
+    "p": "Risk: mismatch between gateway and bank; control: regular reconciliation",
+    "m": 2
+   },
+   {
+    "p": "Some customers have no cards or limited data, so USSD or POS widens the market",
+    "m": 2
+   }
+  ],
+  "trap": "The gateway fee is charged on all ₦600,000 of sales, not only on the ₦555,000 that remained after refunds, because the fee is not returned.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-w005",
+  "type": "written",
+  "paper": "itb",
+  "topic": "A",
+  "title": "IT infrastructure for a new branch office",
+  "marks": 20,
+  "q": "Ogunlana Logistics is opening a branch office in Port Harcourt. The planned equipment is: 12 laptops at ₦650,000 each; 1 server at ₦2,400,000; 2 network switches at ₦180,000 each; 1 router at ₦95,000; and 1 printer at ₦450,000. The branch must connect to head office in Lagos and to the internet.\n\nRequired:\n(a) Classify the five items as processing, networking or output devices and calculate the total cost of the equipment. (5 marks)\n(b) Explain the roles of a switch and a router, and the difference between a LAN and a WAN in this case. (5 marks)\n(c) Distinguish between system software and application software, giving one example of each the branch will need. (4 marks)\n(d) Compare hosting the accounting software in the cloud with hosting it on the branch's own server. (6 marks)",
+  "guide": [
+   {
+    "p": "Classification: laptops and server are processing devices; switches and router are networking devices; printer is an output device",
+    "m": 1
+   },
+   {
+    "p": "Laptops ₦7,800,000 (12 x 650,000)",
+    "m": 1
+   },
+   {
+    "p": "Switches ₦360,000 (2 x 180,000)",
+    "m": 1
+   },
+   {
+    "p": "Total cost ₦11,105,000",
+    "m": 2
+   },
+   {
+    "p": "A switch connects devices inside the branch LAN",
+    "m": 1
+   },
+   {
+    "p": "A router connects the branch network to other networks and the internet using IP addresses",
+    "m": 1
+   },
+   {
+    "p": "LAN: the branch building only",
+    "m": 1
+   },
+   {
+    "p": "WAN: links the branch to head office across long distance, secured for example by a VPN",
+    "m": 2
+   },
+   {
+    "p": "System software manages the computer, e.g. operating system or antivirus utility",
+    "m": 2
+   },
+   {
+    "p": "Application software performs business tasks, e.g. accounting package or word processor",
+    "m": 2
+   },
+   {
+    "p": "Cloud: lower start-up cost, access from anywhere, provider handles maintenance and backups",
+    "m": 2
+   },
+   {
+    "p": "Cloud: depends on reliable internet and power; ongoing subscription; data held by a third party",
+    "m": 2
+   },
+   {
+    "p": "Own server: full control over data and works without internet",
+    "m": 1
+   },
+   {
+    "p": "Own server: higher capital cost and needs in-house support, power backup and security",
+    "m": 1
+   }
+  ],
+  "trap": "Add every item at quantity times price. Forgetting that there are 2 switches or 12 laptops is the usual slip.",
+  "review": true
+ },
+ {
+  "id": "anan-itb-w006",
+  "type": "written",
+  "paper": "itb",
+  "topic": "F",
+  "title": "ERP implementation project and professional ethics",
+  "marks": 20,
+  "q": "Bello Manufacturing in Ikeja is implementing an ERP system. The approved project budget was ₦12,000,000 and the planned duration was 6 months. The project finished after 8 months with a total cost of ₦14,400,000. The project manager reported to the board that the project was \"on track\" in month 6 although it was clearly behind.\n\nRequired:\n(a) Calculate the cost overrun in naira and as a percentage of the budget, and the time overrun. (3 marks)\n(b) Explain the triple constraint and state three possible reasons why IT projects overrun. (6 marks)\n(c) Explain the roles of a steering committee and of a project manager. (5 marks)\n(d) Discuss three ethical principles that the project manager's conduct raises for an IT professional. (6 marks)",
+  "guide": [
+   {
+    "p": "Cost overrun ₦2,400,000 (14,400,000 - 12,000,000)",
+    "m": 1
+   },
+   {
+    "p": "Percentage overrun 20% of budget",
+    "m": 1
+   },
+   {
+    "p": "Time overrun 2 months",
+    "m": 1
+   },
+   {
+    "p": "Triple constraint: scope, time and cost",
+    "m": 1
+   },
+   {
+    "p": "Changing one constraint affects the others; quality is central",
+    "m": 2
+   },
+   {
+    "p": "Reason 1: poorly defined scope or changing requirements",
+    "m": 1
+   },
+   {
+    "p": "Reason 2: poor planning or estimates, or weak risk management",
+    "m": 1
+   },
+   {
+    "p": "Reason 3: lack of user involvement, training or resources",
+    "m": 1
+   },
+   {
+    "p": "Steering committee: senior oversight, approves budget and scope, resolves major issues",
+    "m": 2
+   },
+   {
+    "p": "Project manager: plans, controls and reports on day-to-day progress and manages risks",
+    "m": 2
+   },
+   {
+    "p": "Difference: committee directs and governs; manager delivers",
+    "m": 1
+   },
+   {
+    "p": "Integrity and honesty: reports must be truthful, not \"on track\" when behind",
+    "m": 2
+   },
+   {
+    "p": "Professional competence and due care in planning and monitoring",
+    "m": 2
+   },
+   {
+    "p": "Accountability and transparency to the board; do not hide problems",
+    "m": 2
+   }
+  ],
+  "trap": "Percentage overrun is measured against the BUDGET (₦12,000,000), not against the actual cost.",
+  "review": true
+ }
+]

@@ -1,0 +1,1878 @@
+[
+ {
+  "id": "acca-tx-m001",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Mr Eze is a self-employed tutor. He leaves GBP 9,000 of cash tuition fees out of his tax return so that his tax bill is lower. This is best described as:",
+  "o": [
+   "Tax evasion, which is illegal",
+   "Tax avoidance, which is legal but may be challenged",
+   "Tax mitigation, which uses reliefs as Parliament intended",
+   "Tax planning, which is acceptable if the amount is small"
+  ],
+  "a": 0,
+  "e": "Deliberately leaving taxable income out of a return is tax evasion and is a criminal offence. Avoidance uses the letter of the law to reduce tax in a way Parliament did not intend, and mitigation uses reliefs as intended. The size of the amount does not change the nature of the act.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m002",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Assume each payment on account is 50% of the prior year's income tax liability that was not collected at source, and any difference is settled by a balancing payment. In 2025/26 Rita's income tax liability was GBP 10,000, of which GBP 2,000 was collected through PAYE. Her 2026/27 liability is GBP 11,500, of which GBP 2,500 was collected through PAYE. What is her balancing payment for 2026/27?",
+  "o": [
+   "GBP 3,500",
+   "GBP 1,000",
+   "GBP 5,000",
+   "GBP 1,500"
+  ],
+  "a": 1,
+  "e": "Payments on account for 2026/27 = (10,000 - 2,000) x 50% = 4,000 each, so 8,000 in total. Liability not collected at source for 2026/27 = 11,500 - 2,500 = 9,000. Balancing payment = 9,000 - 8,000 = 1,000.",
+  "trap": "Forgetting to deduct the PAYE collected in 2026/27 gives 11,500 - 8,000 = 3,500.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m003",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Assume interest on late paid tax is charged at 7% a year, simple interest, for the number of months late. Tax of GBP 6,000 was paid four months after its due date. What is the interest?",
+  "o": [
+   "GBP 420",
+   "GBP 1,680",
+   "GBP 140",
+   "GBP 35"
+  ],
+  "a": 2,
+  "e": "Interest = 6,000 x 7% x 4/12 = 140. GBP 420 is a full year of interest, GBP 1,680 forgets to divide by 12 and GBP 35 is only one month.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m004",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Assume the penalty for an error in a return is 30% of the extra tax due if the error is careless, and 70% if it is deliberate but not concealed. A taxpayer deliberately ignored a taxable benefit, without hiding it, and so understated tax by GBP 5,000. What is the penalty?",
+  "o": [
+   "GBP 1,500",
+   "GBP 5,000",
+   "GBP 8,500",
+   "GBP 3,500"
+  ],
+  "a": 3,
+  "e": "The error is deliberate but not concealed, so the penalty is 70% x 5,000 = 3,500. GBP 1,500 uses the careless rate. GBP 8,500 is the tax plus the penalty (5,000 + 3,500), which is the total cash payable, not the penalty itself. Interest would be due as well.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m005",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Assume a self-employed person must keep business records for five years after the 31 January filing deadline for the tax year. For 2025/26 (ended 5 April 2026) the filing deadline is 31 January 2027. Until what date must the records be kept?",
+  "o": [
+   "31 January 2032",
+   "5 April 2031",
+   "31 January 2031",
+   "5 April 2032"
+  ],
+  "a": 0,
+  "e": "Five years after the filing deadline of 31 January 2027 is 31 January 2032. Counting from the tax year end (5 April 2026) or counting only four years gives the wrong dates.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m006",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Samira starts a new job and receives her first salary on 31 March 2026 and a bonus on 30 April 2026. The UK tax year runs from 6 April to 5 April. In which tax years is each amount taxed as employment income (receipts basis)?",
+  "o": [
+   "Salary in 2026/27 and bonus in 2026/27",
+   "Salary in 2025/26 and bonus in 2026/27",
+   "Salary in 2025/26 and bonus in 2025/26",
+   "Salary in 2026/27 and bonus in 2025/26"
+  ],
+  "a": 1,
+  "e": "Employment income is taxed in the tax year in which it is received. 31 March 2026 falls in 2025/26 (6 April 2025 to 5 April 2026) and 30 April 2026 falls in 2026/27.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m007",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "PAYE deducts tax from employees each pay day instead of sending one large bill after the year end. Which characteristic of a good tax system does this best illustrate?",
+  "o": [
+   "Certainty",
+   "Equity",
+   "Convenience",
+   "Economy"
+  ],
+  "a": 2,
+  "e": "Collecting tax when the taxpayer has the money, and in small instalments, is the canon of convenience. Certainty means the taxpayer knows what to pay and when, equity means fairness between taxpayers, and economy means low collection cost relative to the yield.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m008",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Assume a person must file a self-assessment return if they have net rental profits above a stated minimum, trading income above the trading allowance, or other income not taxed at source above the allowances. Which person is MOST likely to have to file a return?",
+  "o": [
+   "An employee whose only income is a salary taxed fully under PAYE",
+   "A pensioner whose only income is a pension covered by the personal allowance",
+   "A person whose only income is GBP 600 of bank interest, below the personal savings allowance",
+   "A landlord with GBP 15,000 of net rental profit"
+  ],
+  "a": 3,
+  "e": "Rental profit is income that is not collected through PAYE, so the landlord has to report it by self-assessment. The other three have no untaxed income above the allowances, so HMRC does not normally require a return.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m009",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Which of the following is an indirect tax?",
+  "o": [
+   "Value added tax",
+   "Capital gains tax",
+   "Inheritance tax",
+   "Corporation tax"
+  ],
+  "a": 0,
+  "e": "VAT is charged on supplies and collected by businesses, with the burden falling on the final consumer, so it is an indirect tax. CGT, IHT and corporation tax are charged directly on the person or company with the gain, estate or profit.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m010",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Assume HMRC may open an enquiry into a return within 12 months after the date the return is filed. Maria filed her 2025/26 return on 15 November 2026. What is the last date on which HMRC can open an enquiry?",
+  "o": [
+   "31 January 2028",
+   "15 November 2027",
+   "5 April 2028",
+   "15 November 2026"
+  ],
+  "a": 1,
+  "e": "The window is 12 months from the filing date, so it ends on 15 November 2027. 31 January 2028 would be 12 months after the filing deadline, which only applies if the return is filed on the deadline.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m011",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Under PAYE, what is the employer's main responsibility?",
+  "o": [
+   "To calculate each employee's final tax liability for the year and issue an assessment",
+   "To collect tax on employees' investment income",
+   "To deduct income tax and employee NIC from pay and pay them over to HMRC, reporting each pay day",
+   "To refund employees any tax overpaid on their other sources of income"
+  ],
+  "a": 2,
+  "e": "The employer operates PAYE: it deducts tax and employee NIC from each payment of earnings, pays them over with employer NIC, and reports through real time information. The employee's overall liability, including other income, is settled by HMRC or through self-assessment.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m012",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "A",
+  "q": "Assume the time limit for appealing against an HMRC assessment is 30 days from the date of the notice. HMRC issued an assessment dated 1 March, and the taxpayer sent a written appeal on 10 April. Which statement is correct?",
+  "o": [
+   "The appeal is in time because the limit runs from the date the taxpayer received the notice",
+   "The appeal is in time because the limit is 30 days from 1 April",
+   "The appeal is invalid and the taxpayer must pay and has no further right to challenge",
+   "The appeal is late; HMRC may accept it only if there is a reasonable excuse for the delay"
+  ],
+  "a": 3,
+  "e": "The 30 days ran out on 31 March, so the appeal is late. A late appeal can still be considered if HMRC (or the tribunal) accepts there was a reasonable excuse. The taxpayer does not lose all rights of challenge.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m013",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "An employee is provided with a company car with a list price of GBP 28,000. Assume the appropriate percentage is 22% of list price. The employee pays GBP 1,200 a year towards the private use of the car and there is no fuel benefit. What is the taxable car benefit for the year?",
+  "o": [
+   "GBP 4,960",
+   "GBP 6,160",
+   "GBP 7,360",
+   "GBP 1,200"
+  ],
+  "a": 0,
+  "e": "Gross benefit = 28,000 x 22% = 6,160. Less the employee's contribution for private use of 1,200 = 4,960.",
+  "trap": "The employee's contribution reduces the benefit; it is not added to it and is not itself the benefit.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m014",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Assume the personal allowance is GBP 12,570, the basic rate is 20% on the first GBP 37,700 of taxable income and the higher rate is 40% above that. Jo has employment income of GBP 60,000 and no other income. What is her income tax liability?",
+  "o": [
+   "GBP 9,486",
+   "GBP 11,432",
+   "GBP 16,460",
+   "GBP 18,972"
+  ],
+  "a": 1,
+  "e": "Taxable income = 60,000 - 12,570 = 47,430. Tax = 37,700 x 20% = 7,540, plus (47,430 - 37,700) = 9,730 x 40% = 3,892, total 11,432.",
+  "trap": "The basic rate band applies to taxable income, after the personal allowance. Applying the band to gross income gives 16,460.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m015",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Use the rates in the previous question (allowance GBP 12,570, 20% on the first GBP 37,700, 40% above). Jo (employment income GBP 60,000) makes a Gift Aid donation of GBP 4,000, paid net of basic rate tax. By how much does the donation reduce her own income tax liability?",
+  "o": [
+   "GBP 800",
+   "GBP 1,600",
+   "GBP 1,000",
+   "GBP 2,000"
+  ],
+  "a": 2,
+  "e": "The gross donation is 4,000 / 0.8 = 5,000. The basic rate band is extended by 5,000 to 42,700. Tax = 42,700 x 20% = 8,540 plus (47,430 - 42,700) = 4,730 x 40% = 1,892, total 10,432. The reduction on 11,432 is 1,000, which is the extra 20% relief on the gross 5,000 (the basic rate part is claimed by the charity).",
+  "trap": "Higher rate relief is on the gross donation but only the 20% difference is given to the donor, so 40% x 5,000 = 2,000 overstates the saving.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m016",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Assume the personal allowance is GBP 12,570, the basic rate is 20%, the starting rate for savings is 0% on up to GBP 5,000 of savings income (reduced by taxable non-savings income) and the personal savings allowance for a basic rate taxpayer is GBP 1,000. Ana has a salary of GBP 14,000 and bank interest of GBP 4,000 (received gross). What is her total income tax liability?",
+  "o": [
+   "GBP 886",
+   "GBP 1,086",
+   "GBP 800",
+   "GBP 286"
+  ],
+  "a": 3,
+  "e": "Non-savings taxable income = 14,000 - 12,570 = 1,430, taxed at 20% = 286. The starting rate band left is 5,000 - 1,430 = 3,570 at 0%. The remaining interest of 4,000 - 3,570 = 430 is covered by the GBP 1,000 savings allowance. Tax on savings is nil, so the total is 286.",
+  "trap": "The starting rate band is reduced by non-savings taxable income, not by the whole salary.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m017",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Assume the personal allowance is GBP 12,570, the basic rate is 20% on the first GBP 37,700, the dividend allowance is GBP 500 and the ordinary dividend rate is 10%. Kemi has a salary of GBP 30,000 and receives dividends of GBP 6,000. What is her total income tax liability?",
+  "o": [
+   "GBP 4,036",
+   "GBP 4,086",
+   "GBP 4,586",
+   "GBP 3,486"
+  ],
+  "a": 0,
+  "e": "Total taxable income = 30,000 + 6,000 - 12,570 = 23,430, all in the basic rate band. The personal allowance is set against the salary first: (30,000 - 12,570) = 17,430 x 20% = 3,486. Dividends: the first 500 are at 0% under the dividend allowance and 5,500 x 10% = 550. Total 3,486 + 550 = 4,036.",
+  "trap": "The dividend allowance is taxed at 0% but still uses up part of the basic rate band.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m018",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "A landlord receives rent of GBP 18,000 in the year. She pays letting expenses of GBP 3,000 and mortgage interest of GBP 6,000 on the property loan. Assume finance costs are not deductible but give a tax reduction at 20% of the finance costs. What is her taxable property profit?",
+  "o": [
+   "GBP 9,000",
+   "GBP 15,000",
+   "GBP 12,000",
+   "GBP 18,000"
+  ],
+  "a": 1,
+  "e": "Property profit = 18,000 - 3,000 = 15,000. The mortgage interest of 6,000 is a finance cost, not deducted from profit; instead she gets a tax reduction of 6,000 x 20% = 1,200 against her income tax liability.",
+  "trap": "Deducting the mortgage interest (giving 9,000) is the common mistake for residential finance costs.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m019",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Assume the annual allowance for pension contributions is GBP 60,000 and unused allowance from earlier years cannot be used. A higher-rate taxpayer (marginal rate 40%) has total pension contributions of GBP 75,000 in the tax year. Assuming the excess is taxed at her marginal rate, what is the annual allowance charge?",
+  "o": [
+   "GBP 3,000",
+   "GBP 15,000",
+   "GBP 6,000",
+   "GBP 30,000"
+  ],
+  "a": 2,
+  "e": "Excess = 75,000 - 60,000 = 15,000. Charge = 15,000 x 40% = 6,000. GBP 3,000 uses the basic rate and GBP 30,000 charges the whole contribution.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m020",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Tolu started trading on 1 July 2025. Her first accounts were for the six months to 31 December 2025 with a profit of GBP 30,000, then the year to 31 December 2026 with a profit of GBP 72,000. Time apportion in whole months and treat 1 July 2025 to 5 April 2026 as nine months. What is her trading profit assessed for 2025/26?",
+  "o": [
+   "GBP 30,000",
+   "GBP 66,000",
+   "GBP 72,000",
+   "GBP 48,000"
+  ],
+  "a": 3,
+  "e": "In the first tax year the profit is taxed on an actual basis from the start date to 5 April 2026 (nine months): 30,000 (six months) plus 3/12 of the year to 31 December 2026 profit (72,000 x 3/12 = 18,000) = 48,000. The three months from 1 January 2026 to 5 April 2026 are overlap profits, relieved later.",
+  "trap": "Taking six months of the second period instead of three gives 66,000, which counts too many months.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m021",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Ben has an adjusted trading loss of GBP 20,000 for 2025/26 and other income of GBP 15,000. He claims to set the loss against his general income of the same year. What is the result?",
+  "o": [
+   "Taxable income is nil and GBP 5,000 of the loss remains to carry forward against future trading profits",
+   "Taxable income is GBP 15,000 and the whole loss is carried forward",
+   "Taxable income is nil and the whole GBP 20,000 loss is relieved",
+   "Taxable income is GBP 2,430 after the loss and the personal allowance of GBP 12,570"
+  ],
+  "a": 0,
+  "e": "A claim against general income sets the loss against total income before the personal allowance. 15,000 of the loss is used and total income becomes nil, so the personal allowance is wasted. The unrelieved loss of 5,000 can be carried forward against future profits of the same trade.",
+  "trap": "The loss is relieved before the personal allowance, which is why the allowance can be wasted.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m022",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Assume the annual investment allowance (AIA) is GBP 1,000,000 at 100% and the writing down allowance on the main pool is 18% a year on the reducing balance. A sole trader has a main pool tax written down value of GBP 40,000 brought forward. In the year she buys machinery for GBP 25,000 (qualifying for the AIA) and sells an old machine for GBP 8,000 (less than its cost). What are the total capital allowances?",
+  "o": [
+   "GBP 32,200",
+   "GBP 30,760",
+   "GBP 10,260",
+   "GBP 24,200"
+  ],
+  "a": 1,
+  "e": "AIA on the machinery = 25,000. Pool: 40,000 - 8,000 disposal proceeds = 32,000 x 18% = 5,760. Total = 25,000 + 5,760 = 30,760.",
+  "trap": "Assets that get the AIA do not go into the pool. The disposal proceeds are deducted from the pool, not from the AIA claim.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m023",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "A sole trader's net profit per the accounts is GBP 80,000 after charging depreciation of GBP 6,000, customer entertaining of GBP 2,000 and crediting dividends received of GBP 1,000. Capital allowances for the year are GBP 5,000. What is the adjusted trading profit?",
+  "o": [
+   "GBP 87,000",
+   "GBP 83,000",
+   "GBP 82,000",
+   "GBP 80,000"
+  ],
+  "a": 2,
+  "e": "80,000 + depreciation 6,000 + customer entertaining 2,000 - dividend income 1,000 (not trading income) - capital allowances 5,000 = 82,000.",
+  "trap": "Forgetting to deduct capital allowances gives 87,000; forgetting to remove the dividends gives 83,000.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m024",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Assume a trading allowance of GBP 1,000 can be deducted from gross trading receipts instead of actual expenses (but not both). A sole trader has gross receipts of GBP 3,000 and actual expenses of GBP 1,200. What is the lowest taxable trading profit she can report?",
+  "o": [
+   "GBP 2,000",
+   "GBP 3,000",
+   "GBP 1,200",
+   "GBP 1,800"
+  ],
+  "a": 3,
+  "e": "Using actual expenses: 3,000 - 1,200 = 1,800. Using the allowance: 3,000 - 1,000 = 2,000. The lower profit, 1,800, comes from deducting the actual expenses (she can elect out of the automatic allowance).",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m025",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Assume the personal allowance of GBP 12,570 is reduced by GBP 1 for every GBP 2 of adjusted net income above GBP 100,000, and the higher rate is 40%. A taxpayer's adjusted net income rises from GBP 105,000 to GBP 108,000, all non-savings income. By how much does her income tax liability increase?",
+  "o": [
+   "GBP 1,800",
+   "GBP 1,200",
+   "GBP 600",
+   "GBP 1,350"
+  ],
+  "a": 0,
+  "e": "Extra income of 3,000 reduces the personal allowance by 1,500, so taxable income rises by 3,000 + 1,500 = 4,500. At 40% the extra tax is 1,800, an effective rate of 60% on the extra income.",
+  "trap": "The effective rate of 60% in this band is the key point; 40% x 3,000 = 1,200 ignores the lost allowance.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m026",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Assume the official interest rate on beneficial loans is 3% and loans of GBP 10,000 or less in total are exempt. An employee has an interest-free loan from her employer of GBP 40,000 at the start of the tax year and GBP 20,000 at the end. She pays her employer GBP 300 of interest for the year. Using the average method, what is the taxable benefit?",
+  "o": [
+   "GBP 900",
+   "GBP 600",
+   "GBP 1,200",
+   "GBP 300"
+  ],
+  "a": 1,
+  "e": "Average loan = (40,000 + 20,000) / 2 = 30,000. Benefit = 30,000 x 3% = 900, less interest paid of 300 = 600. The loan is above the GBP 10,000 limit, so the exemption does not apply.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m027",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "An employee uses her own car for 12,000 business miles. Her employer pays 30p a mile. Assume approved rates are 45p a mile for the first 10,000 miles and 25p a mile above that. What is the tax position?",
+  "o": [
+   "There is a taxable benefit of GBP 3,600",
+   "There is a taxable benefit of GBP 1,400",
+   "She can claim a deduction of GBP 1,400 for the shortfall against the approved amount",
+   "There is no taxable amount and no deduction"
+  ],
+  "a": 2,
+  "e": "Employer payments = 12,000 x 30p = 3,600. Approved amount = 10,000 x 45p + 2,000 x 25p = 4,500 + 500 = 5,000. Payments are below the approved amount so there is no taxable benefit, and she can claim mileage allowance relief of 5,000 - 3,600 = 1,400.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m028",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Assume that a non-taxpaying spouse can transfer GBP 1,260 of personal allowance to a basic rate taxpaying spouse, who receives a tax reduction at 20% of the amount transferred. What is the tax reduction?",
+  "o": [
+   "GBP 1,260",
+   "GBP 504",
+   "GBP 126",
+   "GBP 252"
+  ],
+  "a": 3,
+  "e": "Tax reduction = 1,260 x 20% = 252. The reduction is a tax credit, not a deduction from income, so GBP 1,260 is not the saving.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m029",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "B",
+  "q": "Which of the following is exempt from income tax?",
+  "o": [
+   "Interest on a cash ISA",
+   "Interest on a building society fixed-rate account",
+   "Rental profits from a let flat",
+   "A cash bonus paid by an employer"
+  ],
+  "a": 0,
+  "e": "Interest from an ISA is exempt from income tax. Ordinary savings interest, rental profit and a cash bonus are all taxable (although the first two may be covered by allowances).",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m030",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "Assume the annual exempt amount is GBP 3,000 and CGT is 18% on gains in the basic rate band and 24% above it. A higher rate taxpayer sells shares for GBP 38,000, paying selling costs of GBP 800. The shares cost GBP 20,000. What is the CGT payable (no other gains or losses)?",
+  "o": [
+   "GBP 4,128",
+   "GBP 3,408",
+   "GBP 3,600",
+   "GBP 2,556"
+  ],
+  "a": 1,
+  "e": "Gain = 38,000 - 800 - 20,000 = 17,200. Less annual exempt amount 3,000 = 14,200. As a higher rate taxpayer, CGT = 14,200 x 24% = 3,408.",
+  "trap": "Selling costs reduce the proceeds, and the annual exempt amount is deducted before applying the rate.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m031",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "Assume chattels sold for GBP 6,000 or less are exempt, and where proceeds exceed GBP 6,000 the gain is limited to 5/3 of the excess of the proceeds over GBP 6,000. A vase bought for GBP 3,000 is sold for GBP 7,500. What is the chargeable gain?",
+  "o": [
+   "GBP 4,500",
+   "GBP 1,500",
+   "GBP 2,500",
+   "GBP 0"
+  ],
+  "a": 2,
+  "e": "Normal gain = 7,500 - 3,000 = 4,500. Maximum gain = 5/3 x (7,500 - 6,000) = 5/3 x 1,500 = 2,500. The gain is the lower figure, 2,500.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m032",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "Assume that where a chattel is sold for less than GBP 6,000 at a loss, the proceeds are deemed to be GBP 6,000. A sculpture bought for GBP 8,000 is sold for GBP 3,000. What is the allowable loss?",
+  "o": [
+   "GBP 5,000",
+   "GBP 0",
+   "GBP 3,000",
+   "GBP 2,000"
+  ],
+  "a": 3,
+  "e": "Deemed proceeds are 6,000, so the loss = 8,000 - 6,000 = 2,000. The actual loss of 5,000 is restricted.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m033",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "A plot of land cost GBP 100,000. The owner sells part of it for GBP 60,000. The market value of the remaining land is GBP 90,000. What is the chargeable gain on the part disposal?",
+  "o": [
+   "GBP 20,000",
+   "GBP 0",
+   "GBP 60,000",
+   "A loss of GBP 40,000"
+  ],
+  "a": 0,
+  "e": "Cost of the part sold = 100,000 x 60,000 / (60,000 + 90,000) = 40,000. Gain = 60,000 - 40,000 = 20,000.",
+  "trap": "The cost is apportioned using the proceeds and the value of the remainder, not deducted in full.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m034",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "An individual bought 1,000 shares in X plc for GBP 4,000 and later 500 more for GBP 3,000. She then sells 900 shares for GBP 7,200. There are no purchases within the previous 30 days. What is the gain?",
+  "o": [
+   "GBP 3,600",
+   "GBP 3,000",
+   "GBP 2,700",
+   "GBP 1,800"
+  ],
+  "a": 1,
+  "e": "The shares form a pool of 1,500 shares costing 7,000. Cost of the 900 sold = 7,000 x 900/1,500 = 4,200. Gain = 7,200 - 4,200 = 3,000. FIFO would give 3,600, costing every share at the latest price of 6 gives 1,800 and the simple average of the two prices (5) gives 2,700; none of these is the pool method.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m035",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "For an individual, what is the order in which shares sold are matched with acquisitions?",
+  "o": [
+   "The share pool first, then same day, then the following 30 days",
+   "The earliest acquisitions first (first in, first out)",
+   "Same day acquisitions, then acquisitions in the following 30 days, then the share pool",
+   "The most recent acquisitions first, then the share pool"
+  ],
+  "a": 2,
+  "e": "Shares sold are matched first with shares bought on the same day, then with shares bought in the following 30 days, and the rest comes from the share pool. This stops gains and losses being created artificially by sell-and-rebuy.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m036",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "A house was owned for 10 years (120 months) and was the owner's main residence for the first 6 years (72 months). It was then let to tenants until sold at a gain of GBP 100,000. Assume the last 9 months of ownership always qualify for private residence relief, and no other relief is available. What is the chargeable gain?",
+  "o": [
+   "GBP 40,000",
+   "GBP 67,500",
+   "GBP 25,000",
+   "GBP 32,500"
+  ],
+  "a": 3,
+  "e": "Exempt months = 72 occupied + 9 final = 81. Chargeable months = 120 - 81 = 39. Gain = 100,000 x 39/120 = 32,500.",
+  "trap": "Forgetting the last 9 months gives 40,000; the fraction 81/120 is the exempt part, not the chargeable part.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m037",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "In a tax year an individual has gains of GBP 20,000, a current year allowable loss of GBP 6,000, and capital losses brought forward of GBP 15,000. Assume the annual exempt amount is GBP 3,000 and b/f losses are used only so far as needed to reduce gains to the annual exempt amount. What loss is carried forward to next year?",
+  "o": [
+   "GBP 4,000",
+   "GBP 0",
+   "GBP 9,000",
+   "GBP 15,000"
+  ],
+  "a": 0,
+  "e": "Net gains after the current year loss = 14,000. Brought forward losses used = 14,000 - 3,000 = 11,000, leaving taxable gains equal to the annual exempt amount of 3,000 (so the exempt amount is not wasted). Loss carried forward = 15,000 - 11,000 = 4,000.",
+  "trap": "Brought forward losses are used only to reduce gains to the annual exempt amount, so they are not wasted.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m038",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "Mr Obi gives an asset to his wife when its market value is GBP 40,000. It cost him GBP 10,000. She later sells it for GBP 55,000. What is her chargeable gain, ignoring other items?",
+  "o": [
+   "GBP 15,000",
+   "GBP 45,000",
+   "GBP 30,000",
+   "GBP 55,000"
+  ],
+  "a": 1,
+  "e": "Transfers between spouses are on a no gain, no loss basis, so she takes over his cost of 10,000. Her gain = 55,000 - 10,000 = 45,000. Using the market value of 40,000 would be wrong.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m039",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "Assume Business Asset Disposal Relief applies to a gain of GBP 150,000 on the sale of a qualifying business, taxed at 14% (within the lifetime limit), and the annual exempt amount of GBP 3,000 is available and set against this gain. What is the CGT?",
+  "o": [
+   "GBP 21,000",
+   "GBP 35,280",
+   "GBP 20,580",
+   "GBP 36,000"
+  ],
+  "a": 2,
+  "e": "Taxable gain = 150,000 - 3,000 = 147,000. CGT = 147,000 x 14% = 20,580.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m040",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "Assume the nil rate band is GBP 325,000, death tax is 40% and taper relief reduces only the tax on a lifetime gift made 3 to 4 years before death by 20%. Mr Lee made a potentially exempt transfer of GBP 280,000 four years before he died (annual exemptions already used). His estate on death is GBP 500,000. What is the IHT on the death estate?",
+  "o": [
+   "GBP 70,000",
+   "GBP 200,000",
+   "GBP 145,600",
+   "GBP 182,000"
+  ],
+  "a": 3,
+  "e": "The PET becomes chargeable but is within the nil rate band, so there is no tax on it, and it uses 280,000 of the band. Band left for the estate = 325,000 - 280,000 = 45,000. Tax = (500,000 - 45,000) x 40% = 182,000.",
+  "trap": "The PET uses up the nil rate band first. Taper relief applies to the tax on the gift, not to the tax on the death estate.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m041",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "Assume the nil rate band is GBP 325,000, the lifetime rate is 20% and the trustees pay the tax. A donor makes a gift of GBP 425,000 (after annual exemptions) into a discretionary trust and has made no earlier transfers. What is the IHT payable?",
+  "o": [
+   "GBP 20,000",
+   "GBP 40,000",
+   "GBP 85,000",
+   "GBP 0"
+  ],
+  "a": 0,
+  "e": "A gift to a trust is a chargeable lifetime transfer. Tax = (425,000 - 325,000) x 20% = 20,000.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m042",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "C",
+  "q": "Assume the nil rate band is GBP 325,000 and death tax is 40%. Mrs Ade died leaving an estate of GBP 900,000. Her husband died earlier and left everything to her, using none of his nil rate band. Ignoring other reliefs, what is the IHT on her death?",
+  "o": [
+   "GBP 230,000",
+   "GBP 100,000",
+   "GBP 360,000",
+   "GBP 130,000"
+  ],
+  "a": 1,
+  "e": "The unused nil rate band of the first spouse transfers, so her band is 325,000 x 2 = 650,000. Tax = (900,000 - 650,000) x 40% = 100,000.",
+  "trap": "A transfer to a spouse is exempt, which leaves the first spouse's band unused and so available to the survivor.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m043",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "D",
+  "q": "Assume employee Class 1 NIC is 8% of earnings between GBP 12,570 and GBP 50,270 a year and 2% above GBP 50,270. What is the employee NIC on annual earnings of GBP 40,000?",
+  "o": [
+   "GBP 3,200.00",
+   "GBP 5,250.00",
+   "GBP 2,194.40",
+   "GBP 2,800.00"
+  ],
+  "a": 2,
+  "e": "Earnings in the main band = 40,000 - 12,570 = 27,430. NIC = 27,430 x 8% = 2,194.40. GBP 3,200 applies 8% to all earnings, and GBP 5,250 is the employer's figure.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m044",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "D",
+  "q": "Using the same employee rates (8% between GBP 12,570 and GBP 50,270 and 2% above GBP 50,270), what is the employee NIC on annual earnings of GBP 60,000?",
+  "o": [
+   "GBP 3,794.40",
+   "GBP 3,016.00",
+   "GBP 4,800.00",
+   "GBP 3,210.60"
+  ],
+  "a": 3,
+  "e": "Main band: (50,270 - 12,570) = 37,700 x 8% = 3,016. Above the upper limit: (60,000 - 50,270) = 9,730 x 2% = 194.60. Total = 3,210.60.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m045",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "D",
+  "q": "Assume employer (secondary) Class 1 NIC is 15% of earnings above GBP 5,000 a year, with no upper limit. What is the employer NIC on an employee's annual earnings of GBP 60,000?",
+  "o": [
+   "GBP 8,250",
+   "GBP 9,000",
+   "GBP 7,114.50",
+   "GBP 3,210.60"
+  ],
+  "a": 0,
+  "e": "Employer NIC = (60,000 - 5,000) x 15% = 55,000 x 15% = 8,250. The employer's threshold is not the same as the employee's, and there is no upper limit on the 15% rate.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m046",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "D",
+  "q": "A company provides taxable benefits to employees with a total taxable value of GBP 14,000 in the year. Assume Class 1A NIC is 15% of the value of benefits, paid by the employer only. What is the Class 1A liability?",
+  "o": [
+   "GBP 1,120",
+   "GBP 2,100",
+   "GBP 3,220",
+   "GBP 0"
+  ],
+  "a": 1,
+  "e": "Class 1A = 14,000 x 15% = 2,100, payable by the employer only. It is not payable by employees, so adding an employee rate (giving 3,220) is wrong, and benefits do attract Class 1A.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m047",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "D",
+  "q": "Assume Class 4 NIC is 6% on profits between GBP 12,570 and GBP 50,270 and 2% above GBP 50,270. What is the Class 4 NIC of a sole trader with trading profits of GBP 70,000?",
+  "o": [
+   "GBP 4,200.00",
+   "GBP 2,262.00",
+   "GBP 2,656.60",
+   "GBP 3,445.80"
+  ],
+  "a": 2,
+  "e": "Main band: 37,700 x 6% = 2,262. Above the upper limit: (70,000 - 50,270) = 19,730 x 2% = 394.60. Total = 2,656.60.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m048",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "D",
+  "q": "Assume the employment allowance is GBP 10,500 a year and reduces an employer's secondary Class 1 NIC. An eligible employer has a secondary Class 1 liability of GBP 14,000 for the year. How much secondary Class 1 NIC is payable?",
+  "o": [
+   "GBP 14,000",
+   "GBP 10,500",
+   "GBP 24,500",
+   "GBP 3,500"
+  ],
+  "a": 3,
+  "e": "The allowance is deducted from the liability: 14,000 - 10,500 = 3,500.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m049",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "D",
+  "q": "Which of the following MOST strongly indicates that an individual is self-employed rather than an employee?",
+  "o": [
+   "She has the right to send a substitute to do the work in her place",
+   "She must work set hours under the client's control",
+   "She is paid a regular monthly sum with paid holiday",
+   "She uses the client's equipment and works only for one client"
+  ],
+  "a": 0,
+  "e": "A right to send a substitute shows there is no personal service obligation, which points to self-employment. Control over hours, regular pay with holiday pay, and use of the client's equipment all point towards employment.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m050",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "D",
+  "q": "Assume a tax code number is the employee's tax-free amount divided by 10 (ignoring any remainder), followed by the letter L. An employee has a personal allowance of GBP 12,570 and a taxable benefit of GBP 2,000 that is to be collected through the code. What is her tax code?",
+  "o": [
+   "1457L",
+   "1057L",
+   "1257L",
+   "K200"
+  ],
+  "a": 1,
+  "e": "Tax-free amount = 12,570 - 2,000 = 10,570. Code = 10,570 / 10 = 1,057, so 1057L. Adding the benefit would give 1457L, which would reduce tax instead of increasing it.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m051",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "D",
+  "q": "An employer pays GBP 5,000 into a registered pension scheme for a director. What is the tax and NIC effect?",
+  "o": [
+   "A taxable benefit of GBP 5,000 but no NIC",
+   "NIC is due but there is no income tax",
+   "No taxable benefit for the director and no NIC",
+   "A taxable benefit and Class 1A NIC"
+  ],
+  "a": 2,
+  "e": "Employer contributions to a registered pension scheme are not a taxable benefit for the employee and are exempt from NIC. They are normally a deductible expense for the employer.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m052",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "D",
+  "q": "Assume the personal allowance is GBP 12,570, basic rate 20% on the first GBP 37,700, employee NIC 8% between GBP 12,570 and GBP 50,270 and employer NIC 15%. An employee earning GBP 50,000 gives up GBP 5,000 of salary for an employer pension contribution under a salary sacrifice. What is the employee's combined saving in income tax and NIC?",
+  "o": [
+   "GBP 1,000",
+   "GBP 2,000",
+   "GBP 2,150",
+   "GBP 1,400"
+  ],
+  "a": 3,
+  "e": "Taxable income before the sacrifice is 37,430, so all of it is at 20%; the 5,000 saves 5,000 x 20% = 1,000 of tax. Employee NIC at 8% saves 400. Combined = 1,400. The employer also saves 5,000 x 15% = 750, but this is not the employee's saving, so 2,150 is wrong.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m053",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "A company's profit before tax per its accounts is GBP 400,000 after charging depreciation of GBP 30,000, customer entertaining of GBP 8,000 and a Gift Aid donation to charity of GBP 5,000, and after crediting bank interest receivable of GBP 12,000. Capital allowances are GBP 22,000. Interest is taxed as non-trading income and the donation is relieved as a charge on total profits. What are the taxable total profits?",
+  "o": [
+   "GBP 416,000",
+   "GBP 411,000",
+   "GBP 404,000",
+   "GBP 438,000"
+  ],
+  "a": 0,
+  "e": "Adjusted trading profit = 400,000 + depreciation 30,000 + entertaining 8,000 + donation 5,000 (relieved as a charge, not as a trading expense) - interest 12,000 - capital allowances 22,000 = 409,000. Add the interest of 12,000 as non-trading income = 421,000, then deduct the donation of 5,000 as a charge = 416,000.",
+  "trap": "Not adding back the donation gives a double deduction (411,000). The interest is removed from trading profit but is still taxed.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m054",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "Assume the corporation tax main rate is 25% for profits over GBP 250,000, the small profits rate is 19% for profits up to GBP 50,000, and marginal relief is 3/200 x (GBP 250,000 - augmented profits) x (taxable total profits / augmented profits). A company with no associated companies has taxable total profits of GBP 180,000 (no distributions received) for a 12-month period. What is its corporation tax?",
+  "o": [
+   "GBP 45,000",
+   "GBP 43,950",
+   "GBP 34,200",
+   "GBP 42,300"
+  ],
+  "a": 1,
+  "e": "Tax at 25% = 180,000 x 25% = 45,000. Marginal relief = 3/200 x (250,000 - 180,000) = 1,050 (the profit fraction is 1 as there are no distributions). Tax = 45,000 - 1,050 = 43,950.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m055",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "Use the corporation tax rates above (25% main rate, 19% small profits rate, marginal relief 3/200). The limits are GBP 50,000 and GBP 250,000 for a company with no associated companies, divided by the number of associated companies plus one. A company with one associated company has taxable total profits of GBP 100,000 for a 12-month period and no distributions. What is its corporation tax?",
+  "o": [
+   "GBP 25,000",
+   "GBP 22,750",
+   "GBP 24,625",
+   "GBP 19,000"
+  ],
+  "a": 2,
+  "e": "With one associated company the limits are halved to GBP 25,000 and GBP 125,000. Profits of 100,000 are between the limits. Tax at 25% = 25,000. Marginal relief = 3/200 x (125,000 - 100,000) = 375. Tax = 24,625. GBP 22,750 uses the full limits.",
+  "trap": "The number of associated companies is based on companies under common control and includes the one being taxed.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m056",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "Use the same rates (25% main rate, marginal relief 3/200). A company with no associated companies has a nine-month accounting period and taxable total profits of GBP 150,000 with no distributions. The profit limits are scaled to the length of the period (upper limit GBP 250,000 for 12 months). What is its corporation tax?",
+  "o": [
+   "GBP 37,500.00",
+   "GBP 36,000.00",
+   "GBP 28,500.00",
+   "GBP 36,937.50"
+  ],
+  "a": 3,
+  "e": "The upper limit for nine months is 250,000 x 9/12 = 187,500. Tax at 25% = 37,500. Marginal relief = 3/200 x (187,500 - 150,000) = 562.50. Tax = 36,937.50. Using the 12-month limit gives 36,000.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m057",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "Assume the upper profit limit for marginal relief is GBP 250,000 (no associated companies, 12-month period) and augmented profits are taxable total profits plus dividends received from non-group companies. A company has taxable total profits of GBP 200,000 and receives GBP 50,000 of dividends from an unconnected UK company. What is its corporation tax (main rate 25%)?",
+  "o": [
+   "GBP 50,000",
+   "GBP 49,250",
+   "GBP 62,500",
+   "GBP 38,000"
+  ],
+  "a": 0,
+  "e": "Augmented profits = 200,000 + 50,000 = 250,000, which reaches the upper limit, so no marginal relief is available and tax is 200,000 x 25% = 50,000. Ignoring the dividends would give relief of 3/200 x 50,000 = 750 and tax of 49,250. The dividends are not themselves taxed.",
+  "trap": "Dividends received are exempt, but they count in augmented profits to decide the rate.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m058",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "A company makes a trading loss of GBP 60,000 in the year to 31 March 2026. It has property income of GBP 20,000 and a chargeable gain of GBP 10,000 in the same period. It claims to set the loss against total profits of the same period. How much of the loss is left to carry back or forward?",
+  "o": [
+   "GBP 40,000",
+   "GBP 30,000",
+   "GBP 50,000",
+   "GBP 60,000"
+  ],
+  "a": 1,
+  "e": "Total profits for the period are 20,000 + 10,000 = 30,000. The claim uses 30,000 of the loss, leaving 60,000 - 30,000 = 30,000 for carry back or carry forward.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m059",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "Assume a company that is not large must pay corporation tax nine months and one day after the end of its accounting period. A company which is not large has a year end of 31 March 2026. By when must it pay?",
+  "o": [
+   "31 December 2026",
+   "31 March 2027",
+   "1 January 2027",
+   "31 July 2026"
+  ],
+  "a": 2,
+  "e": "Nine months after 31 March 2026 is 31 December 2026, and the payment date is one day later: 1 January 2027. 31 March 2027 is the 12-month filing period, not the payment date.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m060",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "Assume a company is large if its augmented profits exceed GBP 1,500,000 divided by the number of associated companies plus one. Helio Ltd has augmented profits of GBP 600,000 and two associated companies. Helio is:",
+  "o": [
+   "Not large, because it is below GBP 1,500,000",
+   "Not large, because GBP 600,000 is below GBP 750,000",
+   "Large, because every company with associated companies is large",
+   "Large, because GBP 600,000 exceeds GBP 500,000"
+  ],
+  "a": 3,
+  "e": "The threshold is 1,500,000 / 3 = 500,000 (Helio plus two associated companies). Augmented profits of 600,000 are above this, so Helio is large. A large company pays by quarterly instalments instead of the single payment date.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m061",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "Assume the annual investment allowance is GBP 1,000,000 a year at 100% and the main pool writing down allowance is 18% a year, both time apportioned for periods shorter than 12 months. A company has a nine-month accounting period and buys plant for GBP 900,000 qualifying for the AIA and nothing else is in the pool. What are the total capital allowances?",
+  "o": [
+   "GBP 770,250",
+   "GBP 777,000",
+   "GBP 900,000",
+   "GBP 750,000"
+  ],
+  "a": 0,
+  "e": "AIA for nine months = 1,000,000 x 9/12 = 750,000. The remaining 150,000 goes into the pool and the writing down allowance is 150,000 x 18% x 9/12 = 20,250. Total = 770,250.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m062",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "A company receives GBP 30,000 of dividends from an unconnected UK company and pays GBP 50,000 of dividends to its own shareholders. What is the effect on taxable total profits?",
+  "o": [
+   "Profits rise by GBP 30,000 and fall by GBP 50,000",
+   "The dividend received is exempt and the dividend paid is not deductible, so taxable total profits are unchanged by both",
+   "Profits rise by GBP 30,000 only",
+   "Profits fall by GBP 50,000 only"
+  ],
+  "a": 1,
+  "e": "Dividends received from UK companies are generally exempt (though included in augmented profits). Dividends paid are distributions of profit, not an expense, so there is no deduction.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m063",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "Two companies are in a 75% group (so they are associated), and neither has other associated companies. Use the rates: 25% main rate, 19% small profits rate, limits of GBP 50,000 and GBP 250,000 divided by the number of associated companies plus one, and marginal relief 3/200 x (upper limit - augmented profits). Company P has taxable total profits of GBP 110,000 (no distributions). Company L has a trading loss of GBP 40,000, which it surrenders to P by group relief. What is the corporation tax saved by P?",
+  "o": [
+   "GBP 10,000",
+   "GBP 7,600",
+   "GBP 10,600",
+   "GBP 8,000"
+  ],
+  "a": 2,
+  "e": "With two associated companies the limits are 25,000 and 125,000. P's tax before relief = 27,500 - 3/200 x 15,000 (225) = 27,275. After relief, profits are 70,000: 17,500 - 3/200 x 55,000 (825) = 16,675. Saving = 10,600, an effective rate of 26.5% on the relieved loss.",
+  "trap": "Within the marginal relief band the saving is more than 25% of the loss.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m064",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "A company sells land for GBP 120,000. It cost GBP 50,000 and the company spent GBP 10,000 on improvements that are still reflected in the land. Assume there is no indexation allowance and no annual exempt amount for companies. What chargeable gain is included in the company's profits?",
+  "o": [
+   "GBP 70,000",
+   "GBP 57,000",
+   "GBP 120,000",
+   "GBP 60,000"
+  ],
+  "a": 3,
+  "e": "Gain = proceeds 120,000 - cost 50,000 - enhancement expenditure 10,000 = 60,000. Companies have no annual exempt amount and the gain is taxed within total profits at corporation tax rates, so there is no deduction of 3,000.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m065",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "Which of the following is deductible in computing a company's adjusted trading profit?",
+  "o": [
+   "The cost of redecorating existing offices",
+   "Depreciation charged in the accounts",
+   "Entertaining customers",
+   "The cost of building an extension to the factory"
+  ],
+  "a": 0,
+  "e": "Redecoration of existing premises is a revenue repair cost, which is allowable. Depreciation and customer entertaining are not allowable, and an extension is capital expenditure (though it may qualify for capital allowances on some parts).",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m066",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "E",
+  "q": "Assume a company's corporation tax return is due 12 months after the end of its accounting period, and tax is due nine months and one day after the end of the period for a company that is not large. A company has an accounting period ended 30 June 2026. What is the filing date of the return?",
+  "o": [
+   "1 April 2027",
+   "30 June 2027",
+   "31 January 2027",
+   "30 September 2026"
+  ],
+  "a": 1,
+  "e": "Twelve months after 30 June 2026 is 30 June 2027. 1 April 2027 is the payment date for a non-large company (nine months and one day), and 31 January is the individual self-assessment date, which does not apply to companies.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m067",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "Assume VAT is charged at 20%. A VAT-registered retailer makes standard-rated sales which, including VAT, total GBP 14,400. What is the output VAT?",
+  "o": [
+   "GBP 2,880",
+   "GBP 1,200",
+   "GBP 2,400",
+   "GBP 12,000"
+  ],
+  "a": 2,
+  "e": "VAT-inclusive prices: VAT = 14,400 x 20/120 = 14,400 / 6 = 2,400. Applying 20% to the gross figure gives 2,880, which is too much. GBP 12,000 is the net sales.",
+  "trap": "The fraction 1/6 applies to VAT-inclusive prices; 20% applies to VAT-exclusive prices.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m068",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "Assume VAT is 20%. In a quarter a trader has standard-rated sales of GBP 120,000, zero-rated sales of GBP 30,000 (both exclusive of VAT) and standard-rated purchases of GBP 60,000 plus VAT. He also bought client entertaining costing GBP 5,000 plus VAT of GBP 1,000. All amounts exclude VAT unless stated. What is the net VAT payable?",
+  "o": [
+   "GBP 11,000",
+   "GBP 18,000",
+   "GBP 24,000",
+   "GBP 12,000"
+  ],
+  "a": 3,
+  "e": "Output VAT = 120,000 x 20% = 24,000 (zero-rated sales carry no VAT). Input VAT = 60,000 x 20% = 12,000. The VAT of 1,000 on business entertaining is not recoverable. Net payable = 24,000 - 12,000 = 12,000.",
+  "trap": "Zero-rated sales are taxable supplies with a 0% rate, which makes them part of turnover but with no output VAT.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m069",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "Assume the VAT registration threshold is GBP 90,000 of taxable turnover in any rolling 12-month period, a trader must notify HMRC within 30 days of the end of the month in which the limit is exceeded, and the trader began trading on 1 January 2026 with taxable turnover of GBP 12,000 each month. By what date must she notify HMRC?",
+  "o": [
+   "30 September 2026",
+   "31 August 2026",
+   "30 October 2026",
+   "31 December 2026"
+  ],
+  "a": 0,
+  "e": "Cumulative turnover is 84,000 at the end of July and 96,000 at the end of August, so the threshold is first exceeded in August 2026. She must notify within 30 days of 31 August, which is 30 September 2026.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m070",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "Assume the VAT registration threshold is GBP 90,000 and a trader must also register if turnover in the next 30 days alone is expected to exceed the threshold. Mina's turnover for the last 12 months was GBP 60,000. On 5 May she signed a contract worth GBP 95,000 to be delivered within the next 20 days. What is the position?",
+  "o": [
+   "She need not register because her turnover for the past 12 months is below GBP 90,000",
+   "She must register, with effect from 5 May, because turnover in the next 30 days alone is expected to exceed GBP 90,000",
+   "She must register only after the contract is paid",
+   "She must register only if turnover over the next 12 months is expected to exceed GBP 90,000 after adding the past 12 months' turnover"
+  ],
+  "a": 1,
+  "e": "The forward-looking test looks only at expected turnover in the next 30 days. A single contract of 95,000 is above the threshold, so she must register even though the historic test is not met.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m071",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "Assume that on deregistration a trader is charged output VAT at 20% on the value of stock and assets still held on which input VAT was claimed, unless the VAT due is GBP 1,000 or less. A trader deregisters holding stock worth GBP 15,000 and equipment worth GBP 10,000 (both VAT-exclusive values, input VAT claimed on both). What is the VAT due on deregistration?",
+  "o": [
+   "GBP 3,000",
+   "GBP 2,000",
+   "GBP 5,000",
+   "GBP 0"
+  ],
+  "a": 2,
+  "e": "The VAT due is (15,000 + 10,000) x 20% = 5,000, which is more than the GBP 1,000 limit, so it is payable. Counting only stock gives 3,000 and only equipment gives 2,000.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m072",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "Assume VAT is 20% and bad debt relief can be claimed when a debt has been written off and is more than six months overdue. A supplier invoiced GBP 7,200 including VAT. The customer has not paid after eight months and the debt is written off. What VAT can be reclaimed?",
+  "o": [
+   "GBP 7,200",
+   "GBP 6,000",
+   "GBP 1,440",
+   "GBP 1,200"
+  ],
+  "a": 3,
+  "e": "The VAT in the invoice = 7,200 x 1/6 = 1,200. The relief is for the VAT element only, and the debt is more than six months overdue. GBP 1,440 applies 20% to the VAT-inclusive amount.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m073",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "A trader uses the flat rate scheme, where VAT payable = the flat rate % x VAT-inclusive turnover (including any zero-rated sales), with no input tax recovery. Assume the rate is 10%. Her VAT-inclusive turnover for a quarter is GBP 96,000 (net sales GBP 80,000 plus VAT of GBP 16,000), and under normal accounting her input VAT would have been GBP 9,000. What is the VAT payable under the flat rate scheme?",
+  "o": [
+   "GBP 9,600",
+   "GBP 8,000",
+   "GBP 7,000",
+   "GBP 16,000"
+  ],
+  "a": 0,
+  "e": "Flat rate scheme VAT = 10% x 96,000 = 9,600. Using the net sales gives 8,000. Under normal accounting she would pay 16,000 - 9,000 = 7,000, so for this trader the scheme is less favourable.",
+  "trap": "The flat rate applies to turnover including VAT.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m074",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "Assume that under the annual accounting scheme a business makes nine monthly interim payments, each equal to 10% of the previous year's VAT liability, and a balancing payment is made after the annual return. The previous year's VAT liability was GBP 24,000. What is each interim payment?",
+  "o": [
+   "GBP 2,667",
+   "GBP 2,400",
+   "GBP 2,000",
+   "GBP 6,000"
+  ],
+  "a": 1,
+  "e": "Each interim payment = 24,000 x 10% = 2,400. Spreading 24,000 over nine months gives 2,667 and over 12 months gives 2,000; neither reflects the scheme rule.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m075",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "A sole trader buys a car costing GBP 18,000 plus VAT at 20%. It is available for private use. What is the VAT treatment?",
+  "o": [
+   "The VAT of GBP 3,600 is recoverable in full",
+   "50% of the VAT is recoverable",
+   "The VAT of GBP 3,600 is irrecoverable and is added to the cost for capital allowances",
+   "The VAT is recoverable but output VAT is due on private use"
+  ],
+  "a": 2,
+  "e": "Input VAT on a car that is available for private use is blocked. The VAT of 3,600 cannot be reclaimed and forms part of the cost (21,600) for capital allowances.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m076",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "A business makes taxable supplies of GBP 400,000 and exempt supplies of GBP 100,000 in a year. Its input VAT is GBP 40,000 attributable to taxable supplies, GBP 6,000 attributable to exempt supplies and GBP 10,000 residual (not attributable). Assume the residual is recovered using the proportion of taxable to total supplies, and the de minimis test is that exempt input VAT must not exceed GBP 7,500 a year (and 50% of total input VAT). What input VAT is recoverable?",
+  "o": [
+   "GBP 40,000",
+   "GBP 50,000",
+   "GBP 56,000",
+   "GBP 48,000"
+  ],
+  "a": 3,
+  "e": "Taxable proportion = 400,000 / 500,000 = 80%. Residual recoverable = 10,000 x 80% = 8,000. Exempt input VAT = 6,000 + 2,000 = 8,000, which is more than 7,500, so the de minimis rule does not apply and it is irrecoverable. Recoverable = 40,000 + 8,000 = 48,000.",
+  "trap": "Residual input tax is split by the proportion and the exempt share of it is added to exempt input tax in the de minimis test.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m077",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "A trader's VAT quarters end on 31 January, 30 April and 31 July. Assume that if an invoice is issued within 14 days of delivery the tax point is the invoice date. Goods were delivered on 25 January, invoiced on 5 February and paid for on 10 May. Output VAT on the sale falls into the return for the quarter ending:",
+  "o": [
+   "30 April",
+   "31 January",
+   "31 July",
+   "31 October"
+  ],
+  "a": 0,
+  "e": "The basic tax point is the delivery date (25 January), but the invoice was issued 11 days later (within the 14 days), so the invoice date of 5 February is the tax point. That falls in the quarter ended 30 April. The date of payment is irrelevant under standard accounting.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m078",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "A supplier offers a 5% prompt payment discount on a sale with a VAT-exclusive price of GBP 10,000. Assume VAT is charged at 20% on the discounted price. What is the VAT charged?",
+  "o": [
+   "GBP 2,000",
+   "GBP 1,900",
+   "GBP 1,667",
+   "GBP 100"
+  ],
+  "a": 1,
+  "e": "Discounted price = 10,000 x 95% = 9,500. VAT = 9,500 x 20% = 1,900. GBP 2,000 ignores the discount.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m079",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "Assume a net VAT error of up to GBP 10,000 can be corrected on the next VAT return, and larger errors must be reported separately. A trader discovers that she understated VAT on an earlier return by GBP 3,000. What should she do?",
+  "o": [
+   "Report it separately in writing and not on the return",
+   "Ignore it because the error is under GBP 10,000",
+   "Correct the error on the next VAT return",
+   "Deregister"
+  ],
+  "a": 2,
+  "e": "The net error of 3,000 is within the GBP 10,000 limit so it can be adjusted on the next return. It may not be ignored, because the VAT is still due.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m080",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "Assume that on registration a trader can recover VAT on goods held and bought within the previous four years, and on services bought within the previous six months. On registering on 1 September 2026 a trader still holds goods bought in 2024 with VAT of GBP 2,400 and has a service bought on 1 January 2026 with VAT of GBP 1,000. How much pre-registration input VAT can she recover?",
+  "o": [
+   "GBP 3,400",
+   "GBP 1,000",
+   "GBP 0",
+   "GBP 2,400"
+  ],
+  "a": 3,
+  "e": "The goods were bought within four years and are still held, so 2,400 can be recovered. The service was bought eight months before registration, which is outside the six month limit, so the 1,000 is not recoverable.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-m081",
+  "type": "mcq",
+  "paper": "tx",
+  "topic": "F",
+  "q": "Which statement about zero-rated supplies is correct?",
+  "o": [
+   "They count towards taxable turnover and input VAT on related costs can be recovered",
+   "They do not count towards the registration threshold",
+   "Input VAT on related costs cannot be recovered",
+   "They are the same as exempt supplies"
+  ],
+  "a": 0,
+  "e": "Zero-rated supplies are taxable supplies at 0%, so they count towards taxable turnover for registration and input VAT can be recovered. Exempt supplies are outside the VAT system for this purpose: they do not count towards taxable turnover and input VAT attributable to them is generally irrecoverable.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-w001",
+  "type": "written",
+  "paper": "tx",
+  "topic": "B",
+  "title": "Funmi Adeyemi: income tax liability for the tax year",
+  "marks": 30,
+  "q": "Funmi Adeyemi is a sales manager. Her income and payments for the tax year are below.\n\nEmployment (PAYE of GBP 19,400 was deducted from her pay):\n- Salary GBP 62,000 and a bonus of GBP 4,000, both received in the year.\n- A company car with a list price of GBP 30,000. Assume the appropriate percentage is 24% of list price. She contributes GBP 1,200 in the year towards the private use of the car. No fuel is provided.\n- An interest-free loan from her employer, which was GBP 40,000 at the start of the year and GBP 20,000 at the end. Use the average method. Assume the official interest rate is 3%, and she paid her employer GBP 300 of interest in the year.\n\nOther income:\n- Rent received from a flat: GBP 14,400. Letting agent fees GBP 1,440, repairs GBP 960 and insurance GBP 600. Mortgage interest on the flat was GBP 3,600.\n- Bank interest received: GBP 2,200 (gross).\n- Dividends received from UK companies: GBP 5,000.\n\nPayments:\n- A personal pension contribution of GBP 6,000, paid net of basic rate tax (relief at source).\n- A Gift Aid donation of GBP 2,400, paid net of basic rate tax.\n\nAssume the following for the tax year. Use the rates given.\n- Personal allowance GBP 12,570, reduced by GBP 1 for every GBP 2 of adjusted net income above GBP 100,000.\n- Basic rate 20% on the first GBP 37,700 of taxable income, higher rate 40% on taxable income above that up to GBP 125,140. The personal allowance is set against non-savings income first.\n- Savings: a starting rate of 0% on up to GBP 5,000 of savings income (reduced by the amount of taxable non-savings income), and a personal savings allowance of GBP 1,000 for a basic rate taxpayer and GBP 500 for a higher rate taxpayer. Savings income is taxed at 20% and 40% in the same bands.\n- Dividends: allowance GBP 500, then 10% in the basic rate band and 35% in the higher rate band.\n- Loans from an employer are exempt if the total loan is GBP 10,000 or less at all times.\n- Residential finance costs are not deductible but give a tax reduction at 20% of the finance costs.\n- Gross pension contributions and gross Gift Aid donations extend the basic rate band by their gross amount.\n- Payments on account are not required if at least 80% of the total liability is collected at source.\n\nRequired:\n(a) Calculate Funmi's employment income. (7 marks)\n(b) Calculate her property income and the tax reduction for finance costs. (4 marks)\n(c) Calculate her income tax liability for the year and the balance still payable after the PAYE deducted. (13 marks)\n(d) Explain how the pension contribution and Gift Aid donation are given tax relief, and whether any payments on account will be required for the next year. (6 marks)",
+  "guide": [
+   {
+    "p": "Salary and bonus of 62,000 + 4,000 = 66,000 taxed as employment income",
+    "m": 1
+   },
+   {
+    "p": "Car benefit: 30,000 x 24% = 7,200 gross",
+    "m": 1
+   },
+   {
+    "p": "Less her contribution for private use of 1,200 = 6,000",
+    "m": 1
+   },
+   {
+    "p": "Loan: average balance (40,000 + 20,000) / 2 = 30,000 x 3% = 900",
+    "m": 2
+   },
+   {
+    "p": "Less interest paid of 300 = loan benefit of 600; taxable because the loan exceeds 10,000",
+    "m": 1
+   },
+   {
+    "p": "Total employment income of 72,600",
+    "m": 1
+   },
+   {
+    "p": "Property income: rent 14,400 less agent 1,440, repairs 960 and insurance 600 = profit of 11,400",
+    "m": 2
+   },
+   {
+    "p": "Mortgage interest of 3,600 is a finance cost: not deducted from profit",
+    "m": 1
+   },
+   {
+    "p": "Tax reduction of 3,600 x 20% = 720, applied against the tax liability",
+    "m": 1
+   },
+   {
+    "p": "Total income: 72,600 + 11,400 + 2,200 + 5,000 = 91,200",
+    "m": 1
+   },
+   {
+    "p": "Adjusted net income: 91,200 less gross pension 7,500 and gross Gift Aid 3,000 = 80,700; below 100,000 so full personal allowance is available",
+    "m": 2
+   },
+   {
+    "p": "Taxable non-savings income: 72,600 + 11,400 - 12,570 = 71,430",
+    "m": 1
+   },
+   {
+    "p": "Basic rate band extended by 7,500 + 3,000 to 48,200",
+    "m": 2
+   },
+   {
+    "p": "Non-savings tax: 48,200 x 20% = 9,640 and 23,230 x 40% = 9,292",
+    "m": 2
+   },
+   {
+    "p": "Savings: no starting rate (non-savings taxable income is above 5,000); higher rate allowance 500 at 0%; (2,200 - 500) x 40% = 680",
+    "m": 2
+   },
+   {
+    "p": "Dividends: allowance 500 at 0%; (5,000 - 500) x 35% = 1,575",
+    "m": 2
+   },
+   {
+    "p": "Total tax 21,187 less the finance cost reduction of 720 = 20,467; less PAYE of 19,400 = balance payable of 1,067",
+    "m": 1
+   },
+   {
+    "p": "Pension: contributions paid net of 20%; the basic rate relief is given at source and the gross contribution of 7,500 extends the basic rate band, so she gets higher rate relief on the gross amount",
+    "m": 2
+   },
+   {
+    "p": "Gift Aid: paid net, the charity reclaims the basic rate tax and the gross donation of 3,000 extends the basic rate band; higher rate relief is given through the extended band",
+    "m": 1
+   },
+   {
+    "p": "Benefit of the extension: 10,500 x 20% = 2,100 additional relief at the 40% rate",
+    "m": 1
+   },
+   {
+    "p": "No payments on account for next year: PAYE collected is 19,400, more than 80% of the 20,467 liability",
+    "m": 1
+   },
+   {
+    "p": "The balance of 1,067 is paid under self-assessment with the return as a balancing payment",
+    "m": 1
+   }
+  ],
+  "trap": "The most common errors are deducting the mortgage interest from the property profit, not extending the basic rate band for the gross pension and Gift Aid payments, and forgetting that the dividend and savings allowances still use up band.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-w002",
+  "type": "written",
+  "paper": "tx",
+  "topic": "E",
+  "title": "Kano Trading Ltd: corporation tax for the year to 31 March 2026",
+  "marks": 30,
+  "q": "Kano Trading Ltd is a UK trading company. It has one associated company, Kano Retail Ltd, a 75% subsidiary, and no other associated companies. Kano Trading's results for the year ended 31 March 2026 are as follows.\n\nThe profit before tax per the accounts is GBP 520,000, after the following items:\n- Depreciation GBP 64,000 (charged).\n- Entertaining customers GBP 11,000 and a staff party GBP 9,000 (both charged).\n- A Gift Aid donation to a registered charity of GBP 8,000 (charged).\n- Bank interest receivable GBP 14,000 (credited, taxed as non-trading income).\n- Dividends of GBP 27,000 from an unconnected UK company (credited).\n- A profit on sale of land of GBP 65,000 (credited).\n\nPlant and machinery: The main pool tax written down value at 1 April 2025 was GBP 90,000. During the year the company bought plant costing GBP 150,000 (qualifying for the annual investment allowance) and sold other plant for GBP 20,000 (less than its original cost).\n\nLand: The land was sold for GBP 180,000. It cost GBP 110,000, GBP 15,000 was spent on improvements still reflected in the land, and selling costs were GBP 5,000. Assume there is no indexation allowance.\n\nLosses: A trading loss of GBP 30,000 arose in the previous year and is available to carry forward against total profits.\n\nKano Retail Ltd has a trading loss of GBP 60,000 for the year to 31 March 2026.\n\nAssume the following. Use the rates given.\n- The annual investment allowance is GBP 1,000,000 at 100% and the main pool writing down allowance is 18% a year on the reducing balance.\n- The main rate of corporation tax is 25% on profits over GBP 250,000 and the small profits rate is 19% on profits up to GBP 50,000, with marginal relief between the limits. The limits are divided by the number of associated companies plus one.\n- A company is large if its augmented profits exceed GBP 1,500,000 divided by the number of associated companies plus one.\n- A company that is not large pays corporation tax nine months and one day after the end of its accounting period.\n- Group relief is available between companies in a 75% group.\n\nRequired:\n(a) Calculate the capital allowances for the year. (5 marks)\n(b) Calculate the adjusted trading profit. (7 marks)\n(c) Calculate the chargeable gain on the land and state how it is taxed. (3 marks)\n(d) Calculate the taxable total profits, the augmented profits and the corporation tax liability, explaining the effect of the associated company on the limits. (8 marks)\n(e) State whether Kano Trading is large, and when its corporation tax is payable. (3 marks)\n(f) Explain how group relief could be used by Kano Retail's loss, and calculate the corporation tax saved by Kano Trading. (4 marks)",
+  "guide": [
+   {
+    "p": "Annual investment allowance of 150,000 on the new plant",
+    "m": 1
+   },
+   {
+    "p": "Disposal proceeds of 20,000 deducted from the pool: 90,000 - 20,000 = 70,000",
+    "m": 1
+   },
+   {
+    "p": "Writing down allowance 70,000 x 18% = 12,600",
+    "m": 1
+   },
+   {
+    "p": "Total capital allowances 150,000 + 12,600 = 162,600",
+    "m": 1
+   },
+   {
+    "p": "Closing pool tax written down value 70,000 - 12,600 = 57,400",
+    "m": 1
+   },
+   {
+    "p": "Depreciation of 64,000 added back",
+    "m": 1
+   },
+   {
+    "p": "Customer entertaining of 11,000 added back; staff party is allowable and not adjusted",
+    "m": 1
+   },
+   {
+    "p": "Gift Aid donation of 8,000 added back (relieved as a charge on total profits, not as a trading expense)",
+    "m": 1
+   },
+   {
+    "p": "Bank interest of 14,000 deducted (non-trading income)",
+    "m": 1
+   },
+   {
+    "p": "Dividends of 27,000 deducted (exempt, not trading income)",
+    "m": 1
+   },
+   {
+    "p": "Profit on sale of land of 65,000 deducted (dealt with as a chargeable gain)",
+    "m": 1
+   },
+   {
+    "p": "Adjusted trading profit of 520,000 + 83,000 - 14,000 - 27,000 - 65,000 - 162,600 = 334,400",
+    "m": 1
+   },
+   {
+    "p": "Chargeable gain: 180,000 - 110,000 - 15,000 - 5,000 = 50,000",
+    "m": 2
+   },
+   {
+    "p": "The gain is included in total profits and taxed at corporation tax rates; companies have no annual exempt amount",
+    "m": 1
+   },
+   {
+    "p": "Total profits before reliefs: 334,400 + 14,000 + 50,000 = 398,400",
+    "m": 1
+   },
+   {
+    "p": "Brought forward loss of 30,000 deducted from total profits = 368,400",
+    "m": 1
+   },
+   {
+    "p": "Gift Aid donation of 8,000 deducted as a charge = taxable total profits of 360,400",
+    "m": 1
+   },
+   {
+    "p": "Augmented profits: 360,400 + 27,000 dividends = 387,400",
+    "m": 1
+   },
+   {
+    "p": "Associated company: the limits are halved to 25,000 and 125,000 (divided by 2)",
+    "m": 2
+   },
+   {
+    "p": "Augmented profits exceed 125,000 so the main rate applies with no marginal relief",
+    "m": 1
+   },
+   {
+    "p": "Corporation tax = 360,400 x 25% = 90,100",
+    "m": 1
+   },
+   {
+    "p": "Not large: threshold 1,500,000 / 2 = 750,000 and augmented profits of 387,400 are below it",
+    "m": 1
+   },
+   {
+    "p": "Payment due nine months and one day after the year end: 1 January 2027",
+    "m": 1
+   },
+   {
+    "p": "A large company would pay by quarterly instalments rather than one payment",
+    "m": 1
+   },
+   {
+    "p": "Group relief: the two companies are in a 75% group, so the loss of 60,000 may be surrendered to Kano Trading",
+    "m": 1
+   },
+   {
+    "p": "Taxable total profits reduce from 360,400 to 300,400; augmented profits 327,400 still above 125,000, so still the main rate",
+    "m": 1
+   },
+   {
+    "p": "Tax falls to 75,100, a saving of 90,100 - 75,100 = 15,000 (60,000 x 25%)",
+    "m": 1
+   },
+   {
+    "p": "Group relief is limited to the lower of the loss and the profits available in the same period of the claimant",
+    "m": 1
+   }
+  ],
+  "trap": "Students often forget that the donation is added back to the trading profit and deducted again as a charge, include the dividend in taxable profits (it is only in augmented profits) or use the unadjusted 50,000 and 250,000 limits ignoring the associated company.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-w003",
+  "type": "written",
+  "paper": "tx",
+  "topic": "F",
+  "title": "Dolapo Supplies: VAT registration and first VAT return",
+  "marks": 20,
+  "q": "Dolapo Supplies started trading on 1 January 2026. Its taxable turnover (excluding VAT) was:\n\n2026:  Jan GBP 9,000;  Feb GBP 11,000;  Mar GBP 14,000;  Apr GBP 16,000;  May GBP 18,000;  Jun GBP 20,000;  Jul GBP 22,000.\n\nTurnover is expected to continue to rise, and annual taxable turnover is forecast to be GBP 600,000.\n\nAssume:\n- VAT is charged at 20%.\n- The registration threshold is taxable turnover of GBP 90,000 in any rolling 12-month period.\n- A trader must notify HMRC within 30 days of the end of the month in which the threshold is exceeded, and is registered with effect from the first day of the second month after the month in which the threshold was exceeded.\n- On registration, input VAT can be recovered on goods held and bought within the previous four years, and on services bought within the previous six months.\n- Input VAT on business entertaining and on cars available for private use is not recoverable.\n- The flat rate scheme is available only if expected taxable turnover (excluding VAT) for the next 12 months does not exceed GBP 150,000. The cash accounting scheme is available if expected taxable turnover does not exceed GBP 1,350,000.\n\nDolapo was registered with effect from the date identified in part (a). Its first VAT return covers the quarter 1 September to 30 November 2026.\n\nSales in the quarter: standard-rated sales totalling GBP 180,000 including VAT, and zero-rated sales of GBP 20,000.\n\nPurchases in the quarter, all with VAT at 20% added to the amounts shown: inventory GBP 70,000, equipment GBP 15,000, entertaining of customers GBP 1,800, and a car for the owner's use costing GBP 24,000 (available for private use).\n\nPre-registration items: inventory bought in June 2026 and still held at 1 September 2026, with VAT of GBP 2,400; a consultancy service bought in July 2026 with VAT of GBP 500; and a design service bought in February 2026 with VAT of GBP 700.\n\nRequired:\n(a) Determine when Dolapo exceeded the registration threshold, the date by which it had to notify HMRC, and the effective date of registration. (5 marks)\n(b) Calculate the VAT payable or repayable for the first return, showing which items are recoverable. (9 marks)\n(c) Explain whether Dolapo can use the flat rate scheme or the cash accounting scheme, and the main advantage of the cash accounting scheme. (4 marks)\n(d) State two records or procedures that a VAT-registered business must follow. (2 marks)",
+  "guide": [
+   {
+    "p": "Cumulative turnover: 9,000, 20,000, 34,000, 50,000, 68,000, 88,000 to June, then 110,000 to July",
+    "m": 2
+   },
+   {
+    "p": "Threshold of 90,000 is first exceeded in July 2026 (88,000 at the end of June)",
+    "m": 1
+   },
+   {
+    "p": "Must notify HMRC within 30 days of 31 July, i.e. by 30 August 2026",
+    "m": 1
+   },
+   {
+    "p": "Effective date of registration is 1 September 2026 (first day of the second month after July)",
+    "m": 1
+   },
+   {
+    "p": "Output VAT on standard-rated sales: 180,000 x 1/6 = 30,000 (VAT-inclusive price)",
+    "m": 2
+   },
+   {
+    "p": "Zero-rated sales of 20,000 carry no output VAT but are part of taxable turnover",
+    "m": 1
+   },
+   {
+    "p": "Input VAT recoverable on inventory 14,000 and equipment 3,000 = 17,000",
+    "m": 1
+   },
+   {
+    "p": "Entertaining VAT of 360 is not recoverable",
+    "m": 1
+   },
+   {
+    "p": "Car VAT of 4,800 is not recoverable because it is available for private use",
+    "m": 1
+   },
+   {
+    "p": "Pre-registration inventory VAT of 2,400 recoverable (goods held within four years)",
+    "m": 1
+   },
+   {
+    "p": "Pre-registration services: July service VAT of 500 recoverable; the February service of 700 is more than six months before registration and is not recoverable",
+    "m": 1
+   },
+   {
+    "p": "Total input VAT 14,000 + 3,000 + 2,400 + 500 = 19,900; net VAT payable 30,000 - 19,900 = 10,100",
+    "m": 1
+   },
+   {
+    "p": "Flat rate scheme not available: expected taxable turnover of 600,000 exceeds 150,000",
+    "m": 2
+   },
+   {
+    "p": "Cash accounting is available (expected turnover is below 1,350,000)",
+    "m": 1
+   },
+   {
+    "p": "Advantage: VAT is accounted for when cash is received and paid, which helps cash flow and gives automatic bad debt relief",
+    "m": 1
+   },
+   {
+    "p": "Issue VAT invoices for standard-rated sales and keep VAT records (e.g. sales and purchase records and VAT account)",
+    "m": 1
+   },
+   {
+    "p": "Submit VAT returns and pay VAT electronically by the due date",
+    "m": 1
+   }
+  ],
+  "trap": "Students often apply 20% instead of 1/6 to VAT-inclusive prices, claim input VAT on a car available for private use and on entertaining, and forget that services bought more than six months before registration cannot be claimed.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-w004",
+  "type": "written",
+  "paper": "tx",
+  "topic": "C",
+  "title": "Chidi Okoro: capital gains tax for the tax year",
+  "marks": 20,
+  "q": "Chidi Okoro disposed of the following assets in the tax year. His taxable income for the year, after the personal allowance, is GBP 30,000.\n\n1. Painting: sold for GBP 8,400. It was bought for GBP 2,000.\n\n2. Shares in Zenith plc: he bought 2,000 shares for GBP 8,000 in 2016 and 1,000 shares for GBP 7,000 in 2019. In December of the tax year he sold 2,400 shares for GBP 31,200, paying selling costs of GBP 400. He bought no shares within 30 days of the sale.\n\n3. A house: he owned it for 8 years (96 months). It was his main residence for the first 3 years (36 months). He then moved out and let it to tenants until it was sold at a gain of GBP 72,000. Assume the last 9 months of ownership qualify for private residence relief, and no lettings relief is available.\n\n4. Shares in Quark Ltd: sold for GBP 9,000. They cost GBP 14,000.\n\nHe has capital losses brought forward of GBP 4,000 from an earlier year.\n\nAssume the following. Use the rates given.\n- Chattels sold for GBP 6,000 or less are exempt; where proceeds exceed GBP 6,000 the gain is limited to 5/3 of the excess of the proceeds over GBP 6,000.\n- The annual exempt amount is GBP 3,000.\n- Brought forward losses are used only to the extent needed to reduce net gains to the annual exempt amount.\n- CGT is 18% on gains that fall within any unused basic rate band and 24% above it. The basic rate band is GBP 37,700 and is used first by taxable income.\n\nRequired:\n(a) Calculate the chargeable gain on the painting. (3 marks)\n(b) Calculate the chargeable gain on the Zenith shares. (5 marks)\n(c) Calculate the chargeable gain on the house. (4 marks)\n(d) Calculate Chidi's CGT liability for the year. (6 marks)\n(e) Briefly explain how transferring an asset to his wife before a sale could reduce the family's CGT. (2 marks)",
+  "guide": [
+   {
+    "p": "Gain on painting = 8,400 - 2,000 = 6,400",
+    "m": 1
+   },
+   {
+    "p": "5/3 rule: 5/3 x (8,400 - 6,000) = 4,000",
+    "m": 1
+   },
+   {
+    "p": "Chargeable gain is the lower figure: 4,000",
+    "m": 1
+   },
+   {
+    "p": "Share pool: 3,000 shares costing 15,000 (8,000 + 7,000)",
+    "m": 2
+   },
+   {
+    "p": "Cost of the 2,400 shares sold = 15,000 x 2,400 / 3,000 = 12,000",
+    "m": 1
+   },
+   {
+    "p": "Net proceeds 31,200 - 400 = 30,800",
+    "m": 1
+   },
+   {
+    "p": "Gain on shares = 30,800 - 12,000 = 18,800",
+    "m": 1
+   },
+   {
+    "p": "Exempt months: 36 occupied plus 9 final months = 45; chargeable months 96 - 45 = 51",
+    "m": 2
+   },
+   {
+    "p": "Chargeable gain = 72,000 x 51/96 = 38,250",
+    "m": 1
+   },
+   {
+    "p": "The period of letting is not covered by the occupation or the final 9 months, and no lettings relief applies as assumed",
+    "m": 1
+   },
+   {
+    "p": "Total gains 4,000 + 18,800 + 38,250 = 61,050; current year loss on Quark of 5,000 (9,000 - 14,000) set off first = 56,050",
+    "m": 1
+   },
+   {
+    "p": "Brought forward loss of 4,000 is used in full (needed to reduce to the annual exempt amount) = 52,050",
+    "m": 1
+   },
+   {
+    "p": "Less annual exempt amount 3,000 = taxable gains of 49,050",
+    "m": 1
+   },
+   {
+    "p": "Unused basic rate band = 37,700 - 30,000 = 7,700",
+    "m": 1
+   },
+   {
+    "p": "CGT: 7,700 x 18% = 1,386 and (49,050 - 7,700) = 41,350 x 24% = 9,924",
+    "m": 1
+   },
+   {
+    "p": "Total CGT payable 11,310",
+    "m": 1
+   },
+   {
+    "p": "Transfers between spouses are at no gain, no loss, so assets can be moved before sale",
+    "m": 1
+   },
+   {
+    "p": "The wife's annual exempt amount and her lower rate band could be used if she has little income, reducing the total CGT; the gift must be genuine and unconditional",
+    "m": 1
+   }
+  ],
+  "trap": "Common errors are to use the full gain on the painting instead of the lower of the two figures, deduct the cost of the Zenith shares by the first purchase price instead of the average pool cost, and to ignore the last 9 months of residence relief.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-w005",
+  "type": "written",
+  "paper": "tx",
+  "topic": "D",
+  "title": "Ridgeway Ltd: employer and employee National Insurance",
+  "marks": 20,
+  "q": "Ridgeway Ltd has three employees on annual salaries: Ayo GBP 28,000, Bisi GBP 52,000 and Chuka GBP 96,000. The company also provides benefits in the year: Chuka has a company car with a taxable benefit of GBP 9,100, and each of the three employees has private medical insurance costing the company GBP 1,200.\n\nRidgeway also engaged a freelance consultant, Dele, who works from his own office, supplies his own equipment, decides when to work and may send a substitute. Dele's trading profit for the year is GBP 64,000.\n\nAssume the following. Use the rates given.\n- Employee Class 1 NIC: 8% on annual earnings between GBP 12,570 and GBP 50,270, and 2% on earnings above GBP 50,270.\n- Employer Class 1 NIC: 15% on annual earnings above GBP 5,000, with no upper limit.\n- Employment allowance: GBP 10,500 a year reducing the employer's total Class 1 secondary NIC (but not Class 1A). Ridgeway is eligible.\n- Class 1A NIC: 15% on the total taxable value of benefits provided.\n- Class 4 NIC: 6% on profits between GBP 12,570 and GBP 50,270, and 2% above GBP 50,270.\n\nRequired:\n(a) Calculate the employee Class 1 NIC for each of the three employees. (6 marks)\n(b) Calculate the employer's Class 1 NIC for each employee and in total, and the amount payable after the employment allowance. (5 marks)\n(c) Calculate the Class 1A NIC payable by Ridgeway. (3 marks)\n(d) Calculate Dele's Class 4 NIC. (2 marks)\n(e) Explain four factors that indicate that Dele is self-employed rather than an employee. (4 marks)",
+  "guide": [
+   {
+    "p": "Ayo: (28,000 - 12,570) x 8% = 15,430 x 8% = 1,234.40",
+    "m": 2
+   },
+   {
+    "p": "Bisi: 37,700 x 8% = 3,016 plus (52,000 - 50,270) = 1,730 x 2% = 34.60, total 3,050.60",
+    "m": 2
+   },
+   {
+    "p": "Chuka: 3,016 plus (96,000 - 50,270) = 45,730 x 2% = 914.60, total 3,930.60",
+    "m": 2
+   },
+   {
+    "p": "Employer NIC: Ayo (28,000 - 5,000) x 15% = 3,450; Bisi (52,000 - 5,000) x 15% = 7,050; Chuka (96,000 - 5,000) x 15% = 13,650",
+    "m": 3
+   },
+   {
+    "p": "Total employer Class 1 NIC of 24,150",
+    "m": 1
+   },
+   {
+    "p": "Employment allowance of 10,500 deducted, leaving 13,650 payable",
+    "m": 1
+   },
+   {
+    "p": "Benefits: car 9,100 plus private medical insurance 3 x 1,200 = 3,600 gives 12,700",
+    "m": 1
+   },
+   {
+    "p": "Class 1A = 12,700 x 15% = 1,905, payable by the employer only",
+    "m": 1
+   },
+   {
+    "p": "The employment allowance does not reduce Class 1A (as assumed)",
+    "m": 1
+   },
+   {
+    "p": "Dele's Class 4: 37,700 x 6% = 2,262",
+    "m": 1
+   },
+   {
+    "p": "Plus (64,000 - 50,270) = 13,730 x 2% = 274.60, total 2,536.60",
+    "m": 1
+   },
+   {
+    "p": "Substitution: Dele may send a substitute, so there is no personal service obligation",
+    "m": 1
+   },
+   {
+    "p": "Control: he decides when and how to work",
+    "m": 1
+   },
+   {
+    "p": "Equipment and premises: he works from his own office with his own equipment (financial risk)",
+    "m": 1
+   },
+   {
+    "p": "Mutuality of obligation or being in business on his own account: no obligation to offer or accept work; works for several clients",
+    "m": 1
+   }
+  ],
+  "trap": "Mixing up the employee and employer thresholds is the usual error. Class 1A is not reduced by the employment allowance, and employees do not pay Class 1A.",
+  "review": true
+ },
+ {
+  "id": "acca-tx-w006",
+  "type": "written",
+  "paper": "tx",
+  "topic": "B",
+  "title": "Tunde Okoro: sole trader trading profit and tax",
+  "marks": 20,
+  "q": "Tunde Okoro has run a business as a sole trader for several years, preparing accounts to 31 December each year. For the year ended 31 December 2025 his net profit per the accounts is GBP 71,300. The following items have been included in arriving at the net profit:\n- Depreciation GBP 8,500.\n- Entertaining customers GBP 3,200.\n- Gifts to customers: pens with the business name and logo, costing GBP 400, and food hampers costing GBP 600.\n- Motor expenses of GBP 5,000, of which 20% relates to Tunde's private use of the vehicle.\n- Legal fees of GBP 1,500 on a new 10-year lease of the business premises (treat as capital).\n- A payment of GBP 12,000 charged as \"salary\" to Tunde himself (his drawings).\n- Bank interest of GBP 450 received on a business deposit account (credited, gross).\n\nPlant and machinery: The main pool tax written down value at 1 January 2025 was GBP 22,000. During the year he sold old machinery for GBP 4,000 (less than its original cost) and bought new machinery for GBP 48,000 and a van for GBP 12,000. Tunde uses the van 20% for private purposes.\n\nTunde has no other income. No tax has been deducted at source.\n\nAssume the following. Use the rates given.\n- Annual investment allowance GBP 1,000,000 at 100%, main pool writing down allowance 18% on the reducing balance. The allowance on an asset with private use is restricted to the business proportion.\n- Gifts of items with a conspicuous advertisement costing less than GBP 50 each are allowable; other gifts to customers are not.\n- Personal allowance GBP 12,570, basic rate 20% on the first GBP 37,700 of taxable income. Starting rate for savings 0% on up to GBP 5,000 of savings income (reduced by taxable non-savings income), and a personal savings allowance of GBP 1,000.\n- Class 4 NIC is 6% on profits between GBP 12,570 and GBP 50,270.\n- Each payment on account is 50% of the preceding year's income tax and Class 4 NIC not collected at source. Payments on account are due on 31 January in the tax year and 31 July after the tax year, and any balance is due on the following 31 January.\n\nRequired:\n(a) Calculate the capital allowances for the year ended 31 December 2025. (6 marks)\n(b) Calculate the adjusted trading profit for the year, showing your adjustments. (6 marks)\n(c) Calculate Tunde's income tax and Class 4 NIC for the tax year in which the profit is assessed. (5 marks)\n(d) Calculate each payment on account for the following tax year and explain how the balancing payment arises. (3 marks)",
+  "guide": [
+   {
+    "p": "Annual investment allowance of 48,000 on the machinery",
+    "m": 1
+   },
+   {
+    "p": "Van: AIA on 12,000 restricted for 20% private use, so allowance of 12,000 x 80% = 9,600",
+    "m": 2
+   },
+   {
+    "p": "Pool: 22,000 - 4,000 disposal proceeds = 18,000",
+    "m": 1
+   },
+   {
+    "p": "Writing down allowance 18,000 x 18% = 3,240",
+    "m": 1
+   },
+   {
+    "p": "Total capital allowances 48,000 + 9,600 + 3,240 = 60,840",
+    "m": 1
+   },
+   {
+    "p": "Depreciation 8,500 and entertaining customers 3,200 added back",
+    "m": 1
+   },
+   {
+    "p": "Hampers of 600 added back; logo pens of 400 are allowable",
+    "m": 1
+   },
+   {
+    "p": "Private use of motor expenses 5,000 x 20% = 1,000 added back",
+    "m": 1
+   },
+   {
+    "p": "Legal fees of 1,500 on the lease added back (capital); drawings of 12,000 added back",
+    "m": 1
+   },
+   {
+    "p": "Bank interest of 450 deducted (taxed as savings income)",
+    "m": 1
+   },
+   {
+    "p": "Adjusted trading profit: 71,300 + 26,800 - 450 - 60,840 = 36,810",
+    "m": 1
+   },
+   {
+    "p": "Year ended 31 December 2025 is the basis period for 2025/26 (current year basis); profits of 36,810",
+    "m": 1
+   },
+   {
+    "p": "Total income 36,810 + 450 = 37,260; taxable income after the personal allowance 24,690",
+    "m": 1
+   },
+   {
+    "p": "Income tax on non-savings income: (36,810 - 12,570) = 24,240 x 20% = 4,848",
+    "m": 1
+   },
+   {
+    "p": "Savings: no starting rate (non-savings taxable income exceeds 5,000), but the 450 interest is covered by the savings allowance, so no tax",
+    "m": 1
+   },
+   {
+    "p": "Class 4 NIC: 24,240 x 6% = 1,454.40",
+    "m": 1
+   },
+   {
+    "p": "Each payment on account for the next year = (4,848 + 1,454.40) x 50% = 3,151.20, due on 31 January in the tax year and 31 July after",
+    "m": 1
+   },
+   {
+    "p": "The balancing payment (or repayment) is calculated when the return for the year is submitted, comparing the actual liability with the payments made, and is due on the following 31 January",
+    "m": 1
+   },
+   {
+    "p": "The payments can be reduced by claim if the trader expects lower profits; interest or penalties arise if the payments are late or the claim is made unreasonably",
+    "m": 1
+   }
+  ],
+  "trap": "Students often forget to restrict the capital allowance on the van for private use, add back the logo pens (allowable) or the hampers (disallowed), and apply the Class 4 rate to profits without deducting the lower limit.",
+  "review": true
+ }
+]

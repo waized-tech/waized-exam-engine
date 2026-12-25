@@ -1,0 +1,852 @@
+[
+ {
+  "id": "anan-eog-m001",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "A",
+  "q": "Which of the following is an environmental PREVENTION cost?",
+  "o": [
+   "Training staff in spill-prevention procedures",
+   "Clean-up cost after an oil spill",
+   "A fine paid for an unauthorised discharge",
+   "Laboratory testing of water samples to detect contamination"
+  ],
+  "a": 0,
+  "e": "Prevention costs are incurred to stop pollution or waste arising, such as training and process design. Clean-up and fines are failure costs; testing to detect contamination is an appraisal (monitoring) cost.",
+  "trap": "Testing and monitoring are appraisal costs, not prevention costs.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m002",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "A",
+  "q": "The triple bottom line reports performance in terms of:",
+  "o": [
+   "Revenue, cost and profit",
+   "Assets, liabilities and equity",
+   "People, planet and profit",
+   "Exploration, development and production"
+  ],
+  "a": 2,
+  "e": "The triple bottom line widens reporting from financial profit alone to social (people) and environmental (planet) results as well.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m003",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "A",
+  "q": "An environmental impact assessment is mainly carried out:",
+  "o": [
+   "After a project closes, to confirm the clean-up",
+   "Before a project starts, to predict and plan for its likely environmental effects",
+   "Only when a spill occurs",
+   "Each year to compute income tax"
+  ],
+  "a": 1,
+  "e": "An EIA is a forward-looking study done before approval or start of a project so that adverse effects can be avoided, reduced or managed.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m004",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "A",
+  "q": "The polluter pays principle means that:",
+  "o": [
+   "Governments must pay for all pollution",
+   "Pollution costs are shared equally among all companies",
+   "Shareholders pay a levy on dividends",
+   "Those who cause pollution should bear the cost of preventing and remedying it"
+  ],
+  "a": 3,
+  "e": "The principle places the cost of preventing, controlling and repairing pollution on the party responsible, which encourages internalising environmental costs.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m005",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "B",
+  "q": "Which of the following is an UPSTREAM activity?",
+  "o": [
+   "Refining crude oil into petrol",
+   "Exploring for and producing crude oil and gas",
+   "Selling petrol at retail stations",
+   "Distributing refined products by tanker truck"
+  ],
+  "a": 1,
+  "e": "Upstream covers exploration, development and production. Refining and distribution are midstream or downstream.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m006",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "B",
+  "q": "Which Nigerian authority regulates the midstream and downstream petroleum sector?",
+  "o": [
+   "Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA)",
+   "Nigerian Upstream Petroleum Regulatory Commission (NUPRC)",
+   "Federal Inland Revenue Service",
+   "Financial Reporting Council of Nigeria"
+  ],
+  "a": 0,
+  "e": "Under the Petroleum Industry Act the NMDPRA regulates midstream and downstream activities, while the NUPRC regulates upstream operations.",
+  "trap": "The NUPRC is the upstream regulator.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m007",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "B",
+  "q": "Which authorisation gives its holder the right to produce petroleum commercially from a defined area?",
+  "o": [
+   "An exploration licence only",
+   "An environmental permit",
+   "A seismic survey permit",
+   "A petroleum mining lease"
+  ],
+  "a": 3,
+  "e": "A mining lease grants the right to develop and produce from a discovery. An exploration or prospecting licence only permits searching and appraisal.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m008",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "B",
+  "q": "The host communities development trust established for upstream operators is mainly intended to:",
+  "o": [
+   "Pay corporate income tax",
+   "Fund the regulator",
+   "Fund development projects for the communities in which petroleum operations take place",
+   "Pay the signature bonus on licence award"
+  ],
+  "a": 2,
+  "e": "The trust channels contributions from upstream operators into social and economic development of host communities, supporting the licence to operate.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m009",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "C",
+  "q": "Under IFRS 6, expenditure incurred BEFORE the entity has obtained the legal right to explore in a specific area is:",
+  "o": [
+   "Expensed as incurred",
+   "Capitalised as an exploration and evaluation asset",
+   "Capitalised and amortised over five years",
+   "Added to the cost of the next licence"
+  ],
+  "a": 0,
+  "e": "IFRS 6 applies only once legal rights to explore are obtained. Pre-licence costs do not fall within it and are expensed.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m010",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "C",
+  "q": "Under the successful efforts method, the cost of an exploratory well that is found to be dry is:",
+  "o": [
+   "Capitalised in the country cost centre",
+   "Capitalised and depleted over all proved reserves of the company",
+   "Added to the decommissioning provision",
+   "Expensed when the well is determined to be dry"
+  ],
+  "a": 3,
+  "e": "Successful efforts capitalises only the costs of wells that find commercial reserves; dry hole costs are written off. Full cost would capitalise them in the cost pool.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m011",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "C",
+  "q": "An explorer drills five exploratory wells at US$8m each. Two find commercial reserves. How much is expensed under the successful efforts method (ignoring other costs)?",
+  "o": [
+   "US$40m",
+   "US$24m",
+   "US$16m",
+   "US$0"
+  ],
+  "a": 1,
+  "e": "Three dry wells x US$8m = US$24m expensed. The two successful wells (US$16m) are capitalised. Under full cost, all US$40m would be capitalised.",
+  "trap": "US$0 is the full cost answer.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m012",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "C",
+  "q": "A field has capitalised costs of US$120m and estimated proved reserves at the start of the year of 60 million barrels. Production in the year is 5 million barrels. What is the unit-of-production depletion charge?",
+  "o": [
+   "US$20m",
+   "US$12m",
+   "US$10m",
+   "US$5m"
+  ],
+  "a": 2,
+  "e": "Depletion = cost x production / reserves = 120 x 5 / 60 = US$10m.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m013",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "C",
+  "q": "At the start of the year a producing asset has a carrying amount of US$90m. Estimated remaining proved reserves at that date are 45 million barrels and 4.5 million barrels are produced in the year. What is the depletion charge?",
+  "o": [
+   "US$9m",
+   "US$4.5m",
+   "US$45m",
+   "US$18m"
+  ],
+  "a": 0,
+  "e": "Depletion = carrying amount x production / reserves at start = 90 x 4.5 / 45 = US$9m. A reserves revision is a change in estimate applied prospectively.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m014",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "C",
+  "q": "Which of the following is an IFRS 6 indicator that exploration and evaluation assets may be impaired?",
+  "o": [
+   "The crude oil price rises",
+   "The right to explore in the area has expired and is not expected to be renewed",
+   "A seismic survey is completed on schedule",
+   "A discovery well confirms commercial reserves"
+  ],
+  "a": 1,
+  "e": "IFRS 6 lists facts such as expiry of exploration rights, no budgeted further expenditure, a decision to stop exploring, and evidence that the carrying amount will not be recovered in full.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m015",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "D",
+  "q": "Under IFRS 11 a party to a joint operation recognises in its own financial statements:",
+  "o": [
+   "Only a net investment in the arrangement",
+   "Only the dividends received",
+   "Its share of profit in one line, as an investment",
+   "Its share of the assets, liabilities, revenue and expenses of the arrangement"
+  ],
+  "a": 3,
+  "e": "A joint operator has rights to the assets and obligations for the liabilities, so it recognises its own share of each line item.",
+  "trap": "A single-line net investment is the equity method used for joint ventures.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m016",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "D",
+  "q": "A company holds a 40% interest in a joint operation. Total operating costs of the joint operation are US$45m. What is its share of the costs?",
+  "o": [
+   "US$45m",
+   "US$27m",
+   "US$18m",
+   "US$4.5m"
+  ],
+  "a": 2,
+  "e": "Share = 40% x US$45m = US$18m, recognised as its own expense.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m017",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "D",
+  "q": "Under a production sharing contract, production is 10 million barrels valued at US$80 per barrel. Recoverable costs are US$500m and the cost recovery limit is 40% of revenue. How much cost oil is available to the contractor?",
+  "o": [
+   "US$320m",
+   "US$500m",
+   "US$480m",
+   "US$180m"
+  ],
+  "a": 0,
+  "e": "Revenue = US$800m. Limit = 40% x 800 = US$320m. Cost oil is the lower of recoverable costs (US$500m) and the limit (US$320m); US$180m is carried forward.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m018",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "D",
+  "q": "Using the facts above (revenue US$800m, cost oil US$320m), the contract splits profit oil 60% to the state and 40% to the contractor. What is the contractor total entitlement (cost oil plus profit oil share)?",
+  "o": [
+   "US$192m",
+   "US$512m",
+   "US$800m",
+   "US$320m"
+  ],
+  "a": 1,
+  "e": "Profit oil = 800 - 320 = 480. Contractor share = 40% x 480 = 192. Total = 320 + 192 = US$512m.",
+  "trap": "US$192m forgets the cost oil.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m019",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "D",
+  "q": "Under IFRS 11 a joint venture (as opposed to a joint operation) is accounted for using:",
+  "o": [
+   "Line-by-line recognition of a share of assets and liabilities",
+   "Cost with no adjustment for profits",
+   "The equity method",
+   "Fair value through profit or loss only"
+  ],
+  "a": 2,
+  "e": "A joint venturer has rights to the net assets of the arrangement and applies the equity method (IAS 28).",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m020",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "E",
+  "q": "Under IFRIC 1, a change in the estimated cost of decommissioning for an asset carried under the cost model is:",
+  "o": [
+   "Recognised immediately in profit or loss",
+   "Adjusted through opening retained earnings",
+   "Ignored until the work starts",
+   "Added to or deducted from the cost of the related asset"
+  ],
+  "a": 3,
+  "e": "Changes in the measurement of the provision from revised estimates or discount rates adjust the cost of the asset (a reduction cannot exceed its carrying amount).",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m021",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "E",
+  "q": "Decommissioning costs are estimated at US$50m in 10 years. The discount rate is 8% and the 10-year discount factor is 0.463. What is the initial provision?",
+  "o": [
+   "US$50m",
+   "US$23.15m",
+   "US$73.15m",
+   "US$26.85m"
+  ],
+  "a": 1,
+  "e": "Provision = 50 x 0.463 = US$23.15m, with the debit added to the cost of the oil and gas asset.",
+  "trap": "US$26.85m is the discount, not the present value.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m022",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "E",
+  "q": "Continuing from the previous item (provision US$23.15m, discount rate 8%), what is the unwinding of the discount in the first year?",
+  "o": [
+   "US$1.852m",
+   "US$4.0m",
+   "US$2.315m",
+   "US$0"
+  ],
+  "a": 0,
+  "e": "Unwinding = 23.15 x 8% = US$1.852m, recognised as a finance cost and added to the provision.",
+  "trap": "US$4.0m applies 8% to the undiscounted cost.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m023",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "E",
+  "q": "Which of the following is most likely to create a constructive obligation to clean up contaminated land?",
+  "o": [
+   "Management hopes to clean up one day",
+   "A law that has not yet been passed",
+   "A published environmental policy and a record of past clean-ups that create a valid expectation",
+   "A competitor cleans up its own sites"
+  ],
+  "a": 2,
+  "e": "IAS 37 recognises a constructive obligation when the entity has indicated by past practice or published policy that it will accept responsibility and thereby created a valid expectation.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m024",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "E",
+  "q": "How often must a decommissioning provision be reviewed?",
+  "o": [
+   "Only when drilling starts",
+   "At the end of each reporting period, and adjusted to the current best estimate",
+   "Only on abandonment",
+   "Every ten years"
+  ],
+  "a": 1,
+  "e": "IAS 37 requires provisions to be reviewed at each reporting date and adjusted to reflect the current best estimate.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m025",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "F",
+  "q": "A royalty on petroleum production is best described as:",
+  "o": [
+   "Calculated only on profit after all deductions",
+   "Payable only if the company makes a profit",
+   "A tax charged only on gas",
+   "Based on the value or volume of production, whether or not a profit is made"
+  ],
+  "a": 3,
+  "e": "Royalties are a production-based payment to the state and fall due even where the operator is loss-making, unlike profit-based taxes.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m026",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "F",
+  "q": "Assume revenue of US$800m, a royalty of 10% of revenue, operating costs of US$150m, capital allowances of US$120m and a hydrocarbon tax rate of 40% on chargeable profit. What is the hydrocarbon tax?",
+  "o": [
+   "US$180m",
+   "US$320m",
+   "US$212m",
+   "US$288m"
+  ],
+  "a": 0,
+  "e": "Chargeable profit = 800 - 80 - 150 - 120 = 450. Tax = 40% x 450 = US$180m.",
+  "trap": "Applying the rate to revenue gives US$320m.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m027",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "F",
+  "q": "An oil and gas asset has a carrying amount of US$100m and a tax base of US$60m after accelerated capital allowances. Assuming a tax rate of 30%, the deferred tax under IAS 12 is:",
+  "o": [
+   "US$40m liability",
+   "US$12m liability",
+   "US$18m liability",
+   "US$0"
+  ],
+  "a": 1,
+  "e": "The taxable temporary difference is 100 - 60 = 40. Deferred tax liability = 30% x 40 = US$12m.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-m028",
+  "type": "mcq",
+  "paper": "eog",
+  "topic": "F",
+  "q": "Which of the following is a PROFIT-based charge?",
+  "o": [
+   "Royalty on production",
+   "Signature bonus on award of a licence",
+   "Hydrocarbon tax on chargeable profit",
+   "Annual rent per unit of area"
+  ],
+  "a": 2,
+  "e": "Hydrocarbon tax and income tax are levied on profit after allowable deductions; royalties, bonuses and rents do not depend on profit.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-w001",
+  "type": "written",
+  "paper": "eog",
+  "topic": "A",
+  "title": "Environmental cost classification and management",
+  "marks": 20,
+  "q": "Delta Basin Energy Ltd, a Nigerian oil company, reports the following annual environmental costs:\n\nStaff training and process redesign to prevent spills: ₦90 million\nMonitoring, sampling and environmental audits: ₦60 million\nRe-processing and treating contaminated water on site (internal failure): ₦150 million\nClean-up of spills outside the site, compensation and fines (external failure): ₦300 million\n\nThe management proposes to spend an extra ₦60 million a year on prevention. It expects this to reduce the total of internal and external failure costs by ₦150 million a year.\n\nRequired:\n(a) Define environmental management accounting and state two of its purposes. (3 marks)\n(b) Explain the four categories of environmental cost, with an example of each. (4 marks)\n(c) Calculate the total environmental cost and the percentage that each category forms of the total. Comment on the result. (5 marks)\n(d) Evaluate the proposal by calculating the net annual saving and the new total environmental cost. (3 marks)\n(e) Explain environmental audit, environmental impact assessment and the polluter pays principle, and why conventional accounting may hide environmental costs. (5 marks)",
+  "guide": [
+   {
+    "p": "Environmental management accounting identifies, measures and uses physical and monetary environmental information for management decisions",
+    "m": 1
+   },
+   {
+    "p": "Two purposes, e.g. cost control and pricing, investment appraisal, compliance and reporting",
+    "m": 2
+   },
+   {
+    "p": "Prevention costs: stop pollution arising (example: training)",
+    "m": 1
+   },
+   {
+    "p": "Appraisal costs: monitoring and checking (example: sampling and audit)",
+    "m": 1
+   },
+   {
+    "p": "Internal failure costs: waste and contamination handled inside the entity (example: on-site treatment)",
+    "m": 1
+   },
+   {
+    "p": "External failure costs: damage beyond the entity (example: off-site clean-up, compensation, fines)",
+    "m": 1
+   },
+   {
+    "p": "Total environmental cost ₦600 million",
+    "m": 1
+   },
+   {
+    "p": "Percentages: prevention 15%, appraisal 10%, internal failure 25%, external failure 50%",
+    "m": 2
+   },
+   {
+    "p": "Failure costs are ₦450 million or 75% of the total, so spending is reactive and prevention is under-used",
+    "m": 2
+   },
+   {
+    "p": "Net annual saving ₦90 million (150 - 60)",
+    "m": 2
+   },
+   {
+    "p": "New total environmental cost ₦510 million (600 + 60 - 150)",
+    "m": 1
+   },
+   {
+    "p": "Environmental audit: systematic, independent review of compliance with law, policy and targets",
+    "m": 2
+   },
+   {
+    "p": "Environmental impact assessment: study before a project starts to predict and manage its effects",
+    "m": 1
+   },
+   {
+    "p": "Polluter pays principle: the party causing the pollution bears the cost of preventing and remedying it",
+    "m": 1
+   },
+   {
+    "p": "Conventional accounting buries environmental costs in general overheads so they are hidden from decisions",
+    "m": 1
+   }
+  ],
+  "trap": "The proposal adds ₦60 million of prevention cost; the saving is net of it (₦90 million), not the full ₦150 million.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-w002",
+  "type": "written",
+  "paper": "eog",
+  "topic": "B",
+  "title": "Structure and regulation of the Nigerian petroleum industry",
+  "marks": 20,
+  "q": "Savannah Petroleum Ltd holds an upstream licence in Nigeria and is considering expansion into gas processing and the retail of refined products.\n\nThe Petroleum Industry Act 2021 requires upstream licence holders to contribute to a host communities development trust. For this question assume the annual contribution is 3% of the company actual operating expenditure, and that operating expenditure for the year is US$200 million.\n\nRequired:\n(a) Distinguish between upstream, midstream and downstream activities, and name the regulator of each. (5 marks)\n(b) Describe the main stages of the licensing and project life cycle from exploration to production, and the right given by each type of licence. (4 marks)\n(c) Explain the purpose of the host communities development trust, calculate the assumed annual contribution, and discuss how the obligation should be accounted for. (6 marks)\n(d) Explain the purpose of local content requirements and one effect on an operator. (2 marks)\n(e) Explain why an environmental impact assessment and environmental permits matter before development starts, and state what should be disclosed in the notes about regulatory obligations. (3 marks)",
+  "guide": [
+   {
+    "p": "Upstream: exploration, development and production of crude oil and gas",
+    "m": 1
+   },
+   {
+    "p": "Midstream: processing, storage and transportation (for example pipelines and gas processing)",
+    "m": 1
+   },
+   {
+    "p": "Downstream: refining, marketing and distribution of products",
+    "m": 1
+   },
+   {
+    "p": "Regulator: the NUPRC for upstream",
+    "m": 1
+   },
+   {
+    "p": "Regulator: the NMDPRA for midstream and downstream",
+    "m": 1
+   },
+   {
+    "p": "Life cycle: exploration or prospecting, appraisal, development, then production, followed by decommissioning",
+    "m": 2
+   },
+   {
+    "p": "Exploration or prospecting licence permits search and appraisal only; a mining lease permits development and commercial production",
+    "m": 2
+   },
+   {
+    "p": "Purpose of the trust: to fund the development of host communities and support the licence to operate",
+    "m": 1
+   },
+   {
+    "p": "Assumed contribution US$6 million (3% x US$200 million)",
+    "m": 2
+   },
+   {
+    "p": "Accounting: a present obligation arises as the related expenditure is incurred, so recognise a liability and expense at that point, assessed under IAS 37",
+    "m": 3
+   },
+   {
+    "p": "Local content: promotes Nigerian participation (labour, goods, services); effect, e.g. higher compliance cost or procurement from local suppliers",
+    "m": 2
+   },
+   {
+    "p": "Environmental impact assessment predicts effects and conditions for approval; permits are needed before development proceeds",
+    "m": 2
+   },
+   {
+    "p": "Disclosure of regulatory obligations, provisions and contingent liabilities in the notes",
+    "m": 1
+   }
+  ],
+  "trap": "The trust contribution is calculated on operating expenditure, not on revenue or profit.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-w003",
+  "type": "written",
+  "paper": "eog",
+  "topic": "C",
+  "title": "Successful efforts and full cost methods with depletion",
+  "marks": 20,
+  "q": "Okonkwo Energy Ltd acquired a licence and carried out exploration in a block. The costs were (US$ million): licence acquisition 20; geological and geophysical (seismic) surveys 10; well A (commercial discovery) 25; well B (dry) 18; well C (dry) 12. Development of the discovery then cost a further US$100 million. Production starts the next year.\n\nAssume that the licence cost is capitalised under both methods, that the whole block is one cost pool under full cost, that all capitalised costs are transferred to producing assets when production starts, and that they are depleted by unit of production. Proved reserves at the start of production are 50 million barrels and production in the first year is 4 million barrels.\n\nRequired:\n(a) Calculate the exploration costs capitalised and expensed under (i) successful efforts and (ii) full cost. (7 marks)\n(b) Calculate the total capitalised cost of the producing asset and the first-year depletion charge under each method. (6 marks)\n(c) Explain the effect of each method on reported profit and why IFRS 6 allows an entity to choose. (3 marks)\n(d) State two IFRS 6 indicators of impairment and explain what must be done before exploration and evaluation assets are reclassified as development assets. (4 marks)",
+  "guide": [
+   {
+    "p": "Successful efforts capitalised: licence 20 + well A 25 = US$45 million",
+    "m": 2
+   },
+   {
+    "p": "Successful efforts expensed: seismic 10 + dry wells 30 = US$40 million",
+    "m": 3
+   },
+   {
+    "p": "Full cost capitalised: all exploration costs US$85 million; nothing expensed",
+    "m": 2
+   },
+   {
+    "p": "Successful efforts producing asset US$145 million (45 + 100)",
+    "m": 1
+   },
+   {
+    "p": "Full cost producing asset US$185 million (85 + 100)",
+    "m": 1
+   },
+   {
+    "p": "Successful efforts depletion US$11.6 million (145 x 4 / 50)",
+    "m": 2
+   },
+   {
+    "p": "Full cost depletion US$14.8 million (185 x 4 / 50)",
+    "m": 2
+   },
+   {
+    "p": "Effect: successful efforts shows lower profit early (dry holes expensed) but lower later depletion; full cost defers costs and spreads them over production",
+    "m": 2
+   },
+   {
+    "p": "IFRS 6 allows an entity to continue an existing accounting policy for exploration and evaluation assets, so either may be used if applied consistently",
+    "m": 1
+   },
+   {
+    "p": "Indicator: exploration right expired or not expected to be renewed",
+    "m": 1
+   },
+   {
+    "p": "Indicator: no further substantive exploration spending planned, or a decision to discontinue",
+    "m": 1
+   },
+   {
+    "p": "Before reclassification, test the assets for impairment (once technical feasibility and commercial viability are demonstrated)",
+    "m": 2
+   }
+  ],
+  "trap": "Under successful efforts, seismic costs and dry holes are expensed even though the block has a discovery elsewhere.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-w004",
+  "type": "written",
+  "paper": "eog",
+  "topic": "D",
+  "title": "Production sharing: cost oil, profit oil and joint operation",
+  "marks": 20,
+  "q": "Lagos Offshore Petroleum Ltd (operator, 60% interest) and Calabar Energy Ltd (40% interest) are parties to a production sharing contract with the state oil company. Terms for the year are assumed as follows:\n\nOil sold: 5 million barrels at US$80 per barrel, so revenue is US$400 million.\nRoyalty: assume 10% of revenue is paid first.\nCost recovery limit: assume 60% of revenue after royalty.\nRecoverable costs: operating costs US$90 million, capital costs US$200 million and unrecovered costs brought forward US$50 million.\nProfit oil (after cost oil): assume 35% to the contractor group and 65% to the state.\n\nRequired:\n(a) Calculate the royalty, the cost recovery limit, cost oil and unrecovered costs carried forward. (8 marks)\n(b) Calculate profit oil and its split between the contractor and the state. (4 marks)\n(c) Calculate the total contractor entitlement and each party share of it. (3 marks)\n(d) Explain whether the arrangement is a joint operation or a joint venture under IFRS 11, and what each party recognises. (5 marks)",
+  "guide": [
+   {
+    "p": "Royalty US$40 million (10% x 400) and revenue after royalty US$360 million",
+    "m": 1
+   },
+   {
+    "p": "Cost recovery limit US$216 million (60% x 360)",
+    "m": 2
+   },
+   {
+    "p": "Total recoverable costs US$340 million (90 + 200 + 50)",
+    "m": 2
+   },
+   {
+    "p": "Cost oil US$216 million (the lower of costs and the limit)",
+    "m": 1
+   },
+   {
+    "p": "Unrecovered costs carried forward US$124 million (340 - 216)",
+    "m": 2
+   },
+   {
+    "p": "Profit oil US$144 million (360 - 216)",
+    "m": 1
+   },
+   {
+    "p": "Contractor profit oil US$50.4 million (35% x 144)",
+    "m": 2
+   },
+   {
+    "p": "State profit oil US$93.6 million (65% x 144)",
+    "m": 1
+   },
+   {
+    "p": "Contractor entitlement US$266.4 million (216 + 50.4)",
+    "m": 1
+   },
+   {
+    "p": "Operator share US$159.84 million (60%)",
+    "m": 1
+   },
+   {
+    "p": "Calabar share US$106.56 million (40%)",
+    "m": 1
+   },
+   {
+    "p": "Classification: a joint operation, as the parties have rights to the assets and obligations for the liabilities of the contract area, jointly controlled by contract",
+    "m": 2
+   },
+   {
+    "p": "Each party recognises its own share of assets, liabilities, revenue and expenses (not the equity method)",
+    "m": 2
+   },
+   {
+    "p": "Note: a joint venture would give rights to net assets only and be equity accounted",
+    "m": 1
+   }
+  ],
+  "trap": "Royalty comes off before the cost recovery limit is applied, and unrecovered costs are carried forward, not lost.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-w005",
+  "type": "written",
+  "paper": "eog",
+  "topic": "E",
+  "title": "Decommissioning provision and environmental liabilities",
+  "marks": 20,
+  "q": "Offshore Delta Production Ltd installed a platform on 1 January 2025. It expects to pay US$60 million to decommission it in 15 years. The discount rate is 7% and the discount factor for 15 years is 0.362. The platform cost is depreciated on a straight-line basis over 15 years and the cost model is used. Ignore other costs.\n\nOn 31 December 2025 the estimate is revised to US$70 million, still payable at the end of the original 15 years (14 years remain). The discount rate stays at 7% and the 14-year discount factor is 0.388.\n\nSeparately, in December 2025 a pipeline leak contaminated a creek. The company has a legal duty to remediate and expects US$6 million to be required, probably in 2026.\n\nRequired:\n(a) Calculate the initial decommissioning provision and explain the double entry. (3 marks)\n(b) Calculate the unwinding for 2025 and the provision before the revision. (3 marks)\n(c) Calculate the revised provision, the adjustment, and explain its treatment under IFRIC 1. (5 marks)\n(d) Calculate the depreciation on the decommissioning component for 2025 and the revised annual depreciation from 2026. (4 marks)\n(e) Explain the accounting for the pipeline leak and the disclosure of environmental liabilities. (5 marks)",
+  "guide": [
+   {
+    "p": "Initial provision US$21.72 million (60 x 0.362)",
+    "m": 2
+   },
+   {
+    "p": "Debit the cost of the platform, credit the provision",
+    "m": 1
+   },
+   {
+    "p": "Unwinding for 2025 US$1.5204 million (7% x 21.72), charged as a finance cost",
+    "m": 2
+   },
+   {
+    "p": "Provision before revision US$23.2404 million",
+    "m": 1
+   },
+   {
+    "p": "Revised provision US$27.16 million (70 x 0.388)",
+    "m": 2
+   },
+   {
+    "p": "Adjustment US$3.9196 million (27.16 - 23.2404)",
+    "m": 1
+   },
+   {
+    "p": "IFRIC 1: the adjustment is added to the cost of the asset under the cost model (not taken to profit or loss)",
+    "m": 2
+   },
+   {
+    "p": "Depreciation 2025 on the decommissioning component US$1.448 million (21.72 / 15)",
+    "m": 1
+   },
+   {
+    "p": "Carrying amount after revision US$24.1916 million (20.272 + 3.9196)",
+    "m": 1
+   },
+   {
+    "p": "Revised annual depreciation US$1.728 million (24.1916 / 14)",
+    "m": 2
+   },
+   {
+    "p": "Pipeline leak: a present legal obligation from a past event, a probable outflow and a reliable estimate, so recognise a US$6 million provision and an expense",
+    "m": 3
+   },
+   {
+    "p": "Disclose the nature, amounts, timing, uncertainties and any contingent liabilities; review the provision at each reporting date",
+    "m": 2
+   }
+  ],
+  "trap": "The revision of a decommissioning estimate adjusts the asset, not profit or loss. Do not forget to depreciate the revised carrying amount over the REMAINING life.",
+  "review": true
+ },
+ {
+  "id": "anan-eog-w006",
+  "type": "written",
+  "paper": "eog",
+  "topic": "F",
+  "title": "Royalty, hydrocarbon tax and deferred tax",
+  "marks": 20,
+  "q": "Niger Crude Ltd produces crude oil from a field. For the year (US$ million) revenue is 500 and operating costs are 120. Depreciation charged in the accounts is 60 and capital allowances claimed for tax are 100. For this question assume: a royalty of 10% of revenue; a hydrocarbon tax rate of 40% on chargeable profit (revenue less royalty, operating costs and capital allowances); and a rate of 40% for deferred tax on the timing difference arising this year.\n\nRequired:\n(a) Calculate the royalty, the chargeable profit and the hydrocarbon tax. (6 marks)\n(b) Calculate the cash left after royalty, operating costs and hydrocarbon tax, and total government payments as a percentage of revenue. (3 marks)\n(c) Calculate the deferred tax arising from the difference between depreciation and capital allowances and explain the IAS 12 principle. (4 marks)\n(d) Explain the nature of royalty, hydrocarbon tax and companies income tax, and why royalty is borne even by a loss-making field. (4 marks)\n(e) Explain the effect of a fall in the oil price on the royalty burden compared with the profit-based tax. (3 marks)",
+  "guide": [
+   {
+    "p": "Royalty US$50 million (10% x 500)",
+    "m": 1
+   },
+   {
+    "p": "Chargeable profit US$230 million (500 - 50 - 120 - 100)",
+    "m": 3
+   },
+   {
+    "p": "Hydrocarbon tax US$92 million (40% x 230)",
+    "m": 2
+   },
+   {
+    "p": "Cash after royalty, operating costs and tax US$238 million (500 - 50 - 120 - 92)",
+    "m": 1
+   },
+   {
+    "p": "Government payments US$142 million (50 + 92), which is 28.4% of revenue",
+    "m": 2
+   },
+   {
+    "p": "Temporary difference US$40 million (capital allowances 100 less depreciation 60)",
+    "m": 1
+   },
+   {
+    "p": "Deferred tax liability US$16 million (40% x 40)",
+    "m": 2
+   },
+   {
+    "p": "IAS 12: taxable temporary differences give rise to a deferred tax liability on the carrying amount against tax base basis",
+    "m": 1
+   },
+   {
+    "p": "Royalty: production-based payment to the state, independent of profit",
+    "m": 1
+   },
+   {
+    "p": "Hydrocarbon tax: profit-based, on chargeable profit from crude oil operations",
+    "m": 1
+   },
+   {
+    "p": "Companies income tax: profit-based tax on the company other taxable profits",
+    "m": 1
+   },
+   {
+    "p": "Royalty is due even when the field makes a loss because it depends on production or revenue",
+    "m": 1
+   },
+   {
+    "p": "Fall in oil price: royalty falls only in proportion to revenue and still applies when margins are squeezed, whereas profit taxes fall faster and may fall to nil",
+    "m": 3
+   }
+  ],
+  "trap": "Royalty and hydrocarbon tax are different bases: royalty is on revenue, the tax is on profit after allowances. Never apply the tax rate to revenue.",
+  "review": true
+ }
+]

@@ -1,0 +1,868 @@
+[
+ {
+  "id": "anan-fora-m001",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "A",
+  "q": "A storekeeper at a Kano cement distributor is deeply in debt, believes the company has underpaid him for years, and works in a warehouse where one person receives, records and issues stock. Management responds by introducing unannounced stock counts by staff from another department, rotation of storekeepers and camera coverage of the loading bay. Which element of the fraud triangle is management mainly trying to reduce?",
+  "o": [
+   "Pressure, because the debts will now be paid by the company",
+   "Rationalisation, because the storekeeper will accept that he is fairly paid",
+   "Opportunity, because independent counts, rotation and monitoring make theft easier to detect and harder to conceal",
+   "Incentive, because camera coverage removes the financial motive"
+  ],
+  "a": 2,
+  "e": "The fraud triangle has three elements: pressure, opportunity and rationalisation. Management can rarely remove personal pressure or attitudes, but it can reduce opportunity through segregation, independent checks, rotation and monitoring, and through the perceived chance of detection.",
+  "trap": "Students pick pressure or rationalisation because both are described in the scenario. The controls listed act on opportunity.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m002",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "A",
+  "q": "A newly promoted chief finance officer of a Lagos company is under pressure to meet a loan covenant, convinces himself that he is only 'timing' revenue, and sees that controls can be bypassed. He also has deep knowledge of the ERP system, the confidence to override junior staff and a position from which to instruct them. Which element does the fraud diamond add to the fraud triangle, and which fact in the scenario shows it?",
+  "o": [
+   "Capability: the personal traits and abilities, such as position, system knowledge and confidence, needed to carry out the fraud",
+   "Pressure: the covenant requirement",
+   "Rationalisation: the idea that he is only 'timing' revenue",
+   "Opportunity: the fact that controls can be bypassed"
+  ],
+  "a": 0,
+  "e": "The fraud diamond adds capability to pressure, opportunity and rationalisation. Capability explains why some people with the same pressure and opportunity actually commit fraud: they have the position, knowledge, ego and composure to do it.",
+  "trap": "The other three options are triangle elements that are also present in the scenario, but they are not what the diamond adds.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m003",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "A",
+  "q": "A payroll officer in a ministry of a Nigerian state adds fictitious employees to the payroll and collects their salaries through accounts he controls. Using the usual occupational fraud classification, this is best described as:",
+  "o": [
+   "Financial statement fraud, because payroll is reported in the accounts",
+   "Corruption, because a conflict of interest exists",
+   "Asset misappropriation involving cash receipts, because money is taken before it is recorded",
+   "Asset misappropriation involving fraudulent disbursements, in the form of a payroll scheme"
+  ],
+  "a": 3,
+  "e": "Occupational fraud is usually classified as asset misappropriation, corruption and financial statement fraud. Ghost workers are a payroll scheme, which sits under fraudulent disbursements within asset misappropriation. The money leaves the organisation through a payment process that is being abused.",
+  "trap": "Skimming relates to receipts that are never recorded. Here payments are recorded but are made to people who do not exist.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m004",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "A",
+  "q": "A headcount verification exercise finds 1,150 real employees against 1,200 names on a company's payroll. The average monthly net pay of the 50 unverified names is ₦95,000. Assuming all 50 are fictitious and have been paid in full for 12 months, what is the potential annual loss?",
+  "o": [
+   "₦4.75 million",
+   "₦57.0 million",
+   "₦5.7 million",
+   "₦114.0 million"
+  ],
+  "a": 1,
+  "e": "Monthly loss = 50 x ₦95,000 = ₦4,750,000. Annual loss = ₦4,750,000 x 12 = ₦57,000,000. This is a potential exposure; each name still has to be investigated and traced to its bank account before it is reported as a loss.",
+  "trap": "₦4.75 million is the loss for one month only.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m005",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "A",
+  "q": "A company scores three fraud risks on a scale of 1 to 5, with risk score = likelihood x impact. Procurement kickbacks: likelihood 4, impact 3. Misstated financial statements: likelihood 2, impact 5. Petty cash theft: likelihood 5, impact 2. Which statement is correct?",
+  "o": [
+   "Misstated financial statements rank highest because impact of 5 is the largest single rating",
+   "Petty cash theft ranks highest because its likelihood of 5 is the largest single rating",
+   "Procurement kickbacks rank highest with a score of 12, and the other two risks tie at 10",
+   "All three risks are equal because the ratings in each case add up to 7"
+  ],
+  "a": 2,
+  "e": "Scores: kickbacks 4 x 3 = 12; financial statements 2 x 5 = 10; petty cash 5 x 2 = 10. Kickbacks rank first and the other two tie. A tie should be broken by judgement, for example by giving more weight to impact or to the risk of management override.",
+  "trap": "The ratings add to 7 in every case, but the method multiplies them.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m006",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "B",
+  "q": "Mr Eze, a procurement officer, is being investigated. His net assets at the start of the review period were ₦18 million of assets and ₦3 million of liabilities. At the end they were ₦52 million of assets and ₦9 million of liabilities. His verified income after tax was ₦14 million and his estimated living expenses were ₦6 million, both for the whole period. Using the net worth method, what is the unexplained amount?",
+  "o": [
+   "₦20 million",
+   "₦14 million",
+   "₦28 million",
+   "₦34 million"
+  ],
+  "a": 0,
+  "e": "Opening net worth = 18 - 3 = ₦15 million. Closing net worth = 52 - 9 = ₦43 million. Increase = ₦28 million. Add living expenses of ₦6 million to get ₦34 million of total funds applied, then deduct known income of ₦14 million. Unexplained = ₦20 million.",
+  "trap": "₦34 million forgets to deduct known income. Living expenses are added because they are money spent that left no asset behind.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m007",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "B",
+  "q": "An investigator uses the sources and applications (expenditure) method on a public officer for one year. Applications in ₦'000: rent 2,400; school fees 3,600; purchase of a car 8,000; vehicle running costs 1,200; loan repayments 2,000; living costs 4,800; and an increase in bank savings of 1,500. Known sources in ₦'000: net salary 9,000; rental income 3,500; bank loan received 5,000. What is the unexplained amount?",
+  "o": [
+   "₦4.5 million",
+   "₦11.0 million",
+   "₦23.5 million",
+   "₦6.0 million"
+  ],
+  "a": 3,
+  "e": "Applications = 2,400 + 3,600 + 8,000 + 1,200 + 2,000 + 4,800 = 22,000, plus the increase in savings of 1,500 = 23,500. Known sources = 9,000 + 3,500 + 5,000 = 17,500. Unexplained = 23,500 - 17,500 = ₦6,000,000.",
+  "trap": "₦4.5 million leaves out the increase in savings, which is also an application of funds. ₦23.5 million is total applications, not the unexplained amount.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m008",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "B",
+  "q": "In a fraud investigation at a Lagos manufacturer, the investigator has identified a suspect, several witnesses who saw the suspect handle the documents, and an independent clerk who processed the batch. Which interview sequence is generally best?",
+  "o": [
+   "Interview the suspect first so that the suspect cannot influence the others",
+   "Start with neutral third parties and corroborating witnesses, move to people closer to the issue, and interview the main suspect last",
+   "Interview the suspect first and then the witnesses, so that the suspect's account can be tested on the spot",
+   "Interview all the witnesses and the suspect together to save time"
+  ],
+  "a": 1,
+  "e": "Interviews normally move from the least involved to the most involved person, so that the investigator has gathered facts, documents and corroboration before facing the person who is most likely to be implicated. This also reduces the risk of giving away the investigator's knowledge too early and of collusion.",
+  "trap": "Seeing the suspect first looks efficient but gives the suspect the opportunity to destroy evidence and align stories.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m009",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "B",
+  "q": "The audit committee of a company asks a forensic accountant to investigate suspected supplier payment fraud. Which step should be taken FIRST, before any work on records or interviews begins?",
+  "o": [
+   "Interview the procurement manager to hear his side of the story",
+   "Make a forensic image of the procurement manager's laptop at once, without authority",
+   "Confirm in writing the objectives, scope, reporting line and authority to access people and records, and check for conflicts of interest",
+   "Agree a fee that depends on the amount recovered"
+  ],
+  "a": 2,
+  "e": "A written engagement letter that sets out the objective, scope, authority, reporting line, confidentiality and any limits protects both parties and prevents the investigator from acting without authority. A conflict check protects independence and credibility.",
+  "trap": "Starting to collect data without authority can make the evidence unusable and expose the investigator to claims. A fee linked to recovery harms objectivity.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m010",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "B",
+  "q": "A suspect lives in rented accommodation, owns no property or vehicles, and spends large amounts of cash on travel, entertainment and gifts. Which investigative method is best suited to establish whether the suspect's spending is supported by known income?",
+  "o": [
+   "The expenditure (sources and applications of funds) method, because it captures spending that leaves no lasting asset",
+   "The net worth method, because it relies on the growth of assets",
+   "A ratio analysis of the employer's gross margin",
+   "Benford analysis of the suspect's employer's invoices"
+  ],
+  "a": 0,
+  "e": "The net worth method detects unexplained wealth that appears as assets or reduced liabilities. When the money is consumed instead, the expenditure method is the better tool because it compares total spending with known sources of funds over the period.",
+  "trap": "The net worth method would show little change in assets here, so it would hide the problem.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m011",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "C",
+  "q": "A laptop was seized during a fraud investigation at a Port Harcourt company. Which of the following would MOST seriously weaken the chain of custody?",
+  "o": [
+   "The serial number of the laptop was photographed at the time of seizure",
+   "Evidence bags were sealed and numbered, and each handover was signed and dated",
+   "The examiner made a forensic image and recorded its hash value",
+   "The laptop was left overnight in an unlocked office drawer with no log entry, and the next entry was made the following day"
+  ],
+  "a": 3,
+  "e": "A chain of custody must show who held the item, where, when and why, with no unexplained period during which it could have been altered. An unrecorded night in an unlocked drawer allows the other side to argue that the evidence may have been tampered with.",
+  "trap": "The other options are good practice, not weaknesses.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m012",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "C",
+  "q": "A law firm instructing a forensic accountant asks her to remove from the draft expert report a calculation that is unhelpful to the client. What should she do?",
+  "o": [
+   "Remove it, because the client pays her fee",
+   "Decline, because her overriding duty is to give independent and objective opinion within her expertise to the court or tribunal, whoever is paying",
+   "Remove it if the lawyer accepts responsibility in writing",
+   "Keep it but hide it in a footnote"
+  ],
+  "a": 1,
+  "e": "An expert witness owes an overriding duty to the tribunal. The opinion must be independent, objective and complete within the area of expertise, and an expert must not omit matters that detract from a particular party's case. Instructing counsel may comment on drafts, but may not direct the substance of the opinion.",
+  "trap": "A written indemnity from the lawyer does not remove the expert's own duty.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m013",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "C",
+  "q": "In general terms, which of the following would best support the admissibility and weight of electronic accounting records produced from a company's server as evidence?",
+  "o": [
+   "Evidence of how the records were extracted and that the system was operating normally, together with hash values showing that the copy produced matches the source",
+   "An accountant's opinion that the printouts look genuine",
+   "Printouts with no information on the source system, kept by the investigator at home",
+   "A statement from the suspect that the records are wrong"
+  ],
+  "a": 0,
+  "e": "Courts generally look at the reliability of electronic evidence. This is supported by showing the source, how the data was extracted, that the system functioned properly and that the copy is identical to the original, usually through hash values and a documented process. The specific statutory requirements should be confirmed by legal counsel.",
+  "trap": "The accountant's impression that the records look genuine is not proof of authenticity.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m014",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "C",
+  "q": "Which of the following should NOT appear in a forensic accountant's expert report?",
+  "o": [
+   "A statement of the expert's qualifications and of the instructions received",
+   "The facts and assumptions relied on, and the methods used",
+   "A conclusion that a named person is guilty of fraud",
+   "A statement of the limitations of the work and any matters outside the expert's expertise"
+  ],
+  "a": 2,
+  "e": "An expert gives opinion on matters within accounting expertise, such as how much was diverted and how the funds moved. Guilt is a legal conclusion for the court; an expert who strays into it exceeds the role and may damage credibility.",
+  "trap": "Reporting limitations is expected, not a weakness.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m015",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "D",
+  "q": "An investigator reviews the following events. (i) A trader's cash from an unlawful source is deposited in small amounts across several accounts. (ii) The funds are then moved through a chain of companies with no commercial purpose. (iii) The money comes back as 'consultancy fees' and is used to buy a hotel. In which order do these events map to the stages of money laundering?",
+  "o": [
+   "Layering, placement, integration",
+   "Placement, layering, integration",
+   "Placement, integration, layering",
+   "Integration, layering, placement"
+  ],
+  "a": 1,
+  "e": "Placement puts illicit cash into the financial system; layering separates it from its source through complex transfers; integration returns it to the legitimate economy as apparently clean wealth. Events (i), (ii) and (iii) are respectively placement, layering and integration.",
+  "trap": "Learn each stage by what the money is doing, not by the order in which it appears in the question.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m016",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "D",
+  "q": "A ministry pays ₦480 million for a road contract whose independent engineer's estimate was ₦400 million. Assume the estimate is a fair price, and that officials took a kickback equal to 60% of the excess over the estimate. What are the excess price and the kickback?",
+  "o": [
+   "₦80 million excess and ₦80 million kickback",
+   "₦48 million excess and ₦80 million kickback",
+   "₦80 million excess and ₦48 million kickback",
+   "₦60 million excess and ₦36 million kickback"
+  ],
+  "a": 2,
+  "e": "Excess = 480 - 400 = ₦80 million, which is 20% of the estimate. Kickback = 60% x 80 = ₦48 million. The remaining ₦32 million of the excess would remain with the contractor as additional margin.",
+  "trap": "The kickback is a percentage of the excess, not of the whole contract sum.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m017",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "D",
+  "q": "Which of the following is the strongest indicator that a supplier may be a conduit company set up to receive improper payments?",
+  "o": [
+   "It quotes a price 3% below the other bidders",
+   "It is paid by bank transfer and not in cash",
+   "It has audited accounts for the past eight years",
+   "It was incorporated a month before the tender, shares a residential address with 12 other companies, has no staff, and its director is related to the evaluating officer"
+  ],
+  "a": 3,
+  "e": "Typical conduit indicators are recent incorporation, a shared or residential address, no real operations or staff, and a link between the owners and the officials who award or approve the business. Several indicators together are much stronger than any one of them alone.",
+  "trap": "A single weak indicator, such as a slightly lower price, proves nothing on its own.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m018",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "D",
+  "q": "A fraudster pays ₦10 million of stolen funds into a bank account that already holds ₦5 million of his own money. He then withdraws ₦12 million, leaving ₦3 million, and later pays in ₦8 million of his own money, taking the balance to ₦11 million. Assume the tracing rule applied is that the traceable claim on the account cannot exceed the lowest balance reached after the stolen funds were mixed in. How much of the balance can be traced to the stolen funds?",
+  "o": [
+   "₦3 million",
+   "₦10 million",
+   "₦11 million",
+   "₦8 million"
+  ],
+  "a": 0,
+  "e": "The lowest balance reached after mixing was ₦3 million (15 - 12). Under the assumed rule, the traceable amount cannot be higher than this, because later deposits of the fraudster's own money do not replace what has already been dissipated. The remaining ₦7 million of the stolen funds must be traced to the assets bought with the ₦12 million withdrawal.",
+  "trap": "₦11 million is the closing balance, which includes ₦8 million of his own later deposits.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m019",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "D",
+  "q": "A bank opens an account for a customer who is a politically exposed person. Which response is most appropriate in general terms?",
+  "o": [
+   "Refuse to open accounts for all politically exposed persons",
+   "Apply enhanced due diligence: establish the source of wealth and funds, obtain senior management approval, and monitor the relationship more closely",
+   "Apply simplified due diligence because the person holds a public office",
+   "Open the account normally and report every transaction as suspicious"
+  ],
+  "a": 1,
+  "e": "Politically exposed persons are not prohibited from banking, but they present a higher risk of bribery and corruption proceeds. A risk-based approach calls for enhanced due diligence and closer monitoring, as required under the anti-money laundering framework.",
+  "trap": "Blanket refusal and blanket reporting are not risk-based responses.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m020",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "E",
+  "q": "A company's file contains 2,000 invoices that are expected to follow Benford's law. The expected probability of leading digit d is log10(1 + 1/d). Approximately how many invoices would be expected to start with the digit 3?",
+  "o": [
+   "222",
+   "352",
+   "250",
+   "602"
+  ],
+  "a": 2,
+  "e": "Expected proportion for digit 3 = log10(1 + 1/3) = log10(4/3) = 0.1249. Expected number = 2,000 x 0.1249 = about 250 invoices.",
+  "trap": "222 is the equal share (2,000/9). 352 and 602 are the expected counts for the digits 2 and 1.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m021",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "E",
+  "q": "A firm has an approval limit of ₦500,000 for payments, and its 1,000 payments are tested against Benford's first-digit law. Digit 4 should appear with probability log10(5/4). 240 payments start with the digit 4. Ignoring other digits, which conclusion is most appropriate?",
+  "o": [
+   "About 143 more than expected, which suggests possible splitting or sizing of payments just below the approval limit and warrants follow-up",
+   "About 143 more than expected, which is normal variation and needs no follow-up",
+   "About 240 more than expected, which proves that fraud has occurred",
+   "About 97 more than expected, which suggests that the payments are all genuine"
+  ],
+  "a": 0,
+  "e": "Expected digit 4 count = 1,000 x log10(1.25) = about 96.9. The excess is 240 - 96.9 = about 143. A cluster of payments just below an approval threshold is a classic red flag for deliberate sizing or splitting, but Benford analysis only identifies items for investigation. It does not prove fraud.",
+  "trap": "Option 3 treats a test result as proof of fraud. Option 4 mistakes the expected count (97) for the excess.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m022",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "E",
+  "q": "A forensic accountant wants to find invoices that may have been submitted twice with a slightly altered invoice number, such as INV-0451 and INV-0451A. Which duplicate test is most effective?",
+  "o": [
+   "Exact match on invoice number only across all vendors",
+   "Match on vendor bank name only",
+   "Sorting payments by date alone",
+   "Match on vendor, amount and date while ignoring the invoice number, then review the invoice numbers of the matching pairs"
+  ],
+  "a": 3,
+  "e": "Fraudsters and careless processors alter invoice numbers to defeat exact duplicate checks. Testing combinations of other fields, such as same vendor, same amount and same or close dates, finds likely duplicates that can then be reviewed manually.",
+  "trap": "An exact match on invoice number is the test that the altered number is designed to beat.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m023",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "E",
+  "q": "Cheque numbers issued by a company run from 1001 to 1400 inclusive. The cheque register shows 392 cheques. How many cheque numbers are unaccounted for, and what should be done?",
+  "o": [
+   "7; no action, because small gaps are normal",
+   "8; trace each missing number to a voided cheque, the cheque book stub or bank data, and investigate any that cannot be explained",
+   "8; ask the cashier to confirm verbally and close the matter",
+   "400; the entire register is unreliable"
+  ],
+  "a": 1,
+  "e": "The range contains 1400 - 1001 + 1 = 400 numbers. With 392 recorded, 400 - 392 = 8 are missing. Each gap should be tested against physical cheques, voided items and bank records, because unrecorded cheques are a possible route for unauthorised payments.",
+  "trap": "Subtracting 1001 from 1400 without adding one gives 399 and a wrong gap of 7.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m024",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "E",
+  "q": "A forensic examiner is given a seized laptop that is relevant to a fraud investigation. Which approach is the best way to preserve the data?",
+  "o": [
+   "Switch it on and copy the files by drag and drop",
+   "Run an anti-virus clean on the original to protect the data",
+   "Take a forensic image of the drive through a write-blocker, record the hash values of the original and the image, and analyse only the image",
+   "Ask the suspect to delete his personal files before the examination"
+  ],
+  "a": 2,
+  "e": "The original must be left unchanged. A write-blocked forensic image with matching hash values shows that the copy is a bit-for-bit duplicate, and all analysis is done on the image so that the original remains available for challenge.",
+  "trap": "Switching on and browsing the original changes timestamps and can destroy evidence.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m025",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "F",
+  "q": "A company's but-for revenue would have been ₦120 million, but actual revenue was ₦90 million after a competitor's wrongful conduct. The costs that vary with revenue and were avoided equal 30% of the lost revenue. What is the lost profit?",
+  "o": [
+   "₦21 million",
+   "₦30 million",
+   "₦9 million",
+   "₦36 million"
+  ],
+  "a": 0,
+  "e": "Lost revenue = 120 - 90 = ₦30 million. Avoided variable costs = 30% x 30 = ₦9 million. Lost profit = 30 - 9 = ₦21 million.",
+  "trap": "Damages are measured on profit lost, not revenue lost. ₦36 million is 30% of the but-for revenue.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m026",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "F",
+  "q": "A court may award compensation for fraud that is expected to cause a loss of profit of ₦10 million at the end of each of the next three years. Using a discount rate of 10% and end-of-year cash flows, what is the present value of the future loss?",
+  "o": [
+   "₦30.00 million",
+   "₦27.36 million",
+   "₦33.10 million",
+   "₦24.87 million"
+  ],
+  "a": 3,
+  "e": "PV = 10/1.1 + 10/1.21 + 10/1.331 = 9.091 + 8.264 + 7.513 = ₦24.87 million. Future losses are discounted because money received later is worth less than money received today.",
+  "trap": "₦33.10 million compounds the flows forward. ₦27.36 million treats the first payment as received immediately.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m027",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "F",
+  "q": "In a damages claim, the claimant expects revenue to grow by 10% and the defendant by 4% from a base-year revenue of ₦200 million. Actual revenue is ₦205 million and the contribution margin is 40%. The expert is instructed by the claimant's counsel. What is the best approach?",
+  "o": [
+   "Report the range of ₦1.2 million to ₦6.0 million, stating each growth assumption and its source and showing the effect on the result",
+   "Report ₦6.0 million only, because the claimant instructed the expert",
+   "Report ₦3.6 million as the average of the two, without explanation",
+   "Report ₦15 million, the lost revenue under the claimant's case"
+  ],
+  "a": 0,
+  "e": "But-for revenue: 220 (claimant) and 208 (defendant). Lost revenue = 15 and 3. At a 40% contribution margin, lost profit = ₦6.0 million and ₦1.2 million. The expert should present the range with clear assumptions and sensitivity so that the court can see how the result depends on the growth assumption.",
+  "trap": "Adopting one side's assumption without testing it compromises independence. Lost revenue is not lost profit.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-m028",
+  "type": "mcq",
+  "paper": "fora",
+  "topic": "F",
+  "q": "Which fee arrangement is most likely to impair an expert witness's objectivity?",
+  "o": [
+   "A fixed fee agreed before the work starts",
+   "An hourly rate with an agreed cap",
+   "A fee of 10% of damages awarded, payable only if the claim succeeds",
+   "A fee based on time actually spent, billed monthly"
+  ],
+  "a": 2,
+  "e": "A fee that depends on the outcome gives the expert a personal financial interest in the result, which threatens objectivity and independence. Fees based on time or a fixed sum, agreed in advance, do not depend on the opinion given.",
+  "trap": "A cap on hourly fees is a cost control and does not depend on the result.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-w001",
+  "type": "written",
+  "paper": "fora",
+  "topic": "A",
+  "title": "Stores losses at a Kano grain mill",
+  "marks": 20,
+  "q": "Arewa Grain Mills Ltd, based in Kano, buys wheat in bags and holds it in a central warehouse. Mr Ibrahim Danladi, the stores officer, has worked there for nine years. He alone receives deliveries, updates the stock records, issues stock against requisitions and counts the stock once a year. He has not taken leave in the last three years. Colleagues say he has recently borrowed heavily from a cooperative society, bought a new sport utility vehicle and often says that 'the company owes me more than it ever paid'. The managing director signs the stock records at year end without review.\n\nAt the year end the book stock was 40,000 bags at an average cost of ₦18,500 per bag. A count by staff from another department found 36,400 bags. Assume that management considers a normal wastage allowance of 1.5% of the book quantity to be reasonable.\n\nRequired:\n(a) Using the fraud triangle and the fraud diamond, analyse the factors in the case that point to a risk of fraud. (8 marks)\n(b) Calculate the unexplained shortage in bags and in naira, and explain whether this proves fraud. (6 marks)\n(c) Recommend the controls and the immediate steps management should take. (6 marks)",
+  "guide": [
+   {
+    "p": "Pressure: heavy personal borrowing and a lifestyle that seems to exceed his pay",
+    "m": 2
+   },
+   {
+    "p": "Opportunity: one person controls receipt, recording, issue and counting, with no rotation, no independent review and no surprise counts",
+    "m": 2
+   },
+   {
+    "p": "Rationalisation: belief that the employer owes him, supported by long service and a sense of being underpaid",
+    "m": 1
+   },
+   {
+    "p": "Capability (diamond): nine years of experience, detailed knowledge of the records and a position of trust that lets him act and conceal with confidence",
+    "m": 2
+   },
+   {
+    "p": "Of the elements, opportunity is the one management can reduce most directly",
+    "m": 1
+   },
+   {
+    "p": "Shortage = 40,000 - 36,400 = 3,600 bags; allowed wastage 1.5% x 40,000 = 600 bags; unexplained shortage = 3,000 bags",
+    "m": 2
+   },
+   {
+    "p": "Value: 3,000 x ₦18,500 = ₦55.5 million unexplained (total shortage at cost ₦66.6 million)",
+    "m": 2
+   },
+   {
+    "p": "Judgement: a shortage alone does not prove fraud; recording errors, unrecorded issues, theft by others or a wrong wastage assumption must be ruled out, so more evidence is needed",
+    "m": 2
+   },
+   {
+    "p": "Segregate receipt, recording, issue and counting; match goods received notes, weighbridge data and gate passes to stock records",
+    "m": 1
+   },
+   {
+    "p": "Independent surprise counts, rotation of duties and compulsory leave",
+    "m": 2
+   },
+   {
+    "p": "Management review and authorisation of stock adjustments, with exception reporting to the audit committee",
+    "m": 1
+   },
+   {
+    "p": "Immediate steps: secure the records and stock data before confronting anyone, extend the review to earlier periods and consider an investigation with legal advice",
+    "m": 1
+   },
+   {
+    "p": "Whistleblowing channel and a fraud risk assessment (likelihood x impact) to be reviewed regularly",
+    "m": 1
+   }
+  ],
+  "trap": "Students often declare the shortage to be theft. The marking guide credits the judgement that further evidence is needed.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-w002",
+  "type": "written",
+  "paper": "fora",
+  "topic": "B",
+  "title": "Net worth analysis of a procurement manager",
+  "marks": 20,
+  "q": "Mr Chukwuemeka Obi is the procurement manager of a state-owned enterprise. A whistleblower alleges that he lives beyond his means. An investigator is engaged and gathers the following information over a three-year review period.\n\nAt the start of the period he owned a house valued at ₦25 million, a car worth ₦6 million, cash of ₦4 million and investments of ₦5 million, and he owed a mortgage of ₦12 million.\nAt the end of the period he owned the same house (₦25 million), a new apartment (₦45 million), cars worth ₦20 million in total, cash of ₦9 million and investments of ₦11 million. He owed a mortgage of ₦10 million and a car loan of ₦4 million.\nHis verified net salary for the three years was ₦24 million and his verified rental income, after tax, was ₦6 million. His living expenses for the period are estimated at ₦15 million.\n\nAssume all assets are stated at cost, the opening position has been verified, and no gifts or inheritances have been disclosed.\n\nRequired:\n(a) Using the net worth method, calculate the unexplained income for the period, showing your workings. (10 marks)\n(b) Discuss the limitations of the result, how the possible explanations should be tested, and the further investigative steps you would take before reporting. (10 marks)",
+  "guide": [
+   {
+    "p": "Opening assets ₦40 million less liabilities ₦12 million gives opening net worth of ₦28 million",
+    "m": 2
+   },
+   {
+    "p": "Closing assets ₦110 million",
+    "m": 1
+   },
+   {
+    "p": "Closing liabilities ₦14 million and closing net worth ₦96 million",
+    "m": 2
+   },
+   {
+    "p": "Increase in net worth of ₦68 million",
+    "m": 1
+   },
+   {
+    "p": "Add living expenses of ₦15 million to give total funds applied of ₦83 million",
+    "m": 2
+   },
+   {
+    "p": "Deduct known income of ₦30 million (24 + 6) to give unexplained income of ₦53 million",
+    "m": 2
+   },
+   {
+    "p": "Limitations: depends on a verified opening position, asset values at cost and the completeness of assets found; hidden or nominee-held assets are missed and living expenses are estimates",
+    "m": 2
+   },
+   {
+    "p": "The result is a lead and not proof of a crime; legitimate explanations such as gifts, inheritance, business income or borrowing must be considered",
+    "m": 2
+   },
+   {
+    "p": "Test each explanation with documents, for example bank statements, loan agreements, deeds and third-party confirmations",
+    "m": 1
+   },
+   {
+    "p": "Next steps: obtain bank records, search property and company registers, and trace the funds used for the apartment and the cars",
+    "m": 2
+   },
+   {
+    "p": "Interview the subject last, with open questions and a fair opportunity to explain",
+    "m": 2
+   },
+   {
+    "p": "Sensitivity: if living expenses were ₦20 million, the unexplained amount would be ₦58 million; the report should state the assumptions and the effect of changing them",
+    "m": 1
+   }
+  ],
+  "trap": "Candidates forget to add living expenses or to deduct known income. The guide expects both.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-w003",
+  "type": "written",
+  "paper": "fora",
+  "topic": "C",
+  "title": "Handling evidence at a microfinance bank",
+  "marks": 20,
+  "q": "Sahel Microfinance Bank Ltd suspects that its staff have defrauded it. Its lawyers, Adeyemi & Partners, engage Ms Hauwa Bello, a forensic accountant, to investigate and to give expert evidence if the matter goes to court. During a search of the head office she takes possession of a loan officer's laptop and 14 files of loan documents. The files were left in the branch manager's office for one day without any record of who had access. Her work identifies three schemes: fictitious loans of ₦48.2 million, diverted interest of ₦63.7 million, and withdrawals from dormant accounts of ₦30.6 million. The withdrawals scheme involves approvals by the managing director. Counsel reads a draft report and asks Ms Bello (i) to leave out the dormant account scheme because it is 'unhelpful to our client' and (ii) to state that the managing director is 'clearly guilty'.\n\nRequired:\n(a) Explain what a chain of custody is, how it should be maintained for the laptop and the files, and how the gap in the custody of the files should be handled. (8 marks)\n(b) Explain the duties of an expert witness and what her report should contain. (6 marks)\n(c) Calculate the total of the schemes with and without the dormant account scheme, and advise Ms Bello how to respond to counsel's two requests. (6 marks)",
+  "guide": [
+   {
+    "p": "A chain of custody is a documented record showing that evidence is the same as when collected and has not been altered or substituted",
+    "m": 1
+   },
+   {
+    "p": "Log every item with a description, serial or reference number, and who held it, when, where and why, with signatures for each handover",
+    "m": 2
+   },
+   {
+    "p": "Seal, label and store items securely with restricted access",
+    "m": 1
+   },
+   {
+    "p": "For the laptop, take a forensic image through a write-blocker, record hash values and work on the image",
+    "m": 1
+   },
+   {
+    "p": "The gap: record it honestly and do not create a back-dated log entry; establish who had access, and authenticate the files by comparing them with independent copies such as the borrowers' files and bank records; leave the court to decide the weight",
+    "m": 2
+   },
+   {
+    "p": "Be ready to explain the evidence handling as a witness, with the documents to support it",
+    "m": 1
+   },
+   {
+    "p": "Her overriding duty is to the court or tribunal: opinion must be independent, objective and complete, irrespective of who pays",
+    "m": 2
+   },
+   {
+    "p": "Report content: qualifications, instructions, documents reviewed, facts and assumptions, methods, findings and opinions, limitations and a declaration of the duty to the tribunal",
+    "m": 3
+   },
+   {
+    "p": "Stay within accounting expertise; guilt is for the court",
+    "m": 1
+   },
+   {
+    "p": "Totals: 48.2 + 63.7 + 30.6 = ₦142.5 million; without the dormant account scheme = ₦111.9 million",
+    "m": 2
+   },
+   {
+    "p": "Decline to omit the scheme: leaving it out would mislead and would breach the duty to the tribunal; findings unfavourable to the client must be reported",
+    "m": 2
+   },
+   {
+    "p": "Explain the refusal to counsel in writing and report the scheme with its limitations; state what the records show about the managing director's approvals without concluding on guilt",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates may say the expert should follow counsel's instructions because the client is paying. The overriding duty is to the court.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-w004",
+  "type": "written",
+  "paper": "fora",
+  "topic": "D",
+  "title": "Inflated road contract and the flow of the funds",
+  "marks": 20,
+  "q": "The Ministry of Works of a Nigerian state awarded a road rehabilitation contract of ₦2.4 billion to Delta Bridge Ltd after a restricted tender. The independent engineer's estimate for the work was ₦1.8 billion, and no explanation for the higher price was recorded. The ministry paid a mobilisation fee of 30% of the contract sum. Within five days, Delta Bridge made three transfers of ₦200 million, ₦180 million and ₦160 million to Rapid Link Ltd, described as 'consultancy fees'. Rapid Link was incorporated two months before the tender, and its directors are the spouse and a cousin of the ministry's permanent secretary. No work has started on the road. Rapid Link used ₦300 million to buy an office block in Abuja and withdrew the remaining ₦240 million in cash in six withdrawals of ₦40 million each.\n\nRequired:\n(a) Calculate the excess of the contract sum over the estimate (in naira and as a percentage of the estimate), the mobilisation fee, and the proportion of the mobilisation fee passed to Rapid Link. Identify the red flags in the case. (10 marks)\n(b) Map the flow of funds to the three stages of money laundering and explain how the money could be traced. (6 marks)\n(c) Advise on the reporting, preservation and protective steps that the investigation should take. (4 marks)",
+  "guide": [
+   {
+    "p": "Excess = ₦2.4 billion - ₦1.8 billion = ₦600 million",
+    "m": 1
+   },
+   {
+    "p": "As a percentage of the estimate: 600 / 1,800 = 33.3%",
+    "m": 1
+   },
+   {
+    "p": "Mobilisation fee = 30% x ₦2.4 billion = ₦720 million",
+    "m": 1
+   },
+   {
+    "p": "Transfers = 200 + 180 + 160 = ₦540 million",
+    "m": 1
+   },
+   {
+    "p": "Proportion of mobilisation passed on = 540 / 720 = 75%",
+    "m": 1
+   },
+   {
+    "p": "The amount passed on equals 90% of the excess over the estimate (540 / 600), which suggests that the excess may be the source of the payments",
+    "m": 1
+   },
+   {
+    "p": "Red flags (1 mark each, up to 4): price above the estimate without justification; a recently incorporated company owned by relatives of a senior official (conflict of interest and beneficial ownership); 'consultancy' fees with no evidence of services; rapid pass-through of funds; no work done; cash withdrawals in equal round amounts",
+    "m": 4
+   },
+   {
+    "p": "Placement and origination: the mobilisation payment enters the banking system looking like legitimate contract income; layering: the transfer to Rapid Link as consultancy fees and the cash withdrawals; integration: the office block purchase",
+    "m": 3
+   },
+   {
+    "p": "The ₦540 million is accounted for: ₦300 million in property plus ₦240 million in cash (6 x ₦40 million)",
+    "m": 1
+   },
+   {
+    "p": "Tracing: obtain bank statements of both companies, trace the transfers, search the land registry and the corporate affairs records, establish beneficial ownership and follow the cash to its destination",
+    "m": 2
+   },
+   {
+    "p": "Banks should file suspicious transaction reports with the NFIU and avoid tipping off; involve the EFCC and the procurement regulator where appropriate",
+    "m": 1
+   },
+   {
+    "p": "Preserve the tender file, payment vouchers and email data; seek an order to freeze or restrain the property and accounts through the proper authorities",
+    "m": 1
+   },
+   {
+    "p": "Handle conflicts: the permanent secretary and ministry staff should not control the evidence or the investigation, and confidentiality must be kept",
+    "m": 1
+   },
+   {
+    "p": "Consider the contract and procurement process review together with the money trail, and report the findings with their limitations",
+    "m": 1
+   }
+  ],
+  "trap": "Candidates call every step 'layering'. The guide credits the correct assignment of the stages and the reasons for it.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-w005",
+  "type": "written",
+  "paper": "fora",
+  "topic": "E",
+  "title": "Payments file analytics at a distribution company",
+  "marks": 20,
+  "q": "Marina Distribution Ltd of Lagos paid 5,000 vendor invoices during the year. Policy requires an additional approval for any single payment of ₦500,000 or more. A forensic accountant extracts the payment file and tests the first digits of the payment amounts against Benford's law. The expected proportion of digit d is log10(1 + 1/d). The observed counts for the first digits 1 to 9 are, in order: 1,330; 780; 550; 1,010; 350; 295; 255; 225; 205. Assume that the 5% critical value of the chi-square statistic for 8 degrees of freedom is 15.51.\n\nOther tests found 14 pairs of payments with the same vendor, amount and date but different invoice numbers, with the second payment in each pair averaging ₦2.1 million. The payment vouchers are numbered from 7,001 to 12,200 inclusive, but the file contains only 5,000 vouchers.\n\nRequired:\n(a) Calculate the expected counts for digits 1 and 4, state the excess for digit 4, and compute the chi-square contribution of digit 4 and the total chi-square statistic (to one decimal place). Interpret the result. (9 marks)\n(b) Evaluate the duplicate and voucher gap findings and explain the follow-up. (6 marks)\n(c) Explain how the data should be preserved and how the results should be reported. (5 marks)",
+  "guide": [
+   {
+    "p": "Expected counts use 5,000 x log10(1 + 1/d)",
+    "m": 1
+   },
+   {
+    "p": "Expected digit 1 = 1,505.1 and digit 4 = 484.6",
+    "m": 2
+   },
+   {
+    "p": "Digit 4: observed 1,010 against 484.6 expected, an excess of 525.4 (20.2% of payments against 9.7% expected)",
+    "m": 2
+   },
+   {
+    "p": "Chi-square contribution of digit 4 = 525.4 squared / 484.6 = 569.8; total chi-square = 631.0",
+    "m": 2
+   },
+   {
+    "p": "631.0 is far above the 15.51 critical value, so the data do not conform to Benford's law",
+    "m": 1
+   },
+   {
+    "p": "Interpretation: a cluster of payments in the ₦400,000 to ₦499,999 range suggests sizing or splitting payments to stay under the approval limit; the other digits are low because the total is fixed; this is an indicator and not proof",
+    "m": 1
+   },
+   {
+    "p": "Duplicates: 14 pairs, with second payments of about 14 x ₦2.1 million = ₦29.4 million at risk; they were found by ignoring the invoice number, which is the field a fraudster alters",
+    "m": 2
+   },
+   {
+    "p": "Voucher gaps: 12,200 - 7,001 + 1 = 5,200 numbers, less 5,000 vouchers = 200 missing vouchers",
+    "m": 2
+   },
+   {
+    "p": "Follow-up: trace missing vouchers to voided documents or bank data, review duplicates and the near-limit payments by vendor and approver, and check bank details against the vendor master",
+    "m": 1
+   },
+   {
+    "p": "Cautions: voided entries, legitimate repeat payments and recurring charges produce false positives",
+    "m": 1
+   },
+   {
+    "p": "Preservation: take a read-only forensic copy of the extract with hash values and record the source system and extraction date",
+    "m": 2
+   },
+   {
+    "p": "Document queries and scripts so that the tests can be repeated by another examiner",
+    "m": 1
+   },
+   {
+    "p": "Protect confidentiality and personal data, and restrict access to the analysis",
+    "m": 1
+   },
+   {
+    "p": "Report the analytics as leads for investigation, state the limitations and show the effect of the assumptions",
+    "m": 1
+   }
+  ],
+  "trap": "Candidates treat the chi-square result as proof of fraud. The guide credits identification of the result as a lead.",
+  "review": true
+ },
+ {
+  "id": "anan-fora-w006",
+  "type": "written",
+  "paper": "fora",
+  "topic": "F",
+  "title": "Quantifying loss after a director diverted customers",
+  "marks": 20,
+  "q": "Niger Delta Cold Chain Ltd of Port Harcourt sues its former director, Mr Bello, who left and diverted the company's main customers to a competitor he controls. The court is asked to award compensation for three years of lost profit. You are engaged by the claimant's lawyers as an expert witness.\n\nFacts and assumptions: Revenue in the year before the diversion was ₦400 million. Actual revenue in the next three years was ₦380 million, ₦400 million and ₦420 million. The claimant says that, but for the diversion, revenue would have grown by 10% a year. The defendant says that growth would have been 3% a year. Variable costs are 65% of revenue, so the contribution margin is 35%, and no other costs change. Use a discount rate of 12% and treat each year's loss as arising at the end of the year.\n\nThe claimant's chief executive offers your firm an additional 5% of any damages awarded. Your firm audited the defendant company five years ago and still holds some of its confidential working papers. Counsel asks you to present only the claimant's 10% case.\n\nRequired:\n(a) Calculate the lost profit for each year, in total and in present value, under the claimant's and the defendant's growth assumptions. (10 marks)\n(b) Explain how you would present the range, and discuss causation and the other points the court would expect to see tested. (4 marks)\n(c) Discuss the ethical and confidentiality issues in the case and how you would deal with them. (6 marks)",
+  "guide": [
+   {
+    "p": "Claimant: but-for revenue of ₦440 million, ₦484 million and ₦532.4 million; lost revenue of ₦60 million, ₦84 million and ₦112.4 million",
+    "m": 1
+   },
+   {
+    "p": "Claimant lost profit at 35%: ₦21.0 million, ₦29.4 million and ₦39.34 million, a total of ₦89.74 million",
+    "m": 2
+   },
+   {
+    "p": "Claimant present value at 12%: ₦18.75 million + ₦23.44 million + ₦28.00 million = ₦70.19 million",
+    "m": 2
+   },
+   {
+    "p": "Defendant: but-for revenue of ₦412 million, ₦424.36 million and ₦437.09 million; lost revenue of ₦32 million, ₦24.36 million and ₦17.09 million",
+    "m": 1
+   },
+   {
+    "p": "Defendant lost profit at 35%: ₦11.2 million, ₦8.53 million and ₦5.98 million, a total of ₦25.71 million",
+    "m": 2
+   },
+   {
+    "p": "Defendant present value at 12%: ₦21.05 million",
+    "m": 2
+   },
+   {
+    "p": "Present the range of ₦21.05 million to ₦70.19 million, with the assumptions, the source of each and a sensitivity table",
+    "m": 2
+   },
+   {
+    "p": "Causation and mitigation: show that the shortfall arises from the diversion and not from market decline; test the margin and the discount rate; consider the claimant's mitigation",
+    "m": 2
+   },
+   {
+    "p": "Conflict and confidentiality: the earlier audit of the defendant creates a threat; disclose it to the instructing party, consider declining, and never use the defendant's confidential information without consent or legal compulsion",
+    "m": 2
+   },
+   {
+    "p": "Reject the contingent fee: a share in the damages destroys the appearance and reality of objectivity",
+    "m": 1
+   },
+   {
+    "p": "Refuse to present one side only: the duty is to the court, so both cases and the range must be shown",
+    "m": 1
+   },
+   {
+    "p": "Treat the claimant's information as confidential and disclose only with consent or as the law requires; keep communications and working papers secure",
+    "m": 1
+   },
+   {
+    "p": "Communicate with counsel in writing and keep a record of instructions and any request to change the report",
+    "m": 1
+   }
+  ],
+  "trap": "Candidates give the undiscounted total as the loss. The guide expects both the total and the present value.",
+  "review": true
+ }
+]

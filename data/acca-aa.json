@@ -1,0 +1,1246 @@
+[
+ {
+  "id": "acca-aa-m001",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "A",
+  "q": "Which statement best describes a review engagement that gives limited assurance, compared with an audit?",
+  "o": [
+   "It gives the same level of assurance as an audit but at a lower fee",
+   "It gives no assurance because the practitioner gathers no evidence",
+   "It gives a lower level of assurance, expressed in negative form, based on less extensive procedures than an audit",
+   "It gives absolute assurance that the figures are accurate"
+  ],
+  "a": 2,
+  "e": "A review engagement uses fewer and less extensive procedures than an audit. The conclusion is expressed negatively (nothing has come to our attention that causes us to believe the information is misstated), which is a limited level of assurance. An audit gives reasonable, though still not absolute, assurance.",
+  "trap": "Neither an audit nor a review gives absolute assurance.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m002",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "A",
+  "q": "Kemi Plastics Limited is a private company. Its members meet to appoint an auditor for the coming year. In general terms under the Companies and Allied Matters Act 2020, who normally appoints the auditor of a company after the first auditors?",
+  "o": [
+   "The members (shareholders) of the company in general meeting",
+   "The managing director acting alone",
+   "The audit firm itself",
+   "The Financial Reporting Council of Nigeria"
+  ],
+  "a": 0,
+  "e": "In general terms, the members appoint the auditor in general meeting, which supports the auditor's independence from the directors who prepare the accounts. The directors normally have a role only for the first auditors or to fill a casual vacancy.",
+  "trap": "Directors prepare the financial statements, so letting them choose the auditor alone would weaken independence.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m003",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "A",
+  "q": "Arewa Brewing Plc is a listed company with an audit committee. Which of the following is the most appropriate role of the audit committee in relation to the external auditor?",
+  "o": [
+   "Preparing the external audit working papers",
+   "Deciding what opinion the auditor should give",
+   "Running the accounting department day to day",
+   "Reviewing the independence, objectivity and effectiveness of the external auditor and discussing the audit findings"
+  ],
+  "a": 3,
+  "e": "The audit committee oversees financial reporting, internal control and the external audit. It reviews auditor independence and effectiveness and discusses significant findings. The opinion remains the auditor's own, and day-to-day accounting is management's job.",
+  "trap": "The audit committee supports the board's oversight; it does not take over management or auditor responsibilities.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m004",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "A",
+  "q": "Sade, head of internal audit at a bank, says her team and the external auditors do the same job. Which difference is correct?",
+  "o": [
+   "Internal auditors give an opinion on the financial statements to the shareholders",
+   "The scope of internal audit is set by management or those charged with governance and may cover operations and controls, whereas the external auditor reports independently on the financial statements",
+   "External auditors are employees of the bank",
+   "Internal auditors must be appointed by the members in general meeting"
+  ],
+  "a": 1,
+  "e": "Internal audit is part of the entity, its scope is decided by management or those charged with governance, and it reports internally. The external auditor is independent of the entity and reports an opinion on the financial statements to the members.",
+  "trap": "Both may look at controls, but only the external auditor expresses the statutory audit opinion.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m005",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "A",
+  "q": "Who is primarily responsible for the preparation of financial statements that give a true and fair view?",
+  "o": [
+   "The external auditor",
+   "The directors of the company",
+   "The internal audit department",
+   "The Financial Reporting Council of Nigeria"
+  ],
+  "a": 1,
+  "e": "The directors (management) prepare the financial statements and maintain internal control. The auditor's responsibility is to express an opinion on them (ISA 200).",
+  "trap": "Auditors who help prepare the statements create a self-review threat; the responsibility stays with management.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m006",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "A",
+  "q": "At Danladi Cement Plc the chairman is also the chief executive, and the board has no non-executive directors. What is the main corporate governance weakness?",
+  "o": [
+   "Too much independent oversight of management",
+   "The auditors are too independent of the board",
+   "The company is complying fully with good practice",
+   "Power is concentrated in one person with no independent challenge, which raises the risk of management override"
+  ],
+  "a": 3,
+  "e": "Good governance codes call for a separation of the chairman and chief executive roles and for independent non-executive directors. Concentrated power with no independent challenge increases the risk of management override and weak oversight.",
+  "trap": "Governance weaknesses also raise the auditor's assessed risk of material misstatement.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m007",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "A",
+  "q": "Which of the following is an assurance engagement?",
+  "o": [
+   "A review of a company's sustainability report that gives limited assurance to its users",
+   "The preparation of a company's tax computation",
+   "The compilation of financial information from the client's records without verification",
+   "The keeping of a company's accounting records"
+  ],
+  "a": 0,
+  "e": "An assurance engagement involves a practitioner, a responsible party and intended users, and gives a conclusion that increases the users' confidence in the subject matter. Tax preparation, bookkeeping and compilation do not give a conclusion on reliability.",
+  "trap": "A service provided by an accountant is not automatically assurance.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m008",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "A",
+  "q": "In general terms, which of the following is a role of the Financial Reporting Council of Nigeria?",
+  "o": [
+   "Preparing audit reports on behalf of companies",
+   "Appointing the auditor of each company",
+   "Overseeing financial reporting, auditing standards and corporate governance practices, and the regulation of the profession",
+   "Setting the rates of company income tax"
+  ],
+  "a": 2,
+  "e": "In general terms the FRC of Nigeria is the national regulator of financial reporting, which includes standards, corporate governance codes and oversight of professionals. Appointing auditors is for the members, and tax rates are set by law.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m009",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "B",
+  "q": "Which one of the following is NOT a fundamental principle of the IESBA Code of Ethics for professional accountants?",
+  "o": [
+   "Objectivity",
+   "Profitability",
+   "Professional competence and due care",
+   "Confidentiality"
+  ],
+  "a": 1,
+  "e": "The five fundamental principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour. Profitability is a commercial aim, not an ethical principle.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m010",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "B",
+  "q": "Chidi, an audit manager, holds a direct shareholding in a client he is auditing. Which threat to the fundamental principles does this mainly create?",
+  "o": [
+   "Self-review",
+   "Advocacy",
+   "Intimidation",
+   "Self-interest"
+  ],
+  "a": 3,
+  "e": "A financial interest in the client gives the accountant a personal stake in the outcome, which is a self-interest threat. A direct financial interest in an audit client is generally not permitted for a member of the audit team, so he should dispose of it or leave the team.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m011",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "B",
+  "q": "Eagle Textiles Limited asks its auditor to prepare its financial statements from the trial balance each year and then audit them. What is the main threat?",
+  "o": [
+   "Self-review threat, because the firm would be auditing its own work",
+   "Advocacy threat, because the firm acts for the client in a dispute",
+   "Intimidation threat, because the client could dismiss the firm",
+   "Familiarity threat, because the firm knows the client well"
+  ],
+  "a": 0,
+  "e": "Preparing the financial statements and then auditing them means the firm evaluates the results of its own earlier work. This is a self-review threat. Safeguards include separate teams, or declining the accounting work if the threat cannot be reduced.",
+  "trap": "Management must take responsibility for the financial statements, whoever prepares them.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m012",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "B",
+  "q": "The same engagement partner has audited a listed client for many years and has become very friendly with its finance director. Which safeguard best addresses this?",
+  "o": [
+   "Reduce the audit fee",
+   "Give the client a discount to keep it",
+   "Rotate the engagement partner after a set period",
+   "Let the finance director review the audit file"
+  ],
+  "a": 2,
+  "e": "Long association creates a familiarity threat. Rotating senior personnel after a set period, or having an independent review of the work, are recognised safeguards for listed entities.",
+  "trap": "Letting the client review the file would worsen independence.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m013",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "B",
+  "q": "During the audit of a trading company, Funmi finds large undocumented cash deposits and suspects money laundering. What should she do?",
+  "o": [
+   "Ask the managing director directly whether the money is being laundered",
+   "Ignore it, because the auditor's only task is to give an opinion",
+   "Report her suspicion to the firm's nominated money laundering reporting officer, or as the law requires, and avoid tipping off the client",
+   "Resign at once and tell the client's bank"
+  ],
+  "a": 2,
+  "e": "The accountant should follow the firm's procedures and the law, which in general terms means making an internal report to the nominated officer, who decides on reporting to the authorities. The client must not be tipped off. The duty of confidentiality is overridden by a legal duty to report.",
+  "trap": "Confronting the client may amount to tipping off.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m014",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "B",
+  "q": "Which of the following best describes the main responsibility of an audit firm under ISQM 1?",
+  "o": [
+   "To design, implement and operate a system of quality management that gives reasonable assurance that the firm and its personnel meet their responsibilities and issue appropriate reports",
+   "To guarantee that no engagement will ever contain a deficiency",
+   "To appoint an engagement quality reviewer on every engagement of every size",
+   "To apply quality management only to audits of listed entities"
+  ],
+  "a": 0,
+  "e": "ISQM 1 requires firms to design, implement and operate a system of quality management for their audits and other assurance engagements. An engagement quality review is required for engagements that meet criteria set by the firm, which include audits of listed entities. It gives reasonable, not absolute, assurance.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m015",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "B",
+  "q": "The auditor of a bakery is told by the finance manager that a large slow-moving inventory line will soon be sold at full price. The auditor accepts this and does no further work. What is the main failing?",
+  "o": [
+   "A breach of confidentiality",
+   "A lack of independence",
+   "Too much professional scepticism",
+   "A lack of professional scepticism: management's explanation needed corroboration with evidence"
+  ],
+  "a": 3,
+  "e": "Professional scepticism means a questioning mind and a critical assessment of evidence. Explanations from management on judgemental areas such as net realisable value should be corroborated, for example with post-year-end sales prices and inventory ageing.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m016",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "B",
+  "q": "Fees from one audit client are ₦27 million out of the firm's total fees of ₦150 million. The firm's policy treats any single client above 15% of total fees as a significant threat. Which conclusion is correct?",
+  "o": [
+   "5.6%, so there is no threat",
+   "18%, which exceeds the 15% policy limit, creating a self-interest threat that needs safeguards",
+   "15%, exactly at the limit, so no action is needed",
+   "180%, so the firm must resign immediately"
+  ],
+  "a": 1,
+  "e": "Fee dependence = 27 / 150 = 18%, above the firm's 15% limit. This is a self-interest threat. Safeguards include a pre- or post-issuance review by another partner and discussion with those charged with governance.",
+  "trap": "The 5.6% figure comes from dividing the wrong way (150 / 27).",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m017",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "C",
+  "q": "A company has revenue of ₦2,500 million. The audit firm sets overall materiality at 0.5% of revenue. What is overall materiality?",
+  "o": [
+   "₦12.5 million",
+   "₦125 million",
+   "₦1.25 million",
+   "₦25 million"
+  ],
+  "a": 0,
+  "e": "0.5% x ₦2,500 million = ₦12.5 million (ISA 320). The benchmark and percentage are matters of professional judgement.",
+  "trap": "Move the decimal carefully: 5% would give ₦125 million.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m018",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "C",
+  "q": "Overall materiality is ₦12.5 million. This is a first-year audit with weak controls, so the auditor sets performance materiality at 60% of overall materiality. What is performance materiality?",
+  "o": [
+   "₦20.8 million",
+   "₦5.0 million",
+   "₦7.5 million",
+   "₦12.5 million"
+  ],
+  "a": 2,
+  "e": "60% x ₦12.5 million = ₦7.5 million. A lower percentage is used where risk is higher, such as a first-year audit or weak controls, so that undetected and uncorrected misstatements in total are less likely to exceed overall materiality.",
+  "trap": "Dividing by 0.6 gives ₦20.8 million, which would raise the threshold instead of lowering it.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m019",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "C",
+  "q": "Under the audit risk model, which component of audit risk can the auditor directly control?",
+  "o": [
+   "Inherent risk",
+   "Detection risk",
+   "Control risk",
+   "Business risk of the client"
+  ],
+  "a": 1,
+  "e": "Inherent risk and control risk exist in the entity and are only assessed by the auditor. The auditor controls detection risk by deciding the nature, timing and extent of procedures.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m020",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "C",
+  "q": "Credit sales are ₦730 million and closing receivables are ₦90 million. Last year receivables days were 36. Using 365 days, which statement is correct?",
+  "o": [
+   "8.1 days, so receivables turn over very quickly",
+   "36 days, unchanged from last year",
+   "45 days, which is faster than last year and a sign of improved collection",
+   "45 days, up from 36 days, which may indicate slower collection or overstated revenue and receivables that the auditor should investigate"
+  ],
+  "a": 3,
+  "e": "Receivables days = 90 / 730 x 365 = 45 days. The 9-day increase may indicate slow payers (a recoverability risk), cut-off problems or fictitious sales, so the auditor should investigate (ISA 520).",
+  "trap": "The ratio 730 / 90 = 8.1 is the receivables turnover in times, not in days.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m021",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "C",
+  "q": "When management assesses whether the company is a going concern under IAS 1, what period must its assessment cover?",
+  "o": [
+   "Only the period up to the date the statements are signed",
+   "Three months",
+   "The current financial year only",
+   "At least twelve months from the end of the reporting period"
+  ],
+  "a": 3,
+  "e": "IAS 1 requires management to consider all available information about the future, which is at least, but not limited to, twelve months from the end of the reporting period. The auditor evaluates management's assessment (ISA 570).",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m022",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "C",
+  "q": "The finance director of a company is paid a bonus only if profit exceeds ₦300 million. The board meets rarely and nobody reviews manual journals. Which is the OPPORTUNITY factor for fraud?",
+  "o": [
+   "The bonus target",
+   "Weak board oversight and no review of journals",
+   "A belief that the company owes the director more",
+   "The level of company profit"
+  ],
+  "a": 1,
+  "e": "Fraud risk factors in ISA 240 are incentive or pressure, opportunity and rationalisation. Lack of oversight and unreviewed journals give the opportunity. The bonus target is the incentive, and a belief that he is owed is rationalisation.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m023",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "C",
+  "q": "A prospective audit client's directors refuse to let the firm contact the outgoing auditor. How should the firm respond?",
+  "o": [
+   "Accept, because this is the client's right",
+   "Contact the outgoing auditor anyway without permission",
+   "Treat it as a warning sign and, unless a satisfactory explanation is found, decline the engagement",
+   "Accept and charge a higher fee"
+  ],
+  "a": 2,
+  "e": "Before accepting, the firm considers management integrity and communicates with the existing auditor, with permission, to learn of any ethical or professional reasons for the change. Refusal is a red flag. Without permission the firm cannot make the enquiry, and confidentiality applies.",
+  "trap": "The incoming auditor cannot breach the client's confidentiality by approaching the former auditor without consent.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m024",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "C",
+  "q": "The auditor wants audit risk of 5%. Inherent risk is assessed at 80% and control risk at 50%. Using the audit risk model, what detection risk can be accepted?",
+  "o": [
+   "12.5%",
+   "6.25%",
+   "40%",
+   "2.0%"
+  ],
+  "a": 0,
+  "e": "Audit risk = IR x CR x DR, so DR = 5% / (0.8 x 0.5) = 5% / 0.4 = 12.5%.",
+  "trap": "Using only inherent risk gives 6.25%; multiplying 5% by 40% gives 2.0%.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m025",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "D",
+  "q": "At Ogun Steel Limited the managing director often overrides procedures and ignores the code of conduct. Which component of internal control is weak?",
+  "o": [
+   "Control activities",
+   "Monitoring of controls",
+   "The information system",
+   "The control environment"
+  ],
+  "a": 3,
+  "e": "The control environment covers the tone at the top, integrity, ethical values, management attitude and board oversight. Where management overrides controls, the environment is weak and the auditor's assessment of control risk is affected generally.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m026",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "D",
+  "q": "Which control best ensures that all goods despatched to customers are invoiced?",
+  "o": [
+   "Setting credit limits for each customer",
+   "Sequentially numbered goods despatched notes, with a regular check that each is matched to a sales invoice",
+   "Independent review of the selling price list",
+   "Review of the receivables ageing"
+  ],
+  "a": 1,
+  "e": "Accounting for the sequence of despatch notes and matching each to an invoice addresses completeness of revenue. Credit limits address recoverability, price list review addresses pricing accuracy, and an ageing review addresses valuation of receivables.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m027",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "D",
+  "q": "A manufacturer's payroll is exposed to the risk of ghost employees. Which control is most effective in preventing or detecting it?",
+  "o": [
+   "Supervisor approval of overtime hours",
+   "Payroll software that calculates tax automatically",
+   "Periodic independent comparison of the payroll listing with human resources records, with new starters and leavers authorised by HR",
+   "Comparison of total pay to budget"
+  ],
+  "a": 2,
+  "e": "Ghost employees are best controlled by separating HR from payroll, authorising starters and leavers, and independently reconciling the payroll listing to HR records and to actual employees. Overtime approval and budget comparison do not address the existence of the employee.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m028",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "D",
+  "q": "Which is the best control over the existence and completeness of inventory records in a warehouse?",
+  "o": [
+   "Regular independent cycle counts of inventory, with differences investigated and adjustments authorised",
+   "Counts carried out only by the storekeeper who keeps the records",
+   "Annual counts with no follow-up of differences",
+   "Allowing the storekeeper to adjust inventory records when needed"
+  ],
+  "a": 0,
+  "e": "Counts by someone independent of custody and record keeping, with investigation and authorised adjustment of differences, deter theft and error. A storekeeper who counts and adjusts his own records has no oversight.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m029",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "D",
+  "q": "Which procedure is a TEST OF CONTROL over cash?",
+  "o": [
+   "Re-performing a sample of monthly bank reconciliations and checking evidence that they were independently reviewed",
+   "Obtaining a direct confirmation of the year-end bank balance",
+   "Recalculating the total of the cash book",
+   "Analytical review of bank charges"
+  ],
+  "a": 0,
+  "e": "A test of control checks that a control operated effectively. Re-performing reconciliations and looking for evidence of review does this. The other options are substantive procedures on the balances or expenses.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m030",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "D",
+  "q": "Which control best protects against unrecorded disposals of non-current assets?",
+  "o": [
+   "Depreciation calculated by the finance manager",
+   "A budget approved by the board",
+   "Periodic physical verification of assets to the non-current asset register, with differences investigated and disposals authorised",
+   "Revaluation of assets by the directors"
+  ],
+  "a": 2,
+  "e": "Checking the register against the physical assets, and requiring authorisation of disposals, helps ensure that assets which no longer exist are removed and that disposals are properly recorded.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m031",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "D",
+  "q": "Which of the following is an APPLICATION control rather than a general IT control?",
+  "o": [
+   "A network password policy",
+   "A programmed check that rejects any payment above a set value unless it has an approval code",
+   "A daily offsite backup of the server",
+   "Restriction of access to the development environment"
+  ],
+  "a": 1,
+  "e": "Application controls operate within a specific process, such as input validation, limit checks and batch totals. Password policy, backups and change and access restrictions are general IT controls that support all applications.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m032",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "D",
+  "q": "During the audit the auditor identifies a significant deficiency in the controls over inventory. What does ISA 265 require?",
+  "o": [
+   "Mention it verbally to a junior member of the client's staff",
+   "Correct the controls and then audit them",
+   "Wait until next year's audit",
+   "Communicate it in writing, on a timely basis, to those charged with governance, and other deficiencies to management"
+  ],
+  "a": 3,
+  "e": "ISA 265 requires the auditor to communicate significant deficiencies in writing to those charged with governance on a timely basis, and to communicate other deficiencies to management at an appropriate level. The auditor does not design or implement the controls.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m033",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "E",
+  "q": "The auditor selects items of inventory from the warehouse floor and traces them to the inventory records. Which assertion is mainly tested?",
+  "o": [
+   "Existence",
+   "Completeness",
+   "Valuation",
+   "Rights and obligations"
+  ],
+  "a": 1,
+  "e": "Tracing from the physical items to the records tests that all inventory is recorded (completeness). Tracing the other way, from records to the floor, tests existence.",
+  "trap": "The direction of the test matters: floor to record is completeness.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m034",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "E",
+  "q": "A customer fails to answer a second positive confirmation request for a receivable. Which is the best alternative procedure?",
+  "o": [
+   "Examine cash received after the year end and the supporting despatch documents",
+   "Assume the balance is correct",
+   "Treat the whole balance as an error",
+   "Ask the sales manager to confirm the balance"
+  ],
+  "a": 0,
+  "e": "Subsequent cash receipts show the debt exists and is collectible, and despatch documents support the sale. Evidence from the client's own staff alone is less reliable, and non-response is not an error in itself.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m035",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "E",
+  "q": "An item of inventory cost ₦14 million. Its expected selling price is ₦16 million and the costs to complete and sell it will be ₦3 million. At what amount should it be carried in the statement of financial position (IAS 2)?",
+  "o": [
+   "₦16 million",
+   "₦14 million",
+   "₦3 million",
+   "₦13 million"
+  ],
+  "a": 3,
+  "e": "NRV = 16 - 3 = ₦13 million. Inventory is carried at the lower of cost (₦14 million) and NRV (₦13 million), so ₦13 million, a write-down of ₦1 million.",
+  "trap": "Selling price less costs to sell, not selling price, is compared with cost.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m036",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "E",
+  "q": "Payables are tested using monetary unit sampling. The population is ₦480 million and the sample size is 60. There is one item of ₦10 million. What is the sampling interval and how is the item treated?",
+  "o": [
+   "₦0.125 million; the item is ignored",
+   "₦8 million; the item is selected only if the random start falls on it",
+   "₦8 million; the item is larger than the interval so it is selected for certain",
+   "₦10 million; the item is excluded from the population"
+  ],
+  "a": 2,
+  "e": "Interval = 480 / 60 = ₦8 million. Any item larger than the interval must contain at least one selected unit, so the ₦10 million item is certain to be selected.",
+  "trap": "The interval is the population divided by the sample size, not the reverse.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m037",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "E",
+  "q": "A sample covers payables of ₦20 million and the auditor finds an understatement of ₦0.4 million. The population is ₦150 million and tolerable misstatement is ₦2.5 million. What is the correct conclusion?",
+  "o": [
+   "The projected misstatement is ₦0.4 million, so the balance is acceptable",
+   "The projected misstatement is ₦3.0 million, but it is only an estimate so no action is needed",
+   "The projected misstatement is ₦3.0 million, above tolerable misstatement of ₦2.5 million, so extend testing or ask management to investigate",
+   "The projected misstatement is ₦60 million, so the balance is clearly misstated"
+  ],
+  "a": 2,
+  "e": "Error rate = 0.4 / 20 = 2%; projected misstatement = 2% x 150 = ₦3.0 million (ISA 530). This exceeds tolerable misstatement of ₦2.5 million, so the sample suggests the population may be materially misstated.",
+  "trap": "Misstatements found in a sample must be projected to the population.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m038",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "E",
+  "q": "When should written representations be dated (ISA 580)?",
+  "o": [
+   "At the start of the audit",
+   "After the date of the auditor's report",
+   "At the year end",
+   "As near as practicable to, but not after, the date of the auditor's report"
+  ],
+  "a": 3,
+  "e": "The representations should be dated as near as practicable to, but not after, the date of the auditor's report, so that they cover the period up to the report date.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m039",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "E",
+  "q": "The auditor uses audit software to recalculate the ageing of receivables and to list balances that exceed customers' credit limits. What is the main advantage of using audit software for this task?",
+  "o": [
+   "It can examine every item in the population quickly, not just a sample",
+   "It removes the need for audit judgement",
+   "It always costs less than manual testing",
+   "It replaces the need to understand the client's controls"
+  ],
+  "a": 0,
+  "e": "Computer-assisted audit techniques can process 100% of a population quickly and consistently. Judgement is still needed to follow up the exceptions, and set-up costs can be high.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m040",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "E",
+  "q": "The auditor engages a valuer to support the valuation of the client's properties. Which statement is correct under ISA 620?",
+  "o": [
+   "Responsibility for the audit opinion passes to the valuer",
+   "The auditor must evaluate the valuer's competence, capabilities and objectivity, and remains solely responsible for the audit opinion",
+   "The auditor need not evaluate the valuer if the valuer is professionally qualified",
+   "The valuer must always be named in an unmodified audit report"
+  ],
+  "a": 1,
+  "e": "An auditor's expert is used to gather evidence, but the auditor evaluates their competence, capabilities and objectivity, agrees their work and remains responsible for the opinion. An unmodified report does not refer to the expert.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m041",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "E",
+  "q": "Which is an appropriate response by the auditor to management's estimate of the allowance for expected credit losses (ISA 540)?",
+  "o": [
+   "Accept the estimate if it is consistent with last year",
+   "Ask the finance director if it is reasonable and accept the answer",
+   "Test management's method, data and assumptions, review the outcome of prior estimates, and consider developing an independent estimate or range",
+   "Ignore it because estimates are inherently uncertain"
+  ],
+  "a": 2,
+  "e": "ISA 540 expects the auditor to review the outcome of prior estimates, test the method, data and assumptions, and where appropriate develop a point estimate or range to compare with management's. The auditor also considers indicators of management bias.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m042",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "F",
+  "q": "After the year end and before the audit report is signed, a fire destroys inventory of ₦30 million, which was in good condition at the year end. How should the event be treated (IAS 10 and ISA 560)?",
+  "o": [
+   "Non-adjusting event: disclose its nature and estimated financial effect, with no adjustment to year-end figures",
+   "Adjusting event: write inventory down by ₦30 million at the year end",
+   "Ignore it because it happened after the year end",
+   "Disclose it only in the auditor's report"
+  ],
+  "a": 0,
+  "e": "The fire did not exist at the year end, so it is a non-adjusting event. If material it is disclosed (nature and estimate of effect) in the notes, and the auditor checks the disclosure.",
+  "trap": "The condition (good inventory at year end) existed; the loss event did not.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m043",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "F",
+  "q": "The auditor concludes that a material uncertainty about going concern exists and the notes adequately disclose it. Which type of report is appropriate (ISA 570)?",
+  "o": [
+   "An adverse opinion",
+   "A disclaimer of opinion",
+   "A qualified opinion on the grounds of going concern",
+   "An unmodified opinion with a separate section headed Material uncertainty related to going concern"
+  ],
+  "a": 3,
+  "e": "Where adequate disclosure is made, the opinion is unmodified and a separate section draws attention to the note. If disclosure is inadequate, a qualified or adverse opinion is needed.",
+  "trap": "Adequate disclosure does not modify the opinion.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m044",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "F",
+  "q": "The auditor could not attend the inventory count and found no alternative evidence for inventory of ₦90 million. Overall materiality is 1% of total assets of ₦2,000 million. The possible effect is material but not pervasive. What is the opinion?",
+  "o": [
+   "An adverse opinion",
+   "A disclaimer of opinion",
+   "A qualified (except for) opinion with a Basis for Qualified Opinion section",
+   "An unmodified opinion with an emphasis of matter paragraph"
+  ],
+  "a": 2,
+  "e": "Overall materiality is 1% x 2,000 = ₦20 million. Inventory of ₦90 million (4.5% of total assets) is material, but its possible effects are confined to one item, so the limitation of scope is material but not pervasive. A qualified opinion is given (ISA 705).",
+  "trap": "Emphasis of matter cannot be used to deal with a lack of evidence.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m045",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "F",
+  "q": "The accounting records of a client were destroyed and the auditor cannot obtain sufficient evidence on many items. The possible effects are both material and pervasive. What is the opinion?",
+  "o": [
+   "A qualified opinion",
+   "A disclaimer of opinion",
+   "An adverse opinion",
+   "An unmodified opinion with an emphasis of matter paragraph"
+  ],
+  "a": 1,
+  "e": "If the auditor cannot obtain sufficient appropriate evidence and the possible effects could be both material and pervasive, a disclaimer is given. An adverse opinion is for misstatements that are material and pervasive, where the auditor has the evidence.",
+  "trap": "Lack of evidence leads to a qualified opinion or disclaimer; disagreement leads to a qualified or adverse opinion.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m046",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "F",
+  "q": "Profit before tax is ₦120 million and materiality is 5% of it. Management refuses to correct a ₦9 million overstatement of inventory, which affects only that balance. What is the appropriate audit opinion?",
+  "o": [
+   "Unmodified, because ₦9 million is less than profit before tax of ₦120 million",
+   "Qualified (except for), because ₦9 million exceeds materiality of ₦6 million but is confined to one item and is not pervasive",
+   "Adverse, because any uncorrected misstatement above materiality requires an adverse opinion",
+   "Disclaimer, because the directors refused to correct it"
+  ],
+  "a": 1,
+  "e": "Materiality = 5% x 120 = ₦6 million. The ₦9 million misstatement is material, but it is confined to inventory, so it is not pervasive. A qualified opinion is appropriate (ISA 705).",
+  "trap": "Materiality is judged against the benchmark, not against profit as a whole.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m047",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "F",
+  "q": "Which statement about key audit matters (ISA 701) is correct?",
+  "o": [
+   "They are required in the report on every audit of every entity",
+   "They are the same as an emphasis of matter paragraph",
+   "They are matters of most significance in the audit of the current period, and communicating them does not replace a modified opinion where one is needed",
+   "They are a list of all the misstatements found"
+  ],
+  "a": 2,
+  "e": "Key audit matters are those matters that were of most significance in the audit of the financial statements of the current period, selected from matters communicated to those charged with governance. They are required for listed entities and are not a substitute for a modified opinion.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m048",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "F",
+  "q": "Which matters must the auditor communicate to those charged with governance under ISA 260?",
+  "o": [
+   "The detailed audit programme and working papers",
+   "The auditor's personal tax affairs",
+   "The fee structure for other clients of the firm",
+   "The planned scope and timing of the audit and the significant findings from the audit"
+  ],
+  "a": 3,
+  "e": "ISA 260 requires communication of the auditor's responsibilities, the planned scope and timing of the audit, and significant findings, such as qualitative aspects of accounting practices and significant difficulties. For listed entities, independence is also confirmed.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-m049",
+  "type": "mcq",
+  "paper": "aa",
+  "topic": "F",
+  "q": "The chairman's statement in the annual report says revenue grew by 14%. The audited statements show revenue of ₦880 million against ₦800 million last year. What should the auditor do (ISA 720)?",
+  "o": [
+   "Discuss it with management and request correction; if not corrected, communicate with those charged with governance and consider the effect on the report",
+   "Ignore it, because other information is outside the audited financial statements",
+   "Automatically qualify the opinion on the financial statements",
+   "Amend the chairman's statement herself"
+  ],
+  "a": 0,
+  "e": "Revenue growth is (880 - 800) / 800 = 10%, not 14%. The auditor reads other information for material inconsistency, asks management to correct it, and if refused, communicates with those charged with governance and takes appropriate action.",
+  "trap": "The financial statements opinion is not automatically affected; the inconsistency is in the other information.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-w001",
+  "type": "written",
+  "paper": "aa",
+  "topic": "C",
+  "title": "Harmattan Foods Limited: audit planning and risks",
+  "marks": 30,
+  "q": "Harmattan Foods Limited manufactures packaged snacks in Ibadan and sells through distributors across south-west Nigeria. Its year end is 31 December. You are the audit senior planning the current-year audit. Draft information:\n\n- Revenue ₦6,400 million (prior year ₦5,000 million). Profit before tax ₦512 million. Current assets ₦2,900 million and current liabilities ₦2,500 million.\n- Inventory of ₦1,100 million is held in the factory store, two own warehouses and one third-party warehouse in Lagos. The products have short shelf lives.\n- The firm sets overall materiality at 5% of profit before tax and performance materiality at 75% of overall materiality.\n\nOther matters noted:\n1. In October the company replaced its accounting software with a new ERP system. Balances were migrated over one weekend with no parallel run.\n2. Revenue for the first eleven months was ₦5,280 million. Management encouraged distributors to stock up in December and allowed unsold goods to be returned within 60 days. The directors' bonus depends on revenue growth.\n3. A ₦800 million bank loan taken in July requires the current ratio to be at least 1.2 at the year end; otherwise the loan is repayable on demand.\n4. A supplier balance of USD 400,000 is recorded at ₦1,350 per dollar and has not been retranslated. The year-end rate is ₦1,500 per dollar.\n5. A new packaging line costing ₦650 million has been capitalised, and this amount includes ₦48 million of operator training and repair costs.\n6. The finance director resigned in September and was replaced by a newly qualified accountant. The internal audit department was closed in July to save costs.\n\nRequired:\n(a) Calculate overall materiality and performance materiality, and explain why performance materiality is set below overall materiality. (4 marks)\n(b) Identify and explain SEVEN audit risks arising from the information above. (14 marks)\n(c) Describe the audit procedures you would perform on (i) revenue cut-off and (ii) inventory held at the third-party warehouse and its valuation. (12 marks)\n(Total: 30 marks)",
+  "guide": [
+   {
+    "p": "(a) Overall materiality = 5% x ₦512 million = ₦25.6 million",
+    "m": 1
+   },
+   {
+    "p": "(a) Performance materiality = 75% x ₦25.6 million = ₦19.2 million",
+    "m": 1
+   },
+   {
+    "p": "(a) Performance materiality is set below overall materiality to reduce to an appropriately low level the probability that undetected and uncorrected misstatements in total exceed overall materiality",
+    "m": 1
+   },
+   {
+    "p": "(a) Qualitative factors, such as the loan covenant and the revenue-based bonus, may make smaller items material; for example the ₦60 million unretranslated dollar balance already exceeds overall materiality",
+    "m": 1
+   },
+   {
+    "p": "(b) Revenue and receivables overstated: December sales of ₦1,120 million are more than double the monthly average of ₦480 million, with return rights and a bonus linked to revenue growth of 28%; revenue recognition is a presumed fraud risk (ISA 240); cut-off and the provision for returns are at risk",
+    "m": 2
+   },
+   {
+    "p": "(b) ERP migration: incomplete or inaccurate transfer of balances, no parallel run, access and interface errors and cut-off errors at changeover; the auditor may not be able to rely on controls",
+    "m": 2
+   },
+   {
+    "p": "(b) Loan covenant: the draft current ratio is 2,900 / 2,500 = 1.16, below the required 1.2, so the loan of ₦800 million may be repayable on demand; risks are misclassification as non-current, inadequate disclosure, going concern doubt and management manipulation to meet the covenant",
+    "m": 2
+   },
+   {
+    "p": "(b) Foreign currency: the USD 400,000 payable is understated by 400,000 x (1,500 - 1,350) = ₦60 million, which is above materiality, so the exchange loss and the liability are misstated",
+    "m": 2
+   },
+   {
+    "p": "(b) Inventory of ₦1,100 million: existence and condition at the third-party warehouse and several sites; short shelf lives create the risk that net realisable value is below cost for expired or slow-moving products",
+    "m": 2
+   },
+   {
+    "p": "(b) Non-current assets: ₦48 million of training and repair costs should be expensed (IAS 16), so assets and profit are overstated by an amount above materiality, and depreciation is also affected",
+    "m": 2
+   },
+   {
+    "p": "(b) Control environment and management override: a new finance director, no internal audit and a high-pressure bonus target increase the risk of error and fraud",
+    "m": 2
+   },
+   {
+    "p": "(c)(i) Cut-off: test a sample of despatch notes and sales invoices either side of 31 December, checking that revenue is in the right period and that goods had left the warehouse",
+    "m": 2
+   },
+   {
+    "p": "(c)(i) Review credit notes, returns and goods received back after the year end, and compare them with December sales to distributors, to assess the need for a returns provision",
+    "m": 2
+   },
+   {
+    "p": "(c)(i) Read the distributor contracts and terms on returns and consignment, assess whether revenue recognition criteria (IFRS 15) were met, and consider confirming balances with the larger distributors",
+    "m": 2
+   },
+   {
+    "p": "(c)(ii) Obtain a direct written confirmation of quantities from the third-party warehouse operator, consider observing a count there, and review the warehouse agreement",
+    "m": 2
+   },
+   {
+    "p": "(c)(ii) Review inventory ageing and expiry dates, and compare cost with post-year-end selling prices to test net realisable value and the write-down",
+    "m": 2
+   },
+   {
+    "p": "(c)(ii) Observe the counts at the main locations and reconcile count results to the new system records, testing cost build-up for a sample of items",
+    "m": 2
+   }
+  ],
+  "trap": "Showing only the amount of materiality without using it to judge the items (for example the N60 million foreign exchange difference).",
+  "review": true
+ },
+ {
+  "id": "acca-aa-w002",
+  "type": "written",
+  "paper": "aa",
+  "topic": "D",
+  "title": "Sunbeam Electronics Retail: purchases and payables",
+  "marks": 30,
+  "q": "Sunbeam Electronics Retail Limited has 12 stores across Lagos and Abuja and sells phones and appliances. Its year end is 31 December. You are the audit manager and have documented the purchases and payables system.\n\n- Store managers order goods by telephone from suppliers of their choice. The order forms are not pre-numbered and there is no central approval.\n- Goods are received by store assistants, who sign a handwritten goods received note. The note is sent to head office accounts \"when convenient\" and no copy is kept at the store.\n- The accounts payable clerk pays invoices from the supplier's invoice or statement and matches them to a goods received note only if one can be found.\n- The same clerk creates new suppliers and changes bank details on the supplier master file, posts invoices and prepares payment batches.\n- Payments are made by online bank transfer. The finance director releases each batch using a security token, but when travelling leaves the token with the clerk.\n- Supplier statements are not reconciled to the payables ledger.\n\nFinancial data: purchases for the year ₦4,800 million (prior year ₦4,100 million); closing trade payables ₦520 million (prior year ₦584 million). Use 365 days and calculate on purchases.\n\nRequired:\n(a) Identify SIX deficiencies in the system, explain the risk arising from each and recommend a control to correct it. (12 marks)\n(b) Describe the tests of controls the auditor could perform on the three-way matching and the authorisation of payments. (6 marks)\n(c) Describe the substantive procedures to test the completeness of trade payables. (8 marks)\n(d) Calculate payables days for both years and explain what the change may indicate to the auditor. (4 marks)\n(Total: 30 marks)",
+  "guide": [
+   {
+    "p": "(a) No central approval or pre-numbered orders: unauthorised or personal purchases and purchases from unapproved suppliers; recommend pre-numbered orders approved by a central purchasing function against an approved supplier list",
+    "m": 2
+   },
+   {
+    "p": "(a) Handwritten goods received notes, delayed and uncopied: unrecorded liabilities and cut-off errors; recommend pre-numbered notes completed at receipt, with a copy kept at the store and prompt matching to orders",
+    "m": 2
+   },
+   {
+    "p": "(a) Invoices paid without a three-way match: payment for goods not ordered or not received, and duplicate payment; recommend payment only after matching the invoice to the order and goods received note",
+    "m": 2
+   },
+   {
+    "p": "(a) The clerk controls supplier master file changes, posting and payment batches: fictitious suppliers and fraud via changed bank details; recommend segregation of duties and independent review of master file changes",
+    "m": 2
+   },
+   {
+    "p": "(a) The finance director's security token is left with the clerk: unauthorised payments; recommend that the token is never shared and that a second authoriser is needed for payments above a set amount",
+    "m": 2
+   },
+   {
+    "p": "(a) No supplier statement reconciliations: errors and unrecorded liabilities are not detected; recommend monthly reconciliations by someone independent of posting, with differences investigated",
+    "m": 2
+   },
+   {
+    "p": "(b) Select a sample of paid invoices and inspect for evidence of the matching to order and goods received note, and for the approval signature of an authorised person",
+    "m": 2
+   },
+   {
+    "p": "(b) Inspect the approval of new suppliers and bank detail changes, and re-perform a sample of matching to check that exceptions were followed up",
+    "m": 2
+   },
+   {
+    "p": "(b) Observe the release of payment batches and inspect bank authorisation records, or inquire into who holds the security token (observation and inquiry alone are weaker evidence)",
+    "m": 2
+   },
+   {
+    "p": "(c) Obtain supplier statements at the year end for the main suppliers and reconcile them with the payables ledger, investigating differences",
+    "m": 2
+   },
+   {
+    "p": "(c) Review payments after the year end and unpaid invoices on file to identify liabilities relating to goods or services received before the year end",
+    "m": 2
+   },
+   {
+    "p": "(c) Test goods received notes just before and after the year end and trace to ledger or accrual to check cut-off, and review the list of goods received not invoiced",
+    "m": 2
+   },
+   {
+    "p": "(c) Perform an analytical review of payables against purchases and obtain a written representation that all liabilities have been recorded",
+    "m": 2
+   },
+   {
+    "p": "(d) Payables days this year = 520 / 4,800 x 365 = 39.5 days; prior year = 584 / 4,100 x 365 = 52.0 days",
+    "m": 2
+   },
+   {
+    "p": "(d) The fall of 12.5 days occurred although purchases rose by about 17%; it may indicate unrecorded liabilities or cut-off errors, early or duplicate payments, or a change in suppliers' credit terms",
+    "m": 2
+   }
+  ],
+  "trap": "Describing procedures that test receivables or inventory instead of testing the completeness of payables.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-w003",
+  "type": "written",
+  "paper": "aa",
+  "topic": "B",
+  "title": "Delta Plastics: threats, safeguards and money laundering",
+  "marks": 20,
+  "q": "Okoro and Partners is the external auditor of Delta Plastics Limited, a large private manufacturing company. The firm is planning the audit for the year ending 30 June and has noted the following:\n\n1. Mr Eze, the audit manager assigned to the engagement, has just learned that his wife has been appointed financial controller of Delta Plastics with effect from 1 March.\n2. For three years the firm has also maintained Delta's accounting records and prepared its financial statements, using staff who will also work on the audit.\n3. Fees from Delta are ₦36 million out of the firm's total fees of ₦160 million. The firm's policy treats a single client above 15% of total fees as a significant threat. ₦9 million of last year's audit fee remains unpaid 14 months after invoicing.\n4. The managing director of Delta has sent the engagement partner a family holiday package valued at ₦1.5 million \"as a thank you\" and has hinted that the firm may be replaced if it insists on a provision for slow-moving inventory.\n5. During work on cash and bank, the audit team noticed 12 cash deposits in December, each of ₦2.9 million, from unidentified persons with no sales documents. The bank requires extra identification for cash deposits of ₦3 million or more. The partner is worried about asking the managing director about them.\n\nRequired:\n(a) Identify and explain the ethical threats to the firm's independence and objectivity arising from matters 1 to 4. (12 marks)\n(b) Recommend safeguards the firm should apply. (4 marks)\n(c) Explain how the firm should deal with matter 5, with reference to money laundering and confidentiality. (4 marks)\n(Total: 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Mr Eze's wife is the client's financial controller: a close family member in a key position is a familiarity and self-interest threat to his objectivity",
+    "m": 2
+   },
+   {
+    "p": "(a) Maintaining the records and preparing the financial statements, with the same staff on the audit: a self-review threat, and a risk that the firm takes on management responsibility",
+    "m": 2
+   },
+   {
+    "p": "(a) Fee dependence: 36 / 160 = 22.5%, above the 15% policy limit, is a self-interest threat because the firm relies on Delta for income",
+    "m": 2
+   },
+   {
+    "p": "(a) Overdue fees of ₦9 million unpaid for 14 months are similar to a loan from the client, creating a self-interest threat and a risk that the client influences the opinion",
+    "m": 2
+   },
+   {
+    "p": "(a) The holiday package of ₦1.5 million is a gift of significant value that may be seen as an attempt to influence the partner: a self-interest and familiarity threat",
+    "m": 2
+   },
+   {
+    "p": "(a) The hint that the firm may be replaced if it insists on a provision is an intimidation threat that may stop the partner from challenging the valuation of inventory",
+    "m": 2
+   },
+   {
+    "p": "(b) Remove Mr Eze from the engagement, deny him access to the file, and prevent him from discussing it with the client",
+    "m": 1
+   },
+   {
+    "p": "(b) Use separate staff for the accounting work and the audit, or cease the accounting work, and appoint a partner not otherwise involved to review the engagement",
+    "m": 1
+   },
+   {
+    "p": "(b) Require the overdue fee to be paid before the report is issued, and discuss fee dependence and the overdue amount with those charged with governance",
+    "m": 1
+   },
+   {
+    "p": "(b) Decline and return the gift, record the matter, report the pressure to the firm's ethics partner and those charged with governance, and be prepared to resign if the pressure continues",
+    "m": 1
+   },
+   {
+    "p": "(c) The 12 deposits of ₦2.9 million total ₦34.8 million and each lies just below the ₦3 million threshold, which suggests structuring and is a money laundering warning sign",
+    "m": 1
+   },
+   {
+    "p": "(c) Report the suspicion to the firm's nominated money laundering reporting officer, who decides on a report to the authorities as the law requires",
+    "m": 1
+   },
+   {
+    "p": "(c) Do not tip off the client by asking about suspected laundering; the legal duty to report overrides the duty of confidentiality",
+    "m": 1
+   },
+   {
+    "p": "(c) Document the matter, obtain legal advice where needed, assess the effect on the audit (risk of misstatement and illegal acts), and consider whether to continue the engagement",
+    "m": 1
+   }
+  ],
+  "trap": "Listing the threats without explaining how each affects independence, or confronting the client about suspected money laundering (tipping off).",
+  "review": true
+ },
+ {
+  "id": "acca-aa-w004",
+  "type": "written",
+  "paper": "aa",
+  "topic": "F",
+  "title": "Lekki Marine Services: going concern and subsequent events",
+  "marks": 20,
+  "q": "Lekki Marine Services Limited provides harbour support services. Its year end is 30 September and the audit report is to be signed on 10 December. Draft information for the year:\n\n- Revenue ₦1,200 million (prior year ₦1,350 million). Loss before tax ₦180 million (prior year profit ₦40 million).\n- Current assets ₦410 million and current liabilities ₦560 million, which include a bank overdraft of ₦220 million repayable on demand. The overdraft facility is due for renewal on 31 December and the bank has not yet confirmed renewal.\n- The largest customer, which provides 35% of revenue, gave notice on 12 November that its contract will end on 31 January.\n- Management's twelve-month cash flow forecast shows a positive cash flow only if the overdraft is renewed, a replacement contract (not yet signed) is won and a vessel is sold.\n- Overall materiality is 1% of revenue.\n\nEvents after the year end:\n(i) On 20 October a customer that owed ₦48 million at 30 September, already 90 days overdue, was declared insolvent.\n(ii) On 5 November a fire at the depot destroyed equipment with a carrying amount of ₦25 million. The directors have not yet agreed any insurance claim.\n\nRequired:\n(a) Calculate the net current liabilities, the current ratio and the change in profit, and explain the going concern indicators present. (6 marks)\n(b) Describe the audit procedures to evaluate management's going concern assessment. (6 marks)\n(c) State whether each of events (i) and (ii) is adjusting or non-adjusting, give the treatment, and explain the auditor's responsibilities for subsequent events up to the date of the report. (5 marks)\n(d) Explain the effect on the auditor's report where (i) a material uncertainty exists and is adequately disclosed and (ii) it is not adequately disclosed. (3 marks)\n(Total: 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Net current liabilities = 560 - 410 = ₦150 million",
+    "m": 1
+   },
+   {
+    "p": "(a) Current ratio = 410 / 560 = 0.73",
+    "m": 1
+   },
+   {
+    "p": "(a) The result swung from a profit of ₦40 million to a loss of ₦180 million, a deterioration of ₦220 million, and revenue fell",
+    "m": 1
+   },
+   {
+    "p": "(a) The overdraft of ₦220 million is repayable on demand and the renewal due on 31 December is not confirmed",
+    "m": 1
+   },
+   {
+    "p": "(a) The loss of the largest customer (35% x ₦1,200 million = ₦420 million of revenue) after the year end",
+    "m": 1
+   },
+   {
+    "p": "(a) The forecast relies on unsigned contracts, a renewal not yet confirmed and an asset sale, which are uncertain",
+    "m": 1
+   },
+   {
+    "p": "(b) Obtain the cash flow forecast, test the arithmetic and challenge the assumptions on the renewal, contract replacement and vessel sale, and compare past forecasts with actual results",
+    "m": 2
+   },
+   {
+    "p": "(b) Obtain written evidence of the overdraft facility from the bank, read the terms and covenants, and inspect board minutes and post-year-end management accounts for trading trends",
+    "m": 2
+   },
+   {
+    "p": "(b) Assess the feasibility of management's plans, consider any further information from the date of the assessment up to the report, and obtain written representations about the plans and the intention to carry them out",
+    "m": 2
+   },
+   {
+    "p": "(c) Event (i) is adjusting: it confirms the doubtful debt of ₦48 million that existed at the year end, so it is written off or provided for, and it is above materiality of ₦12 million",
+    "m": 1
+   },
+   {
+    "p": "(c) Event (ii) is non-adjusting: the fire occurred after the year end, so there is no adjustment but the nature and estimated effect of the ₦25 million loss are disclosed because it is above materiality",
+    "m": 1
+   },
+   {
+    "p": "(c) Up to the date of the report, the auditor must perform procedures to identify events needing adjustment or disclosure, for example inquiries of management, minutes, and the latest management accounts",
+    "m": 1
+   },
+   {
+    "p": "(c) The auditor asks management to correct or disclose events found, and considers the effect on the report if management refuses",
+    "m": 1
+   },
+   {
+    "p": "(c) After the report date the auditor has no duty to search for events, but must act if a fact comes to attention that would have affected the report",
+    "m": 1
+   },
+   {
+    "p": "(d) Material uncertainty adequately disclosed: an unmodified opinion with a separate section headed Material uncertainty related to going concern",
+    "m": 1
+   },
+   {
+    "p": "(d) Disclosure not adequate: a qualified or adverse opinion, depending on how material and pervasive the inadequate disclosure is",
+    "m": 1
+   },
+   {
+    "p": "(d) If the going concern basis is inappropriate and management still uses it, an adverse opinion is given",
+    "m": 1
+   }
+  ],
+  "trap": "Treating the insolvent customer as non-adjusting because it happened after the year end; the cause existed at the year end.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-w005",
+  "type": "written",
+  "paper": "aa",
+  "topic": "F",
+  "title": "Savannah Retail Plc: modified audit opinion",
+  "marks": 20,
+  "q": "You are the engagement manager for Savannah Retail Plc, a listed company with a year end of 31 March. Draft profit before tax is ₦300 million and total assets are ₦4,000 million. Overall materiality is set at 5% of profit before tax. Three matters remain unresolved at the end of the audit:\n\nMatter 1. Inventory is held at cost of ₦92 million, but net realisable value is ₦70 million because of falling prices. Management refuses to write it down.\n\nMatter 2. The related party note omits a loan of ₦40 million to a company owned by a director. Management refuses to add the disclosure.\n\nMatter 3. The company has a 40% associate carried at ₦120 million, including a share of profit for the year of ₦18 million. The associate's management refused the audit team access to its financial information and no alternative procedures could provide the evidence.\n\nThe audit team also identified revenue recognition as the area of most significance in the audit.\n\nRequired:\n(a) For each of the three matters, calculate the amount involved and explain whether it is material. (6 marks)\n(b) Explain the meaning of \"pervasive\", and conclude on the type of opinion appropriate for the matters taken together, with reasons. (7 marks)\n(c) Describe how the auditor's report will differ from an unmodified report. (4 marks)\n(d) Explain what a key audit matter is, how it differs from an emphasis of matter paragraph, and whether revenue recognition can be included as a key audit matter in this report. (3 marks)\n(Total: 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Matter 1: overstatement = 92 - 70 = ₦22 million, which exceeds materiality of 5% x 300 = ₦15 million (7.3% of profit before tax); adjusted profit would be ₦278 million",
+    "m": 2
+   },
+   {
+    "p": "(a) Matter 2: the ₦40 million undisclosed loan exceeds materiality and is also a qualitatively material omission because it involves a related party and a director",
+    "m": 2
+   },
+   {
+    "p": "(a) Matter 3: carrying amount of ₦120 million and share of profit of ₦18 million both exceed ₦15 million; the carrying amount is 3% of total assets",
+    "m": 2
+   },
+   {
+    "p": "(b) Pervasive effects are those that are not confined to specific elements, or are confined but represent a substantial proportion of the financial statements, or are fundamental to users' understanding",
+    "m": 2
+   },
+   {
+    "p": "(b) Matters 1 and 2 are material misstatements and Matter 3 is a limitation of scope; each is confined to specific items, the largest being 3% of total assets, so none is pervasive",
+    "m": 2
+   },
+   {
+    "p": "(b) The appropriate opinion is a qualified (except for) opinion",
+    "m": 1
+   },
+   {
+    "p": "(b) An adverse opinion or disclaimer is not justified because the effects are not pervasive and the rest of the financial statements can be relied upon",
+    "m": 2
+   },
+   {
+    "p": "(c) The opinion section is headed Qualified Opinion and the opinion states that, except for the effects of the matters, the statements give a true and fair view",
+    "m": 1
+   },
+   {
+    "p": "(c) A Basis for Qualified Opinion section is added which explains each matter and quantifies the inventory effect of ₦22 million",
+    "m": 1
+   },
+   {
+    "p": "(c) The omitted related party information is included in the basis paragraph where practicable",
+    "m": 1
+   },
+   {
+    "p": "(c) For Matter 3, the report states that sufficient appropriate evidence on the associate could not be obtained and what the possible effect is",
+    "m": 1
+   },
+   {
+    "p": "(d) A key audit matter is a matter that was of most significance in the audit of the current period, and is required for listed entities",
+    "m": 1
+   },
+   {
+    "p": "(d) An emphasis of matter paragraph draws attention to a matter already properly disclosed; a key audit matter describes how the auditor addressed an area of significant audit effort",
+    "m": 1
+   },
+   {
+    "p": "(d) Revenue recognition may be included in a key audit matters section even though the opinion is modified, but key audit matters do not replace the modification",
+    "m": 1
+   }
+  ],
+  "trap": "Concluding that an adverse opinion is needed because the total is above materiality; adverse requires pervasiveness.",
+  "review": true
+ },
+ {
+  "id": "acca-aa-w006",
+  "type": "written",
+  "paper": "aa",
+  "topic": "C",
+  "title": "Sunrise Pharma Distribution: analytical review and materiality",
+  "marks": 20,
+  "q": "Sunrise Pharma Distribution Limited distributes pharmaceutical products to hospitals and pharmacies. You are performing analytical procedures at the planning stage of the audit for the year ended 31 December. Extracts from the draft statements, in ₦ millions:\n\nStatement of profit or loss: 20X6 | 20X5\nRevenue: 3,200 | 2,800\nCost of sales: 2,496 | 2,100\nGross profit: 704 | 700\nOperating costs: 494 | 440\nProfit before tax: 210 | 260\n\nStatement of financial position: 20X6 | 20X5\nTrade receivables: 480 | 350\nInventory: 520 | 330\nTrade payables: 380 | 300\nTotal assets: 3,900 | 3,300\n\nManagement says the fall in profit is due to a price war and new volume discounts to hospitals, and that stocks were increased to secure supply. Use 365 days. Calculate receivables days on revenue, and inventory and payables days on cost of sales. The firm normally uses one of: 5% of profit before tax, 0.5% of revenue or 1% of total assets as overall materiality.\n\nRequired:\n(a) Calculate the gross profit margin, receivables days, inventory days and payables days for both years. (8 marks)\n(b) Interpret the results and explain the audit risks they indicate. (6 marks)\n(c) Calculate overall materiality under the 5% of profit before tax and 0.5% of revenue benchmarks and recommend, with reasons, which to use. (4 marks)\n(d) State the purposes of analytical procedures at the planning stage and at the end of the audit. (2 marks)\n(Total: 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Gross profit margin: 704 / 3,200 = 22.0% (20X6); 700 / 2,800 = 25.0% (20X5)",
+    "m": 2
+   },
+   {
+    "p": "(a) Receivables days: 480 / 3,200 x 365 = 54.8 days (20X6); 350 / 2,800 x 365 = 45.6 days (20X5)",
+    "m": 2
+   },
+   {
+    "p": "(a) Inventory days: 520 / 2,496 x 365 = 76.0 days (20X6); 330 / 2,100 x 365 = 57.4 days (20X5)",
+    "m": 2
+   },
+   {
+    "p": "(a) Payables days: 380 / 2,496 x 365 = 55.6 days (20X6); 300 / 2,100 x 365 = 52.1 days (20X5)",
+    "m": 2
+   },
+   {
+    "p": "(b) Revenue rose by 14.3% but cost of sales rose by 18.9%, so margin fell from 25.0% to 22.0% and gross profit is almost flat; risks are cost of sales or inventory misstatement, unrecorded discounts or rebates, and revenue cut-off; management's explanation must be corroborated",
+    "m": 2
+   },
+   {
+    "p": "(b) Receivables days rose by about 9 days: risks of overstated revenue or receivables, cut-off errors and inadequate expected credit loss allowance, especially for hospital customers",
+    "m": 2
+   },
+   {
+    "p": "(b) Inventory days rose by about 19 days: for pharmaceuticals this raises the risk of expired or obsolete stock and net realisable value below cost; payables days rose slightly, so the auditor considers completeness of payables and cash pressure",
+    "m": 2
+   },
+   {
+    "p": "(c) 5% x ₦210 million = ₦10.5 million; 0.5% x ₦3,200 million = ₦16 million",
+    "m": 2
+   },
+   {
+    "p": "(c) Profit before tax has fallen and is volatile, so a benchmark based on it gives a low materiality; for a distributor with thin margins, revenue is a more stable benchmark, so ₦16 million may be preferred, but the difference should be considered in the light of user needs",
+    "m": 1
+   },
+   {
+    "p": "(c) Qualitative factors, such as sensitivity of profit and any loan covenants, and the auditor's judgement, must be considered whichever is chosen",
+    "m": 1
+   },
+   {
+    "p": "(d) At planning: to identify unusual relationships and areas of higher risk (ISA 315 risk assessment)",
+    "m": 1
+   },
+   {
+    "p": "(d) At the end: an overall review (ISA 520) that the financial statements are consistent with the auditor's understanding of the entity; analytical procedures may also be substantive procedures",
+    "m": 1
+   }
+  ],
+  "trap": "Calculating payables and inventory days on revenue instead of cost of sales.",
+  "review": true
+ }
+]

@@ -1,0 +1,495 @@
+[
+ {
+  "id": "acca-aaa-w001",
+  "type": "written",
+  "paper": "aaa",
+  "topic": "C",
+  "sect": "A",
+  "title": "Zuma Foods Holdings: group audit, estimates and fraud risk",
+  "marks": 50,
+  "q": "You are an audit manager at Adewale Okonkwo & Partners, a firm of chartered accountants in Lagos. Your firm is the group auditor of Zuma Foods Holdings Plc (Zuma), a food processing and distribution group listed on the Nigerian Exchange, with a 30 June year end. Final fieldwork starts next week and the engagement partner has asked you for a briefing note on the matters below.\n\nThe group. Zuma Foods Holdings Plc (Lagos) is the parent and distribution arm. Its subsidiaries are Zuma Agro Limited (processing, Kaduna), Zuma Packaging Limited (Lagos) and Zuma Ghana Limited (Accra), which is wholly owned. Your firm audits the parent and the two Nigerian subsidiaries. Zuma Ghana Limited is audited by Asante Mensah & Co, a local firm which is not part of your firm's network and which your firm has not worked with before. Asante Mensah has replied to your group instructions with a short email, has not yet started cut-off testing, and says local confidentiality practice prevents it from sending you its working papers. Its audit fee is ₦18 million.\n\nExtracts from the draft financial statements (₦ million):\nGroup revenue 48,000. Group profit before tax (PBT) 3,200.\nGroup gross trade receivables 7,500 (prior year 6,000).\nReceivables more than 90 days past due 2,100 (prior year 1,200).\nAllowance for expected credit losses 450 (prior year 600).\nZuma Ghana: revenue 9,600 (prior year 8,400); PBT 640.\nZuma Ghana revenue by period: first three quarters 6,000 (prior year 6,300); fourth quarter 3,600 (prior year 2,100).\n\nFirm policy for group audits: group materiality is 5% of PBT, performance materiality is 75% of group materiality, and misstatements below 5% of group materiality are clearly trivial. The group team has set component materiality for Zuma Ghana at ₦80 million.\n\nFurther information:\n1. The executive directors' bonus pool is payable only if group PBT is at least ₦3,000 million. The Ghana managing director's bonus depends on Ghana revenue.\n2. In July, after the year end, Zuma Ghana issued credit notes of ₦420 million to three distributors for goods said to be returned, all relating to invoices raised in the last two weeks of June.\n3. The group finance team reduced the allowance for expected credit losses this year, explaining that collections are strong. It built the allowance in a spreadsheet using an ageing report from the sales system. Management has not updated its loss-rate analysis.\n4. Last week the Asante Mensah partner told your engagement partner informally that the Ghana managing director has offered his firm a ₦120 million advisory assignment and suggested that cut-off matters \"can be resolved locally\". The partner says he has not replied.\n5. The audit senior responsible for group receivables told you that his wife bought 5,000 shares in Zuma last month through her stockbroking account.\n\nRequired:\n(a) Calculate group materiality, performance materiality and the clearly trivial threshold. Evaluate the significance of Zuma Ghana to the group audit and the implications of the movement in the receivables allowance for the risk assessment. (10 marks)\n(b) Analyse the Zuma Ghana revenue data and explain the fraud risk it indicates and how the audit should respond. (10 marks)\n(c) Explain how the group engagement team should deal with Asante Mensah & Co as component auditor, including the refusal to share working papers. (12 marks)\n(d) Explain how you would audit management's estimate of the allowance for expected credit losses. (8 marks)\n(e) Discuss the ethical issues in points 4 and 5 and the actions your firm should take. (10 marks)\n\nProfessional skills marks are included in the allocation above for analysis and evaluation, scepticism, commercial acumen, communication and ethical awareness.\nTotal: 50 marks",
+  "guide": [
+   {
+    "p": "Calculates group materiality of N160 million (5% x 3,200), performance materiality of N120 million (75%) and clearly trivial threshold of N8 million (5% of materiality)",
+    "m": 2
+   },
+   {
+    "p": "Zuma Ghana is 20% of group revenue (9,600/48,000) and 20% of group PBT (640/3,200), so it is a significant component by size and also because of specific risks identified; a full scope audit by the component auditor with group team involvement is needed; component materiality of N80 million (50% of group materiality) is lower than group materiality, which reduces aggregation risk",
+    "m": 2
+   },
+   {
+    "p": "The allowance rate fell from 10% (600/6,000) to 6% (450/7,500) while balances over 90 days past due rose from 20% (1,200/6,000) to 28% (2,100/7,500): the direction of the estimate is inconsistent with the underlying data and suggests possible management bias",
+    "m": 2
+   },
+   {
+    "p": "Holding the allowance at 10% would give N750 million, so the potential understatement is N300 million, which is 1.9 times group materiality and 9.4% of PBT; PBT would fall to N2,900 million, below the N3,000 million bonus threshold, so there is an incentive to manage the estimate",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: evaluates the indicators together (Ghana size and cut-off, receivables estimate, bonus incentives) to conclude that risk of material misstatement is high at group level, and recognises that specific lower materiality or tolerable error may be needed for sensitive balances",
+    "m": 2
+   },
+   {
+    "p": "Q4 Ghana revenue of N3,600 million is 37.5% of the year compared with 25% last year (2,100/8,400); Q4 rose 71.4% while the first three quarters fell 4.8% (6,000 against 6,300): an unusual pattern",
+    "m": 2
+   },
+   {
+    "p": "Q4 revenue is N1,500 million above last year's Q4, about 9.4 times group materiality; with bonus incentives (Ghana revenue-based bonus; group PBT threshold) this supports revenue recognition (cut-off, occurrence) as a significant fraud risk under ISA 240, which should not be rebutted",
+    "m": 2
+   },
+   {
+    "p": "Post year-end credit notes of N420 million (2.6 times group materiality) for June invoices suggest sales reversed after year end: possible fictitious sales, channel stuffing or goods returned before year end",
+    "m": 1
+   },
+   {
+    "p": "Responses: detailed cut-off testing of dispatch and delivery documents around year end, confirmation of balances and terms with the three distributors, review of post year-end returns and credit notes, testing of manual and top-side journals, inspecting contracts for side agreements and right of return, and an element of unpredictability",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: applies professional scepticism, does not accept management's explanation of Q4 growth without corroboration, holds a team discussion on fraud susceptibility, and evaluates whether revenue is likely overstated and the effect on the opinion",
+    "m": 2
+   },
+   {
+    "p": "The group engagement partner is responsible for the group opinion and for direction, supervision and review; using a component auditor does not reduce that responsibility (ISA 600 in general terms)",
+    "m": 2
+   },
+   {
+    "p": "Evaluate the component auditor: competence and capability, independence, understanding of ISAs and Nigerian group requirements, regulatory oversight in Ghana, and resources; this is a first-year relationship with a non-network firm so more procedures are needed",
+    "m": 2
+   },
+   {
+    "p": "Issue clear written group instructions: identified significant risks (revenue cut-off), component materiality, areas of focus, related parties, deliverables, timetable, and communication of fraud and non-compliance",
+    "m": 2
+   },
+   {
+    "p": "Because revenue is a significant risk at a significant component, the group team should be involved in the component's risk assessment, discuss the planned response, and review the component's working papers or documented results of cut-off work, possibly performing or observing testing in Accra",
+    "m": 2
+   },
+   {
+    "p": "Refusal of access to working papers: do not accept local confidentiality as a reason; ask for the legal basis, seek access through the audit client's consent or a formal group access arrangement, or perform alternative procedures; if sufficient appropriate evidence cannot be obtained the group opinion may be modified for limitation of scope",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communicates a practical plan with realistic dates before the reporting deadline, and handles the communication with the component partner clearly and diplomatically while being firm about what the group team requires",
+    "m": 2
+   },
+   {
+    "p": "Understand management's method: source data (ageing), segmentation, historical loss rates, forward-looking information and whether the approach complies with the applicable reporting standard on expected credit losses and is applied consistently with the prior year",
+    "m": 2
+   },
+   {
+    "p": "Test the completeness and accuracy of the ageing report and the spreadsheet; test cash received after year end; assess the largest and oldest balances individually",
+    "m": 2
+   },
+   {
+    "p": "Evaluate bias: perform a retrospective review of last year's allowance against actual write-offs, develop an independent estimate or range, and assess whether the allowance falls in it; evaluate misstatement and disclosures, and communicate indicators of bias to those charged with governance",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: evaluates the evidence critically, challenges management's collection argument with data, and quantifies the effect on PBT and on the bonus threshold",
+    "m": 1
+   },
+   {
+    "p": "The Ghana managing director's offer of a ₦120 million assignment to a firm whose audit fee is ₦18 million (6.7 times the fee) is an inducement and creates intimidation and self-interest threats to the component auditor's integrity and objectivity; the remark that cut-off matters can be resolved locally is a warning sign of possible management intent to manipulate",
+    "m": 2
+   },
+   {
+    "p": "Actions: the component auditor should decline and report it to the Ghana audit committee or board; the group partner should discuss it with group management and those charged with governance, reconsider reliance on Ghana management representations, assess the component auditor's independence and whether more group-level work or a replacement is needed, and consider suspected fraud or non-compliance reporting responsibilities",
+    "m": 3
+   },
+   {
+    "p": "Audit senior's spouse holds shares in a PIE audit client: a financial interest of an immediate family member creates a self-interest threat; he should be removed from the team and the shares should be disposed of; the firm should assess whether independence is impaired and tell those charged with governance",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: ethical awareness: consult the firm's ethics partner, document the matters and decisions, involve the engagement quality reviewer, act promptly and not wait for fieldwork to end",
+    "m": 3
+   }
+  ],
+  "trap": "Candidates often calculate materiality correctly but then treat the Ghana revenue pattern as a matter for the component auditor alone, or deal with the ethical points as a footnote.",
+  "review": true
+ },
+ {
+  "id": "acca-aaa-w002",
+  "type": "written",
+  "paper": "aaa",
+  "topic": "E",
+  "sect": "A",
+  "title": "Lagoon Power and Gas: going concern, subsequent events and reporting",
+  "marks": 50,
+  "q": "You are the audit manager on Lagoon Power and Gas Plc (Lagoon), a company listed on the Nigerian Exchange that generates and sells electricity to state-level distribution companies. The audit firm is Ojo, Danladi & Partners. Your partner has asked you to prepare for a meeting of the audit committee to be held before the financial statements are approved. The audit report has not been signed.\n\nExtracts from the draft financial statements for the year (₦ million):\nRevenue 36,000. Operating loss (1,600). Finance costs 2,500. Loss before tax (4,100).\nDepreciation 3,200 (included in operating loss).\nCurrent assets 18,400. Current liabilities 28,200, which include the whole of a bank term loan of 14,000.\nTrade receivables (gross) 12,400, of which 6,200 is owed by state distribution companies. Allowance for expected credit losses is 10% of gross receivables.\nProvision for a contractor's claim 600.\n\nGoing concern. Lagoon has breached its loan covenant, which requires EBITDA to cover finance costs at least 2.0 times. The bank has not yet issued a written waiver. Management has prepared a 12-month cash flow forecast and concluded that the going concern basis is appropriate. The forecast assumes that the sector regulator approves a 25% tariff increase from the start of the forecast period; revenue is forecast at ₦45,000 million. With the increase, forecast net cash from operations is an inflow of ₦3,100 million; without it, it is an outflow of ₦2,300 million. Cash at hand is ₦700 million and debt service due within 12 months is ₦4,200 million. The regulator has not yet announced a decision. The draft notes say only that \"the directors are confident the company will continue in operation\".\n\nEvents after the reporting period.\n1. Three weeks after the year end, Rivers Valley Power Distribution Limited, which owed Lagoon ₦1,800 million at the year end, was placed in receivership. No specific allowance was made and management treats the matter as a non-adjusting event.\n2. The contractor's claim was settled after the year end for ₦1,500 million, against the provision of ₦600 million. Management treats the extra amount as a non-adjusting event and proposes to disclose it.\n\nOther matters. The chairman's statement says Lagoon \"remains well capitalised with strong liquidity\". Firm policy sets overall materiality at 1% of revenue. The audit fee is ₦85 million. The managing director told your partner that he will \"look at re-tendering the audit\" if the firm insists on an adjustment or a modified report.\n\nRequired:\n(a) Evaluate the going concern assessment and set out the audit procedures needed on management's forecast and the other evidence. (14 marks)\n(b) Evaluate the subsequent events, including their classification and quantification, and explain the audit procedures required. (10 marks)\n(c) Explain the effect on the audit report, considering each of the realistic outcomes, and the treatment of key audit matters and other information. (16 marks)\n(d) Discuss how the audit partner should communicate with those charged with governance and deal with the managing director's pressure, and the firm-level safeguards that apply to this engagement. (10 marks)\n\nProfessional skills marks are included in the allocation above for analysis and evaluation, scepticism, commercial acumen, communication and ethical awareness.\nTotal: 50 marks",
+  "guide": [
+   {
+    "p": "Financial indicators of going concern difficulty: operating loss, net current liabilities of N9,800 million (28,200 less 18,400), covenant breach (EBITDA of 1,600 / finance costs 2,500 = 0.64 times against 2.0 required) and a N14,000 million loan which is due on demand",
+    "m": 2
+   },
+   {
+    "p": "Evaluate the forecast: its source data and reliability, the reasonableness of assumptions, mathematical accuracy, consistency with other audit evidence, and the accuracy of past forecasts; assess whether the period covered is at least 12 months from the date of approval of the financial statements",
+    "m": 2
+   },
+   {
+    "p": "The forecast depends on the tariff increase: revenue of 45,000 is 36,000 x 1.25 and the cash swing is N5,400 million (inflow 3,100 against outflow 2,300); inspect correspondence with the regulator, enquire about status and likelihood, and require a downside sensitivity without the increase, which would show a shortfall against cash of N700 million and debt service of N4,200 million",
+    "m": 3
+   },
+   {
+    "p": "Bank facility and receivables: confirm directly with the bank the status of the waiver and any rescheduling; consider recoverability of the N6,200 million (50% of gross receivables) due from distribution companies, which underpins forecast inflows",
+    "m": 2
+   },
+   {
+    "p": "Assess management's plans (asset sales, equity raising, restructuring) for feasibility and whether their outcome is likely to improve the position; obtain written representations about plans and intentions",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: evaluates whether a material uncertainty exists, and reaches a reasoned conclusion on both the appropriateness of the going concern basis and the adequacy of disclosures, noting that the current wording is inadequate",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: shows commercial acumen: recognises that tariff approvals are regulatory and political and slow, so a downside scenario is essential, and understands the sector and bank behaviour",
+    "m": 1
+   },
+   {
+    "p": "Receivership of a customer after year end is evidence of conditions at the year end (the customer's financial difficulties) so the N1,800 million is an adjusting event; the claim settlement of N1,500 million confirms an obligation existing at year end, so the additional N900 million (1,500 less 600) is also adjusting; management's non-adjusting treatment is not appropriate",
+    "m": 3
+   },
+   {
+    "p": "Quantify: total N2,700 million, which is 7.5 times materiality of N360 million (1% x 36,000); loss before tax would increase from 4,100 to 6,800 (up 65.9%) and net current liabilities from 9,800 to 12,500",
+    "m": 2
+   },
+   {
+    "p": "Procedures to the date of the report: review management's procedures for identifying events, board and committee minutes, post year-end bank statements and cash receipts, lawyers' letters, latest management accounts, enquiries of management; obtain a written representation on completeness of subsequent events",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: evaluates management's reasoning critically against the evidence available at the date of the report, does not accept the non-adjusting classification because it is convenient, and communicates the quantified impact clearly so that the committee understands the effect on loss and liquidity",
+    "m": 2
+   },
+   {
+    "p": "If management adjusts and discloses adequately: unmodified opinion with a separate section headed Material Uncertainty Related to Going Concern referring to the note",
+    "m": 2
+   },
+   {
+    "p": "If management refuses to adjust N2,700 million (7.5 times materiality): material misstatement; qualified opinion (except for) if material but not pervasive because it is confined to specific balances, with a Basis for Qualified Opinion quantifying the effect; consider pervasiveness given the effect on loss",
+    "m": 3
+   },
+   {
+    "p": "If a material uncertainty exists but disclosure is inadequate: qualified or adverse opinion depending on pervasiveness",
+    "m": 2
+   },
+   {
+    "p": "Other scenarios: going concern basis inappropriate but used: adverse opinion; management unwilling to make or extend its assessment: limitation of scope, qualified or disclaimer",
+    "m": 2
+   },
+   {
+    "p": "Key audit matters (ISA 701) for a listed entity: expected credit losses on receivables and the litigation provision are possible KAMs; the going concern material uncertainty is reported in its own section and not as a KAM; KAM does not replace modification of the opinion",
+    "m": 2
+   },
+   {
+    "p": "Other information: the chairman's statement of strong liquidity is a material inconsistency with the financial statements and audit knowledge; request correction, report in the Other Information section if not corrected, tell those charged with governance",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication: drafts precise wording of the basis paragraphs and the effect on the opinion, avoids ambiguity, and justifies the choice of opinion with reference to materiality and pervasiveness",
+    "m": 3
+   },
+   {
+    "p": "Communicate with the audit committee in writing and in good time: going concern conclusion, uncorrected misstatements, planned modification, significant risks, and obtain the committee's response before the report date",
+    "m": 2
+   },
+   {
+    "p": "The managing director's threat to re-tender creates self-interest (fee N85 million) and intimidation threats; the firm must not be swayed by the threat, should assess fee dependence under firm policy and tell those charged with governance of the pressure",
+    "m": 2
+   },
+   {
+    "p": "Firm-level controls: an engagement quality review is required for a listed entity; consult on the modified opinion and going concern conclusion; the engagement quality reviewer must evaluate the significant judgments before the report is dated",
+    "m": 2
+   },
+   {
+    "p": "Consider whether law or regulation requires or permits reporting to the exchange or the regulator and take legal advice; observe confidentiality",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: ethical awareness and scepticism: documents the discussions, maintains independence of mind in the face of commercial pressure, and offers constructive solutions such as helping management agree a bank waiver and improve disclosures",
+    "m": 2
+   }
+  ],
+  "trap": "Weaker answers say going concern uncertainty is a key audit matter, or call the customer receivership a non-adjusting event because it happened after year end.",
+  "review": true
+ },
+ {
+  "id": "acca-aaa-w003",
+  "type": "written",
+  "paper": "aaa",
+  "topic": "B",
+  "sect": "B",
+  "title": "Aliyu, Nwosu & Co: firm-level quality management",
+  "marks": 25,
+  "q": "Aliyu, Nwosu & Co is a mid-sized Nigerian audit firm with six partners and 90 professional staff. It carries out 30 audit engagements, including four listed clients. The firm has operated a system of quality management based on ISQM 1 for the last two years. The managing partner, who also acts as head of audit quality, has just received the results of the annual monitoring programme.\n\nMonitoring results. Inspectors reviewed one completed file for each of 12 engagements, chosen across all six partners. Four files had significant findings:\n- Two audits had insufficient audit evidence on accounting estimates (an inventory provision and a deferred tax asset).\n- One audit report was signed before the engagement quality review was complete.\n- One review was carried out by a partner who had been the engagement partner for the same client until 18 months earlier. The firm's policy requires a cooling-off period of two years before an engagement partner can act as reviewer on the same client.\n\nOther information. Each partner leads about five engagements. During the last busy season, 18 staff left, so more work was given to newly joined staff. Partner remuneration is mainly linked to fee income and the number of engagements won. The managing partner argues that these are isolated lapses by individual teams and proposes only a reminder email to partners.\n\nRequired:\n(a) Explain the components of a system of quality management under ISQM 1 and evaluate the monitoring results in that context. (10 marks)\n(b) Explain how the firm should carry out root cause analysis and what remediation it should adopt. (8 marks)\n(c) Explain when an engagement quality review is required, who may perform it and what the reviewer must do, in the light of the findings. (7 marks)\n\nProfessional skills marks are included in the allocation above for analysis and evaluation, commercial acumen, communication and ethical awareness.\nTotal: 25 marks",
+  "guide": [
+   {
+    "p": "ISQM 1 requires a risk-based system that the firm designs, implements and operates: set quality objectives, identify and assess quality risks that could prevent them being met, and design and implement responses",
+    "m": 2
+   },
+   {
+    "p": "Components: governance and leadership, relevant ethical requirements, acceptance and continuance of client relationships and engagements, engagement performance, resources, information and communication, together with the risk assessment process and monitoring and remediation",
+    "m": 2
+   },
+   {
+    "p": "Four of 12 files (33.3%) with significant findings, over a sample covering 40% of the 30 engagements (12/30) and spread across all partners, indicates a likely systemic problem rather than isolated lapses",
+    "m": 2
+   },
+   {
+    "p": "Link findings to components: weak evidence on estimates suggests engagement performance and resource (competence) failures; the report signed before review shows failure in engagement performance and leadership tone; the reviewer's lack of cooling-off breaches ethical and review policy",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: evaluates the severity and pervasiveness of the deficiencies and the managing partner's response, concluding that the system may not provide reasonable assurance and that the annual evaluation of the system by those with ultimate responsibility must reflect this",
+    "m": 2
+   },
+   {
+    "p": "Root cause analysis: investigate why deficiencies occurred, not just what happened: workload of about five engagements per partner, 20% staff turnover (18 of 90), reliance on newly joined staff, busy-season time pressure and fee-linked incentives",
+    "m": 2
+   },
+   {
+    "p": "Remediation: limit workloads and match staff competence to engagement risk, improve recruitment and retention, targeted training and guidance on estimates, standard audit programs, hot reviews before sign-off, and automated controls that block report release until the review is cleared",
+    "m": 2
+   },
+   {
+    "p": "Responsibility and accountability: assign named responsibility to the managing partner, and change incentives so that quality indicators count alongside fees and engagement numbers",
+    "m": 1
+   },
+   {
+    "p": "Track remediation, assess its effectiveness through follow-up inspections, and communicate findings and actions to all personnel and engagement teams",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: commercial acumen: balances taking on new clients against capacity, and proposes a persuasive and realistic plan to partners to protect the firm's reputation, regulatory standing and long-term fees",
+    "m": 2
+   },
+   {
+    "p": "EQR is required for audits of listed entities (the firm's four clients), for engagements meeting firm criteria for high risk or public interest, and where law or regulation requires it",
+    "m": 2
+   },
+   {
+    "p": "Eligibility: appointed by the firm, with competence, capacity and authority, objective and not part of the engagement team, and subject to the cooling-off period; the former engagement partner who left 18 months ago is not eligible under the firm's two-year policy",
+    "m": 2
+   },
+   {
+    "p": "Reviewer's work: evaluate significant judgments and conclusions of the team, including estimates, review selected documentation and the financial statements and draft report, and complete the review before the report is dated",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: ethical awareness and communication: reviewer should challenge the engagement partner robustly and document the review, and the firm should not allow a report to be released to meet a deadline",
+    "m": 1
+   }
+  ],
+  "review": true
+ },
+ {
+  "id": "acca-aaa-w004",
+  "type": "written",
+  "paper": "aaa",
+  "topic": "A",
+  "sect": "B",
+  "title": "Chukwu & Partners: self-review and fee dependence",
+  "marks": 25,
+  "q": "Chukwu & Partners is an audit firm in Abuja. Its largest client is Sahel Logistics Plc, a listed company, for which it is the auditor. The finance director of Sahel has asked the firm to carry out the following non-audit services for the coming year, in addition to the audit fee of ₦150 million:\n1. Tax compliance and tax computations (existing service, fee ₦40 million), including the preparation of the current and deferred tax figures that Sahel will record in its financial statements.\n2. A valuation of Sahel's investment properties (new service, fee ₦70 million). The properties are carried at fair value of ₦5,600 million, and the valuation involves significant judgment. Audit materiality is ₦180 million.\n3. The design and implementation of a new accounting and reporting system (new service, fee ₦40 million), which will become the main source of Sahel's financial records.\n\nFee information. Total fee income of the firm for the coming year, including the proposed services, is forecast at ₦1,200 million, of which Sahel will contribute ₦300 million (audit ₦150 million plus the three services above). Last year, Sahel paid fees of ₦176 million out of the firm's total fee income of ₦1,100 million.\n\nFirm policy (assumed for this question, mirroring general ethical requirements): where fees from a listed audit client exceed 15% of the firm's total fees for two consecutive years, the firm must disclose this to those charged with governance and arrange a pre-issuance or post-issuance review by a professional accountant outside the firm. The policy also limits total non-audit fees for any audit client to 50% of the audit fee.\n\nThe engagement partner is under pressure from the managing partner, who says the firm \"cannot afford to lose Sahel\" and wants all three services accepted. Sahel's audit committee has not been told about the proposals.\n\nRequired:\n(a) Evaluate the threats to independence arising from each of the three proposed services and explain whether they can be accepted. (10 marks)\n(b) Analyse the fee dependence position of the firm and the firm's policy requirements. (8 marks)\n(c) Recommend what the firm should do, including communication with the client and with the managing partner. (7 marks)\n\nProfessional skills marks are included in the allocation above for analysis and evaluation, scepticism, commercial acumen, communication and ethical awareness.\nTotal: 25 marks",
+  "guide": [
+   {
+    "p": "Valuation: self-review threat because the audit team would audit the firm's own valuation; the properties of N5,600 million are 31 times materiality (5,600/180) and highly subjective; for a listed (public interest) client this service should not be provided",
+    "m": 3
+   },
+   {
+    "p": "System design and implementation: self-review and management participation threats because the system would be the main source of the accounting records and ICFR which the auditor must test; for a listed client the firm should decline the service",
+    "m": 3
+   },
+   {
+    "p": "Tax: tax return preparation can be accepted with safeguards (client management decides and approves, separate team); but computing the current and deferred tax amounts that go directly into the financial statements creates a self-review threat which is not acceptable for a listed client if material, so the existing arrangement should be restructured",
+    "m": 2
+   },
+   {
+    "p": "Considers the cumulative effect of all the services on the threats and whether safeguards can reduce them to an acceptable level; if not, the services must be declined or the audit appointment reconsidered",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: scepticism and ethical awareness: independence of mind and appearance must be judged by an informed third party, so commercial benefit and client wishes cannot justify accepting prohibited services",
+    "m": 1
+   },
+   {
+    "p": "Calculates fee dependence: 300/1,200 = 25% for the coming year against the 15% policy threshold, and 16% last year (176/1,100): two consecutive years above 15%; even without the new services Sahel would be 190/1,090 = 17.4%",
+    "m": 2
+   },
+   {
+    "p": "Non-audit fees of N150 million equal 100% of the audit fee (150/150), which exceeds the 50% policy cap, so the proposed package breaches policy",
+    "m": 1
+   },
+   {
+    "p": "Fee dependence creates a self-interest threat: the firm may become reluctant to modify opinions or challenge management; safeguards include disclosure to those charged with governance, pre- or post-issuance review by an outside accountant, and reducing reliance on the client",
+    "m": 2
+   },
+   {
+    "p": "Plan to reduce dependence on the client over time by winning other work, and consider resignation if the threat cannot be reduced",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: commercial acumen: weighs the loss of fees against the risk of regulatory action, reputational harm and potential loss of other clients, and argues that protecting audit credibility is commercially sound",
+    "m": 2
+   },
+   {
+    "p": "Discuss with the audit committee before any non-audit service is accepted: nature, fees, threats and safeguards, and obtain approval and written communication of the fee dependence position",
+    "m": 2
+   },
+   {
+    "p": "Document the analysis, consult the firm's ethics partner and the quality reviewer; consider fee disclosure required by law or regulation",
+    "m": 1
+   },
+   {
+    "p": "Recommend: continue tax compliance with safeguards and without preparing the numbers booked in the financial statements, and decline the valuation and system implementation services, suggesting other providers",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication: explains to the finance director and managing partner tactfully but clearly why the firm is declining, linking it to protecting the credibility of Sahel's financial statements for investors",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates often accept the valuation service because safeguards exist, forgetting that a listed client carries stricter prohibitions, and forget to total the fees.",
+  "review": true
+ },
+ {
+  "id": "acca-aaa-w005",
+  "type": "written",
+  "paper": "aaa",
+  "topic": "D",
+  "sect": "B",
+  "title": "Hausa Grain Mills: journal entry analytics",
+  "marks": 25,
+  "q": "Hausa Grain Mills Limited (HGM) is a private company with a ₦31 billion annual turnover. You are the audit senior on the first-year audit by Okafor & Co. Overall materiality is ₦150 million. The audit team has used data analytics to test journal entries (ISA 240 requires journal entry testing as a response to management override).\n\nThe finance director's IT team gave you a spreadsheet export of all journals posted in the year. It contains 48,600 journal lines. The extract shows total debits of ₦31,240 million, while the trial balance total is ₦31,420 million. The IT team says the difference arises from \"timing and a few reversals\".\n\nYour analytics tool applied the following filters:\n- postings at weekends or on public holidays: 1,944 entries (4% of the population);\n- round-sum entries above ₦1 million, entries without a narrative, entries posted by users outside the finance team, and entries posted within five days after period end;\n- the combined filter of these criteria produced 312 high-risk entries (0.64% of the population).\n\nYou selected 40 of the 312 high-risk entries and asked for supporting documents. For 3 of them (7.5%), there was no evidence of authorisation and no supporting document. The finance manager explained that \"these were year-end adjustments agreed verbally with the financial director\".\n\nYour audit manager has suggested concluding that \"the risk of management override is low because 99.4% of entries were not flagged, and the exception rate of 7.5% can be extrapolated to give an estimated 23 unsupported entries\". She has asked for your views before the audit committee meeting.\n\nRequired:\n(a) Explain the issues about the reliability and completeness of the data used and the steps needed under ISA 500 before relying on the analytics results. (10 marks)\n(b) Evaluate the results of the analytics and the follow-up work and the manager's proposed conclusion. (8 marks)\n(c) Discuss the benefits and limitations of data analytics, and the documentation and team issues that arise. (7 marks)\n\nProfessional skills marks are included in the allocation above for analysis and evaluation, scepticism, communication and commercial acumen.\nTotal: 25 marks",
+  "guide": [
+   {
+    "p": "ISA 500: when using information produced by the entity, the auditor must assess its accuracy and completeness and its relevance; analytics evidence is no more reliable than its source data",
+    "m": 2
+   },
+   {
+    "p": "Completeness: the extract's debits of N31,240 million differ from the trial balance of N31,420 million by N180 million, which is 1.2 times materiality of N150 million; the explanation of timing and reversals is unsupported, so the population is not shown to be complete until the difference is reconciled",
+    "m": 2
+   },
+   {
+    "p": "The data came from the client's IT staff in a spreadsheet, which could have been altered or filtered; obtain the data directly from the system or observe the extraction, agree record counts and control totals, and check fields such as dates and user IDs",
+    "m": 2
+   },
+   {
+    "p": "Understand general IT controls over the ERP (access, change management, logs) because the reliability of posting dates and user IDs used in the filters depends on them",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: scepticism: the N180 million difference could indicate removal of entries from the population; investigate it before accepting any explanation and before relying on the 312 flagged entries",
+    "m": 2
+   },
+   {
+    "p": "Weekend postings of 1,944 (4%) would not alone indicate risk for a business with shift working, so the criteria must be judged in the context of the entity",
+    "m": 1
+   },
+   {
+    "p": "The 3 exceptions of 40 (7.5%) were selected from a targeted high-risk subset (40 of 312, 12.8%) so the sample is not representative and 7.5% cannot be extrapolated to estimate 23 errors; extend testing to all 312 entries or a larger set and evaluate the results qualitatively",
+    "m": 2
+   },
+   {
+    "p": "Follow up the exceptions: obtain evidence of authorisation and what the verbal agreement was, enquire of the financial director, trace the entries' effect on the financial statements, evaluate for management override and fraud, assess the control deficiency and report it in writing",
+    "m": 2
+   },
+   {
+    "p": "Unflagged entries: 99.4% not flagged does not mean low risk because the filters may miss unusual entries; supplement with other tests, such as examining entries to unusual account combinations and top-side adjustments",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: analysis and evaluation: concludes that the evidence is not yet sufficient and appropriate to support the manager's conclusion, and documents the rationale for the criteria used",
+    "m": 2
+   },
+   {
+    "p": "Benefits: full population coverage, better targeting of risk, efficiency and consistency; limitations: cost and set-up, data quality dependence, false positives, results need judgement and do not replace understanding of the business",
+    "m": 2
+   },
+   {
+    "p": "Documentation: record data source, extraction method, completeness checks, filter parameters and rationale, results, follow-up and conclusions so that another reviewer can re-perform the work",
+    "m": 2
+   },
+   {
+    "p": "Team issues: suitable skills or a data specialist, training and supervision of staff who run the tool, and review of the work by the manager and partner",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication: reports the findings to the finance director and the audit committee clearly and constructively, explaining that more work is needed",
+    "m": 1
+   }
+  ],
+  "review": true
+ },
+ {
+  "id": "acca-aaa-w006",
+  "type": "written",
+  "paper": "aaa",
+  "topic": "F",
+  "sect": "B",
+  "title": "Eko Renewable Energy: sustainability data assurance",
+  "marks": 25,
+  "q": "Eko Renewable Energy Plc, a listed company, has asked your firm, Balogun & Associates, to provide limited assurance on parts of its first sustainability report. The report includes the following:\n- Greenhouse gas emissions of 115,000 tonnes of CO2 equivalent (tCO2e): Scope 1 (diesel used in generators) 84,000 tCO2e and Scope 2 (purchased electricity) 31,000 tCO2e.\n- A statement that \"emissions are down 20% since the base year\", where the base year emissions were 138,000 tCO2e.\n- Narrative statements on community investment and employee wellbeing.\n\nManagement's workings. Scope 1: 31.2 million litres of diesel x an emission factor of 2.68 kg CO2e per litre, which management says it takes from a published source of factors. Scope 2: 62,000 MWh of electricity x a factor of 0.5 tCO2e per MWh. The workings come from a spreadsheet maintained by the sustainability officer, who is not a member of the finance team. The report states that it covers \"all operations\", but your enquiries show that a plant at Kogi, acquired during the year, consumed 2.4 million litres of diesel and is not included in the figures. The base year has not been restated for acquisitions.\n\nThe board wants a \"clean\" conclusion quickly because the report will be used in a bond issue. The sustainability director says the narrative statements need not be examined as \"they are only stories\". Your firm has audited Eko's financial statements for several years. The engagement partner has asked you to prepare for the planning meeting. Assume that, in your firm's judgment, quantitative materiality for the emissions data is 5% of the reported total.\n\nRequired:\n(a) Explain the preconditions for accepting the engagement and the matters to agree with the client, including the level of assurance and the scope. (8 marks)\n(b) Evaluate the emissions data, including recalculations, and set out the procedures you would perform. (10 marks)\n(c) Explain the effect on the assurance report, and the wider risks to the firm and the client. (7 marks)\n\nProfessional skills marks are included in the allocation above for analysis and evaluation, scepticism, commercial acumen, communication and ethical awareness.\nTotal: 25 marks",
+  "guide": [
+   {
+    "p": "Preconditions: suitable and available criteria for measuring emissions, a responsible party who accepts responsibility, evidence expected to be available, and a practitioner with the competence to perform the work; the framework is the general assurance standard (ISAE 3000 Revised), with ISAE 3410 for greenhouse gas statements",
+    "m": 2
+   },
+   {
+    "p": "Level of assurance: limited assurance involves less extensive evidence and a negative form conclusion, while reasonable assurance is more extensive and gives a positive conclusion; the client's expectation that the report will support a bond issue needs discussion",
+    "m": 2
+   },
+   {
+    "p": "Scope: define the subject matter, such as Scope 1 and 2 emissions and the base year; decide how the narrative statements are treated (assured, or other information, which must be read and clearly labelled); agree the boundary in writing in the engagement letter",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: commercial and ethical awareness: assess management integrity and the reason for the engagement, the firm's independence given its other work for Eko, and the need for specialist skills in emissions measurement",
+    "m": 2
+   },
+   {
+    "p": "Materiality: 5% of 115,000 = 5,750 tCO2e, together with qualitative considerations",
+    "m": 1
+   },
+   {
+    "p": "Scope 1 recalculation: 31.2 million litres x 2.68 kg = 83,616 tCO2e against 84,000 reported, a difference of 384 tCO2e (0.3%), which is not material; test litres to purchase invoices and fuel records and challenge the source and suitability of the emission factor",
+    "m": 2
+   },
+   {
+    "p": "Scope 2: 62,000 MWh x 0.5 = 31,000 tCO2e agrees with the report; agree consumption to utility bills and check the factor source and year",
+    "m": 1
+   },
+   {
+    "p": "Boundary: the Kogi plant's 2.4 million litres x 2.68 = 6,432 tCO2e (5.6% of 115,000) exceeds materiality of 5,750, so omission is material; including it gives 121,432 tCO2e and the reduction from the base year falls to 12.0%",
+    "m": 2
+   },
+   {
+    "p": "The 20% claim is not supported: the reduction as reported is 23,000/138,000 = 16.7% (a 20% reduction would require 110,400 tCO2e) and base year consistency (restatement for acquisitions) has not been addressed",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: scepticism and evaluation: considers the combined effect of the omission and the unsupported claim on the conclusion, the choice of base year, and whether the spreadsheet and the sustainability officer have adequate controls",
+    "m": 2
+   },
+   {
+    "p": "Reporting: the limited assurance report states the criteria, subject matter, level of assurance and responsibilities, and gives a conclusion in negative form",
+    "m": 2
+   },
+   {
+    "p": "Modification: the omission of Kogi and the unsupported 20% claim are material; seek correction by management, otherwise give a qualified or adverse conclusion; the narrative statements, if not assured, must be read as other information and any inconsistency raised",
+    "m": 2
+   },
+   {
+    "p": "Wider risks: greenwashing and reputational risk for both parties, legal risk if investors rely on misleading claims in a bond document, so unassured sections must be clearly separated and the firm's name must not be used in unassured claims",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication: reports findings to the board and audit committee in plain language and explains why a speedy clean conclusion is not available",
+    "m": 1
+   }
+  ],
+  "review": true
+ }
+]

@@ -1,0 +1,859 @@
+[
+ {
+  "id": "anan-cl-m001",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "A",
+  "q": "Mr Bello, a sole trader in Kano, sold his business to Bello Provisions Ltd, a company he formed, in exchange for shares and a secured debenture. Two years later the company failed owing ₦30 million to unsecured trade creditors, who now claim directly from Mr Bello. There is no evidence of fraud or sham. On the principle in Salomon v A Salomon and Co Ltd, the likely outcome is that:",
+  "o": [
+   "Mr Bello is personally liable because he owned almost all the shares",
+   "Mr Bello is personally liable because he was also a secured creditor",
+   "The creditors cannot recover from Mr Bello personally, because the company is a separate legal person and its debts are its own",
+   "The creditors may recover only if Mr Bello was also the managing director"
+  ],
+  "a": 2,
+  "e": "Once incorporated, a company is a legal person distinct from its members. Controlling the company, or being a secured creditor of it, does not make a member liable for its debts. The veil is lifted only in exceptional cases such as fraud or sham.",
+  "trap": "Control and ownership of almost all shares are not enough to lift the veil.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m002",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "A",
+  "q": "Mrs Eze sold her catering business and covenanted not to compete in Enugu for five years. Two months later she formed Eze Delights Ltd, of which she is the only shareholder and director, and the company opened a rival catering business in Enugu. The buyer seeks an injunction. Which statement is most accurate?",
+  "o": [
+   "The company is a separate person, so the covenant cannot affect it in any circumstances",
+   "The court may treat the company as a device to evade her existing obligation and restrain both her and the company",
+   "Only a winding-up petition can be used against the company",
+   "The buyer must wait until the company makes a loss"
+  ],
+  "a": 1,
+  "e": "Courts will disregard separate personality where a company is formed as a façade to evade an existing legal obligation. An injunction may be granted against both the individual and the company.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m003",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "A",
+  "q": "On 1 March, Mr Danladi, as promoter of 'Arewa Cold Chain Ltd', signs a lease of a warehouse 'on behalf of the company'. The company is incorporated on 15 March and occupies the warehouse. On the general rule, which statement is correct?",
+  "o": [
+   "The company is automatically bound because it later uses the warehouse",
+   "Neither the company nor Mr Danladi is bound, because the contract is void",
+   "Mr Danladi is liable only if the company becomes insolvent",
+   "A company cannot be bound at common law by a contract made before it existed, and the promoter is likely to be personally liable unless the contract provides otherwise"
+  ],
+  "a": 3,
+  "e": "A company cannot ratify a contract made before incorporation, since it did not then exist. A person who purports to contract for it is normally personally liable, unless the contract excludes this. The company may later enter a fresh contract or novation.",
+  "trap": "Later use of the premises does not automatically make the company a party.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m004",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "A",
+  "q": "Under the traditional ultra vires doctrine (as in Ashbury Railway Carriage and Iron Co v Riche), a company whose objects clause limits it to manufacturing paint enters a contract to build a hotel. The contract is:",
+  "o": [
+   "Valid, because directors can bind the company in all matters",
+   "Valid until a member objects",
+   "Void, and incapable of ratification even by all the members",
+   "Voidable at the option of the other party only"
+  ],
+  "a": 2,
+  "e": "Under the traditional rule an act beyond the objects clause is void and cannot be validated even by unanimous ratification. Statutory reforms, including CAMA 2020, have reduced the practical effect and protect persons dealing in good faith; a tutor should check the current position.",
+  "trap": "Learn the traditional rule and the effect of modern statutory reform separately.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m005",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "A",
+  "q": "The articles of Sahel Foods Ltd state that Mr Yusuf shall be the company's solicitor for life. The company later appoints a different firm and Mr Yusuf sues, relying on the articles. The likely result is that:",
+  "o": [
+   "He cannot enforce this as a term of the articles, because articles give rights to members in their capacity as members and not to outsiders in another capacity",
+   "He succeeds because articles bind the company to everyone named in them",
+   "He succeeds if the company has more than 50 members",
+   "He succeeds because articles are a public document"
+  ],
+  "a": 0,
+  "e": "The constitution operates as a contract between the company and its members (and members among themselves) in their capacity as members. An outsider named in the articles in a non-member capacity cannot enforce it; a separate contract is needed.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m006",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "B",
+  "q": "Mrs Ibrahim, a director of Lekki Foods Plc, learns at a board meeting that land the company wants has become available. She buys it through a relative's company and sells it at a ₦40 million profit. The company did not consent and could not in fact have afforded the land. Which statement is correct?",
+  "o": [
+   "She keeps the profit because the company never bought the land",
+   "She is liable only if the company suffered a loss",
+   "She is liable only if the articles expressly forbid it",
+   "She must account to the company for the profit, because she gained from her position and a company opportunity"
+  ],
+  "a": 3,
+  "e": "A director must not make a profit from the position or from an opportunity that arose through it without informed consent. The liability is strict, and it is no defence that the company could not have taken the opportunity or suffered no loss.",
+  "trap": "Loss to the company is not a requirement for the duty to account.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m007",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "B",
+  "q": "Which statement best reflects the modern standard of care and skill expected of a company director?",
+  "o": [
+   "That of a reasonably diligent person with the knowledge and experience reasonably expected of someone in the role, raised where the director has greater actual skill",
+   "Honesty alone is enough; competence is irrelevant",
+   "A director must guarantee the company's profits",
+   "Non-executive directors owe no duty of care"
+  ],
+  "a": 0,
+  "e": "The modern test combines an objective minimum standard with the director's own actual knowledge and experience. A qualified accountant is therefore expected to apply that skill to financial matters.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m008",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "B",
+  "q": "Chief Okafor owns premises that Okafor Trading Plc leases at a rent approved by the board, who were not told of his interest. The rent is later found to be above market. In general terms:",
+  "o": [
+   "The lease is valid because the board approved it",
+   "The lease is void against everyone including innocent third parties",
+   "The lease may be set aside at the company's option and Chief Okafor may have to account for any profit, because he failed to disclose his interest",
+   "Chief Okafor is liable only if the rent exceeds twice the market rate"
+  ],
+  "a": 2,
+  "e": "A director must disclose any interest in a contract with the company. Non-disclosure makes the contract voidable at the company's option and the director may have to account for profits.",
+  "trap": "Board approval given without knowledge of the interest does not cure the breach.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m009",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "B",
+  "q": "Assume that company law allows removal of a director by ordinary resolution notwithstanding the articles. Mr Garba has a five-year service contract as technical director of Garba and Sons Plc and is removed after two years by ordinary resolution. Which is correct?",
+  "o": [
+   "The removal is invalid because he has a service contract",
+   "The removal is effective as a matter of company law, but he may still claim damages for breach of the service contract",
+   "The removal is effective and he has no remedy of any kind",
+   "He must be re-elected within 28 days"
+  ],
+  "a": 1,
+  "e": "The statutory power to remove a director is separate from contractual rights. Removal is valid, but the company may be liable in damages if it breaches his service contract.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m010",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "B",
+  "q": "Directors controlling 70% of the votes cause Alpha Plc to sell a company asset to one of their own companies at an undervalue. The board refuses to sue. A 10% member wishes to act. Under the exceptions to the rule in Foss v Harbottle, in general terms:",
+  "o": [
+   "He cannot act, because only the board decides on litigation",
+   "He may sue in his own name and keep any damages",
+   "He may only petition for winding up",
+   "He may seek the court's permission to bring a derivative claim on behalf of the company, and any recovery belongs to the company"
+  ],
+  "a": 3,
+  "e": "The proper claimant is normally the company. An exception applies where wrongdoers control the company, so a member may bring a derivative claim, usually with the court's permission. Any recovery goes to the company.",
+  "trap": "In a derivative action the damages belong to the company, not the member.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m011",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "C",
+  "q": "Frontier Plc has share capital ₦50m, share premium ₦10m, revaluation reserve (unrealised gain on land) ₦8m, retained earnings brought forward ₦14m and a loss for the current year of ₦5m. Assume dividends may be paid only out of accumulated realised profits after realised losses. What is the maximum lawful dividend?",
+  "o": [
+   "₦17 million",
+   "₦9 million",
+   "₦22 million",
+   "₦14 million"
+  ],
+  "a": 1,
+  "e": "Distributable profit = 14 - 5 = ₦9 million. Share capital, share premium and the unrealised revaluation gain are not available. A dividend paid out of capital is unlawful and directors who authorise it may be personally liable.",
+  "trap": "Remember to deduct the current-year loss and exclude unrealised gains.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m012",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "C",
+  "q": "A bank lends ₦80m to Port Harcourt Packaging Ltd, secured on all present and future raw materials, finished goods and receivables, which the company may use, sell and replace in the ordinary course of business until the bank intervenes. The charge is most likely:",
+  "o": [
+   "A fixed charge, because it describes specific assets",
+   "A floating charge, because it covers a changing class of assets that the company may deal with in the ordinary course until crystallisation",
+   "Invalid, because charges over stock are not allowed",
+   "A mortgage by deposit of title documents"
+  ],
+  "a": 1,
+  "e": "A floating charge is over a class of present and future assets that changes in the ordinary course of business. The company is free to deal with them until crystallisation. A fixed charge attaches to identified assets and restricts disposal.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m013",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "C",
+  "q": "Bank X lends ₦20m to Alpha Ltd secured by a debenture charging its plant. The bank does not register the charge with the Corporate Affairs Commission within the time allowed. Alpha Ltd is later wound up. In general terms:",
+  "o": [
+   "The charge remains fully valid because the company agreed to it",
+   "The debt is cancelled",
+   "The charge is void against the liquidator and creditors, but the debt remains owing and Bank X ranks as an unsecured creditor",
+   "The charge is valid against the liquidator but void against the company"
+  ],
+  "a": 2,
+  "e": "Failure to register makes the charge void against the liquidator and creditors. The loan itself remains payable, so the lender becomes an unsecured creditor.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m014",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "C",
+  "q": "In a winding up, plant (subject to a fixed charge) is sold for ₦30m and Bank M is owed ₦25m under that charge. Stock realises ₦10m and is subject to a floating charge for ₦12m. Preferential debts are ₦2m and unsecured creditors are owed ₦8m. Assume preferential debts rank ahead of the floating charge but behind the fixed charge, any fixed-charge surplus joins the general assets, and ignore costs. How much do unsecured creditors receive?",
+  "o": [
+   "₦5 million",
+   "₦3 million",
+   "Nil",
+   "₦1 million"
+  ],
+  "a": 3,
+  "e": "Fixed charge: Bank M gets 25, leaving a 5 surplus. Floating pool = 10 + 5 = 15; preferential 2 leaves 13; floating charge holder takes 12, leaving ₦1 million for unsecured creditors.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m015",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "C",
+  "q": "A company issues 2,000,000 ordinary shares of 50 kobo each at ₦1.20 per share, fully paid. Which accounting is correct?",
+  "o": [
+   "Share capital ₦1,000,000; share premium ₦1,400,000",
+   "Share capital ₦2,400,000; share premium nil",
+   "Share capital ₦1,400,000; share premium ₦1,000,000",
+   "Share capital ₦1,000,000; share premium ₦2,400,000"
+  ],
+  "a": 0,
+  "e": "Share capital is the nominal value: 2,000,000 x 0.50 = ₦1,000,000. The excess of 70 kobo per share is share premium: ₦1,400,000. Total received is ₦2,400,000. Shares may not be issued below nominal value.",
+  "trap": "Share premium is the excess over nominal value, not over some other price.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m016",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "D",
+  "q": "Assume an ordinary resolution needs a simple majority of votes cast, a special resolution needs at least 75% of votes cast, and abstentions are not votes cast. At a meeting, 7,000,000 shares are represented; 1,000,000 abstain, 4,560,000 vote in favour and 1,440,000 vote against. Which statement is correct?",
+  "o": [
+   "Both the ordinary and the special resolution pass, as 76% of votes cast are in favour",
+   "The ordinary resolution passes but the special resolution fails, as only 65.1% of shares represented voted in favour",
+   "Neither resolution passes",
+   "The special resolution passes but an ordinary resolution fails"
+  ],
+  "a": 0,
+  "e": "Votes cast = 4,560,000 + 1,440,000 = 6,000,000. In favour = 76%, which exceeds 75%, so both pass. Abstentions are excluded from votes cast.",
+  "trap": "Dividing by the 7,000,000 shares represented gives 65.1% and the wrong answer.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m017",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "D",
+  "q": "Assume an extraordinary general meeting needs 21 days' notice and that short notice is valid only if all members entitled to attend agree. Omega Plc gives 10 days' notice to all members. Members with 60% of the votes attend and pass an ordinary resolution to remove a director. The other 40% neither attend nor agree to short notice. Which is correct?",
+  "o": [
+   "The resolution is valid because 60% is a majority",
+   "The resolution is valid if the directors later ratify it",
+   "The meeting was not properly convened, so the resolution is open to challenge",
+   "The resolution is valid because notice of any length suffices if a majority attends"
+  ],
+  "a": 2,
+  "e": "Proper notice is a condition of a valid meeting. On the stated assumption short notice needs the agreement of all members, which was not obtained, so the resolution can be challenged.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m018",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "D",
+  "q": "Mr Ibe and Mr Danjuma set up a company as equal partners on the understanding that both would manage it. Using his 51% shareholding, Mr Ibe removes Mr Danjuma as director, stops his fees, pays no dividends and pays himself a large salary. In general terms, Mr Danjuma:",
+  "o": [
+   "May petition as a member whose interests are unfairly prejudiced, or for a just and equitable winding up, and the court may order a buy-out of his shares",
+   "Has no remedy because the majority always prevails",
+   "May sue only for unpaid fees as a creditor",
+   "Must wait for the next annual general meeting"
+  ],
+  "a": 0,
+  "e": "In a quasi-partnership the court may look beyond the legal rights in the articles to the understanding between the members. Exclusion from management can be unfair prejudice or a ground for just and equitable winding up. A buy-out is a common remedy.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m019",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "D",
+  "q": "Zenith Agro Plc has ordinary shares and 8% preference shares with a right to a fixed dividend ahead of ordinary dividends. The ordinary shareholders, by special resolution, vote to cut the preference dividend to 4%. Which is correct?",
+  "o": [
+   "The change is valid because the ordinary shareholders hold the majority",
+   "The change is valid if the directors approve it",
+   "The change is valid because dividend rights are not class rights",
+   "The change is not effective unless the procedure for varying class rights is followed, including the preference class's consent by the required majority"
+  ],
+  "a": 3,
+  "e": "Class rights can be varied only by the method in the constitution or the statute, which generally needs the separate consent of the affected class. A resolution of the general body alone is insufficient.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m020",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "D",
+  "q": "Chief Sani holds 6,000 of 10,000 shares. At a general meeting five minority members, each with 800 shares, attend with him. On a show of hands his resolution is lost 5 to 1. Assume the right to demand a poll is available and votes on a poll are one per share. What should he do?",
+  "o": [
+   "Accept the result as final",
+   "Ask the chairman to count each minority member as half a vote",
+   "Demand a poll, on which his 6,000 votes exceed the 4,000 votes against",
+   "Call a new meeting immediately"
+  ],
+  "a": 2,
+  "e": "On a show of hands each member has one vote regardless of shareholding. On a poll, votes follow shares, so his 60% carries an ordinary resolution.",
+  "trap": "Show of hands counts members; a poll counts shares.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m021",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "E",
+  "q": "The directors of Delta Packaging Ltd, which has assets of ₦100m and debts of ₦30m, propose to wind it up voluntarily and distribute the surplus to members. What distinguishes a members' voluntary winding up from a creditors' voluntary winding up?",
+  "o": [
+   "The directors make a declaration that the company will be able to pay its debts in full within a stated period; without it the winding up is a creditors' voluntary winding up",
+   "The members must hold at least 75% of the shares",
+   "A court order is always needed",
+   "The creditors must all consent"
+  ],
+  "a": 0,
+  "e": "A members' voluntary winding up is available only if the directors (or a majority of them) make a declaration of solvency. If they cannot, the winding up is a creditors' voluntary winding up.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m022",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "E",
+  "q": "Eight weeks before being wound up, insolvent Gamma Ltd repaid in full a ₦5 million loan from its managing director, Mr Okoh, while other unsecured creditors received nothing. Assume the payment falls within the statutory period for challenge. The liquidator is likely to argue that:",
+  "o": [
+   "Repayment of any debt is void",
+   "A director cannot be a creditor",
+   "The payment was protected because the loan was genuine",
+   "The payment was an unfair preference to a connected person, which the court may set aside"
+  ],
+  "a": 3,
+  "e": "A payment that puts a creditor, especially a connected person, in a better position than in an insolvent liquidation, and is made with a desire to prefer, may be set aside as an unfair preference.",
+  "trap": "A genuine debt does not prevent a payment from being a preference.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m023",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "E",
+  "q": "Assume a company voluntary arrangement is approved if at least 75% by value of the unsecured creditors voting vote in favour. Creditors A (₦30m) and B (₦18m) vote for; C (₦12m) and D (₦8m) vote against. Which is correct?",
+  "o": [
+   "It is approved, because 70.6% exceeds a simple majority",
+   "It is approved, because half the creditors by number voted in favour",
+   "It is not approved because secured creditors did not vote",
+   "It is not approved, because 70.6% by value is below 75%"
+  ],
+  "a": 3,
+  "e": "For = 48; against = 20; total 68. 48/68 = 70.6%, below the assumed 75% threshold. The voting threshold is by value, not by number. Also, such an arrangement cannot bind secured creditors without their consent.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m024",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "E",
+  "q": "Assume a scheme of arrangement needs a majority in number representing at least 75% in value of each class of creditors present and voting, followed by court sanction. In one class, 20 creditors vote: 11 in favour holding ₦72m and 9 against holding ₦18m. Which is correct?",
+  "o": [
+   "It fails because 9 creditors voted against",
+   "It binds only the creditors who voted in favour",
+   "The class has approved it, and once the court sanctions it, it binds the whole class including those against",
+   "It fails because it needs unanimity"
+  ],
+  "a": 2,
+  "e": "11 of 20 is a majority in number, and 72/90 = 80% in value. The class has approved; court sanction then makes the scheme binding on all in the class.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m025",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "F",
+  "q": "A company plans to raise ₦10bn from the public by a prospectus and to list on the Nigerian Exchange. Which body is the principal regulator of the capital market that approves public offers of securities in Nigeria?",
+  "o": [
+   "Securities and Exchange Commission",
+   "Federal Competition and Consumer Protection Commission",
+   "Central Bank of Nigeria",
+   "Corporate Affairs Commission in place of the Exchange"
+  ],
+  "a": 0,
+  "e": "The Securities and Exchange Commission regulates the capital market and public offers. The Corporate Affairs Commission maintains the register of companies, and the Exchange sets listing rules.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m026",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "F",
+  "q": "Assume a person who, alone or with persons acting in concert, takes total holdings above 30% of the voting rights of a public company must offer to buy the remaining shares. Mr Adeyemi holds 18%. His wife's company, acting in concert, holds 9%. He now buys 4% on the Exchange. Which is correct?",
+  "o": [
+   "No offer is needed because he personally holds only 22%",
+   "A mandatory offer is required: concert holdings are aggregated, so 18% + 9% + 4% = 31% exceeds 30%",
+   "An offer is needed only if the holding exceeds 50%",
+   "An offer is needed only if the board agrees"
+  ],
+  "a": 1,
+  "e": "Holdings of persons acting in concert are aggregated. The combined 31% crosses the assumed 30% threshold, so an offer to all other shareholders is required.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m027",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "F",
+  "q": "Two large Nigerian cement producers wish to merge, and the transaction exceeds the thresholds for a large merger (assume). Which statement is correct?",
+  "o": [
+   "The parties must notify the Federal Competition and Consumer Protection Commission and generally cannot implement before approval; it considers whether the merger would substantially lessen competition",
+   "The parties may complete first and notify later",
+   "Only the Corporate Affairs Commission must approve",
+   "Only the Securities and Exchange Commission must approve"
+  ],
+  "a": 0,
+  "e": "Large mergers must be notified to the competition authority and approved before implementation. It assesses effects on competition and may consider public interest. Other regulators may also be involved.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m028",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "F",
+  "q": "Mr Ibrahim, finance director of a listed company, learns that results due next week will show a sharp profit fall that is not yet public. He sells his shares today. In general terms:",
+  "o": [
+   "He is entitled to sell shares he owns",
+   "He is liable only if he tips off someone else",
+   "He may have committed insider dealing by trading on unpublished price-sensitive information, exposing him to regulatory sanctions and liability",
+   "He breaches the rules only if he holds more than 5%"
+  ],
+  "a": 2,
+  "e": "Dealing on unpublished price-sensitive information is insider dealing. The securities regulator can investigate and sanction, and civil or criminal liability may follow.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-m029",
+  "type": "mcq",
+  "paper": "cl",
+  "topic": "F",
+  "q": "A prospectus issued by Sunrise Plc contains a materially false statement. An investor who subscribed in reliance on it suffers a loss. In general terms, who may be liable?",
+  "o": [
+   "The company and persons responsible for the prospectus, such as directors and promoters, may be liable to compensate subscribers, subject to defences such as reasonable belief",
+   "Nobody, because investors accept all risk",
+   "Only the auditors",
+   "Only the Exchange"
+  ],
+  "a": 0,
+  "e": "Persons responsible for a prospectus can face civil (and sometimes criminal) liability for untrue statements. Defences include having a reasonable belief in the truth of the statement.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-w001",
+  "type": "written",
+  "paper": "cl",
+  "topic": "A",
+  "title": "Chukwu Haulage: pre-incorporation, ultra vires and the veil",
+  "marks": 20,
+  "q": "Mr Emeka Chukwu planned a haulage business. On 3 April he signed a lease of a warehouse in Onitsha 'for Chukwu Haulage Ltd, a company to be formed'. The company was incorporated on 20 April with objects limited to 'road haulage and related logistics', and Mr Chukwu is its sole director and 95% shareholder. It occupied the warehouse and paid rent for three months before stopping. The landlord now sues.\n\nIn June the company contracted to run catering for a hotel and received a ₦6 million deposit. Later Bright Tyres Ltd obtained a judgment for ₦25 million against the company. Mr Chukwu then transferred all the company's vehicles to Chukwu Logistics Ltd, his own company, for a nominal price. The old company has no assets.\n\nRequired:\n(a) Advise the landlord who may be liable on the lease. (6 marks)\n(b) Discuss the legal position of the catering contract under the traditional ultra vires rule, and the effect of statutory reform under CAMA 2020 in general terms. (5 marks)\n(c) Advise Bright Tyres on whether the corporate veil can be lifted and what other remedies exist. (8 marks)\n(d) State your overall conclusions. (1 mark)",
+  "guide": [
+   {
+    "p": "A company is a separate legal person from its members, with its own rights and liabilities",
+    "m": 1
+   },
+   {
+    "p": "A company cannot be a party to, or ratify, a contract made before it existed",
+    "m": 2
+   },
+   {
+    "p": "Mr Chukwu, who purported to contract for a non-existent company, is likely to be personally liable unless the contract excludes this",
+    "m": 2
+   },
+   {
+    "p": "Later occupation and rent payment may support a new contract or novation with the company; this is not automatic and turns on the facts; the landlord should sue both in the alternative",
+    "m": 1
+   },
+   {
+    "p": "Traditional ultra vires rule: acts outside the objects clause are void and cannot be ratified by members",
+    "m": 2
+   },
+   {
+    "p": "Catering is outside the haulage objects, so the contract would be void under the traditional rule and the deposit may be recoverable by restitution",
+    "m": 2
+   },
+   {
+    "p": "Statutory reform under CAMA 2020 generally protects persons dealing in good faith and allows objects to be altered; directors may still be liable for exceeding authority",
+    "m": 1
+   },
+   {
+    "p": "Courts lift the veil only in exceptional cases such as fraud, sham or evasion of existing obligations, and are reluctant to do so",
+    "m": 2
+   },
+   {
+    "p": "The transfer of vehicles to a new company to defeat an existing judgment is a classic use of the company as a device, so the court may disregard its separateness",
+    "m": 2
+   },
+   {
+    "p": "Alternative remedies: setting aside a transaction at an undervalue or a fraudulent disposal, and winding up the old company so that a liquidator can investigate",
+    "m": 2
+   },
+   {
+    "p": "Possible personal liability of Mr Chukwu for fraudulent trading or breach of duties to creditors",
+    "m": 1
+   },
+   {
+    "p": "Restorative remedies: return of assets, personal liability, injunction",
+    "m": 1
+   },
+   {
+    "p": "Clear conclusions for the landlord, the hotel and Bright Tyres",
+    "m": 1
+   }
+  ],
+  "trap": "Distinguish the contract made before incorporation from the later conduct of the company.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-w002",
+  "type": "written",
+  "paper": "cl",
+  "topic": "B",
+  "title": "Lekki Pharma: directors' duties and minority remedies",
+  "marks": 20,
+  "q": "Dr Funke Alabi is managing director of Lekki Pharma Plc. She used the company's confidential supplier information to negotiate a major supply contract and, through her private company Alabi Med Supplies Ltd, earned a ₦60 million commission; the board was not told. She also approved a ₦500 million investment in an unlisted start-up owned by a friend, without due diligence, board papers or valuation, against the finance director's advice. The investment was lost. Mr Tunde Bakare, the finance director, voted for it without reading the papers, saying he trusted the managing director.\n\nThe board, controlled by Dr Alabi's allies, refuses to take action. Minority shareholders holding 8% ask for advice.\n\nRequired:\n(a) Identify the duties Dr Alabi and Mr Bakare may have breached. (8 marks)\n(b) Outline the remedies available to the company. (2 marks)\n(c) Advise the minority on how they may take action, and on whether a general meeting could ratify the conduct. (8 marks)\n(d) Give practical advice on next steps. (2 marks)",
+  "guide": [
+   {
+    "p": "Directors owe fiduciary duties to act in good faith in the company's interests and not to make secret profits",
+    "m": 2
+   },
+   {
+    "p": "Using her position and the company's confidential information to make a ₦60 million commission through her own company is a conflict of interest; she must account for the profit whether or not the company lost",
+    "m": 2
+   },
+   {
+    "p": "Duty to disclose interests to the board; non-disclosure makes the contract voidable",
+    "m": 1
+   },
+   {
+    "p": "Duty to act for proper purposes and exercise independent judgement; the ₦500 million investment in a friend's company points to improper motive",
+    "m": 1
+   },
+   {
+    "p": "Duty of care, skill and diligence: no due diligence; objective standard raised by her actual skill and role as managing director",
+    "m": 2
+   },
+   {
+    "p": "Mr Bakare, a finance director with expertise, is held to a higher standard and cannot rely blindly on the managing director; delegation needs reasonable supervision",
+    "m": 2
+   },
+   {
+    "p": "Remedies: account of profits, compensation, rescission, injunction, removal from office and possible disqualification",
+    "m": 2
+   },
+   {
+    "p": "The company is the proper claimant (Foss v Harbottle), so the decision to sue is normally for the board or the majority",
+    "m": 1
+   },
+   {
+    "p": "Exception where wrongdoers control the company: a member may bring a derivative claim, normally with court permission, and any recovery goes to the company",
+    "m": 2
+   },
+   {
+    "p": "The court will consider whether the claim is brought in good faith and the board's refusal; unfair prejudice may be an alternative",
+    "m": 1
+   },
+   {
+    "p": "Ratification by the general meeting cannot validate fraud on the minority where wrongdoers use their votes to protect themselves; some breaches can be ratified by independent members",
+    "m": 2
+   },
+   {
+    "p": "Practical steps: gather evidence, write to the board, seek permission to sue, and complain to the Securities and Exchange Commission for a listed company",
+    "m": 2
+   }
+  ],
+  "trap": "Do not forget that damages in a derivative claim are paid to the company.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-w003",
+  "type": "written",
+  "paper": "cl",
+  "topic": "C",
+  "title": "Port Harcourt Marine: charges, dividends and share issues",
+  "marks": 20,
+  "q": "Port Harcourt Marine Services Ltd is being wound up. Bank A is owed ₦50m under a registered debenture giving a fixed charge over plant and a floating charge over stock and receivables. Bank B lent ₦12m secured by a later charge over the stock and receivables, which it never registered with the Corporate Affairs Commission. Plant sold for ₦40m and stock and receivables realised ₦25m. Preferential creditors are owed ₦3m and unsecured trade creditors ₦30m. Assume preferential debts rank ahead of the floating charge, and ignore liquidation costs.\n\nLast year the directors paid a ₦15m dividend when accumulated realised profits were ₦4m and the rest of the distributable sum came from an ₦11m unrealised revaluation surplus. Assume dividends may be paid only out of realised profits. The company also issued 1,000,000 shares of ₦1 each at 90 kobo each.\n\nRequired:\n(a) Explain the difference between fixed and floating charges and the effect of non-registration. (5 marks)\n(b) Show how the proceeds are distributed. (7 marks)\n(c) Advise on the dividend. (4 marks)\n(d) Advise on the share issue. (2 marks)\n(e) Conclude. (2 marks)",
+  "guide": [
+   {
+    "p": "Fixed charge attaches to identified assets and restricts dealing; floating charge is over a changing class of assets which the company may deal with until crystallisation",
+    "m": 2
+   },
+   {
+    "p": "Plant is subject to a fixed charge; stock and receivables to a floating charge",
+    "m": 1
+   },
+   {
+    "p": "Failure to register Bank B's charge makes it void against the liquidator and creditors; the debt remains and Bank B ranks as unsecured",
+    "m": 2
+   },
+   {
+    "p": "Bank A takes the ₦40m from the plant, leaving ₦10m owed",
+    "m": 1
+   },
+   {
+    "p": "The floating pool is ₦25m; preferential creditors take ₦3m first, leaving ₦22m",
+    "m": 2
+   },
+   {
+    "p": "Bank A is paid its remaining ₦10m from the floating pool, leaving ₦12m",
+    "m": 1
+   },
+   {
+    "p": "Unsecured claims are ₦42m (₦30m trade plus ₦12m Bank B); ₦12m gives about 28.57 kobo per naira; Bank B receives about ₦3.43m instead of ₦12m",
+    "m": 2
+   },
+   {
+    "p": "Capital maintenance: dividends may be paid only out of distributable profits",
+    "m": 1
+   },
+   {
+    "p": "Realised profit was ₦4m, so ₦11m of the ₦15m dividend was unlawful since the revaluation surplus is unrealised",
+    "m": 2
+   },
+   {
+    "p": "Directors who authorised it may be personally liable to restore it, and members who knew may have to repay",
+    "m": 2
+   },
+   {
+    "p": "Shares may not be issued at a discount to nominal value",
+    "m": 1
+   },
+   {
+    "p": "The allottees owe the shortfall of 10 kobo per share, ₦100,000, and the directors may be exposed",
+    "m": 1
+   },
+   {
+    "p": "Overall conclusion on the priority and the lessons on capital maintenance",
+    "m": 2
+   }
+  ],
+  "trap": "Apply the preferential debts before the floating charge but after the fixed charge.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-w004",
+  "type": "written",
+  "paper": "cl",
+  "topic": "D",
+  "title": "Kaduna Agro: notice, voting and minority protection",
+  "marks": 20,
+  "q": "Kaduna Agro Ltd has three members: Mr Sani (60%), Mrs Hadiza Lawal (25%) and Mr Obi (15%). Sani and Hadiza founded the business on the understanding that both would take part in its management, and Hadiza is a director. Sani convenes an extraordinary general meeting on 7 days' notice to (1) remove Hadiza as a director by ordinary resolution, and (2) alter the articles by special resolution so that the majority may buy out any minority member at book value; Hadiza's shares have a book value of ₦2 million and a market value of ₦30 million.\n\nAssume that 21 days' notice is required, that short notice is valid only if all members agree, that a special resolution needs at least 75% of votes cast, and that Mr Obi supports Sani. Hadiza attends, objects to the notice and votes against both resolutions.\n\nRequired:\n(a) Advise on the validity of the notice and the removal of Hadiza. (4 marks)\n(b) Calculate whether the special resolution passes, and what would happen if Obi abstained. (3 marks)\n(c) Advise on the limits on altering the articles and whether the proposed alteration is open to challenge. (5 marks)\n(d) Advise Hadiza on remedies available to her. (6 marks)\n(e) Explain how a poll and proxies could affect the outcome. (2 marks)",
+  "guide": [
+   {
+    "p": "Notice of 7 days is shorter than the assumed 21 days and not all members agreed, so the meeting is irregular and the resolutions can be challenged",
+    "m": 2
+   },
+   {
+    "p": "Hadiza attended but objected, so she has not waived the defect",
+    "m": 1
+   },
+   {
+    "p": "On the numbers a removal by ordinary resolution would pass (75% against 25%) if validly convened; her contractual rights and the quasi-partnership position remain",
+    "m": 1
+   },
+   {
+    "p": "Special resolution: Sani and Obi have 75% of the votes, which meets the assumed 75% threshold; if Obi abstained, 60 of 85 votes cast is 70.6% and it would fail",
+    "m": 2
+   },
+   {
+    "p": "Altering the articles needs a special resolution (a higher class than an ordinary resolution)",
+    "m": 1
+   },
+   {
+    "p": "Alteration must be bona fide for the benefit of the company as a whole and not oppress the minority",
+    "m": 2
+   },
+   {
+    "p": "Buying out at ₦2 million when the value is ₦30 million is expropriation and is likely to be challenged",
+    "m": 2
+   },
+   {
+    "p": "Quasi-partnership: equitable considerations and legitimate expectations of participation in management apply beyond the articles",
+    "m": 2
+   },
+   {
+    "p": "Petition for unfair prejudice: the court may regulate affairs, restrain the conduct, set aside the resolutions or order a buy-out at fair value",
+    "m": 2
+   },
+   {
+    "p": "Alternative: petition for just and equitable winding up",
+    "m": 1
+   },
+   {
+    "p": "Seek an injunction before the meeting; record her objection and demand a poll",
+    "m": 1
+   },
+   {
+    "p": "A poll gives votes by shares rather than by member; proxies are counted on a poll and can change the arithmetic",
+    "m": 2
+   },
+   {
+    "p": "Clear advice and conclusion for Hadiza",
+    "m": 1
+   }
+  ],
+  "trap": "State the voting assumption and show the percentage calculation.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-w005",
+  "type": "written",
+  "paper": "cl",
+  "topic": "E",
+  "title": "Oyo Plastics: insolvency options and director exposure",
+  "marks": 20,
+  "q": "Oyo Plastics Ltd cannot pay its debts as they fall due. It owes ₦400m: ₦150m to a bank under a floating charge over all assets, ₦240m to unsecured creditors and ₦10m to preferential creditors. Assets are expected to realise ₦120m in a liquidation (ignore costs).\n\nThe directors propose a company voluntary arrangement offering unsecured creditors 30 kobo in the naira. Assume approval needs at least 75% by value of unsecured creditors voting; creditors holding ₦180m vote, of whom ₦140m vote in favour.\n\nIn the previous year the company (i) sold a warehouse worth ₦80m to a company owned by the managing director's brother for ₦30m; (ii) repaid ₦20m to the managing director's loan account; and (iii) took ₦12m in customer deposits when it knew it could not deliver.\n\nRequired:\n(a) Outline the options of company voluntary arrangement, administration and liquidation. (7 marks)\n(b) Show whether the arrangement is approved and compare unsecured creditors' return in liquidation with the arrangement. (4 marks)\n(c) Explain how a liquidator may challenge each of the three transactions. (7 marks)\n(d) Conclude on the position of the directors. (2 marks)",
+  "guide": [
+   {
+    "p": "Insolvency means inability to pay debts as they fall due, so the directors must act in the creditors' interest",
+    "m": 1
+   },
+   {
+    "p": "Voluntary arrangement: the directors propose terms; a supervisor oversees it; creditors vote; if approved it binds unsecured creditors and the company continues trading",
+    "m": 2
+   },
+   {
+    "p": "Approval: 140 / 180 = 77.8%, above the assumed 75%; it cannot bind the secured creditor without its consent and may be challenged for unfair prejudice or irregularity",
+    "m": 2
+   },
+   {
+    "p": "Administration: aims to rescue the company or get a better result than liquidation; an administrator is appointed by the court, a floating charge holder or the company; a moratorium protects against enforcement",
+    "m": 2
+   },
+   {
+    "p": "Liquidation ends the business; a liquidator realises assets and pays creditors in order of priority; may be voluntary or by the court",
+    "m": 1
+   },
+   {
+    "p": "In liquidation ₦120m less ₦10m preferential leaves ₦110m for the ₦150m floating charge, so unsecured creditors receive nil; the arrangement offers 30 kobo, about ₦72m",
+    "m": 2
+   },
+   {
+    "p": "Recommendation reasoned from these figures and the going-concern prospects",
+    "m": 1
+   },
+   {
+    "p": "Transaction at undervalue: warehouse worth ₦80m sold for ₦30m to a connected person, a shortfall of ₦50m; the court may restore the position; defence of good faith for the company's benefit",
+    "m": 2
+   },
+   {
+    "p": "Unfair preference: repaying ₦20m to the managing director, a connected person, when insolvent, with a desire to prefer, within the relevant period; the court may set it aside",
+    "m": 2
+   },
+   {
+    "p": "Fraudulent or wrongful trading: accepting ₦12m deposits knowing the company could not deliver; directors may be personally liable to contribute and be disqualified",
+    "m": 2
+   },
+   {
+    "p": "Directors' duties shift towards creditors' interests as insolvency approaches",
+    "m": 1
+   },
+   {
+    "p": "Notifications and filings with the Corporate Affairs Commission and the role of the supervisor or administrator",
+    "m": 1
+   },
+   {
+    "p": "Overall conclusion on the exposure of the directors",
+    "m": 1
+   }
+  ],
+  "trap": "Compare outcomes using the numbers, not only the legal descriptions.",
+  "review": true
+ },
+ {
+  "id": "anan-cl-w006",
+  "type": "written",
+  "paper": "cl",
+  "topic": "F",
+  "title": "Savannah Breweries: takeover, merger control and insider dealing",
+  "marks": 20,
+  "q": "Savannah Breweries Plc is listed on the Nigerian Exchange. Mr Kunle Ade holds 20% directly. Ade Holdings Ltd, which he controls, holds 6%, and his brother Segun holds 3% and has agreed to vote as Kunle directs. Kunle now buys 5% on the market. Assume a mandatory offer is required once total holdings, including those acting in concert, exceed 30% of the voting rights.\n\nSavannah also plans a merger with Delta Drinks Ltd that exceeds the thresholds for a large merger (assume).\n\nThe finance director, Mr Dare, learned of the planned bid before it was announced, bought 100,000 shares at ₦40 and sold them at ₦55 after the announcement.\n\nRequired:\n(a) Advise whether and when a mandatory offer is triggered. (5 marks)\n(b) Describe the roles of the Securities and Exchange Commission, the Nigerian Exchange, the Federal Competition and Consumer Protection Commission and the Corporate Affairs Commission. (6 marks)\n(c) Advise on Mr Dare's position, his profit, and possible consequences. (4 marks)\n(d) Advise the board on its duties during the bid, on prevention, and conclude. (5 marks)",
+  "guide": [
+   {
+    "p": "Persons acting in concert are aggregated: 20% + 6% + 3% = 29%",
+    "m": 2
+   },
+   {
+    "p": "A purchase of 1% takes the holding above 30%, so the mandatory offer is triggered at that point; after buying 5% the total is 34%",
+    "m": 2
+   },
+   {
+    "p": "The offer must go to all other holders on equal terms and be documented for the regulator",
+    "m": 1
+   },
+   {
+    "p": "The Securities and Exchange Commission regulates securities and takeovers, reviews offers, protects investors and can sanction",
+    "m": 2
+   },
+   {
+    "p": "The Nigerian Exchange applies listing rules and requires disclosure of price-sensitive information",
+    "m": 1
+   },
+   {
+    "p": "The Federal Competition and Consumer Protection Commission must approve a large merger before implementation, applying a substantial lessening of competition test",
+    "m": 2
+   },
+   {
+    "p": "The Corporate Affairs Commission handles filings of resolutions, changes and annual returns; a scheme needs court sanction",
+    "m": 1
+   },
+   {
+    "p": "Mr Dare dealt on unpublished price-sensitive information, which is insider dealing; profit = 100,000 x (₦55 - ₦40) = ₦1,500,000",
+    "m": 2
+   },
+   {
+    "p": "Consequences: regulatory investigation, penalties, disgorgement of profit, possible criminal prosecution and removal; the company may also have a claim",
+    "m": 2
+   },
+   {
+    "p": "The board must act in good faith for the company, give shareholders adequate information and not frustrate the bid improperly",
+    "m": 2
+   },
+   {
+    "p": "Prevention: insider lists, closed periods, a compliance policy and training",
+    "m": 1
+   },
+   {
+    "p": "Brief conclusion",
+    "m": 2
+   }
+  ],
+  "trap": "Aggregate concert holdings before applying the threshold.",
+  "review": true
+ }
+]

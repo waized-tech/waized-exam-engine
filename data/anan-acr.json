@@ -1,0 +1,863 @@
+[
+ {
+  "id": "anan-acr-m001",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "A",
+  "q": "Which statement about the definition of an asset in the current Conceptual Framework for Financial Reporting is correct?",
+  "o": [
+   "An asset must be a physical item that the entity legally owns",
+   "An asset is a present economic resource controlled by the entity as a result of past events, and it need not be certain or even likely that the resource will produce economic benefits",
+   "An asset exists only when future economic benefits are virtually certain",
+   "Control exists only where the entity holds legal title"
+  ],
+  "a": 1,
+  "e": "The Framework defines an asset as a present economic resource controlled by the entity as a result of past events. An economic resource is a right with the potential to produce economic benefits; the potential need not be certain or likely. Probability is relevant to recognition and measurement, not to the definition.",
+  "trap": "Do not import the old \"probable inflow\" test into the definition of an asset.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m002",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "A",
+  "q": "No IFRS Accounting Standard specifically applies to a transaction. When developing an accounting policy, which source must management first refer to and consider?",
+  "o": [
+   "The most recent pronouncements of other standard-setters",
+   "Accepted industry practice in Nigeria",
+   "The tax treatment adopted in the tax computation",
+   "Requirements in IFRS Standards dealing with similar and related issues, and the Conceptual Framework definitions, recognition criteria and measurement concepts"
+  ],
+  "a": 3,
+  "e": "IAS 8 requires management to use judgement to give relevant and reliable information. It must first refer to and consider requirements in Standards on similar and related issues, then the Conceptual Framework. Only after that may it consider other standard-setters, other literature and accepted industry practice.",
+  "trap": "Industry practice and tax rules sit lower in the hierarchy and cannot override the Standards or the Framework.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m003",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "A",
+  "q": "A firm in public practice prepares the financial statements of a client and a different partner of the same firm then audits them. Which threat to compliance with the fundamental principles is most directly created?",
+  "o": [
+   "Advocacy threat",
+   "Intimidation threat",
+   "Self-review threat",
+   "Familiarity threat"
+  ],
+  "a": 2,
+  "e": "Auditing work that the firm itself prepared creates a self-review threat: the firm may not evaluate its own judgements objectively. Safeguards include separate teams, review by someone not involved, or declining one of the engagements.",
+  "trap": "Using a different partner reduces the threat but does not remove it; the firm is still evaluating its own work.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m004",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "B",
+  "q": "Ade Plc held 20% of Bola Ltd as an associate (carrying amount ₦30m, fair value ₦40m). It then bought a further 40% for ₦90m and gained control. The fair value of the 40% non-controlling interest (NCI) is ₦85m and the fair value of Bola identifiable net assets is ₦200m. NCI is measured at fair value. What goodwill arises?",
+  "o": [
+   "₦15m",
+   "₦5m",
+   "₦25m",
+   "₦10m"
+  ],
+  "a": 0,
+  "e": "Goodwill = consideration 90 + fair value of previously held interest 40 + NCI 85 - net assets 200 = 15. The previously held 20% is remeasured to fair value, giving a gain of 10 (40 - 30) in profit or loss.",
+  "trap": "Using the carrying amount of ₦30m for the old stake gives ₦5m and ignores the remeasurement.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m005",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "B",
+  "q": "Tunde Plc owns 100% of Sade Ltd. It sells 60% for ₦150m cash and keeps 40%, which has a fair value of ₦100m and gives significant influence. At disposal Sade net assets are ₦180m and unimpaired goodwill is ₦20m. What gain is recognised in the consolidated statement of profit or loss?",
+  "o": [
+   "₦30m",
+   "₦70m",
+   "₦250m",
+   "₦50m"
+  ],
+  "a": 3,
+  "e": "On loss of control the gain = proceeds 150 + fair value of retained interest 100 - carrying amount of net assets 180 and goodwill 20 = 50. The retained stake is remeasured to fair value and is then an associate.",
+  "trap": "Ignoring the retained interest gives 150 - 60% x 200 = ₦30m; ignoring goodwill gives ₦70m.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m006",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "B",
+  "q": "Parent P owns 70% of S. It buys a further 10% from the non-controlling interest (NCI) for ₦25m. The NCI (30%) carrying amount at that date is ₦90m. How is the transaction accounted for?",
+  "o": [
+   "A ₦5m gain in profit or loss",
+   "A ₦5m credit to equity attributable to owners of the parent, with NCI reduced by ₦30m",
+   "Additional goodwill of ₦25m",
+   "A ₦5m debit to equity attributable to owners of the parent"
+  ],
+  "a": 1,
+  "e": "A change in ownership with no loss of control is an equity transaction. NCI is reduced by its share of carrying amount: 90 x 10/30 = 30. Consideration paid is 25, so the difference of 5 is credited to the parent equity. No goodwill and no profit or loss effect arise.",
+  "trap": "Do not recognise goodwill or a gain: control did not change.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m007",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "B",
+  "q": "A subsidiary has the US dollar as functional currency; the group presents in naira. Opening net assets were $2.0m. Profit for the year was $0.5m, earned evenly, with no dividends. Rates: opening ₦1,500, average ₦1,550, closing ₦1,600 per $. Ignoring goodwill, what exchange difference arises on translation, recognised in other comprehensive income?",
+  "o": [
+   "₦200m",
+   "₦225m",
+   "₦25m",
+   "₦275m"
+  ],
+  "a": 1,
+  "e": "Closing net assets 2.5m x 1,600 = 4,000m. Opening 2.0m x 1,500 = 3,000m plus profit 0.5m x 1,550 = 775m = 3,775m. Difference = 225m (200m on opening net assets + 25m on the profit).",
+  "trap": "Applying the rate change only to opening net assets gives ₦200m and misses the profit.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m008",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "B",
+  "q": "X Plc owns 30% of an associate, cost ₦100m. In the year the associate reports profit of ₦60m and pays dividends of ₦10m. X sold inventory to the associate for ₦40m (cost ₦30m) and all of it is still held. What is the equity-method carrying amount at year end?",
+  "o": [
+   "₦118m",
+   "₦115m",
+   "₦112m",
+   "₦121m"
+  ],
+  "a": 2,
+  "e": "100 + 30% x 60 (18) - 30% x 10 dividends (3) - 30% x unrealised profit of 10 (3) = 112. For downstream sales to an associate, the investor share of the unrealised profit is eliminated.",
+  "trap": "Forgetting either the dividend or the unrealised profit gives ₦115m.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m009",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "B",
+  "q": "Two parties jointly control an arrangement run through a separate company. By contract each takes 50% of all output at prices that cover the company costs, and each is liable for its debts if it cannot pay. How should each party account for its interest?",
+  "o": [
+   "As a joint operation: recognise its share of assets, liabilities, revenue and expenses",
+   "As an investment in an associate under the equity method",
+   "As a joint venture under the equity method",
+   "As a financial asset at fair value"
+  ],
+  "a": 0,
+  "e": "Although a separate vehicle is used, the contractual terms give the parties rights to substantially all the output and obligations for its liabilities. That indicates a joint operation, so line-by-line recognition of the party share is required.",
+  "trap": "A separate legal entity does not automatically mean a joint venture; look at the rights and obligations.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m010",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "C",
+  "q": "On 1 January 2025 Ikeja Plc grants 100 staff 200 share options each, vesting after three years of service. Fair value per option at grant is ₦60. At 31 December 2025 management expects 90% of staff to stay; at 31 December 2026 it expects 85%. What expense is recognised for 2026?",
+  "o": [
+   "₦320,000",
+   "₦340,000",
+   "₦360,000",
+   "₦680,000"
+  ],
+  "a": 0,
+  "e": "Cumulative expense at end of 2026 = 20,000 x 85% x 60 x 2/3 = 680,000. Expense at end of 2025 = 20,000 x 90% x 60 x 1/3 = 360,000. The 2026 charge is the difference, 320,000.",
+  "trap": "Applying 1/3 to the revised estimate (340,000) ignores the cumulative catch-up.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m011",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "C",
+  "q": "Lagos Plc grants 100 managers 1,000 share appreciation rights each, settled in cash and vesting after two years of service. At the end of year 1 the fair value of a right is ₦40 and 90 managers are expected to qualify. What liability is recognised at the end of year 1?",
+  "o": [
+   "₦3,600,000",
+   "₦2,000,000",
+   "₦1,800,000",
+   "₦4,000,000"
+  ],
+  "a": 2,
+  "e": "A cash-settled award creates a liability measured at fair value and remeasured at each reporting date: 90 x 1,000 x 40 x 1/2 = 1,800,000, with the charge in profit or loss.",
+  "trap": "Using the full vesting-period amount (3,600,000) ignores that only half the service period has passed.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m012",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "C",
+  "q": "A ₦100m loan has had a significant increase in credit risk since origination. The 12-month probability of default is 2%, the lifetime probability of default is 10% and loss given default is 40%. Ignoring discounting, what is the IFRS 9 loss allowance?",
+  "o": [
+   "₦0.8m",
+   "₦10.0m",
+   "₦4.0m",
+   "₦40.0m"
+  ],
+  "a": 2,
+  "e": "A loan with a significant increase in credit risk is in stage 2 and carries lifetime expected credit losses: 100 x 10% x 40% = 4.0m. The stage 1 amount would be 100 x 2% x 40% = 0.8m.",
+  "trap": "Using 12-month losses understates the allowance for a stage 2 asset.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m013",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "C",
+  "q": "An entity can access two markets for an asset. In Market X, the principal market, the price is ₦100 and transaction costs are ₦5. In Market Y the price is ₦104 and transaction costs are ₦10. What is the fair value under IFRS 13?",
+  "o": [
+   "₦95",
+   "₦94",
+   "₦104",
+   "₦100"
+  ],
+  "a": 3,
+  "e": "Fair value is the price in the principal market, which is the market with the greatest volume and level of activity. Transaction costs are not deducted from fair value, so it is 100.",
+  "trap": "Transaction costs are only used to identify the most advantageous market when there is no principal market.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m014",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "C",
+  "q": "A company issues ₦10m of three-year convertible bonds at par with a 6% annual coupon. The market rate for similar non-convertible debt is 10%; discount factors are 0.909, 0.826 and 0.751. What amount is classified as equity at issue?",
+  "o": [
+   "₦1,491,600",
+   "₦998,400",
+   "₦9,001,600",
+   "₦600,000"
+  ],
+  "a": 1,
+  "e": "Liability = 600,000 x 2.486 + 10,000,000 x 0.751 = 1,491,600 + 7,510,000 = 9,001,600. Equity is the residual: 10,000,000 - 9,001,600 = 998,400.",
+  "trap": "Equity is the residual, not the PV of the coupons.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m015",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "C",
+  "q": "An entity buys shares for ₦10.0m plus ₦0.2m transaction costs and irrevocably elects to measure them at fair value through other comprehensive income. At year end fair value is ₦12.5m. What gain is recognised in other comprehensive income?",
+  "o": [
+   "₦2.5m",
+   "₦2.7m",
+   "₦0",
+   "₦2.3m"
+  ],
+  "a": 3,
+  "e": "For FVOCI the transaction costs are added to initial carrying amount (10.2m). The gain = 12.5 - 10.2 = 2.3m, and it is never recycled to profit or loss.",
+  "trap": "The costs are not expensed (that treatment is for FVTPL).",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m016",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "D",
+  "q": "A contract has a fixed price of ₦40m plus a performance bonus. The bonus is ₦0 (probability 20%), ₦5m (50%) or ₦10m (30%). Management concludes the expected value method best predicts the consideration and the constraint is met. What is the transaction price?",
+  "o": [
+   "₦40.0m",
+   "₦45.0m",
+   "₦45.5m",
+   "₦50.0m"
+  ],
+  "a": 2,
+  "e": "Expected bonus = 0 x 20% + 5 x 50% + 10 x 30% = 5.5m, so transaction price = 45.5m.",
+  "trap": "45.0m would be the most likely amount, a different method.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m017",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "D",
+  "q": "A construction contract has a price of ₦60m and total expected cost of ₦45m. Cumulative costs were ₦9m at the end of year 1 and ₦27m at the end of year 2. Using a cost-to-cost input method, what revenue is recognised in year 2?",
+  "o": [
+   "₦36m",
+   "₦24m",
+   "₦12m",
+   "₦27m"
+  ],
+  "a": 1,
+  "e": "Cumulative revenue year 2 = 60 x 27/45 = 36m. Year 1 = 60 x 9/45 = 12m. Year 2 revenue = 24m.",
+  "trap": "36m is the cumulative figure, not the year 2 amount.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m018",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "D",
+  "q": "A manufacturer decides to close a production line permanently and to keep using the machinery until its useful life ends in 18 months, after which it will be scrapped. How should the machinery be treated under IFRS 5?",
+  "o": [
+   "As held for sale from the date of the decision",
+   "As held for sale because the line will be closed within two years",
+   "Not as held for sale: its carrying amount will be recovered by use, so it stays in property, plant and equipment and its useful life is reviewed",
+   "As a discontinued operation at fair value"
+  ],
+  "a": 2,
+  "e": "IFRS 5 requires the carrying amount to be recovered principally through a sale. Assets to be abandoned are not held for sale. Depreciation continues and the useful life is revised if needed (a change in estimate).",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m019",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "D",
+  "q": "Machinery cost ₦12m and has been depreciated straight line over six years to nil residual value. After two years the entity changes to 30% reducing balance, which better reflects the pattern of use. What is the depreciation charge for year 3?",
+  "o": [
+   "₦2,000,000",
+   "₦2,400,000",
+   "₦3,600,000",
+   "₦1,764,000"
+  ],
+  "a": 1,
+  "e": "This is a change in estimate, applied prospectively. Carrying amount after two years = 12m - 4m = 8m; charge = 8m x 30% = 2.4m. Comparatives are not restated.",
+  "trap": "Restating from the start (1,764,000) wrongly treats it as a change in policy.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m020",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "D",
+  "q": "Assume a tax rate of 30%. Property is revalued from ₦40m to ₦55m. Its tax base is ₦30m and does not change. What deferred tax is recognised in other comprehensive income on the revaluation?",
+  "o": [
+   "₦7.5m",
+   "₦3.0m",
+   "₦16.5m",
+   "₦4.5m"
+  ],
+  "a": 3,
+  "e": "Deferred tax on a revaluation is recognised in OCI, the same place as the revaluation gain: 15m x 30% = 4.5m. Total deferred tax liability becomes (55 - 30) x 30% = 7.5m, of which 3.0m existed before.",
+  "trap": "7.5m is the closing balance, not the OCI movement.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m021",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "D",
+  "q": "Which statement is consistent with IFRS 18, which replaces IAS 1 for presenting financial statements?",
+  "o": [
+   "Income and expenses are classified into operating, investing, financing, income taxes and discontinued operations categories, with defined subtotals including operating profit",
+   "Extraordinary items are presented separately below profit",
+   "Any subtotal may be presented, but only if it is EBITDA",
+   "Entities need no longer present a statement of profit or loss"
+  ],
+  "a": 0,
+  "e": "IFRS 18 introduces defined categories and required subtotals (operating profit and profit before financing and income taxes), and requires disclosure of management-defined performance measures in the notes.",
+  "trap": "Extraordinary items have long been prohibited.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m022",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "E",
+  "q": "Under IFRS S1, sustainability-related financial information is material if:",
+  "o": [
+   "It relates to any environmental matter, whatever its effect on the entity",
+   "Omitting, misstating or obscuring it could reasonably be expected to influence decisions of the primary users of general purpose financial reports",
+   "It exceeds 5% of profit before tax",
+   "It is demanded by any stakeholder group"
+  ],
+  "a": 1,
+  "e": "IFRS S1 uses the same investor-focused materiality notion as the IFRS Accounting Standards: information about sustainability-related risks and opportunities that could reasonably be expected to affect cash flows, access to finance or cost of capital.",
+  "trap": "Materiality is not a fixed percentage or a stakeholder vote.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m023",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "E",
+  "q": "A cement producer reports: diesel and kiln fuel burned at its plants 900 tCO2e; electricity bought from the grid 1,400 tCO2e; third-party airline travel by staff 300 tCO2e. What are its Scope 1 plus Scope 2 emissions?",
+  "o": [
+   "2,600 tCO2e",
+   "900 tCO2e",
+   "2,300 tCO2e",
+   "1,700 tCO2e"
+  ],
+  "a": 2,
+  "e": "Scope 1 is direct emissions from sources owned or controlled by the entity (900). Scope 2 is indirect emissions from purchased electricity (1,400). Scope 1 + 2 = 2,300. Business travel on other airlines is Scope 3.",
+  "trap": "Including the 300 of travel mixes Scope 3 into the total.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m024",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "E",
+  "q": "Which of the following is NOT one of the six capitals in the integrated reporting framework?",
+  "o": [
+   "Reputational capital",
+   "Natural capital",
+   "Intellectual capital",
+   "Social and relationship capital"
+  ],
+  "a": 0,
+  "e": "The six capitals are financial, manufactured, intellectual, human, social and relationship, and natural. Reputation is an outcome of the other capitals, not a separate one.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m025",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "F",
+  "q": "A company has a net profit margin of 6%, asset turnover of 1.5 times and total assets of 2 times equity. What is its return on equity?",
+  "o": [
+   "9%",
+   "12%",
+   "18%",
+   "3%"
+  ],
+  "a": 2,
+  "e": "ROE = margin x asset turnover x equity multiplier = 6% x 1.5 x 2 = 18%.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m026",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "F",
+  "q": "Profit for the year is ₦60m with 100m shares in issue. The company has ₦40m of 5% convertible bonds convertible into 20m shares. Tax is 30%. What is the diluted earnings per share?",
+  "o": [
+   "₦0.60",
+   "₦0.51",
+   "₦0.52",
+   "₦0.61"
+  ],
+  "a": 1,
+  "e": "Add back after-tax interest 40 x 5% x 70% = 1.4m: (60 + 1.4) / (100 + 20) = 0.5117, about ₦0.51. The incremental EPS (0.07) is below basic EPS (0.60), so the bonds are dilutive.",
+  "trap": "Ignoring the tax effect on interest gives ₦0.52.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m027",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "F",
+  "q": "Over three years a company reports rising profit, but operating cash flow is falling and receivable days have lengthened sharply. What is the best interpretation?",
+  "o": [
+   "Earnings quality may be low, as profit may include revenue not yet collected",
+   "Profit is certainly overstated by fraud",
+   "Liquidity is improving",
+   "The business is becoming more efficient"
+  ],
+  "a": 0,
+  "e": "Profit growing faster than cash, with slower collections, suggests aggressive revenue recognition or weakening credit control. It calls for investigation; it is not proof of fraud.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-m028",
+  "type": "mcq",
+  "paper": "acr",
+  "topic": "F",
+  "q": "A company has borrowings of ₦200m and equity of ₦300m. Adopting a standard that brings leases on balance sheet adds lease liabilities of ₦100m. Measuring gearing as debt / (debt + equity), what is the change?",
+  "o": [
+   "40% to 50%",
+   "40% to 33%",
+   "40% to 60%",
+   "No change"
+  ],
+  "a": 0,
+  "e": "Before: 200 / 500 = 40%. After: 300 / (300 + 300) = 50%. Lease liabilities count as debt, so gearing rises.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-w001",
+  "type": "written",
+  "paper": "acr",
+  "topic": "A",
+  "title": "Bill-and-hold sale under pressure",
+  "marks": 20,
+  "q": "Tanke Foods Plc is listed on the Nigerian Exchange. For the year ended 31 December 2025, profit before interest and tax (PBIT) is ₦470m before the transaction described below, and finance costs are ₦100m.\nOn 29 December 2025 the sales director invoiced a distributor ₦120m for goods that cost ₦90m. At the distributor request the goods stay in Tanke's warehouse until March 2026 because the distributor has no space. The goods are packed and labelled with the distributor name, but Tanke can still use them to fill other customers' orders if it needs to. Payment is due in April 2026.\nThe managing director (MD) has told Segun, the financial controller and an ANAN member, to recognise the sale in 2025. The loan agreement requires interest cover (PBIT / finance costs) of at least 5.0 times, and a management bonus pool of 2% of PBIT is payable only if PBIT reaches ₦500m.\nRequired:\n(a) Evaluate, with reference to IFRS 15 bill-and-hold criteria, whether the revenue can be recognised in 2025. (9 marks)\n(b) Quantify the effect on PBIT, interest cover and the bonus pool of recognising or not recognising the sale, and identify the pressures on Segun. (4 marks)\n(c) Identify the fundamental ethical principles and threats involved, and recommend Segun's course of action. (5 marks)\n(d) Explain how the Conceptual Framework concept of faithful representation applies. (2 marks)",
+  "guide": [
+   {
+    "p": "Revenue is recognised when control transfers to the customer; for bill-and-hold all four criteria must be met",
+    "m": 2
+   },
+   {
+    "p": "Criterion 1: the reason for the arrangement must be substantive, for example requested by the customer",
+    "m": 1
+   },
+   {
+    "p": "Criterion 2: the goods must be separately identified as belonging to the customer",
+    "m": 1
+   },
+   {
+    "p": "Criterion 3: the goods must be ready for physical transfer",
+    "m": 1
+   },
+   {
+    "p": "Criterion 4: the entity cannot use the goods or direct them to another customer; here Tanke can, so the criteria fail",
+    "m": 1
+   },
+   {
+    "p": "Conclusion: no revenue in 2025; goods remain in inventory at cost of ₦90m, and no profit of ₦30m (25% x ₦120m) arises",
+    "m": 2
+   },
+   {
+    "p": "If it had qualified, the custodial service would be a separate performance obligation",
+    "m": 1
+   },
+   {
+    "p": "PBIT is ₦500m with the sale and ₦470m without it",
+    "m": 1
+   },
+   {
+    "p": "Interest cover is 500/100 = 5.0 times with the sale, but 470/100 = 4.7 times without it, a covenant breach",
+    "m": 2
+   },
+   {
+    "p": "Bonus pool of 2% x ₦500m = ₦10m would be lost; management has incentive to recognise the sale",
+    "m": 1
+   },
+   {
+    "p": "Threats: self-interest (bonus and job) and intimidation (MD pressure); principles: integrity, objectivity, professional behaviour",
+    "m": 2
+   },
+   {
+    "p": "Actions: explain the IFRS 15 position to the MD, escalate to the audit committee or board, document everything",
+    "m": 2
+   },
+   {
+    "p": "Seek advice (ANAN, legal), never mislead the auditors, and resign if the matter is not resolved",
+    "m": 1
+   },
+   {
+    "p": "Faithful representation means complete, neutral and free from error; recording a sale that has not occurred misrepresents the position",
+    "m": 2
+   }
+  ],
+  "trap": "Do not describe the sale as acceptable because the customer will pay in April: the test is control.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-w002",
+  "type": "written",
+  "paper": "acr",
+  "topic": "B",
+  "title": "Step acquisition of Sahel Ltd",
+  "marks": 20,
+  "q": "Kano Holdings Plc prepares consolidated financial statements to 31 December 2025. All amounts are in ₦ million. Ignore deferred tax.\n1. Holdings acquired 30% of Sahel Ltd on 1 January 2023 and equity-accounted for it. At 1 October 2025 the carrying amount was ₦115m and the fair value of the 30% was ₦140m.\n2. On 1 October 2025 Holdings bought a further 40% for ₦190m cash, gaining control, and paid ₦3m legal fees. The fair value of the 30% non-controlling interest (NCI) was ₦135m. Sahel's net assets had a carrying amount of ₦400m, but land carried at ₦100m was worth ₦140m.\n3. For the three months to 31 December 2025 Sahel's profit was ₦24m. In that period Sahel sold goods to Holdings for ₦30m at a margin of 20% on selling price; half remain in Holdings inventory.\n4. Goodwill is impaired by ₦4m at 31 December 2025.\n5. On 15 January 2026 Holdings bought a further 10% of Sahel from the NCI for ₦50m.\nRequired:\n(a) Explain and compute the gain on gaining control and goodwill at 1 October 2025 under both the fair value and proportionate NCI methods. (10 marks)\n(b) Assuming NCI at fair value, compute goodwill and NCI at 31 December 2025 and the NCI share of profit. (7 marks)\n(c) Explain and quantify the effect of the January 2026 purchase. (3 marks)",
+  "guide": [
+   {
+    "p": "On gaining control the previously held interest is remeasured to fair value and the gain goes to profit or loss",
+    "m": 1
+   },
+   {
+    "p": "Gain = 140 - 115 = ₦25m; any related amounts in other comprehensive income are reclassified as if disposed",
+    "m": 2
+   },
+   {
+    "p": "Goodwill is measured on consideration 190 + fair value of previously held interest 140 + NCI",
+    "m": 1
+   },
+   {
+    "p": "Fair value net assets = 400 + land uplift 40 = ₦440m; goodwill (NCI at fair value) = 190 + 140 + 135 - 440 = ₦25m",
+    "m": 2
+   },
+   {
+    "p": "Goodwill (proportionate NCI) = 190 + 140 + 30% x 440 (132) - 440 = ₦22m",
+    "m": 2
+   },
+   {
+    "p": "Fair value NCI includes goodwill attributable to NCI; the method is a choice for each acquisition",
+    "m": 1
+   },
+   {
+    "p": "Legal fees of ₦3m are expensed, not added to goodwill",
+    "m": 1
+   },
+   {
+    "p": "Unrealised profit in inventory = 30 x 50% x 20% = ₦3m, upstream, so shared with the NCI",
+    "m": 2
+   },
+   {
+    "p": "Goodwill at year end = 25 - 4 = ₦21m; NCI bears 30% of the impairment = ₦1.2m",
+    "m": 2
+   },
+   {
+    "p": "NCI share of profit = 30% x (24 - 3) - 1.2 = ₦5.1m",
+    "m": 1
+   },
+   {
+    "p": "NCI at 31 December 2025 = 135 + 5.1 = ₦140.1m",
+    "m": 2
+   },
+   {
+    "p": "The extra 10% is a transaction with owners: no goodwill and no profit or loss effect",
+    "m": 1
+   },
+   {
+    "p": "NCI reduced by 140.1 x 10/30 = ₦46.7m; the excess 50 - 46.7 = ₦3.3m is debited to parent equity",
+    "m": 2
+   }
+  ],
+  "trap": "Do not recognise the ₦3.3m as an expense or as extra goodwill.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-w003",
+  "type": "written",
+  "paper": "acr",
+  "topic": "C",
+  "title": "Share options and a convertible bond",
+  "marks": 20,
+  "q": "Eko Industries Plc has a 31 December year end.\nShare options: on 1 January 2025 it granted 120 senior employees 5,000 share options each, vesting on 31 December 2027 provided they remain in service. The fair value of an option at grant date was ₦90. At 31 December 2025 management expected 110 employees to complete the service period; at 31 December 2026 it expected 113.\nConvertible bond: on 1 January 2025 Eko issued ₦400m of three-year bonds at par, paying a 5% coupon annually in arrears. They are redeemable at par or convertible at the holder option into a fixed number of shares. The market rate for similar bonds without the conversion option is 9%. Discount factors at 9% are 0.917, 0.842 and 0.772 for years 1 to 3.\nRequired:\n(a) Calculate the expense for 2025 and 2026 for the share options, explain the principles applied, and explain how the accounting would differ if the awards were settled in cash. (12 marks)\n(b) Show how the bond is split at issue and calculate the finance cost and closing liability for 2025. Explain why the conversion option is equity. (8 marks)",
+  "guide": [
+   {
+    "p": "Equity-settled awards are measured at grant-date fair value and not remeasured; the expense is spread over the vesting period",
+    "m": 1
+   },
+   {
+    "p": "Entries: debit expense, credit equity",
+    "m": 1
+   },
+   {
+    "p": "2025 expense: 110 x 5,000 x 90 x 1/3 = ₦16,500,000",
+    "m": 2
+   },
+   {
+    "p": "2026 cumulative: 113 x 5,000 x 90 x 2/3 = ₦33,900,000; 2026 charge = ₦17,400,000",
+    "m": 3
+   },
+   {
+    "p": "A service condition is a non-market vesting condition, so the number of awards is trued-up; a market condition would be in the fair value with no true-up",
+    "m": 2
+   },
+   {
+    "p": "Cash-settled: a liability measured at fair value and remeasured at each reporting date, with changes in profit or loss",
+    "m": 3
+   },
+   {
+    "p": "Under IAS 32 the bond is split: liability is the present value of the cash flows at 9%, the market rate for similar debt",
+    "m": 1
+   },
+   {
+    "p": "Liability = 20 x (0.917 + 0.842 + 0.772) + 400 x 0.772 = 50.62 + 308.8 = ₦359.42m",
+    "m": 2
+   },
+   {
+    "p": "Equity component is the residual: 400 - 359.42 = ₦40.58m",
+    "m": 1
+   },
+   {
+    "p": "2025 finance cost = 359.42 x 9% = ₦32.35m",
+    "m": 1
+   },
+   {
+    "p": "Closing liability = 359.42 + 32.35 - 20 = ₦371.77m",
+    "m": 1
+   },
+   {
+    "p": "Conversion into a fixed number of shares for a fixed amount of cash meets the fixed-for-fixed test, so it is equity and is not remeasured; a variable number of shares would be a derivative liability",
+    "m": 2
+   }
+  ],
+  "trap": "A variable-number conversion would change the classification of the option.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-w004",
+  "type": "written",
+  "paper": "acr",
+  "topic": "D",
+  "title": "Solar contract and prior period error",
+  "marks": 20,
+  "q": "Niger Solar Ltd has a 31 December year end.\nPart 1: On 1 October 2025 it signed a contract with a customer for the supply of solar equipment, its installation and 36 months of maintenance for a total of ₦96m, paid in full on 1 October 2025. The stand-alone selling prices are: equipment ₦70m, installation ₦20m and maintenance ₦30m. Equipment was delivered on 1 October 2025 and installation was completed on 1 November 2025. Maintenance runs evenly from 1 October 2025. Assume all three items are distinct and there is no significant financing component.\nPart 2: In 2026 the company finds that inventory at 31 December 2025 was overstated by ₦15m, and inventory at 31 December 2024 was understated by ₦6m. Tax is 30%. As originally reported, 2025 profit before tax was ₦200m, tax was ₦60m and retained earnings were ₦500m at 1 January 2025 and ₦640m at 31 December 2025 (no dividends).\nRequired:\n(a) Explain how IFRS 15 applies to Part 1 and calculate the revenue for 2025 and the contract liability at 31 December 2025. (12 marks)\n(b) Explain how IAS 8 requires the error in Part 2 to be corrected in the 2026 financial statements, and compute the restated 2025 profit before tax, profit after tax, opening retained earnings and closing retained earnings. (8 marks)",
+  "guide": [
+   {
+    "p": "Identify three distinct performance obligations: equipment, installation and maintenance",
+    "m": 2
+   },
+   {
+    "p": "The transaction price of ₦96m is below total stand-alone selling prices of ₦120m, so a discount exists",
+    "m": 1
+   },
+   {
+    "p": "The discount is allocated across all obligations in proportion to stand-alone selling prices, as there is no evidence it relates to one",
+    "m": 2
+   },
+   {
+    "p": "Equipment: 96 x 70/120 = ₦56m, recognised on delivery (point in time)",
+    "m": 1
+   },
+   {
+    "p": "Installation: 96 x 20/120 = ₦16m, recognised on completion",
+    "m": 1
+   },
+   {
+    "p": "Maintenance: 96 x 30/120 = ₦24m, recognised over time; 3/36 x 24 = ₦2m for 2025",
+    "m": 2
+   },
+   {
+    "p": "Revenue for 2025 = 56 + 16 + 2 = ₦74m",
+    "m": 1
+   },
+   {
+    "p": "Contract liability = 96 - 74 = ₦22m (payment received for performance not yet done)",
+    "m": 1
+   },
+   {
+    "p": "No financing adjustment because the customer paid at the start and the period is short or the effect is not significant",
+    "m": 1
+   },
+   {
+    "p": "The inventory misstatement is a prior period error, not a change in estimate, so correct it retrospectively and restate comparatives",
+    "m": 2
+   },
+   {
+    "p": "Opening retained earnings at 1 January 2025 rise by 6 x 70% = ₦4.2m to ₦504.2m; a third statement of financial position at 1 January 2025 is presented",
+    "m": 2
+   },
+   {
+    "p": "Restated 2025 profit before tax = 200 - 15 - 6 = ₦179m",
+    "m": 1
+   },
+   {
+    "p": "Restated 2025 profit after tax = 179 x 70% = ₦125.3m; closing retained earnings = 504.2 + 125.3 = ₦629.5m (down ₦10.5m)",
+    "m": 2
+   },
+   {
+    "p": "Disclose the nature of the error and the amount of the correction for each line item affected",
+    "m": 1
+   }
+  ],
+  "trap": "The 2024 understatement increases 2025 profit as opening inventory is too low, so both errors reduce restated 2025 profit.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-w005",
+  "type": "written",
+  "paper": "acr",
+  "topic": "E",
+  "title": "Climate disclosures for a cement producer",
+  "marks": 20,
+  "q": "Arewa Cement Plc is a listed Nigerian cement producer preparing its first sustainability-related disclosures under IFRS S1 and S2 and an integrated report. Data for 2025:\n- Scope 1 emissions 480,000 tCO2e; Scope 2 emissions 60,000 tCO2e; Scope 3 emissions 140,000 tCO2e (estimated).\n- Cement output 3,000,000 tonnes. Base year (2022) emissions intensity for Scope 1 and 2 was 0.20 tCO2e per tonne, and the target is a 25% reduction by 2030.\n- For scenario analysis the board uses an internal carbon price of ₦30,000 per tCO2e, applied to Scope 1 emissions. Profit before tax for 2025 is ₦36bn.\nRequired:\n(a) Explain the core content and objective of IFRS S1 and S2 disclosures, including climate risks and scenario analysis. (8 marks)\n(b) Compute the Scope 1 and 2 total and intensity for 2025, the progress towards the target, and the effect of the internal carbon price on profit before tax. (7 marks)\n(c) Explain the purpose of an integrated report, its six capitals, and how it differs from sustainability disclosures under IFRS S1 and S2. (5 marks)",
+  "guide": [
+   {
+    "p": "Objective: provide information on sustainability-related risks and opportunities that could reasonably be expected to affect cash flows, access to finance or cost of capital",
+    "m": 2
+   },
+   {
+    "p": "Four core content areas: governance, strategy, risk management, metrics and targets",
+    "m": 2
+   },
+   {
+    "p": "Information is material if it could influence decisions of primary users; it is reported for the same entity and period as the financial statements and connected to them",
+    "m": 1
+   },
+   {
+    "p": "IFRS S2 covers climate risks: physical (acute and chronic) and transition (policy, technology, market, reputation)",
+    "m": 1
+   },
+   {
+    "p": "Climate scenario analysis is used to assess resilience of the strategy and business model",
+    "m": 1
+   },
+   {
+    "p": "Cross-industry metrics include Scope 1, 2 and 3 greenhouse gas emissions and internal carbon prices",
+    "m": 1
+   },
+   {
+    "p": "Scope 1 + Scope 2 = 540,000 tCO2e; intensity = 540,000 / 3,000,000 = 0.18 tCO2e per tonne",
+    "m": 2
+   },
+   {
+    "p": "Target intensity is 0.20 x 75% = 0.15; reduction achieved is 10% against 25%, leaving 0.03 per tonne to cut",
+    "m": 2
+   },
+   {
+    "p": "Carbon cost = 480,000 x ₦30,000 = ₦14.4bn, which is 40% of profit before tax of ₦36bn",
+    "m": 3
+   },
+   {
+    "p": "An integrated report explains how the entity creates value over the short, medium and long term",
+    "m": 1
+   },
+   {
+    "p": "Six capitals: financial, manufactured, intellectual, human, social and relationship, natural",
+    "m": 1
+   },
+   {
+    "p": "Integrated reporting is a concise communication aimed at providers of financial capital showing connectivity of strategy, governance, performance and outlook",
+    "m": 2
+   },
+   {
+    "p": "IFRS S1 and S2 are standards setting specific disclosure requirements; the integrated reporting framework is principles-based",
+    "m": 1
+   }
+  ],
+  "trap": "Scope 3 is not part of the Scope 1 and 2 intensity total here.",
+  "review": true
+ },
+ {
+  "id": "anan-acr-w006",
+  "type": "written",
+  "paper": "acr",
+  "topic": "F",
+  "title": "Delta Foods Plc ratio analysis",
+  "marks": 20,
+  "q": "You are a credit analyst at a bank considering a further loan to Delta Foods Plc. Extracts (N million):\nStatement of profit or loss: Revenue 2025 12,000 (2024 10,000); cost of sales 9,000 (7,000); operating expenses 1,800 (1,500); finance costs 480 (250); tax at 30%.\nStatement of financial position at 31 December: Non-current assets 6,950 (5,200); inventory 2,250 (1,400); trade receivables 2,400 (1,000); cash 0 (300); equity 5,000 (4,600); long-term loans 3,000 (2,000); trade payables 1,350 (1,050); short-term loan 1,500 (nil); bank overdraft 600 (nil); tax payable 150 (250). Dividends of ₦104m were paid in 2025. Use 365 days and year-end balances. Define gearing as interest-bearing debt / (debt + equity) and capital employed as equity plus non-current liabilities.\nRequired:\n(a) Compute for both years: gross margin, operating margin, return on capital employed, interest cover, current ratio, quick ratio, inventory days, receivable days, payable days and gearing. (10 marks)\n(b) Interpret the performance, liquidity and gearing trends. (6 marks)\n(c) Explain two limitations of the analysis, and advise whether to lend and on what conditions. (4 marks)",
+  "guide": [
+   {
+    "p": "Gross margin 25.0% (2024: 30.0%); operating margin 10.0% (15.0%)",
+    "m": 2
+   },
+   {
+    "p": "ROCE 1,200/8,000 = 15.0% (1,500/6,600 = 22.7%)",
+    "m": 1
+   },
+   {
+    "p": "Interest cover 1,200/480 = 2.5 times (1,500/250 = 6.0 times)",
+    "m": 1
+   },
+   {
+    "p": "Current ratio 4,650/3,600 = 1.29 (2,700/1,300 = 2.08); quick ratio 2,400/3,600 = 0.67 (1.00)",
+    "m": 2
+   },
+   {
+    "p": "Inventory days 91.25 (73); receivable days 73 (36.5); payable days 54.75 (54.75)",
+    "m": 3
+   },
+   {
+    "p": "Gearing 5,100/10,100 = 50.5% (2,000/6,600 = 30.3%)",
+    "m": 1
+   },
+   {
+    "p": "Profitability: sales grew 20% but margins fell, because cost of sales rose faster than revenue; operating profit fell despite higher sales",
+    "m": 2
+   },
+   {
+    "p": "Working capital: inventory and receivables are being held much longer while supplier credit is unchanged, so the gap is funded by short-term borrowing and an overdraft; quick ratio is below 1",
+    "m": 2
+   },
+   {
+    "p": "Gearing rose sharply and interest cover is now thin, so the company is more exposed to interest rate and refinancing risk",
+    "m": 2
+   },
+   {
+    "p": "Limitation: ratios use historic cost and are affected by inflation, accounting policies and year-end timing, so they need trends and benchmarks",
+    "m": 1
+   },
+   {
+    "p": "Limitation: ratios exclude cash flow and forward-looking information such as forecasts and order books",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: lend only against cash flow forecasts and security, with covenants on interest cover and gearing, and a plan to collect receivables and reduce inventory",
+    "m": 2
+   }
+  ],
+  "trap": "Gross margin should be computed on revenue, not cost of sales.",
+  "review": true
+ }
+]

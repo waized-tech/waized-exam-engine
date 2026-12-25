@@ -1,0 +1,1309 @@
+[
+ {
+  "id": "acca-bt-m001",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "Which statement about a limited company is correct?",
+  "o": [
+   "The company is not legally distinct from its shareholders, so it cannot own property in its own name",
+   "Shareholders are personally liable without limit for every debt of the company",
+   "The company is legally distinct from its shareholders, so it can own property and sue or be sued in its own name",
+   "The company ceases to exist whenever one of its shareholders dies"
+  ],
+  "a": 2,
+  "e": "A company has separate legal personality. It can own assets, make contracts and go to court in its own name, and it continues despite changes in its shareholders. Liability of shareholders is normally limited to the amount unpaid on their shares.",
+  "trap": "Separate legal personality is the key difference from a sole trader or a general partnership, where the owner(s) and the business are in law the same.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m002",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "Emeka trades as a sole trader making shoes in Aba. His business cannot pay a large debt to a leather supplier. What is the usual legal position?",
+  "o": [
+   "Only the money he put into the business is at risk, because the business assets are kept separate",
+   "The supplier can normally claim against his personal assets as well as the business assets",
+   "His liability is limited to his share of the profits for the year",
+   "The debt belongs to the business alone, so the supplier has no claim against Emeka"
+  ],
+  "a": 1,
+  "e": "A sole trader and the business are one and the same in law, so liability is unlimited and personal assets such as his home or savings can be used to settle business debts.",
+  "trap": "Do not confuse a sole trader with a limited company. Limited liability needs a separate legal entity.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m003",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "In Mendelow's power-interest grid, a stakeholder with high power but low interest in an organisation's affairs should normally be managed by which approach?",
+  "o": [
+   "Keep satisfied",
+   "Keep informed",
+   "Minimal effort",
+   "Key player (manage closely)"
+  ],
+  "a": 0,
+  "e": "High power and low interest: keep satisfied. The stakeholder could use its power if it became concerned, so the organisation should not ignore it, but it does not need constant detail.",
+  "trap": "Keep informed is for high interest and low power; mixing up the two diagonals is the usual error.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m004",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "A residents' association near a factory has little formal power over the factory's plans but takes a close interest in noise and traffic. On Mendelow's grid it should be treated as:",
+  "o": [
+   "A key player to be managed closely",
+   "A group needing minimal effort",
+   "A group to be kept informed",
+   "A group to be kept satisfied"
+  ],
+  "a": 2,
+  "e": "Low power and high interest: keep informed. Regular communication can maintain goodwill and the group may influence more powerful stakeholders.",
+  "trap": "Do not label all interested parties as key players. Key players need both high power and high interest.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m005",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "Which of the following is NOT a typical characteristic of a not-for-profit organisation?",
+  "o": [
+   "Any surplus is reinvested to further its objectives",
+   "Success is often judged by the service delivered rather than profit",
+   "Funding frequently comes from donations, grants or subscriptions",
+   "Surplus is distributed to the owners as dividends"
+  ],
+  "a": 3,
+  "e": "Not-for-profit bodies do not exist to distribute profits to owners. Surpluses are kept and used for the organisation's purposes. Dividends to owners belong to profit-seeking companies.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m006",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "The mission statement of an organisation is best described as:",
+  "o": [
+   "A statement of its fundamental purpose and reason for existing",
+   "A list of specific, measurable targets for the next year",
+   "A detailed budget for the next financial year",
+   "A schedule of the strategies chosen to beat competitors"
+  ],
+  "a": 0,
+  "e": "A mission sets out why the organisation exists and what it seeks to do, in broad enduring terms. Objectives and targets are the more specific measures that flow from it.",
+  "trap": "Objectives are specific and measurable; the mission is broad. Do not describe a target as a mission.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m007",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "Which of the following is an internal stakeholder of a company?",
+  "o": [
+   "Lenders",
+   "Customers",
+   "The local community",
+   "Employees"
+  ],
+  "a": 3,
+  "e": "Internal stakeholders are those within the organisation, such as employees and managers (directors are often included as well). Lenders and customers are external, and the community is also external.",
+  "trap": "Employees are sometimes wrongly seen as external because they are not owners.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m008",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "A large Lagos bank is run through written procedures, clearly defined job descriptions and formal reporting lines. Which of Handy's four types of organisational culture does this best illustrate?",
+  "o": [
+   "Power culture",
+   "Role culture",
+   "Task culture",
+   "Person culture"
+  ],
+  "a": 1,
+  "e": "Handy's role culture is based on rules, procedures and clearly defined roles, and suits stable environments. Power culture centres on one dominant person, task culture on teams solving problems, and person culture on individuals.",
+  "trap": "Power culture is a web with a central figure; do not choose it just because the organisation is large.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m009",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "A state hospital board is told it will be judged on 'value for money'. Which three elements make up value for money?",
+  "o": [
+   "Earnings, efficiency and expansion",
+   "Economy, efficiency and effectiveness",
+   "Economy, ethics and empowerment",
+   "Equity, enterprise and earnings"
+  ],
+  "a": 1,
+  "e": "Value for money in the public sector is usually assessed by the three Es: economy (buying inputs at low cost for the required quality), efficiency (getting maximum output from inputs) and effectiveness (achieving the intended outcomes).",
+  "trap": "A cheap input is economical but not necessarily effective.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m010",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "Which of the following is NOT normally a responsibility of the finance function?",
+  "o": [
+   "Preparing the financial statements",
+   "Managing cash and borrowing (treasury)",
+   "Providing management information to support decisions",
+   "Deciding the brand message of a new advertising campaign"
+  ],
+  "a": 3,
+  "e": "The finance function covers financial reporting, management accounting, treasury, tax and control. Marketing decisions such as the brand message belong to the marketing function, although finance may help evaluate the cost.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m011",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "Chidi and Ngozi run a general partnership in Kano. Ngozi signs a supply contract in the ordinary course of business and the firm then cannot pay. What is the usual position?",
+  "o": [
+   "Both partners are generally liable, and creditors can pursue personal assets",
+   "Only Ngozi is liable because she signed the contract",
+   "Each partner is liable only up to the capital she or he introduced",
+   "Nobody is liable because a partnership has no legal existence"
+  ],
+  "a": 0,
+  "e": "In a general partnership each partner can usually bind the firm in the ordinary course of business and the partners are jointly liable for its debts, with personal assets at risk. Details vary by jurisdiction but the principle is general.",
+  "trap": "Do not assume the partner who signed carries the whole liability, or that liability is capped as in a company.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m012",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "A",
+  "q": "Which of the following is the best example of a SMART objective for a logistics company?",
+  "o": [
+   "Become the best loved logistics brand in the country",
+   "Improve delivery performance",
+   "Cut the average delivery time from 48 hours to 36 hours by the end of next financial year",
+   "Increase profit as much as possible"
+  ],
+  "a": 2,
+  "e": "The third option is specific, measurable (a 12-hour cut), time-bound and plausibly achievable and relevant. The others are vague and cannot be measured or given a deadline.",
+  "trap": "Aspirational statements sound ambitious but fail the 'measurable' and 'time-bound' tests.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m013",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "Which of the following is NOT one of Porter's five forces?",
+  "o": [
+   "Threat of new entrants",
+   "Bargaining power of buyers",
+   "Government regulation and legislation",
+   "Threat of substitute products"
+  ],
+  "a": 2,
+  "e": "The five forces are: threat of new entrants, threat of substitutes, bargaining power of buyers, bargaining power of suppliers and rivalry among existing competitors. Government and legal factors belong in PESTEL.",
+  "trap": "Do not mix the PESTEL factors with the five forces; the two models look at different things.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m014",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "A growing number of consumers are young urban professionals who value convenience foods because they have little time to cook. In a PESTEL analysis this is a:",
+  "o": [
+   "Social factor",
+   "Economic factor",
+   "Political factor",
+   "Environmental factor"
+  ],
+  "a": 0,
+  "e": "Changes in demographics, lifestyle and tastes are social factors. They affect demand for the firm's products.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m015",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "A Kano textile manufacturer has ageing weaving machines that cause high wastage and frequent breakdowns. In a SWOT analysis this is a:",
+  "o": [
+   "Opportunity",
+   "Strength",
+   "Threat",
+   "Weakness"
+  ],
+  "a": 3,
+  "e": "Strengths and weaknesses are internal to the organisation, opportunities and threats are external. Poor, outdated machinery is an internal weakness.",
+  "trap": "Rising costs of imported dyes would be a threat because it is external, whereas the firm's own machines are internal.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m016",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "A budget airline flying between Lagos and Abuja keeps fares low by operating one aircraft type, offering no meals and turning aircraft round quickly, aiming to be the lowest-cost operator. Which of Porter's generic strategies is this?",
+  "o": [
+   "Differentiation",
+   "Cost leadership",
+   "Focus",
+   "Stuck in the middle"
+  ],
+  "a": 1,
+  "e": "Cost leadership means competing on the lowest cost in the industry, passing some savings on in price. The airline serves a broad market and wins by cost control.",
+  "trap": "Do not confuse a low price with focus; focus means targeting a narrow segment.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m017",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "The price of a brand of cooking oil rises from ₦200 to ₦250 per litre, and weekly sales fall from 1,000 to 900 litres. What is the price elasticity of demand (ignoring the sign)?",
+  "o": [
+   "2.5",
+   "0.4",
+   "0.1",
+   "1.0"
+  ],
+  "a": 1,
+  "e": "The price change is 50/200 = 25% and the quantity change is 100/1,000 = 10%. Elasticity = 10% / 25% = 0.4. Since this is below 1, demand is inelastic.",
+  "trap": "Dividing 25 by 10 gives 2.5, which inverts the ratio. Percentage change in quantity goes on top.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m018",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "If demand for a product is price inelastic, a rise in price will:",
+  "o": [
+   "Reduce total revenue",
+   "Leave total revenue unchanged",
+   "Cause quantity demanded to fall by a greater percentage than the price rise",
+   "Increase total revenue, because quantity demanded falls by proportionately less than the price rises"
+  ],
+  "a": 3,
+  "e": "With inelastic demand the percentage fall in quantity is smaller than the percentage rise in price, so revenue rises. With elastic demand the reverse is true.",
+  "trap": "Revenue falling after a price rise is the result for elastic demand, not inelastic.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m019",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "In some countries a handful of large mobile network operators serve most subscribers and watch each other's pricing closely. Which market structure is this closest to?",
+  "o": [
+   "Oligopoly",
+   "Monopolistic competition",
+   "Perfect competition",
+   "Monopoly"
+  ],
+  "a": 0,
+  "e": "An oligopoly has a few large firms, high barriers to entry and interdependence: each firm's decisions depend on how rivals react. A monopoly has a single seller; perfect competition has many small sellers of identical products.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m020",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "A Lagos importer buys machine parts priced at $10,000. The exchange rate moves from ₦1,000 to ₦1,500 per $1. By how much does the naira cost of the parts increase?",
+  "o": [
+   "₦500,000",
+   "₦10,000,000",
+   "₦5,000,000",
+   "₦15,000,000"
+  ],
+  "a": 2,
+  "e": "At ₦1,000 the cost is ₦10,000,000; at ₦1,500 it is ₦15,000,000. The increase is ₦5,000,000. A weaker naira makes imports dearer and exports cheaper in foreign currency.",
+  "trap": "₦15m is the new cost, not the increase.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m021",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "A group has several distinct product lines, each serving a different market, and wants managers to be accountable for the results of each line. Which structure is most likely to suit it?",
+  "o": [
+   "Functional structure",
+   "Entrepreneurial structure",
+   "Divisional structure",
+   "One-person simple structure"
+  ],
+  "a": 2,
+  "e": "A divisional structure groups activities by product, region or customer so that divisional managers can be held accountable for results. A functional structure groups by specialism such as finance or production and works better for a single or narrow range of products.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m022",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "For a normal good, which of the following would shift the demand curve to the right?",
+  "o": [
+   "A rise in consumers' incomes",
+   "A fall in the price of the good itself",
+   "A rise in the wages paid by producers",
+   "The introduction of cost-saving technology by producers"
+  ],
+  "a": 0,
+  "e": "A rise in income raises demand for a normal good at every price. A change in the good's own price is a movement along the curve, while producer wages and technology affect supply.",
+  "trap": "Price changes cause movements along the demand curve, not shifts of it.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m023",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "Other things equal, new technology lowers the cost of producing a good. What is the effect on its market?",
+  "o": [
+   "Demand shifts right and price rises",
+   "Supply shifts left and price rises",
+   "Demand falls and quantity falls",
+   "Supply shifts right, the equilibrium price falls and quantity rises"
+  ],
+  "a": 3,
+  "e": "Lower costs make producers willing to supply more at every price, shifting the supply curve right. The equilibrium price falls and the quantity traded rises.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m024",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "Which of the following is NOT a typical cause of cost-push inflation?",
+  "o": [
+   "A rise in the price of imported raw materials",
+   "A surge in consumer spending that outstrips the economy's capacity to produce",
+   "Wage rises that are not matched by productivity",
+   "A sharp increase in fuel prices"
+  ],
+  "a": 1,
+  "e": "Cost-push inflation arises when input costs rise. A surge in spending is demand-pull inflation, where too much demand chases too few goods.",
+  "trap": "Mixing up demand-pull and cost-push is the common error.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m025",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "Which of the following is NOT normally a barrier to entry in an industry?",
+  "o": [
+   "Economies of scale enjoyed by existing firms",
+   "Low costs for customers to switch from one supplier to another",
+   "Strong brand loyalty to existing products",
+   "Licensing requirements imposed by government"
+  ],
+  "a": 1,
+  "e": "Low switching costs make it easier for a new entrant to win customers, so they lower barriers. The other options all make entry harder.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m026",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "B",
+  "q": "Demand for a good rises by 12% when consumers' incomes rise by 8%. What is the income elasticity of demand?",
+  "o": [
+   "0.67",
+   "0.96",
+   "4.0",
+   "1.5"
+  ],
+  "a": 3,
+  "e": "Income elasticity = 12% / 8% = 1.5. Because it is positive and greater than 1, the good is a normal good with income-elastic demand.",
+  "trap": "0.67 results from dividing the percentages the wrong way round.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m027",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "The agency problem in a listed company arises mainly because:",
+  "o": [
+   "Managers who run the company on behalf of shareholders may pursue their own interests rather than those of the shareholders",
+   "Shareholders are not allowed to attend general meetings",
+   "The auditors are paid by the company's customers",
+   "Directors are not permitted to own shares"
+  ],
+  "a": 0,
+  "e": "Ownership and control are separated. Shareholders (principals) rely on directors and managers (agents) who may pursue personal objectives such as pay, status or empire building. Governance mechanisms aim to align their interests.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m028",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "A key contribution of non-executive directors to a board is to:",
+  "o": [
+   "Run the day-to-day operations of the company",
+   "Prepare the annual financial statements",
+   "Bring independent judgement and challenge to the board's decisions and strategy",
+   "Carry out the internal audit work"
+  ],
+  "a": 2,
+  "e": "Non-executive directors are not involved in day-to-day management, so they can offer independent scrutiny, help with strategy, and serve on audit, remuneration and nomination committees.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m029",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "Which of the following best describes the audit committee of a listed company?",
+  "o": [
+   "A committee of executive directors that prepares the accounts",
+   "A committee of the external auditors that agrees the audit fee",
+   "A committee, normally of independent non-executive directors, overseeing financial reporting, internal control and the relationship with the external auditor",
+   "The management team that performs internal audit work"
+  ],
+  "a": 2,
+  "e": "The audit committee is a sub-committee of the board, normally of independent non-executive directors. It reviews financial reporting, oversees risk and control and the internal and external audit functions, and recommends the external auditor.",
+  "trap": "Executives should not sit on it, or it would not be independent of management.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m030",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "Which of the following is NOT one of the fundamental ethical principles for professional accountants?",
+  "o": [
+   "Loyalty to the employer",
+   "Integrity",
+   "Objectivity",
+   "Confidentiality"
+  ],
+  "a": 0,
+  "e": "The fundamental principles are integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour. Loyalty to the employer is not one of them, and it can conflict with the principles.",
+  "trap": "The duty to the public interest and the principles may override loyalty to an employer.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m031",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "An accountant at a Port Harcourt company helps evaluate tenders. A supplier bidding for a contract offers her an expensive electronic gift. Which type of threat does this create?",
+  "o": [
+   "Self-review",
+   "Advocacy",
+   "Intimidation",
+   "Self-interest"
+  ],
+  "a": 3,
+  "e": "A self-interest threat arises when a financial or other interest could influence judgement or behaviour. A valuable gift from a bidder is a classic example.",
+  "trap": "Do not confuse it with intimidation, which involves pressure or threats.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m032",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "An audit firm prepared a client's accounting records during the year and is now asked to audit those same records. Which threat does this create?",
+  "o": [
+   "Advocacy",
+   "Self-review",
+   "Familiarity",
+   "Intimidation"
+  ],
+  "a": 1,
+  "e": "Self-review arises when a professional must evaluate their own earlier work or judgements. The firm would be auditing its own work.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m033",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "Which of the following is an example of a safeguard against ethical threats?",
+  "o": [
+   "Linking a manager's bonus to reported profit",
+   "Having difficult judgements reviewed by a senior colleague who was not involved in the work",
+   "Keeping the same team on one client indefinitely",
+   "Accepting small gifts without recording them"
+  ],
+  "a": 1,
+  "e": "Safeguards reduce threats to an acceptable level. Independent review and rotation of staff are typical examples. The other options increase threats or fail to address them.",
+  "trap": "A bonus linked to profit can create a self-interest threat rather than remove one.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m034",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "The 'triple bottom line' reports performance across:",
+  "o": [
+   "Profit, price and promotion",
+   "People, product and place",
+   "Planet, price and productivity",
+   "People, planet and profit"
+  ],
+  "a": 3,
+  "e": "The triple bottom line widens performance measurement from financial profit to include social (people) and environmental (planet) results.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m035",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "Sustainable development is most commonly understood as:",
+  "o": [
+   "Meeting present needs without compromising the ability of future generations to meet theirs",
+   "Maximising short-term profit while keeping costs as low as possible",
+   "Doing only the minimum required by law",
+   "Donating a fixed percentage of profit to charity each year"
+  ],
+  "a": 0,
+  "e": "The widely used definition focuses on balancing economic, social and environmental needs now with those of future generations.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m036",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "A junior accountant in a state agency notices payments to a supplier that appears to be fictitious. Which is normally the most appropriate first step?",
+  "o": [
+   "Post the details on social media",
+   "Ignore it, as it is above her grade",
+   "Report it through the organisation's internal reporting channel or to the appropriate senior person, following policy and keeping a record",
+   "Confront the colleague privately and ask for the money to be repaid"
+  ],
+  "a": 2,
+  "e": "Whistleblowing normally starts with raising the concern internally through the proper channel. If that fails, legal advice and external reporting may be considered. Going public first or handling matters privately may breach confidentiality or tip off the wrongdoer.",
+  "trap": "Silence may make the accountant complicit, and confrontation risks tipping off.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m037",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "Professional scepticism means:",
+  "o": [
+   "Assuming that management is dishonest",
+   "Accepting management's explanations whenever they seem plausible",
+   "Maintaining a questioning mind and critically assessing the evidence",
+   "Refusing to rely on any evidence that does not come from third parties"
+  ],
+  "a": 2,
+  "e": "Professional scepticism is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement, and critical assessment of evidence. It does not mean assuming dishonesty.",
+  "trap": "Assuming dishonesty is cynicism, not scepticism.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m038",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "In a listed family company the same person is both chair and chief executive. What is the main governance concern?",
+  "o": [
+   "Power is concentrated in one person, reducing board oversight and challenge",
+   "The company will have too many shareholders",
+   "The company cannot hold an annual general meeting",
+   "The auditor will be unable to give any opinion"
+  ],
+  "a": 0,
+  "e": "Governance codes usually recommend separating the two roles so that the person running the board is not the person whose performance the board is overseeing.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m039",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "C",
+  "q": "Under the confidentiality principle, an accountant may disclose confidential client information when:",
+  "o": [
+   "A friend would find it useful",
+   "The information is of general interest",
+   "A competitor of the client asks for it",
+   "There is a legal or professional right or duty to disclose, or proper authority from the client"
+  ],
+  "a": 3,
+  "e": "Confidentiality is not absolute. Information may be disclosed where the client has authorised it, or where the law or the profession requires or permits disclosure, such as in response to a legal process or in reporting suspected money laundering.",
+  "trap": "The accountant should still take care and may seek legal advice before disclosing.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m040",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "The main purpose of general-purpose financial statements is to:",
+  "o": [
+   "Show the tax authority how much tax to charge",
+   "Provide information about an entity's financial position, performance and changes in position that is useful to a wide range of users making economic decisions",
+   "Forecast next year's profit for the management team",
+   "Record every individual transaction in detail"
+  ],
+  "a": 1,
+  "e": "Financial statements give a summary of past performance and financial position to users such as investors, lenders and employees. They are not designed only for tax or internal forecasting.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m041",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "Which financial statement shows an entity's assets, liabilities and equity at a particular date?",
+  "o": [
+   "Statement of profit or loss",
+   "Statement of financial position",
+   "Statement of cash flows",
+   "Directors' report"
+  ],
+  "a": 1,
+  "e": "The statement of financial position (balance sheet) is a snapshot at a point in time. The profit or loss statement and the cash flow statement cover a period.",
+  "trap": "Do not confuse a position (a date) with performance (a period).",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m042",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "A company has total assets of ₦50m and total liabilities of ₦20m. What is its equity?",
+  "o": [
+   "₦70m",
+   "₦20m",
+   "₦50m",
+   "₦30m"
+  ],
+  "a": 3,
+  "e": "Assets = liabilities + equity, so equity = 50 - 20 = ₦30m.",
+  "trap": "Adding liabilities to assets instead of subtracting them gives ₦70m.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m043",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "Which statement analyses an entity's cash movements into operating, investing and financing activities?",
+  "o": [
+   "Statement of cash flows",
+   "Statement of profit or loss",
+   "Statement of financial position",
+   "Statement of changes in equity"
+  ],
+  "a": 0,
+  "e": "The statement of cash flows shows where cash came from and went to under those three headings. Profit and cash are different because of accruals and non-cash items.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m044",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "A Kano textile firm needs ₦60m to buy a machine expected to last ten years. Which source of finance best matches the life of the asset?",
+  "o": [
+   "A bank overdraft repayable on demand",
+   "Stretching the payment of trade payables",
+   "A medium or long-term bank loan",
+   "Invoice discounting of receivables"
+  ],
+  "a": 2,
+  "e": "Long-term assets should generally be funded by long-term finance, such as a term loan or equity. Short-term sources suit working capital and risk the firm being unable to repay as the machine pays back slowly.",
+  "trap": "Overdrafts are cheap and flexible but a risky way to fund a long-term asset.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m045",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "Compared with equity, which of the following is a feature of debt finance?",
+  "o": [
+   "Interest is a contractual obligation payable whether or not the company makes a profit",
+   "Lenders have full voting rights in the company",
+   "Payments are made only if the directors decide to pay them",
+   "There is no cost to the company"
+  ],
+  "a": 0,
+  "e": "Debt carries a fixed obligation to pay interest and repay capital. Ordinary dividends are discretionary and equity holders vote. This makes debt riskier for the borrower, although interest is often tax-deductible.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m046",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "Commercial banks act as financial intermediaries mainly by:",
+  "o": [
+   "Taking deposits from savers and lending to borrowers",
+   "Setting the national interest rate policy",
+   "Printing the country's currency",
+   "Setting accounting standards"
+  ],
+  "a": 0,
+  "e": "Banks connect those with surplus funds to those needing them, transforming small, short-term deposits into larger, longer-term loans. Monetary policy and the issue of currency are normally central bank functions.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m047",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "The money market differs from the capital market mainly because it deals in:",
+  "o": [
+   "Long-term equity only",
+   "Foreign property",
+   "Commodities only",
+   "Short-term borrowing and lending, typically up to one year"
+  ],
+  "a": 3,
+  "e": "Money markets handle short-term instruments such as treasury bills and commercial paper. Capital markets handle long-term finance such as shares and bonds.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m048",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "At a Lagos distributor one clerk raises purchase orders, receives the goods and authorises payment to suppliers. Which internal control principle is being breached?",
+  "o": [
+   "Authorisation limits",
+   "Physical security of assets",
+   "Segregation of duties",
+   "Regular reconciliations"
+  ],
+  "a": 2,
+  "e": "Segregation of duties means different people handle authorisation, custody and recording so that no one person can commit and hide errors or fraud. Here one clerk controls the whole purchase cycle.",
+  "trap": "The risk is fraud such as a fictitious supplier paid without anyone checking.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m049",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "A distinguishing feature of an external audit is that it:",
+  "o": [
+   "Reports to management on the efficiency of operations",
+   "Gives an independent opinion to the shareholders on whether the financial statements give a true and fair view",
+   "Has a scope decided entirely by management",
+   "Is carried out by employees of the company"
+  ],
+  "a": 1,
+  "e": "External auditors are independent of the company and report to the members. Internal audit is carried out by employees or contractors for management and the board and can cover any aspect of the business.",
+  "trap": "Do not give internal audit's features to the external auditor.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m050",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "The three elements of the fraud triangle are:",
+  "o": [
+   "Motive, method and memory",
+   "Collusion, concealment and conversion",
+   "Pressure, planning and profit",
+   "Pressure (or incentive), opportunity and rationalisation"
+  ],
+  "a": 3,
+  "e": "Fraud is more likely when someone feels pressure or has an incentive, sees an opportunity, and can rationalise the act to themselves. Controls mainly target opportunity.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m051",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "A trader pays cash from illegal activity into many bank accounts in small amounts to avoid attention. Which stage of money laundering is this?",
+  "o": [
+   "Placement",
+   "Layering",
+   "Integration",
+   "Recovery"
+  ],
+  "a": 0,
+  "e": "Placement is getting criminal cash into the financial system. Layering moves the money around to obscure its origin and integration brings it back to look legitimate.",
+  "trap": "Layering comes after placement and involves complex transfers.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m052",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "Which of the following is NOT a characteristic of management accounting information?",
+  "o": [
+   "It is used mainly within the organisation",
+   "It can be forward-looking",
+   "It must follow accounting standards and a prescribed legal format",
+   "It can be prepared at whatever frequency managers need"
+  ],
+  "a": 2,
+  "e": "Management information is for internal use, has no mandatory format and is often forward-looking. Financial accounting information is the type that must follow standards and legal requirements.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m053",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "D",
+  "q": "A limitation of any system of internal control is that:",
+  "o": [
+   "It is always cheaper than the losses it prevents",
+   "It removes the need for an external audit",
+   "Collusion between two or more employees can circumvent it",
+   "It applies only to cash transactions"
+  ],
+  "a": 2,
+  "e": "Internal controls give reasonable, not absolute, assurance. Collusion, management override, human error and cost-benefit limits mean fraud and error can still occur.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m054",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "Which is a typical advantage to a small Lagos business of moving its accounting software to the cloud?",
+  "o": [
+   "Lower upfront capital cost, the ability to scale up or down and access from anywhere with internet",
+   "Complete removal of any responsibility for data security",
+   "The system continues to work without an internet connection",
+   "Full control of the physical servers"
+  ],
+  "a": 0,
+  "e": "Cloud services are paid for as used, scale easily and can be accessed from many locations. The business still has responsibilities for access control and data, and relies on connectivity.",
+  "trap": "The provider secures its infrastructure but the user keeps responsibility for its own data and access.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m055",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "Which of the following is NOT commonly cited as a characteristic of big data?",
+  "o": [
+   "Volume",
+   "Velocity",
+   "Variety",
+   "Visibility"
+  ],
+  "a": 3,
+  "e": "Big data is commonly described by volume, velocity (speed of generation) and variety, with veracity and value often added. Visibility is not one of the standard characteristics.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m056",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "A Lagos courier firm uses three years of delivery records to forecast how many parcels it will handle in December. What type of analytics is this?",
+  "o": [
+   "Descriptive",
+   "Predictive",
+   "Diagnostic",
+   "Prescriptive"
+  ],
+  "a": 1,
+  "e": "Predictive analytics uses historical data to forecast what is likely to happen. Descriptive analytics summarises what happened, diagnostic explains why, and prescriptive recommends what to do.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m057",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "Staff receive an email that appears to come from the bank's IT unit asking them to click a link and enter their password. This is an example of:",
+  "o": [
+   "Denial of service",
+   "Phishing",
+   "Ransomware",
+   "SQL injection"
+  ],
+  "a": 1,
+  "e": "Phishing uses deceptive messages to trick people into revealing credentials or installing malware. Training and email filtering are key defences.",
+  "trap": "Denial of service floods a system with traffic; it does not use deception of staff.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m058",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "After a ransomware attack encrypts a company's files, which control would best allow recovery without paying the ransom?",
+  "o": [
+   "Longer password lengths",
+   "A stronger firewall installed after the attack",
+   "Antivirus software alone",
+   "Regular backups kept offline or off-site and tested for restoration"
+  ],
+  "a": 3,
+  "e": "Good backups that are separate from the network and tested allow files to be restored. Prevention controls help before an attack but do not recover encrypted data.",
+  "trap": "Backups connected to the network can also be encrypted by the attack.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m059",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "Multi-factor authentication improves security mainly because:",
+  "o": [
+   "An attacker who has stolen a password still needs a further factor to gain access",
+   "It removes the need to use passwords at all",
+   "It encrypts all stored data",
+   "It blocks every phishing email"
+  ],
+  "a": 0,
+  "e": "Using two or more factors, such as something known, held or inherent, means a stolen password alone is not enough.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m060",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "A delivery firm collects customers' phone numbers to arrange deliveries and then sells the list to an advertiser of unrelated products. Which general data protection principle is most clearly breached?",
+  "o": [
+   "Data accuracy",
+   "Storage limitation",
+   "Purpose limitation",
+   "Data minimisation"
+  ],
+  "a": 2,
+  "e": "Personal data should be collected for specified, legitimate purposes and not used in ways that are incompatible with them. Selling the list for unrelated marketing goes beyond the original purpose.",
+  "trap": "Storage limitation concerns how long data is kept, not what it is used for.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m061",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "A bank's artificial intelligence loan-scoring model is trained on historical decisions in which applicants from certain areas were under-approved. What is the main risk?",
+  "o": [
+   "The model will run out of storage",
+   "The model will automatically become more accurate",
+   "The model may reproduce and amplify the historical bias, producing unfair outcomes",
+   "The model will be unable to process numbers"
+  ],
+  "a": 2,
+  "e": "Machine learning models learn patterns from their training data, including any bias. Human oversight and testing of outcomes are needed.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m062",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "Which of the following is a particular risk of selling goods online compared with a physical shop?",
+  "o": [
+   "Orders placed with stolen payment details and disputed card payments",
+   "Opening hours that limit sales",
+   "Customers limited to people living nearby",
+   "High rent for premises"
+  ],
+  "a": 0,
+  "e": "Online sellers face payment fraud, cyber attacks and card-not-present chargebacks. Online selling reduces or removes the other limitations listed.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m063",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "Which task is best suited to robotic process automation?",
+  "o": [
+   "Negotiating a major supply contract",
+   "Deciding the company's long-term strategy",
+   "Handling a sensitive customer complaint that needs empathy",
+   "Matching high volumes of supplier invoices to purchase orders and goods received using fixed rules"
+  ],
+  "a": 3,
+  "e": "Robotic process automation suits repetitive, high-volume, rule-based tasks with structured data. Judgement-heavy and relationship-based work is less suitable.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m064",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "A supermarket till system records each sale, updates stock levels and takes payment. What type of information system is this?",
+  "o": [
+   "Decision support system",
+   "Transaction processing system",
+   "Executive information system",
+   "Expert system"
+  ],
+  "a": 1,
+  "e": "A transaction processing system captures and processes day-to-day transactions. Its data feeds management information and decision support systems.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m065",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "E",
+  "q": "Encryption protects data mainly by:",
+  "o": [
+   "Preventing a system from running slowly",
+   "Making data unreadable to anyone without the correct key",
+   "Removing duplicate records",
+   "Checking the identity of staff at login"
+  ],
+  "a": 1,
+  "e": "Encryption converts data into a form that cannot be read without a key, protecting confidentiality in storage and in transit. Checking identity is authentication.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m066",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "Which of the following is a decisional role in Mintzberg's classification of managerial roles?",
+  "o": [
+   "Figurehead",
+   "Monitor",
+   "Liaison",
+   "Entrepreneur"
+  ],
+  "a": 3,
+  "e": "Mintzberg grouped roles into interpersonal (figurehead, leader, liaison), informational (monitor, disseminator, spokesperson) and decisional (entrepreneur, disturbance handler, resource allocator, negotiator).",
+  "trap": "Figurehead and liaison are interpersonal, monitor is informational.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m067",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "A new project team at a Lagos fintech is arguing about goals, roles and who is in charge. According to Tuckman, which stage is it in?",
+  "o": [
+   "Storming",
+   "Forming",
+   "Norming",
+   "Performing"
+  ],
+  "a": 0,
+  "e": "Storming is the stage of conflict as members challenge each other and the leader. Forming comes first, then storming, norming and performing, with adjourning later.",
+  "trap": "In forming, members are polite and uncertain; open conflict marks storming.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m068",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "A team member constantly produces original ideas but neglects practical detail and follow-through. Which Belbin team role does this best describe?",
+  "o": [
+   "Implementer",
+   "Completer-finisher",
+   "Plant",
+   "Monitor-evaluator"
+  ],
+  "a": 2,
+  "e": "The Plant is creative and good at solving problems but may ignore details. The completer-finisher is the opposite, checking for errors and delivering on time.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m069",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "An Aba factory worker on temporary contracts constantly fears losing her job. Which level of Maslow's hierarchy is her unmet need mainly at?",
+  "o": [
+   "Esteem",
+   "Physiological",
+   "Safety",
+   "Self-actualisation"
+  ],
+  "a": 2,
+  "e": "Safety needs cover security of employment, income and a safe environment. Physiological needs are the basics such as food and shelter, which are not the issue here.",
+  "trap": "Job security is a safety need, not an esteem need.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m070",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "Which of the following is a motivator in Herzberg's two-factor theory?",
+  "o": [
+   "Recognition for achievement and increased responsibility",
+   "Salary",
+   "Company policy",
+   "Working conditions"
+  ],
+  "a": 0,
+  "e": "Motivators, such as achievement, recognition, responsibility and the work itself, create satisfaction. Hygiene factors, such as pay, policy and conditions, prevent dissatisfaction but do not motivate by themselves.",
+  "trap": "Pay is classed as a hygiene factor in Herzberg's theory.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m071",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "A manager believes that employees dislike work, avoid responsibility and must be closely supervised and threatened to get results. Which of McGregor's theories does this reflect?",
+  "o": [
+   "Theory Y",
+   "Theory Z",
+   "Hygiene theory",
+   "Theory X"
+  ],
+  "a": 3,
+  "e": "Theory X assumes that people dislike work and need control. Theory Y assumes that people can enjoy work, seek responsibility and will use self-direction when committed.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m072",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "Staff are offered a bonus they value highly, but believe the targets are impossible whatever effort they put in. In Vroom's expectancy theory which element is low?",
+  "o": [
+   "Valence",
+   "Expectancy",
+   "Hygiene",
+   "Esteem"
+  ],
+  "a": 1,
+  "e": "Expectancy is the belief that effort leads to performance. Valence is the value placed on the reward, which here is high. Instrumentality is the belief that performance leads to reward. Because the elements multiply, one low element reduces motivation.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m073",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "Which document sets out the qualifications, skills, experience and personal attributes of the ideal candidate for a job?",
+  "o": [
+   "Job description",
+   "Person specification",
+   "Appraisal form",
+   "Employment contract"
+  ],
+  "a": 1,
+  "e": "The job description lists the duties and responsibilities of the post, while the person specification describes the sort of person needed to do it.",
+  "trap": "The job description concerns the job, the person specification the candidate.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m074",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "A new sales representative at a Lagos distributor learns by working alongside an experienced colleague on real customer visits. What type of training is this?",
+  "o": [
+   "An off-the-job lecture course",
+   "A distance learning examination",
+   "A secondment abroad",
+   "On-the-job training"
+  ],
+  "a": 3,
+  "e": "Learning by doing or shadowing in the workplace is on-the-job training. It is practical and relevant but quality depends on the skill of the trainer.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m075",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "A manager rates a subordinate highly on every criterion in the appraisal because the person is always punctual. What type of bias is this?",
+  "o": [
+   "Halo effect",
+   "Central tendency",
+   "Recency effect",
+   "Horns effect"
+  ],
+  "a": 0,
+  "e": "The halo effect occurs when one favourable trait colours the whole assessment. The horns effect is the opposite, where one negative trait leads to low ratings across the board.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m076",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "A manager must tell her team that their department is being restructured with some job losses. Which communication approach is most suitable?",
+  "o": [
+   "A circular email sent late on Friday",
+   "A notice on the staff notice board",
+   "A face-to-face meeting with an opportunity for questions, followed by written confirmation",
+   "A broadcast message on a messaging app"
+  ],
+  "a": 2,
+  "e": "Sensitive and complex messages are best delivered in person, which allows immediate feedback and shows respect, and then confirmed in writing. Impersonal channels can cause anxiety and rumours.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m077",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "Two departments each give up part of their demand and agree a settlement that partly satisfies both. Which Thomas-Kilmann conflict handling mode is this?",
+  "o": [
+   "Competing",
+   "Collaborating",
+   "Compromising",
+   "Avoiding"
+  ],
+  "a": 2,
+  "e": "Compromising means each side gives something up to reach a middle ground. Collaborating seeks a solution that fully meets the concerns of both parties.",
+  "trap": "Collaborating aims for a win-win, compromising for a partial one.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m078",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "In an urgent-important (Eisenhower) matrix, a task that is both urgent and important should be:",
+  "o": [
+   "Done immediately or first",
+   "Delegated to someone else",
+   "Scheduled for later",
+   "Eliminated"
+  ],
+  "a": 0,
+  "e": "Urgent and important tasks, such as a crisis or a looming deadline, need attention at once. Important but not urgent tasks are scheduled, urgent but unimportant ones can be delegated, and those neither urgent nor important should be dropped.",
+  "review": true
+ },
+ {
+  "id": "acca-bt-m079",
+  "type": "mcq",
+  "paper": "bt",
+  "topic": "F",
+  "q": "A fire breaks out in a factory warehouse and employees have no training in evacuation. Which leadership style is most appropriate in this situation?",
+  "o": [
+   "Laissez-faire",
+   "Democratic",
+   "Participative",
+   "Autocratic"
+  ],
+  "a": 3,
+  "e": "In an emergency there is no time for consultation, so a directive, autocratic style that gives clear instructions is most effective. Participative and laissez-faire styles suit situations where there is time and skilled staff.",
+  "trap": "Democratic styles are usually best but not in a crisis.",
+  "review": true
+ }
+]

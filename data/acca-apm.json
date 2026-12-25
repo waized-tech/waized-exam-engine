@@ -1,0 +1,486 @@
+[
+ {
+  "id": "acca-apm-w001",
+  "type": "written",
+  "paper": "apm",
+  "topic": "B",
+  "sect": "A",
+  "title": "Sahel Foods Group: divisional evaluation, transfer pricing and a balanced scorecard",
+  "marks": 50,
+  "q": "Sahel Foods Group Plc (the Group) is listed on the Nigerian Exchange and has three wholly owned divisions: Milling (Kaduna), Packaging (Ikeja) and Distribution (Port Harcourt). Each divisional managing director (MD) controls operating decisions and may commit capital expenditure within limits agreed with the Board. The Group's five-year strategy is to grow export sales of packaged staples, to become the most reliable supplier to large retailers, and to cut unit costs through automation. You are the Group finance manager and the Board has asked you for a report on how divisions are measured and rewarded.\n\nCurrent performance measurement\nDivisional performance is measured by return on investment (ROI), calculated as divisional operating profit divided by closing net assets (net book value). The Group cost of capital is 14%. An MD receives a bonus if divisional ROI reaches 18%, or if ROI improves by at least one percentage point on the previous year. Results for the year ended 30 September 2026 were:\n\nTable 1 (₦ million)\nDivision      | Revenue | Operating profit | Closing net assets\nMilling       | 14,400  | 1,200            | 6,000\nPackaging     |  7,200  |   540            | 3,000\nDistribution  | 11,250  |   450            | 3,750\n\nMost of Milling's plant is about 70% depreciated. Distribution's vehicle fleet was bought two years ago and is largely undepreciated.\n\nPackaging investment proposal\nPackaging has proposed an automated filling line costing ₦800m, which would add ₦136m a year to divisional operating profit (after depreciation) and ₦800m to closing net assets. The Packaging MD has said she is reluctant to proceed. Assume all other divisional figures stay as in Table 1 and that the project is the only change.\n\nTransfer of specialised flour\nPackaging needs 1,500 tonnes a year of a specialised flour for the export line. Milling has capacity of 6,000 tonnes a year and currently sells 5,000 tonnes externally at ₦480,000 a tonne. Milling's variable production cost is ₦290,000 a tonne. A further ₦20,000 a tonne of variable selling and delivery cost is incurred on external sales only. Fixed costs can be ignored. Packaging can buy flour of equivalent specification from an outside supplier at ₦465,000 a tonne. The Milling MD has insisted on the market price of ₦480,000 for any internal sale. Supplying Packaging would use the spare capacity first and then displace external sales.\n\nDistribution cost-cutting plan\nDistribution's FY2027 budget, before any changes, shows operating profit of ₦450m and closing net assets of ₦3,750m, which includes a ₦150m planned vehicle replacement programme. The Distribution MD plans to (i) cut ₦30m a year from driver training and vehicle maintenance and (ii) defer the ₦150m replacement programme beyond the year end. She says this will have no effect on customers and will trigger her bonus.\n\nRequired (where calculations are asked for, show your workings):\n\n(a) Calculate ROI and residual income (RI) for each division for the year ended 30 September 2026, and ROI and RI for Packaging with the proposed project. Explain the Packaging MD's reluctance and evaluate ROI and RI as measures of divisional managers' performance. (14 marks)\n\n(b) For the 1,500 tonnes of flour, calculate the minimum transfer price Milling should accept and the maximum Packaging should pay, and advise the Board on the transfer price and the Group's transfer pricing approach, including the behavioural consequences. (12 marks)\n\n(c) Recommend a balanced scorecard for the Group, with example measures, linked to the Group strategy, and discuss the problems of implementing it. (10 marks)\n\n(d) Calculate the effect of the Distribution MD's plan on ROI and RI and evaluate whether it is appropriate. (4 marks)\n\n(e) Professional skills marks are available for the quality of your analysis and evaluation, commercial acumen, scepticism, ethical awareness and communication across your report. (10 marks)\n\n(Total: 50 marks)",
+  "guide": [
+   {
+    "p": "ROI (operating profit / closing net assets): Milling 20.0%, Packaging 18.0%, Distribution 12.0%; the differences come from operating margin (8.3%, 7.5%, 4.0%) rather than asset turnover (2.4, 2.4 and 3.0 times)",
+    "m": 2
+   },
+   {
+    "p": "RI at 14%: Milling 1,200 - 840 = 360; Packaging 540 - 420 = 120; Distribution 450 - 525 = -75 (₦m). Distribution fails to cover the Group cost of capital",
+    "m": 3
+   },
+   {
+    "p": "With the project: Packaging profit 676 on net assets 3,800 gives ROI 17.8%, which is below the current 18.0% and the 18% bonus target; RI = 676 - 532 = 144, which is 24 higher than 120",
+    "m": 3
+   },
+   {
+    "p": "The project return of 17% (136 / 800) exceeds the 14% cost of capital, so it adds value to the Group. The MD's reluctance is rational under the ROI bonus rule (she would lose the bonus) but is dysfunctional: goal congruence fails",
+    "m": 2
+   },
+   {
+    "p": "Evaluation of ROI: relative measure, easy to understand and comparable across divisions of different sizes, but it encourages managers to reject projects above the cost of capital yet below their current ROI, and promotes short-term thinking",
+    "m": 2
+   },
+   {
+    "p": "Evaluation of RI: absolute measure consistent with shareholder value, it accepts every project above the cost of capital and allows risk-based rates; but it is biased towards large divisions, needs an estimated cost of capital, and both measures depend on profit and net book value (Milling's depreciated assets flatter its ROI, Distribution's new fleet depresses it), so gross book value or adjusted (EVA-type) figures should be considered",
+    "m": 2
+   },
+   {
+    "p": "Minimum price for the first 1,000 tonnes (spare capacity) = variable production cost of ₦290,000; the ₦20,000 selling and delivery cost is saved on internal sales",
+    "m": 2
+   },
+   {
+    "p": "Minimum price for the remaining 500 tonnes = 290,000 + lost external contribution (480,000 - 310,000 = 170,000) = ₦460,000; the blended minimum for 1,500 tonnes is 520m / 1,500 = about ₦346,667",
+    "m": 2
+   },
+   {
+    "p": "Maximum price for Packaging = external price of ₦465,000. The Milling MD's ₦480,000 exceeds this, so Packaging would buy outside and the Group would lose ₦177.5m (external cost 697.5m less relevant internal cost 520m)",
+    "m": 3
+   },
+   {
+    "p": "Recommend a transfer price of about ₦460,000 (market price less saved selling cost) or a negotiated price within the range 346,667 to 465,000; at 460,000 Milling gains 170m, Packaging 7.5m and the Group 177.5m, and Milling is no worse off on the 500 displaced tonnes",
+    "m": 2
+   },
+   {
+    "p": "Behavioural and policy points: divisional autonomy against Group interest, perceived fairness, arbitration or guidelines from head office, risk of a pure variable-cost price leaving Milling with no profit on the transfer, dual pricing or adjusting divisional measures for transfers",
+    "m": 3
+   },
+   {
+    "p": "Balanced scorecard (Kaplan and Norton) has four perspectives: financial, customer, internal business process, and innovation and learning; measures are derived from strategy and counter the short-term, financial-only focus of ROI",
+    "m": 2
+   },
+   {
+    "p": "Financial and customer measures linked to strategy, e.g. residual income, export revenue growth, cash conversion; on-time-in-full delivery to large retailers, customer retention, complaints",
+    "m": 2
+   },
+   {
+    "p": "Internal process and learning-and-growth measures, e.g. milling yield, line downtime, order lead time, automation project milestones; training hours, skilled-staff retention, automation skills",
+    "m": 2
+   },
+   {
+    "p": "Design: a few critical measures per division with targets and owners, cause-and-effect links (training leads to lower downtime, then to reliable delivery, customer retention and RI), measures controllable by the MD, and bonus linked to the balanced set",
+    "m": 2
+   },
+   {
+    "p": "Implementation problems: cost and data availability, too many or conflicting measures, subjective weightings, need for top management support, and the need to review measures as strategy changes",
+    "m": 2
+   },
+   {
+    "p": "Distribution plan: profit 450 + 30 = 480, net assets 3,750 - 150 = 3,600, ROI 13.3% (+1.3 points so the bonus is triggered); RI = 480 - 504 = -24 compared with -75",
+    "m": 2
+   },
+   {
+    "p": "Evaluation: the gain is cosmetic and short term; cutting training and maintenance and deferring replacement risks safety, reliability, service and future costs, and manipulating results for a bonus raises integrity and objectivity concerns; use non-financial measures, RI and revised bonus rules",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: analysis and evaluation - uses the calculations to reach a reasoned conclusion on ROI against RI and on whether to change the bonus rule, rather than listing features",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: commercial acumen - gives a practical Group-focused transfer price recommendation that reflects opportunity cost, spare capacity and the external market",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: scepticism - challenges the MDs' claims (that market price is the right transfer price, that the cuts have no customer impact) and tests them against the data",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: ethical awareness - recognises the integrity and objectivity issues in managing results for a bonus and the finance function's duty to raise them",
+    "m": 1
+   },
+   {
+    "p": "Professional skills: communication - clear report format addressed to the Board, logical structure, concise conclusions and recommendations suitable for non-specialist readers",
+    "m": 2
+   }
+  ],
+  "trap": "Rejecting the Packaging project or the transfer because it lowers ROI or market price is not the same as value for the Group: compare the project return with the cost of capital, and use relevant (opportunity) costs for the transfer price.",
+  "review": true
+ },
+ {
+  "id": "acca-apm-w002",
+  "type": "written",
+  "paper": "apm",
+  "topic": "C",
+  "sect": "A",
+  "title": "Ogun Plastics and Packaging: failure indicators and a turnaround plan",
+  "marks": 50,
+  "q": "Ogun Plastics and Packaging Plc (OPP) is listed on the Nigerian Exchange and makes injection-moulded packaging for beverage and food companies from a plant near Abeokuta. In 2026 revenue fell, borrowings rose and the share price collapsed. Its principal lender, Gateway Bank, has asked for a turnaround plan within a month and the Board has asked you, the deputy finance director, to prepare a report. The finance director resigned in March 2026 and has not been replaced. The chief executive (who has also been chairman since 2024) attributes the fall in revenue to 'tough market conditions'.\n\nTable 1 - Statement of profit or loss, year ended 31 December (₦ million)\n                          | 2025    | 2026\nRevenue                   | 18,400  | 16,560\nCost of sales             | (13,616)| (13,248)\nGross profit              |  4,784  |  3,312\nOperating expenses        | (2,208) | (2,300)\nOperating profit          |  2,576  |  1,012\nFinance costs             |   (800) | (1,350)\nProfit/(loss) before tax  |  1,776  |   (338)\n\nTable 2 - Statement of financial position at 31 December (₦ million)\n                           | 2025   | 2026\nNon-current assets         |  9,000 | 10,168\nInventory                  |  2,300 |  3,450\nTrade receivables          |  2,300 |  3,174\nCash                       |    400 |     50\nTotal assets               | 14,000 | 16,842\nShare capital              |  3,000 |  3,000\nRetained earnings          |  5,000 |  4,662\nTerm loans (non-current)   |  3,400 |  4,000\nTrade payables             |  1,750 |  2,780\nBank overdraft             |    600 |  2,000\nCurrent portion of term loans | 250 |    400\nTotal equity and liabilities | 14,000 | 16,842\n\nAssumptions: all sales are on credit; use 365 days; inventory and payables days are based on cost of sales and receivables days on revenue; debt means the overdraft and all term loans; no tax or dividend arose in 2026. OPP has 6,000 million shares in issue. The share price was ₦2.60 at the end of 2025 and ₦1.10 at the end of 2026. The overdraft costs 30% a year. Peer averages for 2026: revenue growth +4%, gross margin 25%, operating margin 11%, current ratio 1.6, inventory days 70, receivables days 52, interest cover 3.5 times, debt to equity 55%.\n\nTable 3 - Non-financial indicators\n                                              | 2025 | 2026\nCustomer complaints per 1,000 orders          | 9    | 21\nOn-time delivery                              | 94%  | 81%\nUnplanned machine downtime (% scheduled hours)| 6%   | 14%\nAnnual turnover of skilled operators          | 8%   | 19%\nNew products launched in the year             | 4    | 0\nShare of revenue from three largest customers | 52%  | 38%\n\nA major beverage customer moved to an importer in 2026. The board has no independent director with a finance background.\n\nAltman's original Z-score for listed manufacturers is Z = 1.2 X1 + 1.4 X2 + 3.3 X3 + 0.6 X4 + 1.0 X5, where X1 = working capital / total assets, X2 = retained earnings / total assets, X3 = operating profit / total assets, X4 = market value of equity / total liabilities and X5 = revenue / total assets. A score above 2.99 is in the safe zone, below 1.81 in the distress zone and in between in the grey zone.\n\nRequired (where calculations are asked for, show your workings and give ratios to one decimal place or two decimal places for ratios below 10):\n\n(a) Calculate for 2025 and 2026 the gross margin, operating margin, current ratio, quick ratio, inventory days, receivables days, payables days, interest cover and debt to equity ratio, and analyse OPP's performance and position with reference to the trend and the peer averages. (14 marks)\n\n(b) Calculate OPP's Z-score for 2025 and 2026 and evaluate what it tells the Board, including its limitations. (10 marks)\n\n(c) Evaluate the non-financial and governance indicators, explain how benchmarking could be used and conclude on the likely root causes of OPP's difficulties. (8 marks)\n\n(d) Calculate the cash that would be released, and the resulting interest cover, if inventory and receivables were brought to the peer days for 2026 and the cash used to reduce the overdraft, and recommend other steps for the turnaround plan. (8 marks)\n\n(e) Professional skills marks are available for the quality of your analysis and evaluation, scepticism, commercial acumen, communication and ethical awareness. (10 marks)\n\n(Total: 50 marks)",
+  "guide": [
+   {
+    "p": "Gross margin 26.0% to 20.0% (peer 25%); operating margin 14.0% to 6.1% (peer 11%)",
+    "m": 2
+   },
+   {
+    "p": "Current ratio 1.92 to 1.29 (peer 1.6); quick ratio 1.04 to 0.62",
+    "m": 2
+   },
+   {
+    "p": "Inventory days 61.7 to 95.1 (peer 70); receivables days 45.6 to 70.0 (peer 52); payables days 46.9 to 76.6",
+    "m": 2
+   },
+   {
+    "p": "Interest cover 3.22 to 0.75 times (peer 3.5); debt to equity 53.1% to 83.5% (peer 55%)",
+    "m": 2
+   },
+   {
+    "p": "Profitability: revenue fell 10% while peers grew 4%, so the problem is company specific; gross margin is below peers (price cutting, input costs or under-absorbed fixed cost on the new line) and operating expenses rose despite lower sales",
+    "m": 2
+   },
+   {
+    "p": "Liquidity and working capital: inventory has built up and customers pay more slowly, financed by stretching suppliers (payables days up about 30) and a larger overdraft (600 to 2,000); this is unsustainable, supplier relationships are at risk and the inventory may include slow-moving or obsolete stock",
+    "m": 2
+   },
+   {
+    "p": "Financing and solvency: operating profit no longer covers finance costs (cover below 1), there is a loss before tax of 338, gearing is rising and covenants may be breached; short-term overdraft funds long-term assets, raising going concern doubt",
+    "m": 2
+   },
+   {
+    "p": "2026 variables: X1 0.089, X2 0.277, X3 0.060, X4 0.719 (market value 6,600 / liabilities 9,180) and X5 0.983",
+    "m": 2
+   },
+   {
+    "p": "2025 variables: X1 0.171, X2 0.357, X3 0.184, X4 2.600 and X5 1.314",
+    "m": 1
+   },
+   {
+    "p": "Z = 4.19 in 2025 (above 2.99, safe) and 2.11 in 2026 (grey zone, 1.81 to 2.99): marked deterioration with distress close",
+    "m": 2
+   },
+   {
+    "p": "The biggest fall is in the X4 term (1.56 to 0.43, the market has lost confidence), then the profitability term (0.61 to 0.20); the model flags a trend, not just a level",
+    "m": 2
+   },
+   {
+    "p": "Limitations: built on US listed manufacturers in the 1960s; uses historic book values and can be distorted by accounting choices; ignores qualitative factors; inflation and exchange rate effects in Nigeria; a signal rather than a prediction; the grey zone is inconclusive",
+    "m": 3
+   },
+   {
+    "p": "Customer and delivery indicators: complaints 9 to 21 per 1,000 orders, on-time delivery 94% to 81%, loss of a major customer; these lead on to lost revenue and margin pressure",
+    "m": 2
+   },
+   {
+    "p": "Operational and people indicators: downtime 6% to 14% suggests problems with the new line or maintenance; skilled-operator turnover 8% to 19%; no new products so innovation has stalled",
+    "m": 2
+   },
+   {
+    "p": "Governance and management indicators: chief executive is also chairman, finance director left and not replaced, no finance-literate independent director, and the 'market conditions' explanation is contradicted by peers growing 4%; dominant management and weak financial control are classic causes of failure",
+    "m": 2
+   },
+   {
+    "p": "Benchmarking: compare ratios and operational measures with peers or best practice (internal, competitor, functional) to set realistic targets and locate root causes; limits include comparability, data availability and differing accounting policies",
+    "m": 2
+   },
+   {
+    "p": "Inventory at 70 days = 13,248 x 70 / 365 = 2,541, so a release of about ₦909m",
+    "m": 2
+   },
+   {
+    "p": "Receivables at 52 days = 16,560 x 52 / 365 = 2,359, so a release of about ₦815m",
+    "m": 2
+   },
+   {
+    "p": "Total release about ₦1,724m reduces the overdraft; saving at 30% is about ₦517m, finance costs fall to about ₦833m and interest cover rises to 1.22 times: helpful but still weak, so working capital alone is not enough",
+    "m": 2
+   },
+   {
+    "p": "Other recommended steps, each reasoned with risks: appoint a finance director and independent directors, negotiate rescheduling or a covenant waiver with Gateway Bank, sell and lease back or sell the under-used line, consider a rights issue, service recovery for lost customers, cost reduction; sequence short-term cash steps before longer-term strategy",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: analysis and evaluation - interprets the ratios against peers and trend and reaches a justified conclusion on root causes and viability rather than listing ratios",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: scepticism - questions window dressing (stretched payables, inventory valuation), management's explanation and the reliability of the Z-score",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: commercial acumen - a practical, prioritised and deliverable turnaround plan that considers the reactions of the lender, customers and staff",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: communication and ethical awareness - clear, balanced report to the Board with an honest message on going concern and a duty not to mislead the lender",
+    "m": 2
+   }
+  ],
+  "trap": "Reading each ratio in isolation or accepting management's explanation: the peer comparison shows the decline is company specific, and falling quick ratio with rising payables days shows suppliers are funding the business.",
+  "review": true
+ },
+ {
+  "id": "acca-apm-w003",
+  "type": "written",
+  "paper": "apm",
+  "topic": "E",
+  "sect": "B",
+  "title": "Ibadan Doorworks: activity-based costing and the custom door decision",
+  "marks": 25,
+  "q": "Ibadan Doorworks Ltd makes two timber-and-steel door products at one factory. Overheads are currently absorbed on direct labour hours. The sales director believes the custom door is the more profitable product because the traditional costing shows a larger profit per unit. The production manager suspects that custom doors consume a disproportionate share of set-up and inspection effort. The managing director is considering stopping production of custom doors. Direct labour is paid ₦1,000 an hour and is treated as a variable cost.\n\nAnnual data\n                                        | Standard door | Custom door\nOutput (units)                          | 8,000         | 2,000\nSelling price per unit                  | ₦18,000     | ₦31,000\nDirect material per unit                | ₦12,000     | ₦20,000\nDirect labour hours per unit            | 3             | 6\nProduction batches (set-ups) in the year| 40            | 100\nQuality inspections in the year         | 400           | 600\n\nAnnual overheads: set-up costs ₦8,400,000; quality inspection costs ₦6,000,000; other factory overheads ₦7,200,000, which vary with direct labour hours. Total ₦21,600,000.\n\nIf custom doors were discontinued, 75% of the set-up and inspection costs that activity-based costing (ABC) assigns to them would be avoided. The other factory overheads would not change, and the output and selling price of standard doors would be unaffected.\n\nRequired:\n\n(a) Calculate the full cost and profit per unit of each product under (i) the current direct labour hour absorption and (ii) ABC, using set-ups, inspections and direct labour hours as cost drivers. (9 marks)\n\n(b) Evaluate, using relevant costs, whether custom doors should be discontinued, and state the price at which custom doors would break even under ABC. (6 marks)\n\n(c) Discuss the benefits and limitations of ABC for the company and the implications for its pricing. (5 marks)\n\n(d) Professional skills marks are available for analysis and evaluation, commercial acumen and communication. (5 marks)\n\n(Total: 25 marks)",
+  "guide": [
+   {
+    "p": "Traditional: overhead rate = 21,600,000 / 36,000 hours = ₦600 an hour, so overhead is ₦1,800 per standard door and ₦3,600 per custom door; full cost ₦16,800 and ₦29,600; profit ₦1,200 and ₦1,400 per unit",
+    "m": 3
+   },
+   {
+    "p": "ABC rates: set-up ₦60,000 per batch (8,400,000 / 140); inspection ₦6,000 each (6,000,000 / 1,000); other overhead ₦200 per labour hour (7,200,000 / 36,000)",
+    "m": 2
+   },
+   {
+    "p": "ABC overhead: standard doors 9,600,000 (2,400,000 + 2,400,000 + 4,800,000), which is ₦1,200 per unit; custom doors 12,000,000 (6,000,000 + 3,600,000 + 2,400,000), which is ₦6,000 per unit",
+    "m": 2
+   },
+   {
+    "p": "ABC full cost ₦16,200 (standard) and ₦32,000 (custom); profit ₦1,800 per standard door and a loss of ₦1,000 per custom door; total profit is ₦12.4m under both methods",
+    "m": 2
+   },
+   {
+    "p": "Relevant costing: custom doors earn a contribution of ₦5,000 a unit (31,000 - 26,000), so ₦10,000,000 a year would be lost on discontinuing them",
+    "m": 2
+   },
+   {
+    "p": "Avoidable overhead = 75% x (6,000,000 + 3,600,000) = ₦7,200,000; discontinuing makes the company ₦2,800,000 a year worse off, so custom doors should be kept for now",
+    "m": 2
+   },
+   {
+    "p": "Break-even price under ABC is ₦32,000, a rise of ₦1,000 or 3.2%; alternatives are to cut set-ups and inspections (larger batches, process redesign) and to consider customer relationships before dropping a product",
+    "m": 2
+   },
+   {
+    "p": "Benefits of ABC: links cost to activities that cause it, shows true product profitability, and supports pricing, mix and process improvement. Limitations: cost and effort of collecting data, subjective choice of drivers, some overheads are not driver related, and costs are fixed in the short term so ABC unit costs are not always relevant to decisions",
+    "m": 3
+   },
+   {
+    "p": "Pricing implications: traditional costing under-costs the custom door and over-costs the standard door, so cost-plus prices distort the market position; ABC supports a price rise on custom doors or a premium for small batches, but market prices and competitor reactions must still be considered",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: analysis and evaluation - uses relevant cost reasoning to overturn the apparent ABC conclusion on discontinuing, instead of just comparing unit profits",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: commercial acumen - considers pricing, customers and process improvement as practical alternatives to dropping the product",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication - presents the comparison clearly, with a reasoned recommendation the managing director can act on",
+    "m": 1
+   }
+  ],
+  "trap": "Dropping the custom door because it shows an ABC loss: only the avoidable overhead is saved, so the product still makes a positive contribution.",
+  "review": true
+ },
+ {
+  "id": "acca-apm-w004",
+  "type": "written",
+  "paper": "apm",
+  "topic": "B",
+  "sect": "B",
+  "title": "Ife Community Health Foundation: value for money and a performance system",
+  "marks": 25,
+  "q": "Ife Community Health Foundation is a charity running three primary care clinics in south-west Nigeria. It is funded by a state government grant and by international donors. The donors want evidence of value for money (VFM) but the Foundation's board reports to them only on total spend against budget. The new chief executive wants a performance system that the clinic managers regard as fair. All clinics offer the same services; assume case mix is similar.\n\nTable 1 - Year ended 31 December 2026\n                                             | Clinic A (Ibadan) | Clinic B (Abeokuta) | Clinic C (Ilorin)\nAnnual operating cost (₦ million)          | 180               | 144                 | 120\nClinical staff (full-time equivalents)       | 20                | 16                  | 12\nConsultations in the year                    | 36,000            | 24,000              | 21,600\nDrug price index (state procurement price = 100) | 104           | 112                 | 98\nHypertension patients with blood pressure controlled after six months | 62% | 48%     | 70%\nPatient satisfaction (score out of 100)      | 78                | 81                  | 90\nAverage waiting time (minutes)               | 95                | 70                  | 40\nDays with a stock-out of essential drugs     | 41                | 22                  | 6\n\nClinic A's manager says that her clinic is the best because it has the lowest cost per consultation. A donor representative has asked how the Foundation will judge whether its clinics are giving VFM and has suggested that the lowest cost clinic be given extra funding.\n\nRequired:\n\n(a) Explain the three elements of value for money and use the data in Table 1 to assess the VFM of each clinic, including a calculation of cost per consultation and consultations per clinical staff member. (10 marks)\n\n(b) Discuss the problems of measuring performance in a not-for-profit organisation such as the Foundation. (6 marks)\n\n(c) Explain how the Fitzgerald and Moon building block model could be used to design the Foundation's performance measurement system. (4 marks)\n\n(d) Professional skills marks are available for analysis and evaluation, scepticism and communication. (5 marks)\n\n(Total: 25 marks)",
+  "guide": [
+   {
+    "p": "VFM is the achievement of economy (acquiring inputs of the right quality at lowest cost), efficiency (maximum output for the inputs used) and effectiveness (outputs that achieve the intended outcomes)",
+    "m": 2
+   },
+   {
+    "p": "Economy: drug price index of 104 (A), 112 (B) and 98 (C); B pays 12% above the state procurement price and C pays below it",
+    "m": 2
+   },
+   {
+    "p": "Cost per consultation: A ₦5,000 (180m / 36,000), B ₦6,000 (144m / 24,000), C ₦5,556 (120m / 21,600)",
+    "m": 2
+   },
+   {
+    "p": "Consultations per clinical staff member: A 1,800, B 1,500, C 1,800",
+    "m": 1
+   },
+   {
+    "p": "Effectiveness: blood pressure control C 70%, A 62%, B 48%; satisfaction C 90, B 81, A 78; waiting time C 40, B 70, A 95 minutes; stock-out days C 6, B 22, A 41",
+    "m": 2
+   },
+   {
+    "p": "Overall: C gives the best VFM (efficient and the most effective); B is weakest on cost and outcomes; A is cheap but its long waits and stock-outs suggest under-resourcing, so lowest cost is not the same as best value",
+    "m": 1
+   },
+   {
+    "p": "Problems of NFP measurement: multiple and conflicting objectives and stakeholders (donors, government, patients), and no single profit measure",
+    "m": 2
+   },
+   {
+    "p": "Outputs and outcomes are hard to quantify, attribute and compare, and results (health outcomes) arrive after a delay; measures focus on what is easy to count",
+    "m": 2
+   },
+   {
+    "p": "Funding is not earned from customers, so funders' targets (such as low overheads or lowest cost) may distort behaviour and neglect quality and equity; case mix differences make comparison hard",
+    "m": 2
+   },
+   {
+    "p": "Fitzgerald and Moon dimensions: results (financial performance, competitiveness) and determinants (quality of service, flexibility, resource utilisation, innovation), with examples such as waiting time, stock-outs and staff productivity",
+    "m": 2
+   },
+   {
+    "p": "Standards (ownership, achievability, fairness) and rewards (clarity, motivation, controllability): clinic managers should help set targets and be judged only on what they control",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: analysis and evaluation - reaches a reasoned view that lowest cost is not best VFM by combining efficiency and effectiveness data",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: scepticism - challenges the clinic manager's and donor's focus on one cost measure and notes the limits of the data (case mix, one year)",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication - clear, balanced message suitable for the donors and the board",
+    "m": 1
+   }
+  ],
+  "trap": "Equating value for money with lowest cost: efficiency without effectiveness (outcomes, waiting times, stock-outs) gives a misleading picture.",
+  "review": true
+ },
+ {
+  "id": "acca-apm-w005",
+  "type": "written",
+  "paper": "apm",
+  "topic": "F",
+  "sect": "B",
+  "title": "Swiftline Dispatch: analytics, rider scoring and data ethics",
+  "marks": 25,
+  "q": "Swiftline Dispatch Ltd is a Lagos courier company with 600 riders. Its fuel bill is ₦300m a year and it pays ₦60m a year in late-delivery penalties to corporate clients. Each year 40% of riders leave, and each replacement costs ₦150,000 to recruit and train. The managing director wants to introduce an analytics platform that combines GPS, delivery app and customer rating data. The platform costs ₦45m a year (licences and two data staff).\n\nManagement's estimates of annual benefits are: fuel cost reduced by 6% through route optimisation; late-delivery penalties reduced by 25%; and rider turnover reduced from 40% to 30% because of better scheduling. The company has 600 riders throughout.\n\nThe managing director also proposes two further steps. First, a weekly automated rider score, based on speed, route adherence, customer ratings and app idle time, would decide each rider's bonus and would automatically trigger dismissal if the score is below a threshold for three weeks, with no human review. Riders have said that flooding and traffic in parts of Lagos make the speed and idle-time measures unfair. Second, to improve the business case, customer delivery-location histories, linked to customers' phone numbers, would be sold to a retail marketing firm for ₦20m a year. Customers have not been told of this and have not consented. The Nigeria Data Protection Act 2023 applies to the company.\n\nYou are the company's management accountant and the finance director has asked for your advice.\n\nRequired:\n\n(a) Calculate the annual net benefit of the platform with and without the data sale income, and comment on the reliability of the business case. (6 marks)\n\n(b) Evaluate how big data and analytics could improve Swiftline's performance management, and the limitations and risks of the proposed rider scoring approach. (8 marks)\n\n(c) Discuss the ethical issues raised by the two proposals and recommend how you would respond as a professional accountant. (6 marks)\n\n(d) Professional skills marks are available for scepticism, ethical awareness and communication. (5 marks)\n\n(Total: 25 marks)",
+  "guide": [
+   {
+    "p": "Savings: fuel 6% x ₦300m = ₦18m and penalties 25% x ₦60m = ₦15m",
+    "m": 2
+   },
+   {
+    "p": "Turnover saving: 10% x 600 = 60 fewer leavers x ₦150,000 = ₦9m",
+    "m": 1
+   },
+   {
+    "p": "Total benefits ₦42m against cost of ₦45m gives a net cost of ₦3m; with the ₦20m data income the net benefit is ₦17m, so the case only works if the data is sold",
+    "m": 2
+   },
+   {
+    "p": "Comment: benefits are management estimates, uncertain and not yet tested (sensitivity needed); intangible benefits such as customer retention are excluded; reliance on data sales is a warning sign",
+    "m": 1
+   },
+   {
+    "p": "Analytics can be descriptive, predictive and prescriptive: for example live dashboards of delivery times, forecasting of demand by area and dynamic route optimisation, with predictive maintenance of the fleet",
+    "m": 2
+   },
+   {
+    "p": "Better and faster KPIs support the internal business process and customer perspectives (on-time delivery, cost per delivery) and let managers act in real time rather than at the month end",
+    "m": 2
+   },
+   {
+    "p": "Rider scoring limitations: data quality and bias, factors outside riders' control (flooding, traffic, customers absent), measure fixation and gaming (unsafe speed), loss of morale and trust, and the need for skills and cyber security",
+    "m": 2
+   },
+   {
+    "p": "Governance of analytics: human review, appeal process, transparent criteria, balanced measures that include safety and quality, and regular testing of the algorithm",
+    "m": 2
+   },
+   {
+    "p": "Selling customer location data without consent breaches confidentiality and data protection principles (lawful basis, consent, purpose limitation, transparency); it risks fines and reputational harm",
+    "m": 2
+   },
+   {
+    "p": "Automated dismissal with no human review is unfair and lacks transparency; the accountant must apply integrity, objectivity and professional competence and due care to the measures used",
+    "m": 2
+   },
+   {
+    "p": "Response: raise concerns with the finance director and the audit committee, do not allow the business case to depend on the data sale, document advice, and recommend consent-based or anonymised data use and review before any dismissal",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: scepticism - questions the business case and notes that it turns positive only through questionable data sales",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: ethical awareness - applies the fundamental principles (integrity, objectivity, confidentiality, professional behaviour) and shows courage to challenge",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication - clear and tactful advice to the finance director, separating the financial and ethical points",
+    "m": 1
+   }
+  ],
+  "trap": "Treating the data sale as an acceptable way to make the project pay: the benefit depends on an unethical and probably unlawful use of customer data.",
+  "review": true
+ },
+ {
+  "id": "acca-apm-w006",
+  "type": "written",
+  "paper": "apm",
+  "topic": "D",
+  "sect": "B",
+  "title": "Mainland Bakeries: budget slack, year-end spending and alternative budgeting",
+  "marks": 25,
+  "q": "Mainland Bakeries Ltd distributes bread and pastries from four depots. Each depot has a discretionary operating cost budget (fuel, vehicle maintenance, promotions and minor repairs), set by head office as the previous year's actual spend plus 8%. A depot manager receives a bonus if actual spend for the year does not exceed budget. Any unspent budget is not carried forward, and next year's budget is based on this year's actual spend. The managing director is concerned that depot managers are not controlling costs.\n\nTable 1 - FY2026 depot operating costs (₦ million). The financial year is the calendar year and the table is at 30 November 2026.\nDepot | FY2025 actual | FY2026 budget | Actual January-November | Budget remaining for December\nA     | 200           | 216           | 187                     | 29\nB     | 150           | 162           | 139                     | 23\nC     | 125           | 135           | 111                     | 24\nD     | 100           | 108           | 98                      | 10\n\nOver the last three years, December spending at depots A, B and C has been very close to the remaining budget, with many invoices dated in the final week. The manager of depot D says she prepares her own estimates carefully and has never been able to spend more than she needs. Assume that no seasonal pattern affects December and that costs are spread evenly across months.\n\nThe finance director is considering three alternatives to the current method: zero-based budgeting, rolling forecasts and a 'beyond budgeting' approach that removes fixed annual targets.\n\nRequired:\n\n(a) For each depot, calculate the average monthly spend from January to November, the remaining December budget as a multiple of that average, and the potential slack (the remaining budget less one month's average spend). Interpret the results. (6 marks)\n\n(b) Discuss the behavioural problems of the current budgeting system. (7 marks)\n\n(c) Evaluate the three alternatives and recommend an approach for Mainland Bakeries. (7 marks)\n\n(d) Professional skills marks are available for analysis and evaluation, commercial acumen and communication. (5 marks)\n\n(Total: 25 marks)",
+  "guide": [
+   {
+    "p": "Average monthly spend (N m): A 17.0 (187 / 11), B 12.6, C 10.1, D 8.9",
+    "m": 1
+   },
+   {
+    "p": "December budget as a multiple of the average: A 1.7, B 1.8, C 2.4, D 1.1 times",
+    "m": 1
+   },
+   {
+    "p": "Potential slack: A 12.0, B 10.4, C 13.9, D 1.1; total about ₦37.4m",
+    "m": 2
+   },
+   {
+    "p": "Interpretation: A, B and C appear to hold slack and to spend it at year end; D is close to genuine need; the pattern fits the bonus and budget-base rules",
+    "m": 2
+   },
+   {
+    "p": "Behaviour problems: padding and slack, 'use it or lose it' spending, and an incremental ratchet in which wasteful spend raises next year's budget; gaming of timing and invoices",
+    "m": 3
+   },
+   {
+    "p": "Imposed budgets: head office sets the percentage increase, so managers do not own targets and local knowledge is lost; participation could give commitment but risks bargaining for slack",
+    "m": 2
+   },
+   {
+    "p": "Control reporting: a bonus for staying within budget rewards spending to budget (not savings), encourages short-term cuts to service or maintenance, and may reward lucky rather than efficient managers",
+    "m": 2
+   },
+   {
+    "p": "Zero-based budgeting: each cost justified from zero, removing incremental creep and waste; but it is time-consuming and may encourage short-term thinking if done every year (suitable for discretionary costs on a cycle)",
+    "m": 2
+   },
+   {
+    "p": "Rolling forecasts and beyond budgeting: rolling forecasts keep planning current and reduce year-end gaming; beyond budgeting uses relative targets and devolved decisions, but requires strong culture and trust and is hard to apply to cash planning",
+    "m": 2
+   },
+   {
+    "p": "Recommendation: keep a simple annual plan for cash control, introduce zero-based review of discretionary costs on a three-year cycle, replace the 'use it or lose it' rule with sharing of savings, and use rolling forecasts and relative depot benchmarks (cost per delivery)",
+    "m": 3
+   },
+   {
+    "p": "Professional skills: analysis and evaluation - uses the slack calculation to infer behaviour and weighs alternatives against the problems found",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: commercial acumen - a practical recommendation that recognises implementation cost, culture and the need for cash control",
+    "m": 2
+   },
+   {
+    "p": "Professional skills: communication - concise, structured advice that a non-finance board could follow",
+    "m": 1
+   }
+  ],
+  "trap": "Treating an underspend as a success: managers with slack have little incentive to reveal it, and spending to the budget is not the same as good cost control.",
+  "review": true
+ }
+]

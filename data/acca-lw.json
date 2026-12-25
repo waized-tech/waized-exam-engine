@@ -1,0 +1,1669 @@
+[
+ {
+  "id": "acca-lw-m001",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "A",
+  "q": "A trial court in a common-law system is hearing a case whose material facts are the same as those in an earlier decision of a higher appellate court in the same jurisdiction. What is the usual position?",
+  "o": [
+   "The trial court may ignore the earlier decision if the judge thinks it was wrongly decided",
+   "The trial court must follow the ratio decidendi of the higher court's decision",
+   "The trial court must follow only the obiter comments made in the earlier decision",
+   "The trial court is bound only if the earlier decision was made in the last five years"
+  ],
+  "a": 1,
+  "e": "Under the doctrine of binding precedent (stare decisis), a court must follow the ratio decidendi of a decision of a court higher in the same hierarchy where the facts are materially similar. The judge may criticise the earlier rule or try to distinguish it on the facts, but cannot simply refuse to apply it. Age of the decision is irrelevant to whether it binds.",
+  "trap": "Obiter dicta are persuasive at most. Only the ratio binds.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m002",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "A",
+  "q": "In a judgment, which part of the decision creates a rule that later courts in the same hierarchy may be bound to follow?",
+  "o": [
+   "Obiter dicta, being any remarks made by the judge in passing",
+   "The summary of the facts as the judge found them",
+   "The order made about costs",
+   "The ratio decidendi, being the legal reasoning necessary to reach the decision"
+  ],
+  "a": 3,
+  "e": "The ratio decidendi is the principle of law on which the decision is based and is the binding element of a precedent. Obiter dicta (things said by the way) may be persuasive but do not bind. The facts and costs order are specific to the parties.",
+  "trap": "Treating everything the judge said as binding.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m003",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "A",
+  "q": "Obinna Trading Limited sues a supplier for breach of contract in a civil court. To succeed, the company must prove its case to which standard?",
+  "o": [
+   "On the balance of probabilities",
+   "Beyond reasonable doubt",
+   "Beyond any possible doubt, with a unanimous finding by all judges",
+   "By clear and convincing documentary evidence only"
+  ],
+  "a": 0,
+  "e": "In civil proceedings the claimant must show that its version of events is more likely than not (the balance of probabilities). The higher standard of beyond reasonable doubt is used in criminal prosecutions because the consequences for the accused, such as imprisonment, are more serious.",
+  "trap": "Applying the criminal standard to a civil claim.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m004",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "A",
+  "q": "Under the literal rule of statutory interpretation, how does a court approach the words of a statute?",
+  "o": [
+   "It looks for the mischief that the law was passed to remedy and adopts the meaning that cures it",
+   "It adopts the meaning that best fits the overall purpose of the legislation",
+   "It gives the words their plain, ordinary meaning, even if the result seems harsh or unintended",
+   "It substitutes the words it believes the legislature really meant to use"
+  ],
+  "a": 2,
+  "e": "The literal rule applies the natural and ordinary meaning of the words. The mischief rule and the purposive approach look behind the words at the problem or purpose, and rewriting the words is generally outside the role of the court.",
+  "trap": "Confusing the literal rule with the purposive approach.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m005",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "A",
+  "q": "Which description best fits delegated (subordinate) legislation?",
+  "o": [
+   "Rules developed by judges in deciding individual cases",
+   "Local customs that have been recognised by the courts over time",
+   "Rules made by a minister or other body under powers given to it by a parent statute",
+   "Statutes passed by the legislature after its full law-making process"
+  ],
+  "a": 2,
+  "e": "Delegated legislation is law made by someone other than the legislature, such as a minister, local authority or regulator, acting under an enabling statute. It can be challenged in court if the maker acted beyond the powers given (ultra vires). Case law and custom are different sources.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m006",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "A",
+  "q": "Specific performance and injunctions are equitable remedies. Which feature distinguishes them from common law damages?",
+  "o": [
+   "They are discretionary, so the court may refuse them, for example where damages would be an adequate remedy",
+   "They are available as of right once breach of contract is proved",
+   "They can be awarded only in criminal cases",
+   "They automatically replace damages, so no money can ever be awarded with them"
+  ],
+  "a": 0,
+  "e": "Damages are available as of right for a proved breach of contract, but equitable remedies are granted at the court's discretion. A court will usually refuse specific performance where damages are adequate, where supervision would be difficult, or where the claimant has behaved unfairly.",
+  "trap": "Assuming a claimant can demand specific performance whenever there is a breach.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m007",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "A",
+  "q": "Two companies agree in their contract that any dispute will be referred to arbitration. A dispute later arises and the arbitrator makes an award. Which statement is generally correct?",
+  "o": [
+   "The award is only advisory and either party may start a fresh court action on the same issue",
+   "The award can be appealed to the court on any question of fact",
+   "The hearing must be held in public like a court trial",
+   "The award is binding on the parties, with only limited grounds for challenge in the courts"
+  ],
+  "a": 3,
+  "e": "Arbitration is a consensual process but its result is binding once the parties have agreed to it. Courts generally intervene only on narrow grounds such as lack of jurisdiction or serious procedural unfairness. Proceedings are normally private, which many businesses value.",
+  "trap": "Mixing up arbitration (binding) with mediation (non-binding).",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m008",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "A",
+  "q": "Which statement correctly describes the main purpose of a civil claim for breach of contract or tort?",
+  "o": [
+   "To punish the defendant with imprisonment",
+   "To give the injured party a remedy, usually compensation",
+   "To protect the public through fines paid to the state",
+   "To prove beyond reasonable doubt that a crime has occurred"
+  ],
+  "a": 1,
+  "e": "Civil law resolves disputes between private parties and aims mainly to compensate or otherwise remedy the claimant. The state prosecutes crime, with punishment as a central aim and a higher standard of proof. The same facts can give rise to both civil and criminal proceedings.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m009",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "Adaeze Stores displays a generator in its shop window with a label showing ₦95,000. Sola walks in, says he accepts the price and tenders ₦95,000. In law, what is the display?",
+  "o": [
+   "An offer, so Sola's words create a binding contract of sale at once",
+   "An invitation to treat, so Sola's tender is the offer and the shop may accept or refuse",
+   "An acceptance of a standing offer made by Sola",
+   "A unilateral offer to the whole world"
+  ],
+  "a": 1,
+  "e": "Goods on display with a price are generally an invitation to treat: an invitation to customers to make offers. The customer makes the offer and the shop accepts it, usually at the till. Otherwise a shop could be forced to sell goods it had mislabelled or run out of.",
+  "trap": "Treating every price display or advertisement as an offer.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m010",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "Dapo offers to sell his van to Ife for ₦4 million and says the offer will stay open for seven days. Ife pays nothing to keep it open. On day 3 Dapo tells Ife by phone that the van is sold to another buyer. On day 4 Ife says 'I accept'. Is there a contract?",
+  "o": [
+   "Yes, because Dapo promised to keep the offer open for seven days",
+   "Yes, because Ife's acceptance was made within the seven days",
+   "No, because acceptance must always be in writing",
+   "No, because the offer was withdrawn and the withdrawal was communicated before Ife accepted"
+  ],
+  "a": 3,
+  "e": "An offer can be revoked at any time before acceptance, provided the revocation is communicated. A promise to keep an offer open is not binding unless supported by consideration (for example an option fee). Information about the sale to another buyer reached Ife from Dapo himself, so the offer had ended.",
+  "trap": "Believing a stated closing date makes the offer irrevocable.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m011",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "Chuka offers to sell a machine for ₦500,000. Bisi replies, 'I will pay ₦450,000.' Later Bisi changes her mind and says she will pay ₦500,000. What is the legal effect of Bisi's first reply?",
+  "o": [
+   "It was a counter-offer that rejected and ended Chuka's original offer",
+   "It was an acceptance with a small variation, so a contract exists at ₦450,000",
+   "It was merely a request for information, so the original offer remained open",
+   "It was a binding option to buy at ₦450,000"
+  ],
+  "a": 0,
+  "e": "A reply that introduces new terms is a counter-offer. It destroys the original offer, which cannot afterwards be accepted unless it is made again. Bisi's later words are a fresh offer that Chuka is free to refuse. A mere enquiry about whether the seller would take less would not have ended the offer.",
+  "trap": "Treating a counter-offer as an acceptance.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m012",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "After Tolu finished painting Bayo's shop, with no earlier discussion of payment, Bayo promised to pay her ₦200,000 as a thank-you. Bayo later refused to pay. Why is Tolu's claim likely to fail?",
+  "o": [
+   "The promise was not made in writing",
+   "The amount of ₦200,000 was too low to be adequate consideration",
+   "The painting was completed before the promise, so it is past consideration and is not good consideration",
+   "Consideration must always move from the promisor"
+  ],
+  "a": 2,
+  "e": "Consideration must be given in exchange for the promise. Work done before and independently of the promise is past consideration and does not support it. Adequacy of the amount is not the issue. The usual exception is where the work was done at the promisor's request and payment was reasonably expected.",
+  "trap": "Thinking any benefit already received can support a later promise.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m013",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "Ngozi sells her car, worth ₦3 million, to a friend for ₦300,000. Both knew the true value, no pressure was used and she was not misled. Can she cancel the contract later because the price was too low?",
+  "o": [
+   "Yes, because the price is less than the market value",
+   "Yes, because consideration must be equal in value to what is given",
+   "No, because consideration must be sufficient but need not be adequate",
+   "No, because a contract for a car must be made by deed"
+  ],
+  "a": 2,
+  "e": "The courts do not weigh the fairness of a bargain. Consideration must have some value in the eyes of the law (be sufficient) but need not match the value of the thing sold (adequacy). A very low price may be evidence of fraud, duress or undue influence, but none exists here.",
+  "trap": "Confusing sufficiency with adequacy of consideration.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m014",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "Two companies sign a detailed supply agreement. When the buyer is sued for non-payment, it argues that the parties never intended legal relations. What is the position?",
+  "o": [
+   "Commercial agreements are presumed to be intended to create legal relations, and the buyer must rebut that presumption",
+   "Social and commercial agreements are both presumed not to be legal, so the supplier must prove intention",
+   "Intention to create legal relations is relevant only if the contract is made by deed",
+   "The court has a free choice in every case with no presumption either way"
+  ],
+  "a": 0,
+  "e": "In business dealings the law presumes that the parties intend to be legally bound, and the burden of rebutting that is heavy; it can be done by clear wording such as 'binding in honour only'. For domestic or social arrangements the presumption is usually the opposite.",
+  "trap": "Applying the domestic presumption to business agreements.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m015",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "A company advertises that it will pay ₦1 million to anyone who uses its inhaler as directed and still catches a cold. It deposits money in a bank to show it is serious. Mrs Eze uses the product as directed and catches a cold. Applying Carlill v Carbolic Smoke Ball, what is the correct view?",
+  "o": [
+   "The advertisement was a mere sales puff and cannot be enforced",
+   "Mrs Eze cannot accept unless she first notifies the company that she is going to use it",
+   "Only the first person to complete the conditions can ever claim",
+   "The advertisement was a unilateral offer, and Mrs Eze accepted by performing the conditions, so she can claim"
+  ],
+  "a": 3,
+  "e": "In Carlill the court held that a clear promise to the world at large, backed by a deposit showing intention, is an offer that is accepted by performing its conditions. Notification of acceptance is not needed in a unilateral offer where the offeror has dispensed with it. Vague boasting is different from a specific promise.",
+  "trap": "Treating all advertisements as unenforceable puffs.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m016",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "A customer drives into a car park and pays at a machine that issues a ticket. The ticket, printed after payment, contains a term excluding the owner's liability for damage to cars. Is the term likely to form part of the contract?",
+  "o": [
+   "Yes, because the customer accepted the term by parking the car",
+   "No, because the contract was made before the ticket was given and reasonable notice of the term was not given in time",
+   "Yes, because any term printed on a ticket binds the holder",
+   "Yes, because the customer paid the parking fee"
+  ],
+  "a": 1,
+  "e": "An exclusion clause binds a party only if it was incorporated into the contract, by signature, reasonable notice before or at the time of contracting, or a consistent course of dealing. Terms disclosed after the contract is concluded come too late. Onerous or unusual terms need especially clear notice.",
+  "trap": "Assuming terms on a ticket always bind.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m017",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "Which of the following is most likely to be an actionable misrepresentation?",
+  "o": [
+   "A seller says his shop is the best in town",
+   "A seller of a business states that last year's profit was ₦20 million, knowing it was ₦2 million",
+   "A seller says he hopes the business will do well next year",
+   "A seller does not volunteer that a competitor may open nearby, and is not asked"
+  ],
+  "a": 1,
+  "e": "A misrepresentation is a false statement of existing fact that induces the other party to contract. Sales puff, opinions and statements of hope are not statements of fact, and in general there is no duty to volunteer information (silence is not misrepresentation) unless the contract is one of utmost good faith or a half-truth is told.",
+  "trap": "Treating opinion, puff or silence as misrepresentation.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m018",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "Fola agreed to buy 100 units from a seller for ₦800,000 and had a firm contract to resell them for ₦1,100,000. The seller refuses to deliver and equivalent goods cannot be obtained elsewhere. Ignoring other losses, what is Fola's expectation loss?",
+  "o": [
+   "₦800,000",
+   "₦1,100,000",
+   "₦1,900,000",
+   "₦300,000"
+  ],
+  "a": 3,
+  "e": "Contract damages put the claimant in the position they would have been in had the contract been performed. Fola would have gained ₦1,100,000 - ₦800,000 = ₦300,000, and this is the loss from not having the goods. The resale price is the gross figure, and the purchase price was never paid.",
+  "trap": "Claiming the gross resale price instead of the profit.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m019",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "A carrier delays delivery of a broken crankshaft that a mill needs to restart. The carrier was not told that the mill had no spare and was completely stopped. Applying the rule in Hadley v Baxendale, can the mill recover its lost profit from the stoppage?",
+  "o": [
+   "Probably not, because the loss arose from special circumstances not communicated to the carrier",
+   "Yes, because any loss that actually occurred can be recovered",
+   "Yes, because lost profit is always recoverable from a carrier",
+   "Yes, provided the mill can prove the exact amount of profit lost"
+  ],
+  "a": 0,
+  "e": "Under the rule, recoverable loss is that which arises naturally from the breach in the ordinary course of things, or which was within the reasonable contemplation of both parties at the time of contracting, including special circumstances they knew of. Without notice of the special circumstances, the loss is too remote.",
+  "trap": "Assuming proof of the amount is enough without considering remoteness.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m020",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "What does the claimant's duty to mitigate require after the other party's breach of contract?",
+  "o": [
+   "The claimant must accept any offer from the party in breach, whatever the cost",
+   "The claimant has no duty to act and may let the loss grow while waiting for the court",
+   "The claimant must take reasonable steps to reduce the loss and cannot recover for loss it could reasonably have avoided",
+   "The claimant must sue immediately or lose all rights"
+  ],
+  "a": 2,
+  "e": "The duty to mitigate is a duty to act reasonably. Damages will not cover losses that reasonable steps would have avoided, but the claimant need not take risky or unreasonable steps, and the reasonable costs of mitigating are recoverable.",
+  "trap": "Thinking mitigation means doing everything possible regardless of cost.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m021",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "A building contract says that if the contractor completes late it will pay ₦50,000 per day, a figure that was a genuine attempt to estimate the employer's likely loss at the time of contracting. How will a court generally treat the clause?",
+  "o": [
+   "As an unenforceable penalty because damages are fixed in advance",
+   "As enforceable only if the employer's actual loss was exactly ₦50,000 per day",
+   "As enforceable liquidated damages, not a penalty",
+   "As void because only a court can assess damages for breach"
+  ],
+  "a": 2,
+  "e": "A clause that fixes in advance a sum payable on breach is enforceable if it is a genuine pre-estimate or protects a legitimate interest and is not extravagant or out of all proportion. It is an unenforceable penalty if its purpose is to punish. Advance agreement is useful because it gives certainty and avoids the cost of proving loss.",
+  "trap": "Believing any pre-agreed sum is a penalty.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m022",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "Chidi Ltd contracts with Eko Ltd to supply goods. The contract says the goods are to be delivered to Eko's customer, Femi, who is not a party to the contract. Chidi Ltd fails to deliver. Under the general doctrine of privity, can Femi sue Chidi Ltd on the contract?",
+  "o": [
+   "No, because a person who is not a party to a contract cannot generally enforce it",
+   "Yes, because Femi would have benefited from performance",
+   "Yes, because Femi is named in the contract",
+   "Yes, because Eko Ltd has transferred its obligations to Femi automatically"
+  ],
+  "a": 0,
+  "e": "Privity means that only the parties can sue or be sued on a contract. Being named or intended to benefit does not by itself give a right to sue, although the general rule has exceptions, such as assignment, agency, or specific legislation in some places. Eko Ltd can sue for its own loss.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m023",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "Which set lists the elements that a claimant must prove to succeed in the tort of negligence?",
+  "o": [
+   "A contract, an offer, acceptance and consideration",
+   "Intention to harm, a physical injury and a written warning",
+   "Fault in the defendant, a loss to the defendant and a public interest",
+   "A duty of care, breach of that duty, causation, and damage that is not too remote"
+  ],
+  "a": 3,
+  "e": "Negligence requires that the defendant owed the claimant a duty of care, breached it by falling below the standard of a reasonable person, caused the loss (factually and legally), and that the type of damage was reasonably foreseeable. Contract elements and intention are not required.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m024",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "A person buys a bottle of ginger beer for a friend, who drinks it and becomes ill because it contains a decomposed snail. The friend sues the manufacturer. Which principle from Donoghue v Stevenson supports the claim?",
+  "o": [
+   "A manufacturer is liable only to the person who bought the product",
+   "A manufacturer owes a duty of care to consumers who are closely and directly affected, because harm to them is reasonably foreseeable",
+   "A manufacturer is liable only if the consumer has a contract with it",
+   "A manufacturer is strictly liable for any harm whatever the care it took"
+  ],
+  "a": 1,
+  "e": "Donoghue v Stevenson established the neighbour principle: you must take reasonable care to avoid acts or omissions that you can reasonably foresee would injure persons so closely and directly affected that you ought to have them in mind. The claimant need not be in a contract with the manufacturer, but fault (failure to take reasonable care) must still be proved.",
+  "trap": "Confusing negligence with contract privity or strict liability.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m025",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "A claimant suffers loss of ₦2,000,000 because of the defendant's negligence. The court finds that the claimant's own carelessness contributed to the loss and puts the claimant's share of responsibility at 25%. What damages will the claimant normally recover?",
+  "o": [
+   "₦2,000,000",
+   "₦1,500,000",
+   "₦500,000",
+   "Nothing, because the claimant was partly at fault"
+  ],
+  "a": 1,
+  "e": "Contributory negligence is a partial defence that reduces damages in proportion to the claimant's share of responsibility. Damages are ₦2,000,000 less 25% (₦500,000) = ₦1,500,000. It is not a complete defence in modern common-law systems, and the claimant is not left with only the portion they caused.",
+  "trap": "Awarding only the claimant's share of fault instead of reducing by it.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m026",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "B",
+  "q": "A delivery driver loses control of the lorry in heavy rain on a good road. A tyre blowout was the only reason, and the defendant company had been warned of the worn tyre three weeks earlier and did nothing. The claimant is injured. To prove factual causation, which question applies?",
+  "o": [
+   "Would a reasonable person have foreseen any kind of harm at all?",
+   "Was the claimant also partly responsible for being on the road?",
+   "Is the company larger than the claimant?",
+   "But for the company's failure to replace the tyre, would the accident have happened?"
+  ],
+  "a": 3,
+  "e": "Factual causation is tested by the 'but for' test: would the harm have occurred but for the defendant's breach? If not, the breach is a cause in fact. Foreseeability concerns duty and remoteness, and the claimant's own conduct concerns contributory negligence.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m027",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "C",
+  "q": "Under the control test, a worker is more likely to be an employee where:",
+  "o": [
+   "The engager can direct not just what work is done but also how, when and where it is done",
+   "The worker sends an invoice at the end of each month",
+   "The worker owns the tools and sets personal prices",
+   "The worker is free to work for other clients at any time"
+  ],
+  "a": 0,
+  "e": "The control test asks how far the engager controls the manner of work. Greater control points to a contract of service (employment). Invoicing, owning tools and working for several clients point to independent contractor status. Modern courts use the control test with other factors, as it is not conclusive.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m028",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "C",
+  "q": "Which factor most strongly suggests that a worker is an employee rather than an independent contractor?",
+  "o": [
+   "The worker supplies expensive equipment and bears the risk of loss",
+   "The worker can hire others to do the job",
+   "The worker must do the work personally and cannot send a substitute, and is part of the business organisation",
+   "The worker is paid per project and issues invoices to several clients"
+  ],
+  "a": 2,
+  "e": "Courts look at the whole relationship (the multiple or economic reality test). Personal performance, integration into the business and mutual obligations suggest employment. Own equipment, financial risk, the right to delegate and independent clients suggest a contractor. The label that parties give the contract is not decisive.",
+  "trap": "Relying on the contract label instead of the real relationship.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m029",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "C",
+  "q": "Which of the following is an implied duty of an employer towards an employee in a common-law system?",
+  "o": [
+   "To guarantee promotion after five years of service",
+   "To pay a bonus every year",
+   "To take reasonable care for the employee's safety, including a safe system of work",
+   "To keep the employee in work for at least a year"
+  ],
+  "a": 2,
+  "e": "Employers owe implied duties, including to pay agreed wages, to take reasonable care for safety, and not to destroy the relationship of trust and confidence. Promotion and bonuses arise only if the contract so provides.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m030",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "C",
+  "q": "Which of the following is an implied duty of an employee?",
+  "o": [
+   "To act in good faith towards the employer, including not making secret profits or competing while still employed",
+   "To work unlimited hours without extra pay",
+   "To guarantee that the business will earn a profit",
+   "To accept any change the employer proposes to the contract"
+  ],
+  "a": 0,
+  "e": "Employees owe duties of faithful service (fidelity), obedience to lawful and reasonable orders, and competence and care. An employee who secretly diverts clients to a rival business breaches the duty of good faith. The employee does not guarantee profits or give up rights to agree changes.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m031",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "C",
+  "q": "Kunle's contract entitles him to three months' notice. He earns ₦400,000 per month. He is dismissed without notice and without any lawful reason. At common law, what is his claim for wrongful dismissal normally worth?",
+  "o": [
+   "About ₦4,800,000, being a full year of pay",
+   "Reinstatement into his job with back pay",
+   "Nothing, because the employer can end the contract at will",
+   "About ₦1,200,000, being pay for the notice period he should have received"
+  ],
+  "a": 3,
+  "e": "Wrongful dismissal is a breach of contract, and damages are normally limited to what the employee would have earned during the notice period (₦400,000 x 3 = ₦1,200,000), less any pay received in lieu or reduced by mitigation. Courts do not usually order reinstatement, and statutory unfair-dismissal rights, where they exist, are separate.",
+  "trap": "Claiming damages for the loss of the job itself.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m032",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "C",
+  "q": "Which of the following situations is the employer LEAST likely to be vicariously liable for?",
+  "o": [
+   "An employee driving a company van on a delivery route knocks over a pedestrian through careless driving",
+   "An employee takes the company van on a long personal trip to visit a friend and crashes it",
+   "A delivery rider speeds in breach of instructions and injures someone while trying to finish deliveries",
+   "A shop assistant carelessly leaves a spill on the shop floor and a customer is injured"
+  ],
+  "a": 1,
+  "e": "An employer is vicariously liable for torts committed by an employee in the course of employment, which includes authorised acts done in an unauthorised or improper way (such as speeding). Where the employee is on a 'frolic of their own', pursuing purely private ends, the act falls outside the course of employment.",
+  "trap": "Believing disobeying instructions always takes the act outside the course of employment.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m033",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "C",
+  "q": "What is necessary for an agent to bind a principal by apparent (ostensible) authority?",
+  "o": [
+   "A statement by the agent alone that he has authority",
+   "A representation by the principal, not the agent, that the agent has authority, which the third party relied on",
+   "A written contract between agent and principal",
+   "The agent's sincere belief that he has authority"
+  ],
+  "a": 1,
+  "e": "Apparent authority arises where the principal, by words or conduct (including placing the agent in a post with usual authority), represents to third parties that the agent has authority, and a third party relies on it. An agent cannot create his own apparent authority by claiming it.",
+  "trap": "Relying on the agent's own claim of authority.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m034",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "C",
+  "q": "Which statement correctly describes a condition for valid ratification by a principal of a contract made by an agent without authority?",
+  "o": [
+   "The third party must agree to the ratification",
+   "The agent must be paid commission before ratification",
+   "Ratification can be made only within seven days",
+   "The principal must have existed and had capacity when the contract was made, and must ratify the whole contract"
+  ],
+  "a": 3,
+  "e": "Ratification retrospectively validates an unauthorised act done on behalf of a named or identifiable principal. The principal must have been in existence and capable at the time of the act, and must adopt the whole transaction (not select parts), usually within a reasonable time and with knowledge of the material facts. The third party's agreement is not required.",
+  "trap": "Thinking a company can ratify a contract made before it was incorporated.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m035",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "C",
+  "q": "Sade, an agent, contracts with a supplier in the name of her principal, claiming authority she knows she does not have. The principal refuses to ratify. What claim does the supplier generally have?",
+  "o": [
+   "Against Sade, for breach of the implied warranty of authority",
+   "Against the principal, because the supplier did not know the facts",
+   "None, because the supplier should have checked",
+   "Against Sade only if she was paid for acting"
+  ],
+  "a": 0,
+  "e": "An agent who purports to act with authority impliedly warrants that she has it. If the principal is not bound, the third party can sue the agent for damages for breach of that warranty, even where the agent honestly (but wrongly) believed she had authority.",
+  "trap": "Suing the principal who never authorised the contract.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m036",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "C",
+  "q": "An agent secretly takes a commission from a supplier while negotiating a purchase for his principal. What is the principal generally entitled to do?",
+  "o": [
+   "Nothing, if the purchase price was reasonable",
+   "Claim only if the principal can prove an actual financial loss",
+   "Recover the secret commission from the agent and dismiss him, and possibly rescind the contract",
+   "Keep the contract but give the commission to the supplier"
+  ],
+  "a": 2,
+  "e": "An agent is a fiduciary and must not make a secret profit or take a bribe. The principal can recover the commission regardless of loss, dismiss the agent without notice, withhold agreed remuneration and may rescind the contract with the third party who paid the bribe.",
+  "trap": "Thinking no loss means no remedy.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m037",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "Mr Salomon sold his business to a company in which he held nearly all the shares and became a secured creditor of the company. When the company failed, what did Salomon v Salomon decide?",
+  "o": [
+   "The company was merely his agent, so he was personally liable for its debts",
+   "The company was a sham, so the creditors could sue Salomon",
+   "The company was a legal person separate from its members, so Salomon could rank as a secured creditor",
+   "A one-man company is unlawful unless there are at least two real members"
+  ],
+  "a": 2,
+  "e": "Salomon v Salomon confirmed that a properly formed company has its own legal personality, regardless of how much control one person has over it. The company's debts are its own, and a member can also be a creditor of the company.",
+  "trap": "Assuming that control by one person defeats separate personality.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m038",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "Kemi has paid the full price for all her shares in a company limited by shares. The company is later wound up insolvent. What is her liability to the company's creditors?",
+  "o": [
+   "None, because she has no further liability once her shares are fully paid",
+   "She is liable without limit for all company debts",
+   "She must pay all debts up to the value of her personal wealth",
+   "She is liable for unpaid wages only"
+  ],
+  "a": 0,
+  "e": "Limited liability means that a member's liability is limited to any amount unpaid on her shares. If the shares are fully paid, nothing more can be demanded by the company or its creditors, though a member can lose her investment. Liability can arise separately in other ways, such as personal guarantees.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m039",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "In which circumstance is a court most likely to disregard the separate legal personality of a company?",
+  "o": [
+   "The company has only one shareholder",
+   "The company has made losses for three years",
+   "The company's directors are also its shareholders",
+   "The company was set up as a facade to evade an existing legal obligation of the person controlling it"
+  ],
+  "a": 3,
+  "e": "Courts lift the veil only rarely, such as where the company is a sham or facade used to avoid or conceal an existing legal obligation or to commit fraud, or where legislation requires it. Single ownership, losses or director-shareholder overlap are normal and do not by themselves justify ignoring the company.",
+  "trap": "Treating small, closely held companies as one with their owners.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m040",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "A promoter signs a supply contract 'on behalf of Karimu Foods Ltd' before the company has been incorporated. After incorporation the company does not wish to take the contract. What is the general position at common law?",
+  "o": [
+   "The company is automatically bound once it is incorporated",
+   "The company is not bound and cannot ratify, and the promoter may be personally liable on the contract",
+   "The company can ratify it, because ratification relates back to the date of signing",
+   "The contract is void for everyone and the supplier has no claim"
+  ],
+  "a": 1,
+  "e": "A company cannot be a party to a contract made before it exists, and cannot ratify it because it did not exist when the act was done. The person who signed is usually personally liable, as in Kelner v Baxter. The company may agree a new contract after incorporation (novation). Some systems change this by legislation.",
+  "trap": "Applying ratification to a company that did not exist.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m041",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "Which of the following is a typical difference between a public company and a private company?",
+  "o": [
+   "A public company has unlimited liability, while a private company has limited liability",
+   "A public company may offer its shares or debentures to the public, whereas a private company may not",
+   "A public company cannot have a board of directors",
+   "A private company must always have more than 500 members"
+  ],
+  "a": 1,
+  "e": "The key distinction is access to public funding: public companies may invite the public to subscribe, and in exchange are generally subject to stricter capital and disclosure rules. Both kinds can have limited liability and a board of directors.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m042",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "In company law, how are the articles of association (constitution) generally treated by the courts?",
+  "o": [
+   "As a contract between the company and its auditor on audit fees",
+   "As a statement of intent with no legal effect",
+   "As a contract between the company and every person who deals with it",
+   "As a contract between the company and its members, and between members, in respect of their rights as members"
+  ],
+  "a": 3,
+  "e": "The constitution binds the company and its members in their capacity as members and sets out the internal rules, such as the powers of directors and procedures for meetings. It does not give outsiders rights, and it is more than a guideline, as members can enforce it.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m043",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "A company has shares with a nominal value of ₦1 each. It allots 200,000 shares to an investor at ₦0.90 each, payable in cash. What is the general legal position?",
+  "o": [
+   "Shares may not be allotted at a discount, so the allottee is liable to pay the ₦20,000 shortfall",
+   "The allotment is valid, since the investor has paid in cash",
+   "The allotment is valid if the other shareholders agree by ordinary resolution",
+   "The shares are valid but the investor can never be asked for more"
+  ],
+  "a": 0,
+  "e": "Allotment at less than nominal value would reduce the fund that creditors rely on, so the general rule is that shares cannot be issued at a discount. The discount is 200,000 x ₦0.10 = ₦20,000, and the allottee remains liable to pay it. Shareholder approval cannot change this.",
+  "trap": "Thinking the members can approve an issue at a discount.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m044",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "A company issues 500,000 shares of ₦1 nominal value each at ₦1.80 per share, all paid in cash. What amount is credited to the share premium account?",
+  "o": [
+   "₦500,000",
+   "₦900,000",
+   "₦400,000",
+   "₦1,800,000"
+  ],
+  "a": 2,
+  "e": "Cash received is 500,000 x ₦1.80 = ₦900,000. Of this, ₦500,000 (the nominal value) goes to share capital and the excess of ₦400,000 (500,000 x ₦0.80) goes to share premium. The share premium account is generally treated as capital and cannot be distributed as a dividend.",
+  "trap": "Crediting the total proceeds to share premium.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m045",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "At the start of the year a company has accumulated realised profits of ₦5 million. During the year it makes a realised loss of ₦7 million. The directors want to pay a dividend of ₦1 million. May the company lawfully do so?",
+  "o": [
+   "Yes, because the profits brought forward exceed the dividend",
+   "Yes, if the directors approve it by unanimous vote",
+   "No, because accumulated realised profits less losses are negative, so there are no distributable profits",
+   "Yes, if the dividend is paid out of share premium"
+  ],
+  "a": 2,
+  "e": "Dividends may be paid only out of distributable profits (accumulated realised profits less accumulated realised losses). Here ₦5 million - ₦7 million = a deficit of ₦2 million, so nothing is distributable. An unlawful dividend can be recovered from members who knew, and directors may be liable. Share premium is capital and cannot be distributed.",
+  "trap": "Looking only at profits brought forward and ignoring the current-year loss.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m046",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "A bank holds a floating charge over a company's inventory and receivables. What does this mean in practice?",
+  "o": [
+   "The company may keep dealing with the assets in the ordinary course of business until the charge crystallises",
+   "The company can never sell any inventory without the bank's consent",
+   "The charge attaches to one specific item of inventory only",
+   "The charge is valid only if the bank takes possession of the inventory"
+  ],
+  "a": 0,
+  "e": "A floating charge covers a class of assets that changes from time to time, and the company is free to use and dispose of them in the ordinary course. It crystallises (becomes fixed) on certain events, such as the appointment of a receiver or the winding up of the company. A fixed charge, in contrast, attaches to specific assets and restricts dealing.",
+  "trap": "Mixing up fixed and floating charges.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m047",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "A company grants a registrable charge but nobody registers it within the permitted time. In general, what is the effect?",
+  "o": [
+   "The charge and the debt are both cancelled",
+   "The charge remains fully valid against everyone",
+   "The charge is valid but ranks behind the members",
+   "The charge is void against the liquidator and other creditors, but the debt itself is still owed"
+  ],
+  "a": 3,
+  "e": "Registration warns other creditors of existing security. Where registration is required and not made, the security is generally void against the liquidator and creditors, though the lender can still sue for the debt as an unsecured creditor. The effect is on priority and enforceability against outsiders, not on the underlying loan.",
+  "trap": "Thinking non-registration wipes out the debt.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m048",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "D",
+  "q": "Why does company law restrict a company from returning share capital to members except through an approved reduction procedure?",
+  "o": [
+   "To guarantee a minimum dividend to members",
+   "To protect creditors, who rely on the capital as a fund against which they can claim",
+   "To ensure directors keep their salaries",
+   "To prevent the shares from being transferred"
+  ],
+  "a": 1,
+  "e": "Because members have limited liability, creditors depend on the company's capital being maintained. Rules on reduction of capital, distributions, and the purchase of own shares ensure that value is not paid out to members to the prejudice of creditors without proper safeguards.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m049",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "E",
+  "q": "A director of Ayo Plastics Ltd has a personal interest in a proposed contract between the company and his brother's business. What should he normally do?",
+  "o": [
+   "Say nothing if he believes the price is fair",
+   "Disclose the nature and extent of his interest to the board before the company enters into the contract",
+   "Disclose it to the auditors after the year end",
+   "Resign immediately, and then vote as a member"
+  ],
+  "a": 1,
+  "e": "Directors must avoid conflicts between their duty to the company and personal interests, and must declare any interest in a proposed transaction so that the board can make an informed decision. Fairness of the price is not a defence to non-disclosure, and the constitution may restrict the director's vote.",
+  "trap": "Believing a fair price cures non-disclosure.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m050",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "E",
+  "q": "What standard of care, skill and diligence is normally expected of a company director?",
+  "o": [
+   "Only the skill that the director personally has, however little",
+   "No duty of care, because directors are not employees",
+   "Complete protection unless gross negligence is shown, whatever the director's qualifications",
+   "That of a reasonably diligent person with the knowledge and experience reasonably expected of the director's role, and higher if the director has more"
+  ],
+  "a": 3,
+  "e": "The modern test combines an objective minimum standard with a subjective element: a director must meet the standard of a reasonable person in the role, and a director with particular skills, such as an accountant, is held to that higher level. Non-executive directors are also subject to the duty.",
+  "trap": "Applying only a subjective test.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m051",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "E",
+  "q": "Assume the company's constitution requires a special resolution to change its name, defined as at least 75% of votes cast. Members holding 1,000,000 shares all vote, and 740,000 vote in favour. What is the result?",
+  "o": [
+   "The resolution fails, because 74% is below 75%",
+   "The resolution passes, because more than half of the votes were in favour",
+   "The resolution passes, because all members voted",
+   "The resolution passes if the directors also approve"
+  ],
+  "a": 0,
+  "e": "The votes in favour are 740,000 / 1,000,000 = 74%, which meets the simple majority needed for an ordinary resolution (more than 50%) but not the required 75% for a special resolution. The directors' views cannot change the voting requirement that the constitution sets.",
+  "trap": "Applying the ordinary-resolution threshold to a special resolution.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m052",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "E",
+  "q": "A general meeting is held at which the required quorum is not present, and resolutions are passed by the few members who attended. What is the likely effect?",
+  "o": [
+   "They are valid if all the members present voted for them",
+   "They are valid if the chair signs the minutes",
+   "The resolutions are generally invalid because the meeting was not properly constituted",
+   "They are valid provided the directors later approve them"
+  ],
+  "a": 2,
+  "e": "A quorum is the minimum number of members (or the representation) required for a meeting to conduct business. Without a quorum, the meeting is not validly constituted and decisions are open to challenge. The votes of those present, minutes and later director approval do not cure the lack of quorum.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m053",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "E",
+  "q": "In a typical company constitution, who holds the power to manage the business of the company?",
+  "o": [
+   "The members in general meeting, in every matter",
+   "The company secretary, who makes all decisions",
+   "The board of directors, subject to the constitution and to powers reserved to the members",
+   "The external auditors"
+  ],
+  "a": 2,
+  "e": "Most constitutions delegate the management of the company to the board. Members retain powers such as altering the constitution, appointing and removing directors and approving certain transactions, but they cannot normally interfere in day-to-day management decisions.",
+  "trap": "Thinking that members in general meeting manage the company directly.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m054",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "E",
+  "q": "What is the main role of a company secretary?",
+  "o": [
+   "To help ensure the company complies with its legal and administrative obligations, such as maintaining registers, filings and meeting procedures",
+   "To audit the company's financial statements",
+   "To decide the dividend to be paid",
+   "To manage the production departments"
+  ],
+  "a": 0,
+  "e": "The secretary is an officer with administrative and compliance responsibilities, such as keeping statutory registers, preparing notices and minutes, and making filings. The auditor is independent, and dividends and operations are the responsibility of the board and management.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m055",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "E",
+  "q": "Which arrangement does most to protect the independence of an external auditor?",
+  "o": [
+   "Appointment, removal and fee set by the finance director",
+   "Providing bookkeeping and preparing the financial statements as well as auditing them",
+   "The auditor being a full-time employee of the company",
+   "Appointment and removal by the members, with remuneration decided by those who appoint, rather than by the directors alone"
+  ],
+  "a": 3,
+  "e": "Auditors report on the work of the directors, so they should not depend on the directors for their position. Safeguards include appointment by members, protection against removal, and a ban on self-review and employment relationships with the client.",
+  "trap": "Choosing the finance director to set fees because it is convenient.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m056",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "E",
+  "q": "Under the rule in Foss v Harbottle, who is normally the proper claimant when a wrong is done to the company by its directors?",
+  "o": [
+   "Any individual shareholder in his own name",
+   "The company itself, acting through its properly authorised organs",
+   "Every employee of the company",
+   "The company's auditor"
+  ],
+  "a": 1,
+  "e": "The rule has two aspects: the proper claimant is the company, and the court will not interfere with internal management where a majority can ratify a wrong. Exceptions allow a minority to bring a derivative claim or a claim for unfair prejudice where the wrongdoers control the company.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m057",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "E",
+  "q": "A minority shareholder believes that the controlling directors have misused company property and the board refuses to act. Which route allows the member to pursue the wrongdoers for the benefit of the company?",
+  "o": [
+   "A personal claim for which any recovery goes to the member",
+   "A derivative claim brought in the company's name, usually with the court's permission, where any recovery goes to the company",
+   "A claim by the auditor against the directors",
+   "A claim for compensation from the company's other members"
+  ],
+  "a": 1,
+  "e": "A derivative claim enforces the company's own right of action, and permission to continue is normally required to filter out weak or abusive claims. The proceeds belong to the company, not to the shareholder.",
+  "trap": "Assuming the shareholder keeps the damages.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m058",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "E",
+  "q": "A member whose interests have been unfairly prejudiced by the way the majority runs the company seeks help from the court. Which statement about the court's powers is most accurate?",
+  "o": [
+   "It may only award the member compensation of its book value",
+   "It must automatically wind up the company",
+   "It has no power if the majority acted within the letter of the constitution",
+   "The court has wide discretion to make an order it thinks fit, for example regulating future conduct or requiring the majority to buy the member's shares"
+  ],
+  "a": 3,
+  "e": "Unfair prejudice remedies recognise that lawful conduct may still be unfair to the minority, especially in small companies run like partnerships. The court has a broad range of remedies, and winding up on just and equitable grounds is a last resort.",
+  "trap": "Believing that conduct allowed by the constitution cannot be unfair.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m059",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "F",
+  "q": "Which description best fits wrongful trading by a director?",
+  "o": [
+   "Continuing to trade when the director knew or ought to have concluded that there was no reasonable prospect of avoiding insolvent liquidation",
+   "Trading with the intention to cheat creditors",
+   "Trading at a loss in any year",
+   "Trading without a written business plan"
+  ],
+  "a": 0,
+  "e": "Wrongful trading is judged objectively and subjectively: the director is measured against what a reasonably diligent person with the director's knowledge and skill would have concluded. A defence is that the director took every reasonable step to minimise the loss to creditors. The remedy is typically an order to contribute to the company's assets.",
+  "trap": "Treating all trading losses as wrongful trading.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m060",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "F",
+  "q": "What is the key difference between fraudulent trading and wrongful trading?",
+  "o": [
+   "Fraudulent trading applies only to private companies",
+   "Wrongful trading can be committed only by outsiders",
+   "Fraudulent trading requires dishonest intent to defraud creditors, whereas wrongful trading does not require dishonesty",
+   "Wrongful trading requires proof that the director intended to cheat"
+  ],
+  "a": 2,
+  "e": "Fraudulent trading needs proof that the business was carried on with intent to defraud creditors or for another fraudulent purpose, so it is difficult to prove. Wrongful trading depends on carelessness in continuing to trade when insolvency was unavoidable. Fraudulent trading may also carry criminal liability.",
+  "trap": "Thinking both need dishonesty.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m061",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "F",
+  "q": "In the liquidation of an insolvent company, which of the following is paid LAST?",
+  "o": [
+   "Unsecured trade creditors",
+   "Preferential creditors",
+   "Members, who receive any surplus after all the creditors have been paid in full",
+   "A floating chargeholder"
+  ],
+  "a": 2,
+  "e": "The general order is that secured creditors take their security first, followed by the costs of liquidation and preferential claims, then floating chargeholders and ordinary unsecured creditors. Members are paid last, and only if a surplus exists. The exact ranking of some items varies between jurisdictions.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m062",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "F",
+  "q": "What distinguishes a members' voluntary winding up from a creditors' voluntary winding up?",
+  "o": [
+   "In a members' winding up the directors can truthfully declare that the company will be able to pay its debts in full within a stated period",
+   "The court appoints the liquidator in a members' winding up",
+   "A members' winding up is always compulsory",
+   "In a creditors' winding up the members decide everything"
+  ],
+  "a": 0,
+  "e": "A members' voluntary winding up is used for solvent companies, for example on a reorganisation, supported by a declaration of solvency. If no such declaration can be made, the winding up is a creditors' voluntary winding up and the creditors have the main say in the choice of liquidator.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m063",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "F",
+  "q": "Shortly before its liquidation, an insolvent company repays in full an overdue loan owed to the director's brother, while other unsecured creditors remain unpaid. What is the legal risk?",
+  "o": [
+   "Nothing, because debts must always be paid in full when due",
+   "The brother must pay interest to the other creditors",
+   "The payment is automatically valid because the loan was genuine",
+   "The payment may be set aside as a preference if made within the relevant period and with the desire to prefer the brother"
+  ],
+  "a": 3,
+  "e": "A preference occurs when an insolvent company does something that puts a creditor in a better position than in a liquidation, influenced by a desire to favour that creditor. If made within the relevant period before insolvency, the court can restore the position. A connected person is often assumed to have been preferred.",
+  "trap": "Assuming a genuine debt cannot be a preference.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m064",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "F",
+  "q": "A company later put into liquidation sold a machine worth ₦9 million to a company owned by a director for ₦3 million, shortly before it failed. What is the legal significance?",
+  "o": [
+   "It is valid because the buyer paid something",
+   "It may be a transaction at an undervalue of ₦6 million that the court can set aside if made in the relevant period while the company was insolvent",
+   "It is a preference of ₦3 million that cannot be challenged",
+   "It is lawful because directors can sell assets at any price"
+  ],
+  "a": 1,
+  "e": "A transaction at an undervalue is one for which the company receives significantly less than the value given (₦9m - ₦3m = ₦6m). A liquidator can ask the court to reverse it if it happened within the relevant period and the company was then insolvent or became so. Some defences exist for good faith dealings made for the benefit of the company.",
+  "trap": "Thinking any payment makes the sale unchallengeable.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m065",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "F",
+  "q": "What is the main purpose of putting a company into administration?",
+  "o": [
+   "To punish the directors for their conduct",
+   "To try to rescue the company as a going concern or achieve a better result for creditors than an immediate winding up",
+   "To sell the business to the members at a discount",
+   "To ensure the floating chargeholder is paid before anyone else"
+  ],
+  "a": 1,
+  "e": "Administration gives the company a protective period (moratorium) under an independent administrator, who seeks to rescue the company, or if not possible, to achieve a better outcome for creditors than liquidation, or to realise assets for secured and preferential creditors.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m066",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "F",
+  "q": "A customer pays ₦25 million in cash into the company's bank accounts as fifty separate deposits of ₦500,000. Which stage of money laundering does this mainly represent?",
+  "o": [
+   "Layering, where the funds are moved through many transactions to hide their origin",
+   "Integration, where funds appear to be legitimate wealth",
+   "Disclosure, where the source of funds is reported",
+   "Placement, where criminal cash is first put into the financial system"
+  ],
+  "a": 3,
+  "e": "Placement is the first stage: getting cash into the financial system, often by splitting it into small amounts (structuring or smurfing) to avoid reporting thresholds. Layering then disguises its trail and integration returns it to the launderer as apparently clean funds. The arithmetic is 50 x ₦500,000 = ₦25 million.",
+  "trap": "Confusing placement with layering.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m067",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "F",
+  "q": "An accountant files an internal suspicious activity report about a client and then tells the client so that the client can explain the transactions. Why is this a serious problem?",
+  "o": [
+   "Telling the client may be the offence of tipping off, because it could prejudice an investigation",
+   "It is only a breach of professional courtesy",
+   "It is an offence only if the client turns out to be guilty",
+   "It is required, because the client has a right to answer before any report"
+  ],
+  "a": 0,
+  "e": "Professionals who suspect money laundering must report through the proper channel and must not disclose the report to the client or anyone else in a way that might prejudice an investigation. It is an offence whether or not the client is eventually found guilty, and it undermines the purpose of the reporting system.",
+  "trap": "Thinking fairness to the client requires a warning.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-m068",
+  "type": "mcq",
+  "paper": "lw",
+  "topic": "F",
+  "q": "Which control best reduces a company's exposure to bribery risk when it uses third-party sales agents?",
+  "o": [
+   "Paying agents in cash to avoid creating a record",
+   "Relying on the agent's verbal assurance that no bribes will be paid",
+   "Risk-based due diligence on agents, a clear anti-bribery policy, training and monitoring of payments",
+   "Treating small facilitation payments as always lawful"
+  ],
+  "a": 2,
+  "e": "Companies can be held responsible for bribes paid by those who perform services for them. Effective controls include knowing who the agent is, using written contracts with anti-bribery clauses, approving and recording payments, training, and a way for staff to report concerns. Cash payments and unsupported assurances increase risk.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-w001",
+  "type": "written",
+  "paper": "lw",
+  "topic": "B",
+  "title": "Lagos Fresh Foods and Sahel Motors: a truck purchase that went wrong",
+  "marks": 30,
+  "q": "Lagos Fresh Foods Limited (\"LFF\") distributes chilled food to hotels. In January it agreed to buy a second-hand refrigerated truck from Sahel Motors Limited (\"Sahel\") for ₦48 million. During negotiations, Sahel's sales manager, Mr Garba, told LFF's managing director that the truck \"had its refrigeration unit replaced last year\". In fact the unit was original and nearly worn out. Mr Garba believed the statement to be true because it was written in an old service note.\n\nLFF's managing director signed a standard-form contract that contained these terms:\n- \"Time is of the essence for delivery, which must be made by 28 February.\"\n- \"The seller gives no warranty or representation other than those in this document, and the seller's liability for any defect is limited to repair.\"\n\nEvents:\n1. Sahel delivered the truck on 21 March. LFF accepted it and used it without protest. LFF had told Sahel when signing that it needed the truck by 28 February to start a catering contract with Alpha Hotels, worth ₦6 million profit.\n2. Because of the delay LFF lost the Alpha Hotels contract. LFF could have hired a similar truck for the whole delay period for ₦2 million but did not do so. LFF also lost ₦1.5 million of chilled stock in an unrelated power cut at its cold room during the delay period, which Sahel knew nothing about.\n3. In April the refrigeration unit failed completely.\n4. On the pre-delivery check, a Sahel mechanic, who is its employee, left a brake coupling loose. A week after delivery the brakes failed and LFF's driver, Mr Sule, was injured in a crash.\n\nRequired:\n(a) Advise LFF on whether it has a claim against Sahel for misrepresentation about the refrigeration unit, the types of misrepresentation, the remedies and the effect of the contract term limiting liability. (9 marks)\n(b) Explain the legal effect of Sahel's late delivery, including the difference between conditions and warranties and the effect of LFF's conduct after delivery. (6 marks)\n(c) Advise LFF on the damages it can recover for the lost Alpha Hotels contract and the lost stock, referring to remoteness and mitigation. (9 marks)\n(d) Explain whether Mr Sule has a claim in negligence and whether Sahel can be liable for its mechanic's error. (6 marks)\n(Total: 30 marks)",
+  "guide": [
+   {
+    "p": "(a) A misrepresentation is a false statement of existing fact (not opinion or puff) made by one party which induces the other to enter the contract; the statement that the unit was replaced last year is a statement of fact that was false, and the managing director relied on it",
+    "m": 2
+   },
+   {
+    "p": "(a) Types: fraudulent (made knowing it is false, or recklessly), negligent (no reasonable grounds for belief), innocent (honest and reasonable belief). Mr Garba believed it from a service note, so it is likely negligent or innocent unless he had no reasonable grounds",
+    "m": 2
+   },
+   {
+    "p": "(a) Rescission is an equitable remedy to unwind the contract; it is discretionary and can be lost by affirmation, delay, impossibility of restoring the parties, or third-party rights. Here LFF has used the truck and may have affirmed",
+    "m": 2
+   },
+   {
+    "p": "(a) Damages: available for fraudulent misrepresentation (deceit) and negligent misrepresentation; an innocent misrepresentation gives rescission, with damages in some systems in place of rescission",
+    "m": 1
+   },
+   {
+    "p": "(a) Exclusion clause: a signature generally binds LFF to the clause, but a clause purporting to exclude liability for misrepresentation is commonly subject to a test of reasonableness (depending on the local law), and no clause can exclude fraud; the clause may therefore fail",
+    "m": 2
+   },
+   {
+    "p": "(b) A condition is a term going to the root of the contract: breach entitles the innocent party to terminate and to claim damages. A warranty is a lesser term: breach gives damages only",
+    "m": 2
+   },
+   {
+    "p": "(b) Because the contract states that time is of the essence, the delivery date of 28 February is a condition, so delivery about three weeks late (21 March against 28 February) was a breach of condition",
+    "m": 1
+   },
+   {
+    "p": "(b) If a term is not expressly classified, courts may use the innominate approach and look at how serious the consequences of breach are",
+    "m": 1
+   },
+   {
+    "p": "(b) LFF accepted the truck and used it without protest, so it affirmed the contract and lost the right to terminate; its remedy for the delay is damages only",
+    "m": 2
+   },
+   {
+    "p": "(c) Contract damages aim to put the claimant in the position it would have been in had the contract been performed (expectation), subject to remoteness and mitigation",
+    "m": 1
+   },
+   {
+    "p": "(c) Remoteness (Hadley v Baxendale): loss recoverable if it arises naturally in the usual course of things, or was reasonably in the contemplation of both parties at contracting, including special circumstances that were communicated",
+    "m": 2
+   },
+   {
+    "p": "(c) The Alpha Hotels loss of ₦6 million was communicated to Sahel when the contract was signed, so it is within the second limb and not too remote",
+    "m": 1
+   },
+   {
+    "p": "(c) The ₦1.5 million stock loss arose from an unrelated power cut and Sahel did not know of the circumstances, so it is too remote (and not caused by the breach) and is not recoverable",
+    "m": 1
+   },
+   {
+    "p": "(c) Duty to mitigate: LFF must take reasonable steps to reduce its loss; it could have hired a truck for ₦2 million and avoided the ₦6 million loss",
+    "m": 1
+   },
+   {
+    "p": "(c) Recovery is therefore limited to the ₦2 million reasonable cost of mitigation (not ₦6 million + ₦1.5 million = ₦7.5 million); LFF cannot recover for avoidable loss",
+    "m": 2
+   },
+   {
+    "p": "(c) Conclusion: recoverable amount for delay is about ₦2 million, plus any separate loss caused by the misrepresentation claimed under (a), with no double recovery",
+    "m": 1
+   },
+   {
+    "p": "(d) Duty of care: Sahel, when servicing a vehicle it knows will be driven, owes a duty of care to people foreseeably affected such as the driver (neighbour principle, Donoghue v Stevenson)",
+    "m": 1
+   },
+   {
+    "p": "(d) Breach: a mechanic who leaves a brake coupling loose falls below the standard of a reasonably competent mechanic",
+    "m": 1
+   },
+   {
+    "p": "(d) Causation: but for the loose coupling, the brakes would not have failed and the crash would not have occurred; personal injury is a foreseeable type of damage, so it is not too remote",
+    "m": 2
+   },
+   {
+    "p": "(d) Mr Sule is not a party to the contract, so privity prevents a contract claim, but a negligence claim does not depend on contract",
+    "m": 1
+   },
+   {
+    "p": "(d) Vicarious liability: Sahel is liable for the tort of its employee committed in the course of his employment (a careless performance of an authorised task)",
+    "m": 1
+   }
+  ],
+  "trap": "Awarding the full ₦6 million lost profit and the ₦1.5 million stock loss, ignoring remoteness and the duty to mitigate; or saying LFF can terminate after it affirmed the contract by using the truck.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-w002",
+  "type": "written",
+  "paper": "lw",
+  "topic": "D",
+  "title": "Savannah Solar Limited: promoters, capital and borrowing",
+  "marks": 30,
+  "q": "Ngozi, Bashir and Tunde decided to convert their partnership into a company, Savannah Solar Limited (\"the company\"), to sell solar panels in northern Nigeria. Each holds one third of the shares. The company was incorporated on 20 June.\n\nEvents:\n1. On 1 June, before incorporation, Ngozi signed a three-year lease of a warehouse \"for and on behalf of Savannah Solar Limited, a company to be formed\". After incorporation the company moved in and paid rent for two months, then stopped paying. The landlord is claiming the rent from both the company and Ngozi.\n2. The company owes Kano Panels Limited ₦14 million for panels. The company's assets are worth only ₦3 million. Kano Panels wants to sue Ngozi, Bashir and Tunde personally for the full amount. Bashir had separately given a personal written guarantee for ₦4 million of the debt.\n3. To raise funds, the company allotted 100,000 new shares, each with a nominal value of ₦1, to an investor, Mrs Danjuma, at ₦0.80 each. At the end of the year the company had accumulated losses brought forward of ₦3 million and made a profit for the year of ₦9 million. The directors propose to pay a dividend of ₦8 million.\n4. The company has borrowed from Northern Bank. The bank holds (i) a charge over the warehouse fitting-out and heavy machinery, and (ii) a charge over the company's changing stock of panels. The bank forgot to register either charge.\n\nAssume that the law requires registration of both kinds of charge and that members may amend the constitution by special resolution.\n\nRequired:\n(a) Explain whether the company or Ngozi is liable under the pre-incorporation lease and what could have been done to avoid the problem. (6 marks)\n(b) Explain the principle of separate legal personality and advise whether Kano Panels can sue the three shareholders personally. (7 marks)\n(c) Explain the legal position on (i) the issue of shares to Mrs Danjuma and (ii) the proposed dividend, with calculations. (7 marks)\n(d) Distinguish a fixed charge from a floating charge, identify which charge is which here, and explain the effect of the bank's failure to register. (6 marks)\n(e) Explain the legal effect of the company's constitution (articles) and how it may be changed. (4 marks)\n(Total: 30 marks)",
+  "guide": [
+   {
+    "p": "(a) At common law a company cannot be bound by a contract made before it exists, since it was not in existence to authorise the act",
+    "m": 1
+   },
+   {
+    "p": "(a) The company cannot ratify the contract after incorporation because a principal must have existed when the contract was made; the company's payment of rent does not itself make it bound to the lease, though the landlord may argue a new contract implied from the conduct",
+    "m": 1
+   },
+   {
+    "p": "(a) The person who signed (the promoter, Ngozi) is generally personally liable on the contract (Kelner v Baxter), even though she signed as agent for the company",
+    "m": 2
+   },
+   {
+    "p": "(a) The company can become liable only through a novation or a new contract made after incorporation, in which the landlord agrees to release the promoter",
+    "m": 1
+   },
+   {
+    "p": "(a) Avoidance: wait until after incorporation to sign, or include a term releasing the promoter once the company adopts the contract, or buy an off-the-shelf company",
+    "m": 1
+   },
+   {
+    "p": "(b) Salomon v Salomon: a company, once incorporated, is a legal person separate from its members; it owns its assets, makes contracts and owes its own debts",
+    "m": 2
+   },
+   {
+    "p": "(b) Members' liability is limited to any unpaid amount on their shares, and directors and members are not liable for company debts merely because of those roles; Kano Panels is therefore an unsecured creditor of the company only for the ₦14 million",
+    "m": 2
+   },
+   {
+    "p": "(b) The veil is lifted only exceptionally (for example a sham or facade to evade an existing obligation, fraud, agency, or where a statute requires it); the facts show ordinary trade debt with no fraud, so no basis to ignore the company",
+    "m": 2
+   },
+   {
+    "p": "(b) Bashir is liable for ₦4 million not as a director or shareholder, but as a guarantor under his separate contract; Ngozi and Tunde have no personal liability for the debt unless they signed guarantees",
+    "m": 1
+   },
+   {
+    "p": "(c)(i) Shares may not be allotted at a discount to nominal value because that would reduce the capital that creditors rely on (capital maintenance)",
+    "m": 1
+   },
+   {
+    "p": "(c)(i) The discount is 100,000 x (₦1 - ₦0.80) = ₦20,000; Mrs Danjuma remains liable to pay the shortfall to the company",
+    "m": 2
+   },
+   {
+    "p": "(c)(ii) Dividends may be paid only out of distributable profits (accumulated realised profits less accumulated realised losses)",
+    "m": 1
+   },
+   {
+    "p": "(c)(ii) Distributable profit is ₦9 million - ₦3 million = ₦6 million, so the proposed ₦8 million dividend exceeds it by ₦2 million and is unlawful to that extent; at most ₦6 million can be paid",
+    "m": 2
+   },
+   {
+    "p": "(c)(ii) An unlawful dividend can be recovered from shareholders who knew or should have known it was unlawful, and directors who approve it may be personally liable to restore it",
+    "m": 1
+   },
+   {
+    "p": "(d) A fixed charge attaches to specific, identifiable assets, and the company cannot dispose of them without the chargeholder's consent; the warehouse fitting-out and heavy machinery are suitable for fixed charge",
+    "m": 2
+   },
+   {
+    "p": "(d) A floating charge covers a class of assets that changes, such as stock of panels, and the company may deal with them in the ordinary course of business until the charge crystallises (for example on liquidation or appointment of a receiver)",
+    "m": 2
+   },
+   {
+    "p": "(d) On liquidation, a valid fixed charge generally ranks ahead of a floating charge in respect of its assets; because the charges are unregistered, both are void against the liquidator and other creditors, so Northern Bank would rank as an unsecured creditor, although the loan remains owed",
+    "m": 2
+   },
+   {
+    "p": "(e) The constitution is treated as a contract between the company and its members, and between members, in respect of their rights as members, and it sets out the internal rules, such as the directors' powers and procedures for meetings",
+    "m": 2
+   },
+   {
+    "p": "(e) It may be altered by special resolution, subject to the requirement that the change is made in good faith for the benefit of the company as a whole and to any statutory protections for the minority",
+    "m": 2
+   }
+  ],
+  "trap": "Saying that the company can ratify a pre-incorporation contract, or saying that all three shareholders must pay Kano Panels because they control the company.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-w003",
+  "type": "written",
+  "paper": "lw",
+  "topic": "C",
+  "title": "Delta Courier Limited: a rider, a collision and an unauthorised contract",
+  "marks": 20,
+  "q": "Delta Courier Limited (\"Delta\") runs a parcel delivery business in Abuja. Musa works as a rider. His written agreement calls him a \"self-employed contractor\". In practice:\n- Delta supplies the motorbike, a branded uniform and a phone app that allocates deliveries;\n- Musa must work fixed shifts of eight hours, may not send anyone else in his place, and is paid a rate per delivery that Delta decides;\n- Delta tells riders which routes to use and checks their progress on the app.\n\nOn Tuesday afternoon, while hurrying to complete a delivery within the promised time, Musa ignored Delta's rule on speed limits and knocked over a pedestrian, Mrs Okoro, who was seriously injured. Delta says that Musa is a contractor and not its responsibility.\n\nSeparately, Delta's sales director, Funmi, has actual authority from the board to sign supply contracts up to ₦5 million, as the other directors told her in a letter. Delta lets Funmi deal with suppliers and has announced her as the sales director on its website. Funmi signed a contract with Eko Packaging Limited (\"Eko\") to buy packaging for ₦8 million. Eko did not know about her limit. Delta's board refuses to accept the contract. Later it was found that Funmi had accepted a private payment of ₦300,000 from Eko's owner in connection with the deal.\n\nRequired:\n(a) Explain the tests that courts use to decide whether a worker is an employee or an independent contractor, and apply them to Musa. (6 marks)\n(b) Explain whether Delta is vicariously liable to Mrs Okoro. (5 marks)\n(c) Advise whether Delta is bound by the contract with Eko. (6 marks)\n(d) Explain the legal consequences of the payment of ₦300,000 to Funmi. (3 marks)\n(Total: 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Control test: the more the engager controls what is done and how, when and where, the more likely the worker is an employee",
+    "m": 1
+   },
+   {
+    "p": "(a) Integration or organisation test: whether the work is done as an integral part of the business, rather than as an accessory to it",
+    "m": 1
+   },
+   {
+    "p": "(a) Multiple (economic reality) test: courts weigh all factors, including personal performance, mutuality of obligation, ownership of tools, who bears financial risk, and the opportunity to profit",
+    "m": 1
+   },
+   {
+    "p": "(a) Application: Delta provides the bike and uniform, sets fixed shifts, prescribes routes, monitors progress, decides pay and does not permit substitution; these factors point strongly to employment",
+    "m": 2
+   },
+   {
+    "p": "(a) The label 'self-employed contractor' in the agreement is not decisive; courts look at the substance of the relationship, so Musa is very likely an employee",
+    "m": 1
+   },
+   {
+    "p": "(b) An employer is vicariously liable for torts committed by an employee in the course of employment, regardless of the employer's own fault",
+    "m": 1
+   },
+   {
+    "p": "(b) Liability requires an employment relationship, which is satisfied because Musa is likely an employee (answer to (a))",
+    "m": 1
+   },
+   {
+    "p": "(b) Course of employment includes acts authorised but done in an unauthorised or improper way, such as speeding; Musa was making a delivery, so the tort was closely connected with his job and Delta cannot avoid liability simply because he disobeyed the rule",
+    "m": 2
+   },
+   {
+    "p": "(b) Musa remains personally liable too, and Delta may have rights of indemnity against him, and Mrs Okoro can sue either, usually the employer with insurance",
+    "m": 1
+   },
+   {
+    "p": "(c) Authority can be actual (express or implied), apparent (ostensible) or arise by ratification",
+    "m": 1
+   },
+   {
+    "p": "(c) Funmi's actual authority was limited to ₦5 million, so a contract for ₦8 million is outside it (by ₦3 million)",
+    "m": 1
+   },
+   {
+    "p": "(c) Apparent authority arises where the principal represents, by words or conduct, that the agent has authority and the third party relies on it; Delta put Funmi in the position of sales director and announced it on the website, which represents that she has the usual authority of such an officer",
+    "m": 2
+   },
+   {
+    "p": "(c) Eko did not know of the limit and had no reason to suspect it, so Delta is likely to be bound by the contract despite the limit; secret limits do not bind outsiders",
+    "m": 1
+   },
+   {
+    "p": "(c) Delta may sue Funmi for exceeding her actual authority and breach of duty, and it could choose to ratify the contract if it wished",
+    "m": 1
+   },
+   {
+    "p": "(d) Funmi is an agent and owes fiduciary duties; she must not take a secret commission or any bribe, and her acceptance is a breach",
+    "m": 1
+   },
+   {
+    "p": "(d) Delta may recover the ₦300,000 from Funmi (and from the briber), dismiss her without notice and withhold pay",
+    "m": 1
+   },
+   {
+    "p": "(d) Delta may also be able to rescind the contract with Eko because of the bribe paid by Eko's owner, and the matter may be a criminal offence of corruption",
+    "m": 1
+   }
+  ],
+  "trap": "Treating the 'self-employed' label in the agreement as conclusive, or holding that Delta is not bound because Funmi exceeded her limit when Eko knew nothing about it.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-w004",
+  "type": "written",
+  "paper": "lw",
+  "topic": "E",
+  "title": "Ibadan Agro Foods Limited: a director's secret deal",
+  "marks": 20,
+  "q": "Ibadan Agro Foods Limited (\"the company\") has five directors and 1,000,000 shares in issue. Segun, a director, holds 480,000 shares. Mrs Hadiza holds 150,000 shares. In March the board resolved to buy a plot of land near the company's factory for expansion. The board did not know that Segun had earlier bought the plot for ₦40 million through his private company, and he did not tell them. The company bought the plot from Segun's private company for ₦70 million, and the board approved the purchase on Segun's recommendation. Segun voted in favour.\n\nMrs Hadiza has learned of this and wants action. The other directors, who are Segun's friends, say that the board approved the deal and there is nothing to be done. Hadiza and other members holding 520,000 shares in total want to remove Segun as a director.\n\nAssume that the company's constitution requires 21 days' notice of a general meeting, a quorum of members holding at least 25% of the shares, and that a director can be removed by an ordinary resolution (more than 50% of votes cast) at a general meeting.\n\nRequired:\n(a) Explain the main duties that company directors owe to the company. (6 marks)\n(b) Explain how Segun has breached his duties and the remedies available to the company. (5 marks)\n(c) Advise Mrs Hadiza on how she may take action on the company's behalf, and the other options open to a minority shareholder. (5 marks)\n(d) Advise whether Segun can be removed as a director, explaining the procedure the members must follow. (4 marks)\n(Total: 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Duty to act within the powers given by the constitution and to use powers for their proper purpose",
+    "m": 1
+   },
+   {
+    "p": "(a) Duty to promote the success of the company for the benefit of its members as a whole, having regard to other stakeholders such as employees and creditors where relevant",
+    "m": 1
+   },
+   {
+    "p": "(a) Duty to exercise independent judgment, and not to be dictated to by others",
+    "m": 1
+   },
+   {
+    "p": "(a) Duty to exercise reasonable care, skill and diligence, measured by an objective minimum standard raised by the director's own knowledge and experience",
+    "m": 1
+   },
+   {
+    "p": "(a) Duty to avoid conflicts between personal interests and the company's interests, and not to make a secret profit",
+    "m": 1
+   },
+   {
+    "p": "(a) Duty not to accept benefits from third parties because of being a director, and to declare interests in proposed transactions to the board",
+    "m": 1
+   },
+   {
+    "p": "(b) Segun had a conflict of interest, because he was selling land to the company in which he had a personal interest, and he failed to disclose it to the board; this breaches his fiduciary duty",
+    "m": 2
+   },
+   {
+    "p": "(b) He made a secret profit of ₦70 million - ₦40 million = ₦30 million, which he must account for to the company",
+    "m": 1
+   },
+   {
+    "p": "(b) The company may rescind the contract (subject to restoring the position), claim the profit or damages, and the board's approval is no defence as it was given without full information",
+    "m": 1
+   },
+   {
+    "p": "(b) The other directors may have breached their duty of care by not questioning the price or the seller's identity",
+    "m": 1
+   },
+   {
+    "p": "(c) Under Foss v Harbottle the proper claimant for a wrong done to the company is the company itself; the directors who control it refuse to act",
+    "m": 1
+   },
+   {
+    "p": "(c) A minority shareholder may bring a derivative claim in the company's name against the wrongdoer, usually needing the court's permission, and any recovery goes to the company",
+    "m": 2
+   },
+   {
+    "p": "(c) Other options: a petition for unfair prejudice, where the conduct unfairly harms members' interests, with remedies such as regulation of conduct or a share buy-out",
+    "m": 1
+   },
+   {
+    "p": "(c) A petition for winding up on the just and equitable ground is a last resort",
+    "m": 1
+   },
+   {
+    "p": "(d) Members must call a general meeting giving proper notice (21 days under the assumed constitution) with the resolution to remove Segun, and a quorum (25% of shares) must be present",
+    "m": 2
+   },
+   {
+    "p": "(d) 520,000 / 1,000,000 = 52% of votes, so the ordinary resolution (more than 50%) will pass if all those members vote, even though Segun holds 48% of votes",
+    "m": 1
+   },
+   {
+    "p": "(d) Segun is entitled to be told and to make representations, and removal does not remove any claim he may have for breach of a service contract; removal does not remove the company's claims against him",
+    "m": 1
+   }
+  ],
+  "trap": "Saying that board approval of the purchase cured the conflict of interest, or that Mrs Hadiza can sue in her own name and keep any damages.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-w005",
+  "type": "written",
+  "paper": "lw",
+  "topic": "F",
+  "title": "Rivers Marine Services Limited: insolvency, suspect transactions and cash deposits",
+  "marks": 20,
+  "q": "Rivers Marine Services Limited (\"RMS\") repairs boats at Port Harcourt. By 31 January the directors, Mr Amadi and Mr Wike, knew from management accounts that RMS could not pay its debts and had no realistic prospect of recovery. The bank had refused any more credit. They nevertheless kept trading and between 1 February and 15 June ordered ₦18 million of new parts from suppliers on credit, telling suppliers that \"cash flow is fine\". Most of that credit remains unpaid.\n\nOn 1 March RMS repaid in full an overdue ₦12 million loan from Mr Amadi's brother, while trade suppliers received nothing. On 1 April RMS sold a workshop crane worth ₦9 million to a company owned by Mr Wike for ₦3 million. RMS was put into creditors' voluntary liquidation on 15 June.\n\nYou are the accountant who is helping the liquidator. You notice that Mr Amadi paid ₦25 million in cash into RMS's bank account in fifty deposits of ₦500,000 each, over three weeks, and described it as a \"director's loan from land sales\". He gave no documents. Assume the local rule requires banks to report cash deposits of ₦1 million or more, and that the relevant period for preferences and transactions at an undervalue with connected persons is six months before the start of the liquidation.\n\nRequired:\n(a) Explain wrongful trading and fraudulent trading, applying them to Mr Amadi and Mr Wike, and the possible consequences. (7 marks)\n(b) Explain whether the repayment on 1 March and the sale of the crane on 1 April may be challenged by the liquidator, and the remedies. (5 marks)\n(c) Explain the stages of money laundering, the red flags in the ₦25 million deposits and what you must do. (8 marks)\n(Total: 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Wrongful trading: a director continues to trade when he knew or ought to have concluded that there was no reasonable prospect of avoiding insolvent liquidation",
+    "m": 2
+   },
+   {
+    "p": "(a) The test is both objective and subjective (a reasonably diligent person with the knowledge, skill and experience of the director); the defence is that the director took every reasonable step to minimise loss to creditors",
+    "m": 1
+   },
+   {
+    "p": "(a) Application: the directors knew by 31 January that RMS could not pay its debts and kept trading, incurring a further ₦18 million of credit; they are likely to be liable for wrongful trading",
+    "m": 1
+   },
+   {
+    "p": "(a) Fraudulent trading: carrying on the business with intent to defraud creditors or for another fraudulent purpose, which needs proof of dishonesty",
+    "m": 1
+   },
+   {
+    "p": "(a) The statement to suppliers that cash flow was fine, when they knew otherwise, may show dishonest intent, so fraudulent trading may apply",
+    "m": 1
+   },
+   {
+    "p": "(a) Consequences: the court may order the directors to contribute personally to the company's assets, disqualify them from acting as directors, and fraudulent trading may also be a criminal offence",
+    "m": 1
+   },
+   {
+    "p": "(b) Preference: a payment which puts a creditor in a better position than on liquidation, with a desire to prefer; the ₦12 million repayment to a connected person (the director's brother) while trade creditors got nothing is a likely preference",
+    "m": 1
+   },
+   {
+    "p": "(b) 1 March is within six months before 15 June (3.5 months), so it falls within the relevant period",
+    "m": 1
+   },
+   {
+    "p": "(b) Transaction at an undervalue: the crane was sold for ₦3 million against value of ₦9 million, so an undervalue of ₦6 million, to a connected company on 1 April, within the relevant period",
+    "m": 1
+   },
+   {
+    "p": "(b) The company must have been insolvent at the time (or become so), which it was since January; the connected recipient will find it hard to prove a defence of good faith",
+    "m": 1
+   },
+   {
+    "p": "(b) Remedies: the court may restore the position, for example order repayment of ₦12 million, return of the crane or payment of the ₦6 million difference to the liquidator",
+    "m": 1
+   },
+   {
+    "p": "(c) Placement: introducing the cash into the financial system, often in small amounts",
+    "m": 1
+   },
+   {
+    "p": "(c) Layering: moving funds through transactions to hide the origin",
+    "m": 1
+   },
+   {
+    "p": "(c) Integration: the funds re-enter the economy as apparently legitimate wealth",
+    "m": 1
+   },
+   {
+    "p": "(c) Red flags: fifty deposits of ₦500,000, each below the assumed ₦1 million reporting threshold, suggests structuring (50 x ₦500,000 = ₦25 million)",
+    "m": 1
+   },
+   {
+    "p": "(c) Red flags: no documents to support the claimed land sales, a vague explanation, and cash paid into a failing company by a director with no verifiable source of funds",
+    "m": 1
+   },
+   {
+    "p": "(c) Action: report the suspicion promptly through the proper channel (the firm's money laundering reporting officer, who reports to the authority), and do not continue the work in a way that might involve you in laundering without clearance",
+    "m": 1
+   },
+   {
+    "p": "(c) Do not tip off Mr Amadi or anyone else about the report or any investigation, which could be an offence",
+    "m": 1
+   },
+   {
+    "p": "(c) Keep records of the evidence and the decision, apply customer due diligence, and consider whether to continue the engagement; confidentiality does not stop the report because the law overrides it",
+    "m": 1
+   }
+  ],
+  "trap": "Saying that wrongful trading needs proof of intent to cheat, or that you should first ask Mr Amadi to explain the deposits before reporting.",
+  "review": true
+ },
+ {
+  "id": "acca-lw-w006",
+  "type": "written",
+  "paper": "lw",
+  "topic": "A",
+  "title": "Kogi Textiles Limited: law, courts and a dispute with a supplier",
+  "marks": 20,
+  "q": "Kogi Textiles Limited (\"Kogi\") imports cotton and spins yarn. You are the company's compliance officer and have been asked to explain several legal points to the board.\n\n1. A statute says that the minister may make regulations on factory safety. The minister has issued regulations banning \"vehicles\" from the loading yard. Kogi's supervisor fined a worker for pushing a hand trolley in the yard. The worker says that a hand trolley is not a vehicle.\n2. A senior court in the jurisdiction decided last year, in a similar dispute between a mill and a transporter, that a carrier's exclusion of liability for late delivery is not effective unless brought to the customer's attention before the contract is made. In that decision the judge said, in passing, that the result would be the same for a clause limiting liability for damage to goods. A lower court is now hearing a dispute involving Kogi on facts that are materially the same as the senior court's decision.\n3. Kogi's contract with its cotton supplier, Jos Cotton Limited, contains a clause referring all disputes to arbitration. A dispute has arisen over the quality of the cotton, and Kogi's managing director would prefer to go to court because he thinks that a court judgment is more 'real'.\n\nRequired:\n(a) Identify and explain the main sources of law in a common-law system. (5 marks)\n(b) Explain the doctrine of binding precedent, using ratio decidendi and obiter dicta, and apply it to point 2. (5 marks)\n(c) Explain the approaches to statutory interpretation and apply them to the word 'vehicles' in point 1. (5 marks)\n(d) Advise the board on arbitration compared with court proceedings, including the standard of proof in a civil dispute. (5 marks)\n(Total: 20 marks)",
+  "guide": [
+   {
+    "p": "(a) Legislation (statutes) made by the legislature, the highest ordinary source, subject to any written constitution",
+    "m": 1
+   },
+   {
+    "p": "(a) Delegated legislation, made by ministers or bodies under powers given by a statute, and open to challenge if it goes beyond those powers (ultra vires); the minister's regulations in point 1 are an example",
+    "m": 1
+   },
+   {
+    "p": "(a) Case law (judicial precedent), the rules developed by judges through decisions",
+    "m": 1
+   },
+   {
+    "p": "(a) Equity, which developed to supplement the common law and provides discretionary remedies such as injunctions and specific performance",
+    "m": 1
+   },
+   {
+    "p": "(a) Custom and, in some systems, international or regional law, recognised to the extent the legal system allows",
+    "m": 1
+   },
+   {
+    "p": "(b) Binding precedent (stare decisis): a court must follow the earlier decision of a court higher in the same hierarchy (or sometimes of the same level) where the material facts are similar",
+    "m": 1
+   },
+   {
+    "p": "(b) The ratio decidendi, the legal reasoning needed to reach the decision, is binding; obiter dicta (things said in passing) are only persuasive",
+    "m": 1
+   },
+   {
+    "p": "(b) Application: the rule about the exclusion of liability for late delivery being ineffective without prior notice is the ratio; the lower court must follow it as the facts are materially the same",
+    "m": 1
+   },
+   {
+    "p": "(b) The remark about clauses limiting liability for damage is obiter, and not binding, though it may be persuasive",
+    "m": 1
+   },
+   {
+    "p": "(b) The lower court could avoid the rule only by distinguishing the earlier case on its facts; only a higher court can overrule it",
+    "m": 1
+   },
+   {
+    "p": "(c) Literal rule: words have their plain, ordinary meaning, even if the result is harsh",
+    "m": 1
+   },
+   {
+    "p": "(c) Golden rule: the literal meaning is used unless it leads to an absurd result, when it is modified minimally to avoid absurdity",
+    "m": 1
+   },
+   {
+    "p": "(c) Mischief rule: the court asks what problem the law was designed to cure and chooses the meaning that remedies it; the purposive approach looks at the overall purpose of the law",
+    "m": 1
+   },
+   {
+    "p": "(c) Application: under the literal rule a hand trolley may or may not be a 'vehicle' as the ordinary meaning is uncertain; under the mischief or purposive approach, if the aim is to prevent accidents from motorised traffic, a hand trolley may fall outside the ban",
+    "m": 1
+   },
+   {
+    "p": "(c) The courts also consider whether the regulation itself is within the minister's powers; a fine imposed by the supervisor under an invalid or unclear rule could be challenged",
+    "m": 1
+   },
+   {
+    "p": "(d) Arbitration is based on the parties' agreement; the arbitrator's award is binding and enforceable, with limited grounds for challenge in the courts, so the managing director's belief that only a court judgment is 'real' is wrong",
+    "m": 1
+   },
+   {
+    "p": "(d) Advantages: privacy and confidentiality, choice of an expert arbitrator in the cotton trade, flexible procedure, often quicker with finality (limited appeals)",
+    "m": 1
+   },
+   {
+    "p": "(d) Disadvantages: costs of the arbitrators, limited rights of appeal, no precedent and limited power over third parties; the court will normally enforce the agreement to arbitrate by staying court proceedings",
+    "m": 1
+   },
+   {
+    "p": "(d) Mediation or negotiation is non-binding and can be tried first or alongside",
+    "m": 1
+   },
+   {
+    "p": "(d) In a civil dispute Kogi would have to prove its case on the balance of probabilities (more likely than not), not beyond reasonable doubt which is the criminal standard",
+    "m": 1
+   }
+  ],
+  "trap": "Saying that every comment made by a judge in the earlier case is binding, or that an arbitration award is only advisory.",
+  "review": true
+ }
+]

@@ -1,0 +1,878 @@
+[
+ {
+  "id": "anan-ffm-m001",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "A",
+  "q": "Which of the following is normally regarded as the primary financial objective of a company listed on the Nigerian Exchange?",
+  "o": [
+   "Maximising current year accounting profit",
+   "Maximising the number of employees",
+   "Maximising shareholder wealth",
+   "Minimising the dividend paid"
+  ],
+  "a": 2,
+  "e": "The primary objective is to maximise shareholder wealth, which is the increase in share price plus dividends over time. It allows for risk, timing and cash flows, unlike accounting profit.",
+  "trap": "Profit maximisation ignores risk and the timing of returns.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m002",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "A",
+  "q": "The agency problem in a large company arises mainly because:",
+  "o": [
+   "Ownership is separated from day-to-day control",
+   "The company pays tax",
+   "Directors are paid salaries",
+   "The company borrows from banks"
+  ],
+  "a": 0,
+  "e": "Shareholders (principals) appoint managers (agents) to run the company. The managers may pursue their own interests rather than maximising shareholder wealth.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m003",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "A",
+  "q": "The Central Bank of Nigeria (CBN) raises the Monetary Policy Rate (MPR). What is the most likely effect on a company that borrows at floating rates?",
+  "o": [
+   "Its cost of borrowing falls",
+   "Its tax charge falls",
+   "Its share price must rise",
+   "Its cost of borrowing is likely to rise"
+  ],
+  "a": 3,
+  "e": "A higher MPR generally pushes up interest rates in the banking system, so floating-rate borrowing becomes more expensive. Required returns on projects also tend to rise.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m004",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "A",
+  "q": "The directors of a company are paid a bonus based only on this year's profit. Which behaviour is this most likely to encourage?",
+  "o": [
+   "Investing heavily in long-term projects",
+   "Cutting maintenance and training spending to lift current profit",
+   "Retaining more cash for shareholders",
+   "Reducing the risk of the company"
+  ],
+  "a": 1,
+  "e": "A bonus tied to short-term profit rewards cuts in discretionary spending that harm long-term value. This is a typical agency conflict.",
+  "trap": "Short-term profit targets can destroy long-term shareholder wealth.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m005",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "B",
+  "q": "Annual demand for a material is 3,600 units, the cost of placing an order is ₦400 and the holding cost is ₦8 per unit per year. What is the economic order quantity?",
+  "o": [
+   "300 units",
+   "600 units",
+   "1,200 units",
+   "900 units"
+  ],
+  "a": 1,
+  "e": "EOQ = square root of (2 x 3,600 x 400 / 8) = square root of 360,000 = 600 units.",
+  "trap": "Remember to divide by the holding cost and take the square root.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m006",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "B",
+  "q": "A company holds inventory for 60 days, collects from customers after 45 days and pays suppliers after 30 days. What is its working capital cycle?",
+  "o": [
+   "135 days",
+   "15 days",
+   "45 days",
+   "75 days"
+  ],
+  "a": 3,
+  "e": "Cycle = inventory days + receivable days - payable days = 60 + 45 - 30 = 75 days.",
+  "trap": "Payables days are deducted, not added.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m007",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "B",
+  "q": "Credit sales for the year are ₦146 million and trade receivables at the year end are ₦18 million. Using 365 days, the average collection period is:",
+  "o": [
+   "45 days",
+   "40 days",
+   "50 days",
+   "8 days"
+  ],
+  "a": 0,
+  "e": "Receivable days = 18 / 146 x 365 = 45 days.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m008",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "B",
+  "q": "A supplier offers 2% discount for payment within 10 days instead of the normal 30 days. What is the approximate annualised cost of NOT taking the discount (365 days, simple basis)?",
+  "o": [
+   "2.0%",
+   "36.5%",
+   "37.2%",
+   "18.6%"
+  ],
+  "a": 2,
+  "e": "Cost = 2/98 x 365/20 = 37.2%. The discount is earned on ₦98 for 20 extra days of credit.",
+  "trap": "Using 2/100 instead of 2/98 gives 36.5%, which is a common slip.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m009",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "B",
+  "q": "Which of the following is a typical sign of overtrading?",
+  "o": [
+   "Falling sales with rising cash",
+   "Rapid sales growth financed by short-term credit, with a growing overdraft and falling liquidity",
+   "A very high current ratio",
+   "Large long-term cash deposits"
+  ],
+  "a": 1,
+  "e": "Overtrading means expanding activity without enough long-term capital, so the business relies on creditors and overdraft, and liquidity ratios deteriorate.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m010",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "C",
+  "q": "A project costs ₦60 million and returns ₦20 million, ₦25 million and ₦30 million at the end of years 1 to 3. What is the payback period?",
+  "o": [
+   "2.0 years",
+   "2.33 years",
+   "3.0 years",
+   "2.5 years"
+  ],
+  "a": 3,
+  "e": "Cumulative cash after year 2 is 45, so 15 is still needed. Year 3 brings 30, so the payback is 2 + 15/30 = 2.5 years.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m011",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "C",
+  "q": "A project costs ₦100 million now and returns ₦60 million at the end of each of years 1 and 2. The 10% discount factors are 0.909 for year 1 and 0.826 for year 2. What is the NPV?",
+  "o": [
+   "-₦4.1 million",
+   "₦4.1 million",
+   "₦20.0 million",
+   "₦104.1 million"
+  ],
+  "a": 1,
+  "e": "PV of inflows = 60 x 0.909 + 60 x 0.826 = 104.1. NPV = 104.1 - 100 = ₦4.1 million, so the project is acceptable.",
+  "trap": "Do not stop at the PV of inflows: deduct the initial outlay.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m012",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "C",
+  "q": "The NPV of a project is +₦8 million at 10% and -₦4 million at 20%. Using linear interpolation, the IRR is approximately:",
+  "o": [
+   "15.0%",
+   "13.3%",
+   "16.7%",
+   "18.0%"
+  ],
+  "a": 2,
+  "e": "IRR = 10% + 8/(8 + 4) x (20% - 10%) = 16.7%.",
+  "trap": "Use the NPV at the lower rate over the total gap in NPVs.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m013",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "C",
+  "q": "The money (nominal) cost of capital is 21% and the expected inflation rate is 10%. What is the real cost of capital?",
+  "o": [
+   "10.0%",
+   "11.0%",
+   "31.0%",
+   "9.1%"
+  ],
+  "a": 0,
+  "e": "(1 + real) = 1.21 / 1.10 = 1.10, so the real rate is 10%.",
+  "trap": "Subtracting inflation (21 - 10 = 11%) is only an approximation.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m014",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "C",
+  "q": "In an NPV appraisal of a new factory, which of the following should be EXCLUDED from the relevant cash flows?",
+  "o": [
+   "Additional working capital needed",
+   "Incremental cash savings on labour",
+   "A ₦2 million feasibility study already paid last year",
+   "Cash proceeds from selling old equipment"
+  ],
+  "a": 2,
+  "e": "A cost already paid is sunk and cannot be changed by the decision. Depreciation, as a non-cash item, is also excluded.",
+  "trap": "Sunk costs and depreciation are the classic items wrongly included.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m015",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "D",
+  "q": "The risk-free return is 12%, the market return is 20% and a company's equity beta is 1.2. Using CAPM, the cost of equity is:",
+  "o": [
+   "21.6%",
+   "24.0%",
+   "9.6%",
+   "32.0%"
+  ],
+  "a": 0,
+  "e": "Ke = 12% + 1.2 x (20% - 12%) = 21.6%.",
+  "trap": "The market risk premium is (Rm - Rf), not Rm.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m016",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "D",
+  "q": "A company has just paid a dividend of ₦20 per share. The share price is ₦210 ex-div and dividends grow at 5% a year. Using the dividend valuation model with growth, the cost of equity is:",
+  "o": [
+   "14.5%",
+   "10.0%",
+   "15.0%",
+   "20.0%"
+  ],
+  "a": 2,
+  "e": "Ke = D0(1 + g)/P0 + g = 20 x 1.05 / 210 + 0.05 = 0.10 + 0.05 = 15%.",
+  "trap": "Use the next dividend D0(1 + g), not D0 alone (which gives 14.5%).",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m017",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "D",
+  "q": "A bond with a nominal value of ₦100 pays interest of ₦14 a year indefinitely. Its market price is ₦87.50 and the tax rate is 30%. What is the after-tax cost of debt?",
+  "o": [
+   "14.0%",
+   "9.8%",
+   "16.0%",
+   "11.2%"
+  ],
+  "a": 3,
+  "e": "Kd = 14 x (1 - 0.30) / 87.50 = 11.2%. Interest is tax deductible and the market price is used, not the nominal value.",
+  "trap": "Dividing by nominal value gives 9.8%, which is wrong for a bond trading at a discount.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m018",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "D",
+  "q": "A company has equity of ₦60 million (cost 20%) and debt of ₦40 million (after-tax cost 10%), both at market value. What is the WACC?",
+  "o": [
+   "15.0%",
+   "16.0%",
+   "14.0%",
+   "18.0%"
+  ],
+  "a": 1,
+  "e": "WACC = (60 x 20% + 40 x 10%) / 100 = (12 + 4) / 100 = 16%.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m019",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "D",
+  "q": "Shares are quoted at ₦5.00. A company makes a 1 for 4 rights issue at ₦4.00. What is the theoretical ex-rights price?",
+  "o": [
+   "₦4.80",
+   "₦4.50",
+   "₦5.00",
+   "₦4.00"
+  ],
+  "a": 0,
+  "e": "Four shares at ₦5.00 = 20 plus one new share at ₦4.00 = 4. Total 24 for five shares = ₦4.80.",
+  "trap": "Averaging the two prices (₦4.50) ignores the 4 to 1 weighting.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m020",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "E",
+  "q": "Which of the following is a money market instrument?",
+  "o": [
+   "Ordinary shares",
+   "Federal Government of Nigeria long-term bonds",
+   "Debentures redeemable in 15 years",
+   "Treasury bills"
+  ],
+  "a": 3,
+  "e": "The money market deals in short-term instruments (up to one year) such as treasury bills and commercial paper. Shares and long-term bonds are capital market instruments.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m021",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "E",
+  "q": "A company has earnings per share of ₦8 and comparable listed companies trade on a P/E ratio of 12. The estimated value per share is:",
+  "o": [
+   "₦20",
+   "₦96",
+   "₦0.67",
+   "₦12"
+  ],
+  "a": 1,
+  "e": "Value per share = EPS x P/E = 8 x 12 = ₦96.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m022",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "E",
+  "q": "A company has just paid a dividend of ₦10 per share. Dividends are expected to grow at 8% a year and the shareholders' required return is 18%. The share value is:",
+  "o": [
+   "₦100.0",
+   "₦55.6",
+   "₦60.0",
+   "₦108.0"
+  ],
+  "a": 3,
+  "e": "P0 = D0(1 + g)/(Ke - g) = 10 x 1.08 / (0.18 - 0.08) = 10.8 / 0.10 = ₦108.",
+  "trap": "Using D0 alone gives ₦100; ignoring growth in the denominator gives ₦55.6 or ₦60.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m023",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "E",
+  "q": "Under the semi-strong form of the efficient market hypothesis, share prices reflect:",
+  "o": [
+   "All publicly available information",
+   "Only past price movements",
+   "All information including private (insider) information",
+   "No information"
+  ],
+  "a": 0,
+  "e": "Semi-strong efficiency means prices already reflect all public information, so analysing published accounts will not give consistent abnormal returns. Weak form reflects past prices only; strong form includes insider information.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m024",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "F",
+  "q": "Current assets are ₦480,000 including inventory of ₦180,000, and current liabilities are ₦200,000. What is the quick (acid test) ratio?",
+  "o": [
+   "2.4",
+   "1.5",
+   "0.9",
+   "1.2"
+  ],
+  "a": 1,
+  "e": "Quick ratio = (480,000 - 180,000) / 200,000 = 1.5.",
+  "trap": "Quick ratio excludes inventory; 2.4 is the current ratio.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m025",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "F",
+  "q": "Profit before interest and tax is ₦240 million and interest is ₦40 million. What is the interest cover?",
+  "o": [
+   "6.0 times",
+   "5.0 times",
+   "0.17 times",
+   "7.0 times"
+  ],
+  "a": 0,
+  "e": "Interest cover = PBIT / interest = 240 / 40 = 6 times.",
+  "trap": "Use profit BEFORE interest; 5 times comes from deducting interest first.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m026",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "F",
+  "q": "A company has long-term debt of ₦300 million and equity of ₦700 million. Gearing measured as debt to equity is:",
+  "o": [
+   "30.0%",
+   "70.0%",
+   "233.3%",
+   "42.9%"
+  ],
+  "a": 3,
+  "e": "Debt / equity = 300 / 700 = 42.9%. (Debt / total capital would be 30%.)",
+  "trap": "State which gearing definition is used; debt/equity and debt/(debt + equity) differ.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m027",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "F",
+  "q": "A project has a 30% chance of a ₦20 million return, a 50% chance of ₦30 million and a 20% chance of ₦50 million. The expected value is:",
+  "o": [
+   "₦33.3 million",
+   "₦30.0 million",
+   "₦31.0 million",
+   "₦100.0 million"
+  ],
+  "a": 2,
+  "e": "EV = 0.3 x 20 + 0.5 x 30 + 0.2 x 50 = 6 + 15 + 10 = ₦31 million.",
+  "trap": "A simple average of the three returns (₦33.3 million) ignores the probabilities.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-m028",
+  "type": "mcq",
+  "paper": "ffm",
+  "topic": "F",
+  "q": "Which of the following describes systematic (market) risk?",
+  "o": [
+   "Risk that cannot be removed by diversification",
+   "Risk unique to one company",
+   "Risk removed by holding many shares",
+   "Risk of a single product failing"
+  ],
+  "a": 0,
+  "e": "Systematic risk comes from economy-wide factors such as inflation and exchange rates. It affects all shares and is measured by beta. Unsystematic risk is diversified away.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-w001",
+  "type": "written",
+  "paper": "ffm",
+  "topic": "C",
+  "title": "Appraisal of an agro-processing mill",
+  "marks": 20,
+  "q": "Okitipupa Agro-Processing Ltd is considering a new mill costing ₦50 million, payable immediately. The expected net cash inflows are (in ₦ million): Year 1 14; Year 2 16; Year 3 18; Year 4 20; Year 5 12. The cost of capital is 12%.\n\nDiscount factors at 12%: Year 1 0.893; Year 2 0.797; Year 3 0.712; Year 4 0.636; Year 5 0.567.\nDiscount factors at 20%: Year 1 0.833; Year 2 0.694; Year 3 0.579; Year 4 0.482; Year 5 0.402.\n\nRequired:\n(a) Calculate the payback period. (3 marks)\n(b) Calculate the net present value at 12%. (6 marks)\n(c) Calculate the discounted payback period. (4 marks)\n(d) Calculate the internal rate of return using linear interpolation between 12% and 20%. (4 marks)\n(e) Advise whether the mill should be accepted and state two limitations of the payback method. (3 marks)",
+  "guide": [
+   {
+    "p": "Cumulative inflows ₦48m after year 3, so ₦2m is still needed",
+    "m": 1
+   },
+   {
+    "p": "Payback 3.1 years (3 + 2/20)",
+    "m": 2
+   },
+   {
+    "p": "Present values: ₦12.50m, ₦12.75m, ₦12.82m, ₦12.72m and ₦6.80m",
+    "m": 2
+   },
+   {
+    "p": "Total present value of inflows ₦57.59m",
+    "m": 2
+   },
+   {
+    "p": "NPV ₦7.59m (57.59 - 50), which is positive",
+    "m": 2
+   },
+   {
+    "p": "Cumulative PV after 3 years ₦38.07m, leaving ₦11.93m to recover",
+    "m": 1
+   },
+   {
+    "p": "Discounted payback 3.94 years (3 + 11.93/12.72)",
+    "m": 2
+   },
+   {
+    "p": "Discounted payback is longer than payback because of the time value of money",
+    "m": 1
+   },
+   {
+    "p": "NPV at 20% is -₦2.35m (47.65 - 50)",
+    "m": 2
+   },
+   {
+    "p": "IRR 18.1% (12% + 7.59/(7.59 + 2.35) x 8%)",
+    "m": 2
+   },
+   {
+    "p": "Accept: NPV is positive and IRR exceeds the 12% cost of capital",
+    "m": 1
+   },
+   {
+    "p": "Limitation: payback ignores cash flows after the payback period",
+    "m": 1
+   },
+   {
+    "p": "Limitation: simple payback ignores the time value of money",
+    "m": 1
+   }
+  ],
+  "trap": "Interpolate using the POSITIVE NPV over the total difference between the two NPVs, and multiply by the 8% gap, not 20%.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-w002",
+  "type": "written",
+  "paper": "ffm",
+  "topic": "B",
+  "title": "Working capital cycle, EOQ and early settlement discount",
+  "marks": 20,
+  "q": "Kano Foods Ltd has these figures for the year (using 365 days): credit sales ₦730 million; cost of sales and purchases ₦438 million; average inventory ₦72 million; trade receivables ₦90 million; trade payables ₦36 million.\n\nThe company uses 14,400 units of a raw material a year. Each order costs ₦1,250 to place and holding one unit for a year costs ₦25. Demand is even through the year.\n\nThe sales director proposes a 2% discount to customers who pay within 10 days instead of the normal 45 days. The company can borrow on overdraft at 18% a year.\n\nRequired:\n(a) Calculate inventory days, receivable days, payable days and the working capital cycle, and explain what the cycle shows. (6 marks)\n(b) Calculate the economic order quantity, the number of orders a year, and the total annual ordering and holding cost at the EOQ. (7 marks)\n(c) Calculate the annualised cost of the discount to the company and advise whether it should be offered. (5 marks)\n(d) Explain overtrading and state one sign of it. (2 marks)",
+  "guide": [
+   {
+    "p": "Inventory days 60 (72/438 x 365)",
+    "m": 1
+   },
+   {
+    "p": "Receivable days 45 (90/730 x 365)",
+    "m": 1
+   },
+   {
+    "p": "Payable days 30 (36/438 x 365)",
+    "m": 1
+   },
+   {
+    "p": "Working capital cycle 75 days (60 + 45 - 30)",
+    "m": 1
+   },
+   {
+    "p": "The cycle is the time cash is tied up in operations; a shorter cycle reduces financing needs",
+    "m": 2
+   },
+   {
+    "p": "EOQ 1,200 units (square root of 2 x 14,400 x 1,250 / 25)",
+    "m": 3
+   },
+   {
+    "p": "Orders a year 12 (14,400 / 1,200)",
+    "m": 1
+   },
+   {
+    "p": "Ordering cost ₦15,000 plus holding cost ₦15,000 gives total ₦30,000",
+    "m": 3
+   },
+   {
+    "p": "Annualised cost of discount 21.3% (2/98 x 365/35)",
+    "m": 3
+   },
+   {
+    "p": "The cost of 21.3% exceeds the 18% overdraft rate, so the discount is not worthwhile",
+    "m": 2
+   },
+   {
+    "p": "Overtrading: expanding sales faster than the long-term capital base, relying on short-term credit",
+    "m": 1
+   },
+   {
+    "p": "Sign: rising receivables and inventory, falling cash, growing overdraft or falling current ratio",
+    "m": 1
+   }
+  ],
+  "trap": "The discount is earned for paying 35 days early (45 - 10), not 45 days, and the base is ₦98, not ₦100.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-w003",
+  "type": "written",
+  "paper": "ffm",
+  "topic": "D",
+  "title": "Weighted average cost of capital for a manufacturer",
+  "marks": 20,
+  "q": "Ibeju Plastics Plc has the following capital structure and market information.\n\nOrdinary shares: 100 million shares with a market price of ₦6.00 each. The dividend just paid was ₦0.60 a share and dividends are expected to grow at 5% a year.\n\n10% preference shares: 50 million shares of ₦1 nominal value with a market price of ₦0.80 each.\n\n14% irredeemable bonds: nominal value ₦200 million, market price ₦87.50 per ₦100 nominal. The tax rate is 30%.\n\nThe risk-free return is 10%, the market return is 18% and the company's equity beta is 0.7.\n\nRequired:\n(a) Calculate the cost of equity using the dividend valuation model. (3 marks)\n(b) Calculate the cost of the preference shares. (2 marks)\n(c) Calculate the after-tax cost of the bonds. (3 marks)\n(d) Calculate the market values of each source of finance and the total. (2 marks)\n(e) Calculate the weighted average cost of capital. (4 marks)\n(f) Calculate the cost of equity using CAPM and compare it with (a). (2 marks)\n(g) State two conditions for using the WACC as the discount rate and explain why debt is normally cheaper than equity. (4 marks)",
+  "guide": [
+   {
+    "p": "Cost of equity 15.5% (0.60 x 1.05 / 6.00 + 5%)",
+    "m": 3
+   },
+   {
+    "p": "Preference share cost 12.5% (0.10 / 0.80)",
+    "m": 2
+   },
+   {
+    "p": "After-tax cost of bonds 11.2% (14 x 0.70 / 87.50)",
+    "m": 3
+   },
+   {
+    "p": "Market values: equity ₦600m, preference ₦40m, bonds ₦175m",
+    "m": 1
+   },
+   {
+    "p": "Total market value ₦815m",
+    "m": 1
+   },
+   {
+    "p": "Weighted sum 15.5 x 600 + 12.5 x 40 + 11.2 x 175 = 11,760",
+    "m": 2
+   },
+   {
+    "p": "WACC 14.4% (11,760 / 815)",
+    "m": 2
+   },
+   {
+    "p": "CAPM cost of equity 15.6% (10% + 0.7 x 8%), close to the 15.5% from (a)",
+    "m": 2
+   },
+   {
+    "p": "Condition: project has the same business risk as the company",
+    "m": 1
+   },
+   {
+    "p": "Condition: the capital structure stays broadly unchanged and the project is small relative to the firm",
+    "m": 1
+   },
+   {
+    "p": "Debt is cheaper: interest is tax deductible",
+    "m": 1
+   },
+   {
+    "p": "Debt is cheaper: lenders carry less risk (fixed return, priority on liquidation) so require lower returns",
+    "m": 1
+   }
+  ],
+  "trap": "Use MARKET values for the weights, and use the bond market price (not nominal value) with the interest after tax.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-w004",
+  "type": "written",
+  "paper": "ffm",
+  "topic": "E",
+  "title": "Valuing an unquoted packaging company",
+  "marks": 20,
+  "q": "The shareholders of Ogun Packaging Ltd, an unquoted company, wish to value the 40 million ordinary shares for a proposed sale.\n\nStatement of financial position extracts: total assets at book value ₦900 million; liabilities ₦350 million; preference shares ₦50 million (treated separately from other liabilities). The land and buildings have a market value ₦100 million above their book value.\n\nProfit after tax and preference dividends is ₦120 million. A similar listed company trades on a P/E ratio of 9, and a 20% discount is usually applied for lack of marketability. The last ordinary dividend was ₦1.20 a share, expected to grow at 7% a year, and the shareholders' required return is 17%.\n\nRequired:\n(a) Calculate the net asset value per share after the property revaluation. (5 marks)\n(b) Calculate the value per share and the total equity value using the discounted P/E ratio. (4 marks)\n(c) Calculate the value per share using the dividend valuation model. (3 marks)\n(d) Comment briefly on one weakness of each of the three methods. (3 marks)\n(e) Distinguish the money market from the capital market, giving one instrument for each, and state what semi-strong form market efficiency implies for a listed share price. (5 marks)",
+  "guide": [
+   {
+    "p": "Adjusted total assets ₦1,000m (900 + 100)",
+    "m": 1
+   },
+   {
+    "p": "Net assets for ordinary shareholders ₦600m (1,000 - 350 - 50)",
+    "m": 2
+   },
+   {
+    "p": "NAV per share ₦15.00 (600 / 40)",
+    "m": 2
+   },
+   {
+    "p": "EPS ₦3.00 (120 / 40)",
+    "m": 1
+   },
+   {
+    "p": "Discounted P/E 7.2 (9 x 0.80)",
+    "m": 1
+   },
+   {
+    "p": "Value per share ₦21.60 (3.00 x 7.2)",
+    "m": 1
+   },
+   {
+    "p": "Total equity value ₦864m (21.60 x 40m)",
+    "m": 1
+   },
+   {
+    "p": "Next dividend ₦1.284 (1.20 x 1.07)",
+    "m": 1
+   },
+   {
+    "p": "Value per share ₦12.84 (1.284 / (0.17 - 0.07))",
+    "m": 2
+   },
+   {
+    "p": "NAV ignores future earning power and may use unreliable asset values",
+    "m": 1
+   },
+   {
+    "p": "P/E depends on comparability and is affected by the marketability discount judgement",
+    "m": 1
+   },
+   {
+    "p": "Dividend model is very sensitive to the growth rate and required return used",
+    "m": 1
+   },
+   {
+    "p": "Money market: short-term instruments (under one year), e.g. treasury bills or commercial paper",
+    "m": 2
+   },
+   {
+    "p": "Capital market: long-term funds, e.g. shares and bonds traded on the Nigerian Exchange",
+    "m": 1
+   },
+   {
+    "p": "Semi-strong form: the price already reflects all public information, so published information gives no consistent abnormal return",
+    "m": 2
+   }
+  ],
+  "trap": "Deduct BOTH liabilities and preference shares to find the net assets belonging to ordinary shareholders.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-w005",
+  "type": "written",
+  "paper": "ffm",
+  "topic": "F",
+  "title": "Ratio analysis and overtrading at a beverage company",
+  "marks": 20,
+  "q": "Lagos Beverages Ltd has these extracts (₦ million).\n\nYear ended 31 December: 2025 / 2026\nRevenue (all on credit): 1,200 / 1,500\nCost of sales: 720 / 975\nProfit before interest and tax (PBIT): 180 / 195\nInterest: 30 / 60\nInventory: 120 / 225\nTrade receivables: 150 / 300\nCash: 40 / 10\nCurrent liabilities: 200 / 380\nLong-term loans: 250 / 400\nEquity: 500 / 540\n\nCapital employed is equity plus long-term loans. Use 365 days, receivable days on revenue and inventory days on cost of sales. Gearing is long-term loans divided by equity.\n\nRequired:\n(a) Calculate for both years: gross margin, PBIT margin, return on capital employed, current ratio, quick ratio, receivable days, inventory days, gearing and interest cover. (12 marks)\n(b) Comment on the profitability, liquidity, working capital management and financing of the company. (5 marks)\n(c) Recommend three actions management could take. (3 marks)",
+  "guide": [
+   {
+    "p": "Gross margin 40.0% and 35.0%",
+    "m": 1
+   },
+   {
+    "p": "PBIT margin 15.0% and 13.0%",
+    "m": 1
+   },
+   {
+    "p": "ROCE 24.0% (180/750) and 20.7% (195/940)",
+    "m": 2
+   },
+   {
+    "p": "Current ratio 1.55 and 1.41",
+    "m": 1
+   },
+   {
+    "p": "Quick ratio 0.95 and 0.82",
+    "m": 2
+   },
+   {
+    "p": "Receivable days 45.6 and 73.0",
+    "m": 1
+   },
+   {
+    "p": "Inventory days 60.8 and 84.2",
+    "m": 1
+   },
+   {
+    "p": "Gearing 50.0% and 74.1%",
+    "m": 2
+   },
+   {
+    "p": "Interest cover 6.0 times and 3.25 times",
+    "m": 1
+   },
+   {
+    "p": "Profitability: revenue up 25% but gross margin, PBIT margin and ROCE all fall",
+    "m": 2
+   },
+   {
+    "p": "Liquidity: ratios weaker and cash falls from ₦40m to ₦10m",
+    "m": 1
+   },
+   {
+    "p": "Working capital: customers and inventory take much longer, absorbing cash; signs of overtrading",
+    "m": 1
+   },
+   {
+    "p": "Financing: gearing up and interest cover down, so more financial risk",
+    "m": 1
+   },
+   {
+    "p": "Tighten credit control and reduce inventory levels",
+    "m": 1
+   },
+   {
+    "p": "Review pricing and cost of sales to restore margins",
+    "m": 1
+   },
+   {
+    "p": "Raise long-term equity or reduce debt to strengthen the capital structure",
+    "m": 1
+   }
+  ],
+  "trap": "Quick ratio removes inventory, and ROCE uses capital employed (equity plus long-term loans), not total assets.",
+  "review": true
+ },
+ {
+  "id": "anan-ffm-w006",
+  "type": "written",
+  "paper": "ffm",
+  "topic": "A",
+  "title": "Financial objectives, agency and the interest rate environment",
+  "marks": 20,
+  "q": "Abuja Telecom Plc is listed on the Nigerian Exchange. Profit after tax was ₦800 million in both 2025 and 2026. In 2025 there were 500 million shares in issue. In 2026 the company bought back 50 million shares, so 450 million shares were in issue for the whole of 2026 (assume the earnings per share calculation uses these figures). The directors' bonus depends only on growth in earnings per share.\n\nThe share price was ₦24 at the start of 2026 and ₦27 at the end. A dividend of ₦1.20 a share was paid during the year.\n\nThe CBN has recently raised the Monetary Policy Rate.\n\nRequired:\n(a) Explain shareholder wealth maximisation and why it is preferred to profit maximisation. (4 marks)\n(b) Calculate earnings per share for 2025 and 2026 and the percentage growth, and comment on the bonus scheme. (5 marks)\n(c) Calculate the total shareholder return for 2026. (2 marks)\n(d) Explain the agency problem and describe three ways of reducing it. (5 marks)\n(e) Explain how the rise in the Monetary Policy Rate may affect the company. (4 marks)",
+  "guide": [
+   {
+    "p": "Shareholder wealth maximisation: increasing share price plus dividends for owners",
+    "m": 2
+   },
+   {
+    "p": "Preferred because it considers risk, timing and cash flows, whereas accounting profit can be manipulated",
+    "m": 2
+   },
+   {
+    "p": "EPS 2025 ₦1.60 (800/500)",
+    "m": 1
+   },
+   {
+    "p": "EPS 2026 ₦1.78 (800/450)",
+    "m": 1
+   },
+   {
+    "p": "EPS growth 11.1% even though profit is unchanged",
+    "m": 1
+   },
+   {
+    "p": "A bonus based only on EPS growth can be earned through buy-backs without better performance, so it is misleading",
+    "m": 2
+   },
+   {
+    "p": "Total shareholder return 17.5% ((27 - 24 + 1.20) / 24)",
+    "m": 2
+   },
+   {
+    "p": "Agency problem: ownership separated from control, so managers may pursue their own interests",
+    "m": 2
+   },
+   {
+    "p": "Remedy: share options or pay linked to total shareholder return",
+    "m": 1
+   },
+   {
+    "p": "Remedy: independent non-executive directors and an audit committee to monitor management",
+    "m": 1
+   },
+   {
+    "p": "Remedy: strong disclosure, external audit and shareholders' voting rights",
+    "m": 1
+   },
+   {
+    "p": "Higher MPR raises market interest rates and the cost of floating-rate borrowing",
+    "m": 1
+   },
+   {
+    "p": "Higher required returns and discount rates mean fewer projects have positive NPV",
+    "m": 1
+   },
+   {
+    "p": "Higher yields on government securities may reduce share prices as investors require more",
+    "m": 1
+   },
+   {
+    "p": "The company may need to review its financing mix and refinance expensive debt",
+    "m": 1
+   }
+  ],
+  "trap": "EPS can rise simply because the number of shares falls. Judge performance on profit, cash flow and total shareholder return as well.",
+  "review": true
+ }
+]

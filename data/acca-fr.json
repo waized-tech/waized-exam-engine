@@ -1,0 +1,1346 @@
+[
+ {
+  "id": "acca-fr-m001",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "A",
+  "q": "Which of the following is an ENHANCING qualitative characteristic of useful financial information under the Conceptual Framework?",
+  "o": [
+   "Relevance",
+   "Faithful representation",
+   "Verifiability",
+   "Materiality"
+  ],
+  "a": 2,
+  "e": "The enhancing characteristics are comparability, verifiability, timeliness and understandability. Relevance and faithful representation are the fundamental ones, and materiality is an entity-specific aspect of relevance rather than an enhancing characteristic.",
+  "trap": "Do not mix up the fundamental characteristics with the enhancing ones.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m002",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "A",
+  "q": "Under the Conceptual Framework, the current cost of an asset is:",
+  "o": [
+   "The consideration that would be paid to acquire an equivalent asset at the measurement date, plus the transaction costs that would then be incurred",
+   "The price that would be received to sell the asset in an orderly transaction between market participants",
+   "The present value of the cash flows the entity expects to derive from using the asset",
+   "The original price paid, less accumulated depreciation and impairment"
+  ],
+  "a": 0,
+  "e": "Current cost is a current value measurement basis: what it would cost today to acquire an equivalent asset, including transaction costs. Fair value looks at the exit price, value in use at the entity own expected cash flows, and the last option describes historical cost carrying amount.",
+  "trap": "Current cost is an entry value; fair value is an exit value.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m003",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "A",
+  "q": "A company spends ₦4m training its staff and expects higher productivity for several years. Why is the spending not recognised as an asset?",
+  "o": [
+   "Assets must be physical items",
+   "The expenditure can never be measured reliably",
+   "The expenditure is a distribution to the owners",
+   "The company does not control the future economic benefits because the employees are free to leave"
+  ],
+  "a": 3,
+  "e": "An asset is a present economic resource controlled by the entity as a result of past events. The benefits of staff skills are not controlled by the entity, so the cost is expensed as incurred.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m004",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "A",
+  "q": "The main role of the IFRS Interpretations Committee is to:",
+  "o": [
+   "Issue new IFRS Accounting Standards",
+   "Give timely guidance on how existing standards apply where divergent practice has emerged or is likely to emerge",
+   "Enforce compliance with standards by listed companies",
+   "Set the ethical code for professional accountants"
+  ],
+  "a": 1,
+  "e": "The Committee reviews application issues and may publish interpretations or agenda decisions; it supports consistent application of standards already issued. New standards come from the IASB, enforcement from national regulators and the ethics code from IESBA.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m005",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "A",
+  "q": "Financial statements are normally prepared on a going concern basis. When would this basis be inappropriate?",
+  "o": [
+   "When the entity reported a loss for the year",
+   "When the entity has significant borrowings",
+   "When management intends to liquidate the entity or has no realistic alternative to doing so",
+   "When the directors have changed during the year"
+  ],
+  "a": 2,
+  "e": "Going concern is the underlying assumption unless management intends to liquidate or cease trading, or has no realistic alternative. A loss or high borrowing may raise doubt and need disclosure but does not by itself end the basis.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m006",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "A",
+  "q": "A company sells goods to a finance house for ₦10m and agrees to buy the same goods back for ₦10.9m three months later. Recording the transaction as a sale would most clearly conflict with which qualitative characteristic?",
+  "o": [
+   "Faithful representation, because the substance is a financing arrangement rather than a sale",
+   "Timeliness",
+   "Understandability",
+   "Comparability"
+  ],
+  "a": 0,
+  "e": "Because the entity must repurchase at a fixed price, control of the goods has not really passed. The substance is a secured loan, and showing a sale would not faithfully represent the transaction.",
+  "trap": "Legal form alone does not decide the accounting; substance does.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m007",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "A",
+  "q": "The Conceptual Framework identifies the primary users of general purpose financial reports as:",
+  "o": [
+   "Tax authorities and regulators",
+   "The management of the reporting entity",
+   "Employees and customers",
+   "Existing and potential investors, lenders and other creditors"
+  ],
+  "a": 3,
+  "e": "General purpose financial reports are aimed at those who cannot demand information directly and need it to make decisions about providing resources to the entity: investors, lenders and other creditors. Others may find them useful but are not the primary target.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m008",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "At the year end an entity holds a partly finished item with a cost of ₦45,000. It can be sold for ₦52,000 after a further ₦4,000 of completion costs and ₦6,000 of selling costs. At what amount is it included in inventory under IAS 2?",
+  "o": [
+   "₦45,000",
+   "₦42,000",
+   "₦52,000",
+   "₦48,000"
+  ],
+  "a": 1,
+  "e": "Net realisable value = 52,000 - 4,000 - 6,000 = 42,000. Inventory is stated at the lower of cost (45,000) and NRV (42,000) = 42,000.",
+  "trap": "Deducting only the completion costs gives ₦48,000; the selling costs must also be deducted.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m009",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "A building cost ₦60m. It includes a roof and lift system costing ₦24m with a 12-year life; the rest of the building has a 40-year life. Using component depreciation (straight line, no residual values), what is the annual depreciation charge?",
+  "o": [
+   "₦1.5m",
+   "₦2.0m",
+   "₦2.9m",
+   "₦3.6m"
+  ],
+  "a": 2,
+  "e": "IAS 16 requires each significant part to be depreciated separately: (60 - 24) / 40 = 0.9 plus 24 / 12 = 2.0, giving 2.9. ",
+  "trap": "Depreciating the whole cost over 40 years gives ₦1.5m and ignores the shorter-lived component.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m010",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "A property cost ₦80m and is depreciated straight line over 40 years. After 10 years it is revalued to ₦90m, and the remaining life is unchanged. What revaluation surplus is recognised in other comprehensive income, and what is the depreciation charge for the following year?",
+  "o": [
+   "₦10m and ₦2.25m",
+   "₦30m and ₦2.0m",
+   "₦10m and ₦3.0m",
+   "₦30m and ₦3.0m"
+  ],
+  "a": 3,
+  "e": "Carrying amount before revaluation = 80 - (80/40 x 10 = 20) = 60. Surplus = 90 - 60 = 30. The revalued amount is then depreciated over the remaining 30 years: 90 / 30 = 3.0.",
+  "trap": "Comparing the revalued amount with cost (surplus ₦10m) ignores the depreciation already charged.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m011",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "A cash-generating unit comprises goodwill of ₦12m, plant of ₦48m and a licence of ₦16m. Its recoverable amount is ₦58m, and no individual asset has a fair value less costs of disposal above its carrying amount. What is the carrying amount of the plant after the impairment loss is allocated?",
+  "o": [
+   "₦43.5m",
+   "₦42.0m",
+   "₦45.0m",
+   "₦30.0m"
+  ],
+  "a": 0,
+  "e": "Carrying amount of the unit = 12 + 48 + 16 = 76; loss = 76 - 58 = 18. The loss is applied first to goodwill (12), then the remaining 6 pro rata to plant and licence: plant bears 6 x 48/64 = 4.5, so plant = 43.5.",
+  "trap": "Putting the whole remaining ₦6m against the plant ignores the pro rata allocation.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m012",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "An entity uses the fair value model for its investment property, which cost ₦50m. The fair value was ₦56m at the previous year end and is ₦53m at this year end. What is the effect in this year?",
+  "o": [
+   "A gain of ₦3m in profit or loss",
+   "A loss of ₦3m in profit or loss",
+   "A loss of ₦3m in other comprehensive income",
+   "A loss of ₦6m in profit or loss"
+  ],
+  "a": 1,
+  "e": "Under IAS 40 fair value changes go to profit or loss and the property is not depreciated. This year: 53 - 56 = a loss of 3.",
+  "trap": "The change is measured from last year-end fair value, not from cost.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m013",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "Lease payments are ₦5,000,000 a year in arrears for 4 years. The lessee incremental borrowing rate is 10%, and the 4-year annuity factor at 10% is 3.170. What is the lease liability at the end of year 1, immediately after the first payment?",
+  "o": [
+   "₦10,850,000",
+   "₦14,265,000",
+   "₦12,435,000",
+   "₦17,435,000"
+  ],
+  "a": 2,
+  "e": "Initial liability = 5,000,000 x 3.170 = 15,850,000. Interest = 10% x 15,850,000 = 1,585,000. Closing = 15,850,000 + 1,585,000 - 5,000,000 = 12,435,000.",
+  "trap": "Deducting the payment without adding the interest gives ₦10,850,000.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m014",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "Which of the following is included in the initial measurement of a lessee lease liability under IFRS 16?",
+  "o": [
+   "Payments that vary with the future sales of the lessee",
+   "The expected profit margin of the lessor on the lease",
+   "Payments for an extension option that the lessee is not reasonably certain to exercise",
+   "Fixed payments, less any lease incentives receivable"
+  ],
+  "a": 3,
+  "e": "The liability includes fixed (and in-substance fixed) payments less incentives, index-linked variable payments at the commencement rate, residual value guarantees expected, a purchase option price if reasonably certain, and termination penalties if reflected in the term. Sales-based variable payments are expensed when they arise.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m015",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "A manufacturer sold 2,000 units under warranty. Experience shows that 80% will need no repair, 15% will need a minor repair costing ₦20,000 each and 5% will need a major repair costing ₦100,000 each. Using expected values, what warranty provision does IAS 37 require?",
+  "o": [
+   "₦16,000,000",
+   "₦6,000,000",
+   "₦10,000,000",
+   "₦0"
+  ],
+  "a": 0,
+  "e": "For a large population of similar items the provision is an expected value: minor 300 units x 20,000 = 6,000,000 plus major 100 units x 100,000 = 10,000,000 = 16,000,000.",
+  "trap": "Choosing the single most likely outcome (no repair) would give nil and understate the obligation.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m016",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "A contractor agrees a fixed price of ₦100m to build a facility over time, with progress measured by costs incurred. Total estimated cost is ₦80m. Cumulative costs incurred were ₦24m at the end of year 1 and ₦56m at the end of year 2. What revenue is recognised in year 2?",
+  "o": [
+   "₦32m",
+   "₦40m",
+   "₦70m",
+   "₦56m"
+  ],
+  "a": 1,
+  "e": "Cumulative revenue at end of year 2 = 100 x 56/80 = 70; at end of year 1 = 100 x 24/80 = 30. Year 2 revenue = 70 - 30 = 40.",
+  "trap": "The costs incurred in year 2 (₦32m) are not the revenue; revenue is the price multiplied by progress.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m017",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "A travel agency sells airline tickets with a total value of ₦50m acting as agent for the airlines. It keeps an 8% commission. What revenue does it recognise under IFRS 15?",
+  "o": [
+   "₦50m",
+   "₦46m",
+   "₦4m",
+   "₦54m"
+  ],
+  "a": 2,
+  "e": "An agent does not control the tickets before they pass to the customer, so revenue is the net commission: 8% x 50m = 4m.",
+  "trap": "Reporting the gross ticket price would overstate revenue.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m018",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "A machine cost ₦100m, is depreciated straight line over 5 years with no residual value, and attracts a tax allowance of 40% of cost in year 1. The tax rate is 30%. What deferred tax balance is recognised at the end of year 1?",
+  "o": [
+   "₦24m asset",
+   "₦18m liability",
+   "₦0",
+   "₦6m liability"
+  ],
+  "a": 3,
+  "e": "Carrying amount = 100 - 20 = 80; tax base = 100 - 40 = 60. The taxable temporary difference is 20 and the deferred tax liability is 30% x 20 = 6.",
+  "trap": "Apply the rate to the temporary difference, not to the carrying amount or tax base.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m019",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "A machine cost ₦60m and is depreciated straight line over 10 years. After 4 years the total useful life is re-estimated at 12 years. What is the annual depreciation charge from year 5?",
+  "o": [
+   "₦4.5m",
+   "₦6.0m",
+   "₦5.0m",
+   "₦3.0m"
+  ],
+  "a": 0,
+  "e": "A change in useful life is a change in estimate under IAS 8, applied prospectively. Carrying amount = 60 - 4 x 6 = 36, spread over the 8 remaining years: 36 / 8 = 4.5.",
+  "trap": "Do not restate earlier years, and do not divide the carrying amount by the total 12 years.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m020",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "Which of the following events, occurring after the reporting period and before the financial statements are authorised for issue, is an ADJUSTING event under IAS 10?",
+  "o": [
+   "A fire destroys inventory held in a warehouse",
+   "A major customer is declared insolvent and its whole balance outstanding at the year end becomes irrecoverable",
+   "A fall in the market value of investments",
+   "The directors announce a restructuring plan"
+  ],
+  "a": 1,
+  "e": "The insolvency gives evidence about the customer position at the reporting date, so the receivable is adjusted. The fire, market movement and new plan concern conditions arising after the period and are non-adjusting (disclose if material).",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m021",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "On 1 November a company bought inventory from a US supplier for USD 200,000 when the rate was ₦1,500 per USD. The invoice is unpaid at 31 December, when the rate is ₦1,550. What exchange difference is recognised in profit or loss for the year?",
+  "o": [
+   "A gain of ₦10m",
+   "A loss of ₦15m",
+   "A loss of ₦10m",
+   "No difference is recognised"
+  ],
+  "a": 2,
+  "e": "The inventory stays at the transaction-date rate: 200,000 x 1,500 = 300m. The payable is a monetary item retranslated at the closing rate: 200,000 x 1,550 = 310m. The increase of 10m is an exchange loss.",
+  "trap": "The inventory is not retranslated; only the monetary payable is.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m022",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "B",
+  "q": "An entity buys 100,000 shares at ₦50 each for trading, paying broker fees of ₦200,000. At the year end the shares are quoted at ₦56. What is the net effect on profit for the year under IFRS 9?",
+  "o": [
+   "₦600,000",
+   "₦200,000",
+   "₦800,000",
+   "₦400,000"
+  ],
+  "a": 3,
+  "e": "Shares held for trading are at fair value through profit or loss. Transaction costs are expensed (200,000). The gain is 100,000 x (56 - 50) = 600,000. Net effect = 400,000.",
+  "trap": "Adding the fees to cost would be wrong for fair value through profit or loss items.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m023",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "C",
+  "q": "Opening retained earnings are ₦120m. Profit for the year is ₦45m, dividends paid in the year are ₦20m and ₦3m of revaluation surplus is transferred to retained earnings as excess depreciation. What are closing retained earnings?",
+  "o": [
+   "₦148m",
+   "₦145m",
+   "₦142m",
+   "₦165m"
+  ],
+  "a": 0,
+  "e": "120 + 45 - 20 + 3 = 148. The transfer of the surplus realised through extra depreciation moves within equity into retained earnings.",
+  "trap": "Leaving out the transfer gives ₦145m.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m024",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "C",
+  "q": "A company has 100m ordinary shares of ₦1 each and share premium of ₦60m. It makes a 1 for 4 bonus issue, paid for from the share premium. What is the share premium balance afterwards?",
+  "o": [
+   "₦60m",
+   "₦85m",
+   "₦25m",
+   "₦35m"
+  ],
+  "a": 3,
+  "e": "The bonus issue creates 25m new shares of ₦1 (100 / 4), so ₦25m is taken from share premium: 60 - 25 = 35. Share capital becomes 125m.",
+  "trap": "A bonus issue raises no cash and does not add to share premium.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m025",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "C",
+  "q": "A company has 50m shares of ₦1 each. It makes a 1 for 5 rights issue at ₦3.00 per share, and issue costs of ₦1m are charged against the proceeds. By how much does the share premium increase?",
+  "o": [
+   "₦20m",
+   "₦19m",
+   "₦30m",
+   "₦10m"
+  ],
+  "a": 1,
+  "e": "New shares = 50 / 5 = 10m. Proceeds = 10m x 3 = 30m, of which 10m is share capital and 20m is premium. Issue costs reduce equity (premium): 20 - 1 = 19.",
+  "trap": "Issue costs of equity are not an expense; they are deducted from the share premium.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m026",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "C",
+  "q": "During the year a company paid an interim dividend of ₦5m. On 20 January after the year end the directors proposed a final dividend of ₦8m, which shareholders approved in April. What dividends are shown in the statement of changes in equity for the year?",
+  "o": [
+   "₦13m",
+   "₦8m",
+   "₦5m",
+   "₦0"
+  ],
+  "a": 2,
+  "e": "Dividends are recognised when they are authorised (declared) and no longer at the entity discretion. The final dividend proposed after the year end is not a liability at the reporting date, so only the 5m interim dividend appears for the year (the final goes in the notes).",
+  "trap": "The final dividend appears in the following year.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m027",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "C",
+  "q": "The current tax charge for the year is ₦14m. The deferred tax liability rose from ₦5m to ₦8m. The prior year tax was over-provided by ₦1.5m. What is the total income tax expense in profit or loss?",
+  "o": [
+   "₦12.5m",
+   "₦17.0m",
+   "₦15.5m",
+   "₦18.5m"
+  ],
+  "a": 2,
+  "e": "Total tax expense = current tax 14 + increase in deferred tax liability (8 - 5 = 3) - over-provision 1.5 = 15.5.",
+  "trap": "An over-provision is a credit; adding it gives ₦18.5m.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m028",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "C",
+  "q": "Draft profit before tax is ₦88m. The following have not been recorded: inventory held at cost of ₦12m has a net realisable value of ₦9m; depreciation of ₦6m; and an accrued expense of ₦2m. What is the corrected profit before tax?",
+  "o": [
+   "₦79m",
+   "₦85m",
+   "₦80m",
+   "₦77m"
+  ],
+  "a": 3,
+  "e": "88 - 3 (write down to NRV) - 6 (depreciation) - 2 (accrual) = 77.",
+  "trap": "Missing any one adjustment gives a wrong answer (₦79m omits the accrual).",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m029",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "C",
+  "q": "Which of the following is recognised in other comprehensive income and is NEVER subsequently reclassified to profit or loss?",
+  "o": [
+   "A revaluation gain on property, plant and equipment",
+   "A gain on a debt instrument measured at fair value through other comprehensive income",
+   "Exchange differences on translating a foreign operation",
+   "The effective part of a gain on a cash flow hedge"
+  ],
+  "a": 0,
+  "e": "A property revaluation surplus stays in equity (it may be transferred within equity). The other items are reclassified to profit or loss when the underlying item is derecognised or the hedged cash flows affect profit.",
+  "trap": "Not every OCI item is recycled; revaluation surpluses and defined benefit remeasurements are not.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m030",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "D",
+  "q": "Parent P acquires 75% of S for ₦600m. The fair value of the non-controlling interest at that date is ₦190m and the fair value of the net assets of S is ₦700m. What is goodwill, if NCI is measured at fair value?",
+  "o": [
+   "₦75m",
+   "₦90m",
+   "₦100m",
+   "₦190m"
+  ],
+  "a": 1,
+  "e": "Goodwill = 600 + 190 - 700 = 90.",
+  "trap": "Under the proportionate method goodwill would be 600 - 75% x 700 = 75; the question asks for the full method.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m031",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "D",
+  "q": "P buys 80% of S for ₦380m. At acquisition S has share capital of ₦100m and retained earnings of ₦200m, and its land has a fair value ₦15m above carrying amount. NCI is measured at its proportionate share of net assets. What is goodwill?",
+  "o": [
+   "₦140m",
+   "₦143m",
+   "₦128m",
+   "₦80m"
+  ],
+  "a": 2,
+  "e": "Fair value of net assets = 100 + 200 + 15 = 315. NCI = 20% x 315 = 63. Goodwill = 380 + 63 - 315 = 128 (check: 380 - 80% x 315 = 128).",
+  "trap": "Ignoring the fair value adjustment gives ₦140m.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m032",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "D",
+  "q": "P owns 70% of S and measures NCI at its proportionate share of net assets. P retained earnings are ₦400m. S retained earnings are ₦250m now and were ₦150m at acquisition. Goodwill of ₦10m has been impaired. What are consolidated retained earnings?",
+  "o": [
+   "₦470m",
+   "₦490m",
+   "₦500m",
+   "₦460m"
+  ],
+  "a": 3,
+  "e": "Group retained earnings = P 400 + 70% x (250 - 150) = 70, less impairment 10 (borne entirely by the parent under the proportionate method) = 460.",
+  "trap": "Forgetting the impairment gives ₦470m; counting 100% of the post-acquisition profit gives ₦500m.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m033",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "D",
+  "q": "S (80% owned by P) sold goods costing ₦60m to P for ₦80m. One quarter of these goods remains in P inventory at the year end. By how much is the non-controlling interest in the consolidated statement of financial position reduced for the unrealised profit?",
+  "o": [
+   "₦1m",
+   "₦5m",
+   "₦4m",
+   "₦0"
+  ],
+  "a": 0,
+  "e": "Total profit on the goods sold = 20; unrealised = 25% x 20 = 5. Because the seller is the subsidiary, the adjustment is shared with the NCI: 20% x 5 = 1.",
+  "trap": "If P had sold to S, all the adjustment would fall on the group (parent) retained earnings.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m034",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "D",
+  "q": "P has trade payables of ₦120m and its subsidiary S has ₦90m, of which ₦24m is owed to P. P records the corresponding receivable as ₦30m: the difference is cash sent by S just before the year end and received by P after it. What are the consolidated trade payables?",
+  "o": [
+   "₦210m",
+   "₦186m",
+   "₦180m",
+   "₦204m"
+  ],
+  "a": 1,
+  "e": "Cash in transit is first brought into the books (Dr cash in transit 6, Cr receivable 6), leaving a P receivable and an S payable of 24 each, which cancel. Consolidated payables = 120 + 90 - 24 = 186.",
+  "trap": "Eliminating 30 against 24 leaves an unexplained difference; cash in transit is an asset, not a reduction of payables.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m035",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "D",
+  "q": "An investor buys 30% of an associate for ₦90m. The associate profit after tax is ₦40m and it pays dividends of ₦10m. During the year the investor sold goods to the associate for ₦20m at a margin of 25% on selling price; half remain in the associate inventory. What is the carrying amount of the investment at the year end?",
+  "o": [
+   "₦99.00m",
+   "₦101.25m",
+   "₦98.25m",
+   "₦96.50m"
+  ],
+  "a": 2,
+  "e": "90 + 30% x 40 (12) - 30% x 10 (3) = 99. Unrealised profit = 20 x 25% x 50% = 2.5, of which the investor share is 30% = 0.75. Carrying amount = 99 - 0.75 = 98.25.",
+  "trap": "Only the investor share of the unrealised profit is eliminated, not the full ₦2.5m.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m036",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "D",
+  "q": "P holds 45% of the voting rights in Q. The remaining shares are held by thousands of investors, none with more than 1%, and they have never attended meetings together. Under IFRS 10, which statement is most appropriate?",
+  "o": [
+   "Q is an associate, because 45% is below 50%",
+   "Q is an investment measured at fair value because P has no majority",
+   "Q cannot be a subsidiary unless P holds more than half of the voting rights",
+   "Q may be a subsidiary if P in practice has the power to direct the relevant activities and is exposed to variable returns"
+  ],
+  "a": 3,
+  "e": "IFRS 10 uses a control model, not a simple percentage test. A large minority holding against dispersed holders can give power in practice (de facto control), so all facts must be assessed.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m037",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "D",
+  "q": "Two companies share joint control of an arrangement set up through a separate legal entity. Each party has rights to the net assets of that entity. In its consolidated financial statements each party accounts for its interest using:",
+  "o": [
+   "The equity method, as a joint venture",
+   "Proportionate consolidation of its share of each line item",
+   "Full consolidation with a non-controlling interest",
+   "Fair value through profit or loss"
+  ],
+  "a": 0,
+  "e": "Under IFRS 11 an arrangement where the parties have rights to the net assets is a joint venture, accounted for by the equity method. A joint operation (rights to assets and obligations for liabilities) is different: each party recognises its own share of assets, liabilities, revenue and expenses.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m038",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "D",
+  "q": "P acquired S on 1 October. The year end is 31 December. P revenue for the full year is ₦800m. S revenue for the full year is ₦600m, earned evenly through the year. During the three months after acquisition S sold goods worth ₦40m to P. What is consolidated revenue?",
+  "o": [
+   "₦950m",
+   "₦910m",
+   "₦1,360m",
+   "₦1,400m"
+  ],
+  "a": 1,
+  "e": "S is consolidated for 3 months only: 600 x 3/12 = 150. Consolidated revenue = 800 + 150 - 40 (intra-group sales) = 910.",
+  "trap": "Including the full year of S gives ₦1,360m.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m039",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "D",
+  "q": "S is 75% owned by P and goodwill is measured under the full method. The NCI at acquisition was fair valued at ₦120m. Since acquisition S has earned post-acquisition profit of ₦60m and the goodwill has been impaired by ₦8m. What is the NCI in the consolidated statement of financial position?",
+  "o": [
+   "₦135m",
+   "₦127m",
+   "₦133m",
+   "₦120m"
+  ],
+  "a": 2,
+  "e": "NCI = 120 + 25% x 60 (15) - 25% x 8 (2) = 133. Under the full method the NCI bears its share of the goodwill impairment.",
+  "trap": "Ignoring the impairment gives ₦135m; deducting all of it gives ₦127m.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m040",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "E",
+  "q": "Profit before tax is ₦80m. Depreciation is ₦14m, there is a loss on disposal of ₦3m and finance cost of ₦6m. Receivables rose by ₦9m, inventory fell by ₦4m and payables rose by ₦7m. What is cash generated from operations (indirect method)?",
+  "o": [
+   "₦99m",
+   "₦101m",
+   "₦105m",
+   "₦102m"
+  ],
+  "a": 2,
+  "e": "80 + 14 + 3 + 6 = 103, then working capital: -9 (receivables up) + 4 (inventory down) + 7 (payables up) = +2, giving 105.",
+  "trap": "Forgetting to add back the finance cost gives ₦99m; reversing the working capital signs gives ₦101m.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m041",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "E",
+  "q": "Property, plant and equipment had a carrying amount of ₦200m at the start and ₦260m at the end of the year. During the year there was a revaluation gain of ₦20m, depreciation of ₦30m and disposals with a carrying amount of ₦12m. What were the cash purchases of property, plant and equipment?",
+  "o": [
+   "₦58m",
+   "₦70m",
+   "₦102m",
+   "₦82m"
+  ],
+  "a": 3,
+  "e": "Closing = opening + additions + revaluation - depreciation - disposals. Additions = 260 - 200 - 20 + 30 + 12 = 82.",
+  "trap": "The revaluation is a non-cash increase and must be removed.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m042",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "E",
+  "q": "The income statement tax charge is ₦28m, of which ₦3m is an increase in the deferred tax liability. Current tax payable was ₦9m at the start and ₦11m at the end of the year. What tax was paid in the year?",
+  "o": [
+   "₦23m",
+   "₦27m",
+   "₦25m",
+   "₦28m"
+  ],
+  "a": 0,
+  "e": "Current tax charge = 28 - 3 = 25. Tax paid = opening liability 9 + charge 25 - closing liability 11 = 23.",
+  "trap": "The total charge (₦28m) includes a non-cash deferred element.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m043",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "E",
+  "q": "A company reports profit before interest and tax of ₦54m, interest of ₦6m and profit after tax of ₦36m. Equity is ₦200m, non-current liabilities are ₦100m and current liabilities are ₦100m. What is the return on capital employed (profit before interest and tax over equity plus non-current liabilities)?",
+  "o": [
+   "27.0%",
+   "18.0%",
+   "13.5%",
+   "12.0%"
+  ],
+  "a": 1,
+  "e": "Capital employed = 200 + 100 = 300. ROCE = 54 / 300 = 18.0%.",
+  "trap": "27.0% uses equity alone, 13.5% uses total assets of ₦400m and 12.0% uses profit after tax.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m044",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "E",
+  "q": "Inventory is ₦60m, trade receivables ₦50m and cash ₦10m. Current liabilities are ₦80m. What is the quick (acid test) ratio?",
+  "o": [
+   "1.50",
+   "0.625",
+   "0.75",
+   "0.125"
+  ],
+  "a": 2,
+  "e": "Quick ratio = (current assets - inventory) / current liabilities = (50 + 10) / 80 = 0.75.",
+  "trap": "1.50 is the current ratio.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m045",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "E",
+  "q": "A company has long-term borrowings of ₦90m, equity of ₦210m and other current liabilities of ₦60m. Gearing is defined as long-term borrowings divided by (long-term borrowings plus equity). What is the gearing?",
+  "o": [
+   "42.9%",
+   "25.0%",
+   "70.0%",
+   "30.0%"
+  ],
+  "a": 3,
+  "e": "Gearing = 90 / (90 + 210) = 30.0%.",
+  "trap": "42.9% is debt over equity and 25.0% wrongly adds the current liabilities to the denominator.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m046",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "E",
+  "q": "Which statement is a limitation of using ratios to compare two companies?",
+  "o": [
+   "Different accounting policies, year ends and business models can make the ratios not directly comparable",
+   "Ratios can only be calculated from forecast data",
+   "Ratios cannot be calculated if a company makes a loss",
+   "Ratios automatically remove the effects of inflation"
+  ],
+  "a": 0,
+  "e": "Ratios use historical-cost-based figures that may reflect different policies (for example revaluation against cost), different year-end dates or seasonality, and different business models. They need context and benchmarks.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m047",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "E",
+  "q": "Closing inventory is ₦36m, opening inventory was ₦24m, cost of sales is ₦292m and revenue is ₦400m. Using closing inventory and cost of sales over 365 days, what are the inventory holding days?",
+  "o": [
+   "8.1 days",
+   "45.0 days",
+   "37.5 days",
+   "32.9 days"
+  ],
+  "a": 1,
+  "e": "Inventory days = 36 / 292 x 365 = 45.0.",
+  "trap": "Using average inventory gives 37.5 days; using revenue gives 32.9 days; 8.1 is the turnover in times, not days.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m048",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "F",
+  "q": "A finance manager is told that her annual bonus depends on reported profit. She is asked to postpone recognising an expense until next year. Which threat to compliance with the fundamental ethical principles does the bonus most directly create?",
+  "o": [
+   "Familiarity threat",
+   "Self-interest threat",
+   "Advocacy threat",
+   "Self-review threat"
+  ],
+  "a": 1,
+  "e": "A financial or other interest of the accountant that could improperly influence judgement is a self-interest threat. Here her pay depends on the figure she is asked to manipulate.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m049",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "F",
+  "q": "Which of the following is an example of window dressing?",
+  "o": [
+   "Recognising an impairment loss on slow-moving inventory",
+   "Using the same depreciation method as in earlier years",
+   "Persuading a customer to pay a large balance on 29 December and then offering longer credit terms in January, so that year-end cash looks higher",
+   "Disclosing a contingent liability in the notes"
+  ],
+  "a": 2,
+  "e": "Window dressing means arranging transactions or timing around the reporting date so that the statements show a more favourable position than the real one, here by temporarily improving cash. It is a form of creative accounting.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m050",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "F",
+  "q": "The ISSB standards (IFRS S1 and IFRS S2) organise their disclosure requirements around four core content areas. These are:",
+  "o": [
+   "Revenue, costs, assets and liabilities",
+   "Planet, people, profit and policy",
+   "Inputs, outputs, outcomes and impacts",
+   "Governance, strategy, risk management, and metrics and targets"
+  ],
+  "a": 3,
+  "e": "The structure follows the TCFD model: governance, strategy, risk management, and metrics and targets, applied to sustainability-related (S1) and climate-related (S2) risks and opportunities.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m051",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "F",
+  "q": "Under the GHG Protocol categories used in IFRS S2, Scope 2 greenhouse gas emissions are:",
+  "o": [
+   "Indirect emissions from the generation of purchased electricity, steam, heating or cooling consumed by the entity",
+   "Direct emissions from sources owned or controlled by the entity",
+   "Other indirect emissions in the value chain, upstream and downstream",
+   "Emissions that have been offset by purchased carbon credits"
+  ],
+  "a": 0,
+  "e": "Scope 1 is direct, Scope 2 is indirect from purchased energy and Scope 3 covers other value-chain emissions. Offsets are not a scope.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m052",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "F",
+  "q": "Which of the following is NOT one of the six capitals in the Integrated Reporting Framework?",
+  "o": [
+   "Human capital",
+   "Political capital",
+   "Natural capital",
+   "Intellectual capital"
+  ],
+  "a": 1,
+  "e": "The six capitals are financial, manufactured, intellectual, human, social and relationship, and natural capital. Political capital is not one of them.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m053",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "F",
+  "q": "Which body issues IFRS S1 and IFRS S2?",
+  "o": [
+   "International Accounting Standards Board (IASB)",
+   "International Ethics Standards Board for Accountants (IESBA)",
+   "International Sustainability Standards Board (ISSB)",
+   "International Auditing and Assurance Standards Board (IAASB)"
+  ],
+  "a": 2,
+  "e": "The ISSB, established by the IFRS Foundation, issues the sustainability disclosure standards. The IASB issues IFRS Accounting Standards, IESBA the ethics code and IAASB the audit standards.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-m054",
+  "type": "mcq",
+  "paper": "fr",
+  "topic": "F",
+  "q": "An accountant may disclose confidential information obtained in a professional relationship without the client permission when:",
+  "o": [
+   "It would help a friend of the accountant",
+   "It would improve the accountant career prospects",
+   "The client is slow to pay the accountant fee",
+   "Disclosure is required by law, or there is a professional duty or right to disclose that is not prohibited by law"
+  ],
+  "a": 3,
+  "e": "Confidentiality is a fundamental principle but is not absolute: disclosure is allowed where required by law or where there is a legal or professional right or duty to disclose, and the accountant should seek advice where unsure.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-w001",
+  "type": "written",
+  "paper": "fr",
+  "topic": "D",
+  "title": "Baobab Plc: consolidated statement of financial position",
+  "marks": 30,
+  "q": "Baobab Plc acquired 80 million of the 100 million ₦1 ordinary shares of Cedar Ltd on 1 January 2025 for ₦300m cash. The statements of financial position of the two companies at 31 December 2025 are below (₦m).\n\n                                Baobab    Cedar\nProperty, plant and equipment      420      200\nInvestment in Cedar (at cost)      300        -\nInventory                           85       60\nTrade receivables                   95       55\nCash                                40       25\nTotal assets                       940      340\n\nShare capital (₦1 shares)         200      100\nShare premium                      100        -\nRetained earnings                  470      190\nNon-current loan                   100        -\nTrade payables                      70       50\nTotal equity and liabilities       940      340\n\nFurther information:\n1. At 1 January 2025 the retained earnings of Cedar were ₦120m. The fair value of the non-controlling interest (NCI) in Cedar at that date was ₦75m. Group policy is to measure NCI at fair value (the full goodwill method).\n2. At 1 January 2025 the fair value of Cedar land (included in its property, plant and equipment) was ₦30m above its carrying amount, and the fair value of its plant was ₦25m above carrying amount. The plant has a remaining life of five years from acquisition and is depreciated straight line. The fair value adjustments have not been recorded in the books of Cedar.\n3. At 31 December 2025 the goodwill arising on the acquisition of Cedar is judged to be impaired by ₦10m. The impairment is shared between the group and the NCI in proportion to their shareholdings.\n4. During 2025 Baobab sold goods to Cedar at cost plus 25%. Goods that Cedar bought at a transfer price of ₦20m are still in its inventory at 31 December 2025.\n5. At 31 December 2025 the receivables of Baobab include ₦20m owed by Cedar, while the payables of Cedar include ₦14m owed to Baobab. The difference is cash that Cedar sent to Baobab on 30 December 2025 and that Baobab received on 2 January 2026.\n\nRequired:\n(a) Calculate the goodwill arising on the acquisition of Cedar at 1 January 2025 using (i) the full goodwill method and (ii) the proportionate share of net assets method for the NCI. (6 marks)\n(b) Prepare the consolidated statement of financial position of Baobab Plc and its subsidiary at 31 December 2025, using the full goodwill method. Show your workings. (18 marks)\n(c) Explain (i) why Baobab must consolidate Cedar under IFRS 10, (ii) why the unrealised profit in inventory is eliminated, and how the adjustment would differ if Cedar had sold the goods to Baobab, and (iii) how the choice of NCI measurement affects goodwill and the NCI. (6 marks)",
+  "guide": [
+   {
+    "p": "Net assets of Cedar at acquisition per books: share capital 100 + retained earnings 120 = 220",
+    "m": 1
+   },
+   {
+    "p": "Fair value adjustments: land 30 and plant 25 = 55, giving fair value of net assets 275",
+    "m": 1
+   },
+   {
+    "p": "Goodwill, full method: 300 + NCI 75 - 275 = 100",
+    "m": 2
+   },
+   {
+    "p": "Goodwill, proportionate method: NCI 20% x 275 = 55, so goodwill = 300 + 55 - 275 = 80",
+    "m": 2
+   },
+   {
+    "p": "Property, plant and equipment: 420 + 200 + fair value uplifts 55 - extra depreciation on plant (25 / 5 = 5) = 670",
+    "m": 3
+   },
+   {
+    "p": "Goodwill at year end: 100 - 10 impairment = 90",
+    "m": 2
+   },
+   {
+    "p": "Inventory: 85 + 60 - unrealised profit (20 x 25/125 = 4) = 141",
+    "m": 2
+   },
+   {
+    "p": "Trade receivables: 95 + 55 - 20 owed by Cedar = 130",
+    "m": 1
+   },
+   {
+    "p": "Cash: 40 + 25 + 6 cash in transit = 71",
+    "m": 2
+   },
+   {
+    "p": "Trade payables: 70 + 50 - 14 intra-group = 106; non-current loan 100 (and total assets of 1,102 agreed to equity and liabilities)",
+    "m": 2
+   },
+   {
+    "p": "Share capital 200 and share premium 100 are those of the parent only",
+    "m": 1
+   },
+   {
+    "p": "Group retained earnings: 470 + 80% x (190 - 120 - 5 = 65) = 52 - 80% x 10 impairment = 8 - unrealised profit 4 = 510",
+    "m": 3
+   },
+   {
+    "p": "Non-controlling interest: 75 + 20% x 65 (13) - 20% x 10 (2) = 86",
+    "m": 2
+   },
+   {
+    "p": "Control under IFRS 10: power over Cedar through 80% of the voting rights, exposure to variable returns and the ability to use power to affect those returns, so Cedar is consolidated line by line from the date control is obtained",
+    "m": 2
+   },
+   {
+    "p": "Unrealised profit is eliminated because the group cannot recognise profit on goods it has not yet sold outside the group; inventory is reduced and the charge falls on Baobab retained earnings because Baobab is the seller",
+    "m": 1
+   },
+   {
+    "p": "If Cedar were the seller, the elimination would be shared between group retained earnings (80%) and NCI (20%)",
+    "m": 1
+   },
+   {
+    "p": "Full goodwill method measures NCI at fair value so goodwill includes the NCI share and impairment is shared between group and NCI; the proportionate method gives lower goodwill (80 against 100) and a lower NCI (55 against 75), and the whole impairment would fall on the parent",
+    "m": 2
+   }
+  ],
+  "trap": "Candidates often forget that the fair value adjustment creates extra depreciation, that cash in transit must be added to cash, and that impairment is shared with the NCI under the full method.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-w002",
+  "type": "written",
+  "paper": "fr",
+  "topic": "E",
+  "title": "Okoye Manufacturing Plc: statement of cash flows",
+  "marks": 30,
+  "q": "The financial statements of Okoye Manufacturing Plc are summarised below (₦m).\n\nStatement of profit or loss, year ended 31 December 2025\nRevenue                                   900\nCost of sales                            (540)\nGross profit                              360\nOther operating costs                    (240)\nProfit from operations                    120\nFinance cost                              (14)\nProfit before tax                         106\nIncome tax expense                        (30)\nProfit for the year                        76\n\nStatement of financial position            2025    2024\nProperty, plant and equipment               470     400\nInventory                                   130     110\nTrade receivables                           120      95\nCash                                        139      42\nTotal assets                                859     647\n\nShare capital (₦1 shares)                 240     200\nShare premium                                70      50\nRevaluation surplus                          90      30\nRetained earnings                           180     140\nLong-term loan                              150     120\nDeferred tax                                 19      15\nTrade payables                               82      70\nCurrent tax payable                          28      22\nTotal equity and liabilities                859     647\n\nFurther information:\n1. Other operating costs include depreciation of ₦45m and a loss of ₦6m on the disposal of plant. The plant disposed of had a carrying amount of ₦30m.\n2. Property was revalued upwards by ₦60m during the year. Ignore any deferred tax on the revaluation. There were no other changes in the revaluation surplus.\n3. During the year 40 million new shares were issued for cash at ₦1.50 each.\n4. A loan of ₦10m was repaid during the year and a new loan was raised.\n5. The income tax expense of ₦30m includes an increase in deferred tax of ₦4m.\n6. The finance cost was paid in full during the year. Dividends were paid in cash during the year; there were no other movements in retained earnings.\n7. All purchases of property, plant and equipment were for cash.\n\nRequired:\n(a) Prepare the statement of cash flows of Okoye Manufacturing Plc for the year ended 31 December 2025 in accordance with IAS 7, using the indirect method, with supporting workings for tax paid, purchases of property, plant and equipment and dividends paid. (20 marks)\n(b) Calculate for both years the current ratio and gearing (long-term loan divided by long-term loan plus equity), and for 2025 the interest cover (profit from operations divided by the finance cost). (5 marks)\n(c) Using your answers, comment briefly on the liquidity and financing of the company and on the limitations of your analysis. (5 marks)",
+  "guide": [
+   {
+    "p": "Profit before tax 106 with add-backs of depreciation 45, loss on disposal 6 and finance cost 14, giving 171 before working capital",
+    "m": 3
+   },
+   {
+    "p": "Working capital: inventory increase (20), receivables increase (25), payables increase 12",
+    "m": 2
+   },
+   {
+    "p": "Cash generated from operations 138",
+    "m": 1
+   },
+   {
+    "p": "Interest paid (14)",
+    "m": 1
+   },
+   {
+    "p": "Tax paid (20): opening payable 22 + current tax charge 26 (30 less deferred 4) - closing payable 28",
+    "m": 2
+   },
+   {
+    "p": "Net cash from operating activities 104",
+    "m": 1
+   },
+   {
+    "p": "Purchase of property, plant and equipment (85): 400 + additions + revaluation 60 - depreciation 45 - disposals 30 = 470",
+    "m": 3
+   },
+   {
+    "p": "Proceeds from disposal 24 (carrying amount 30 less loss 6) and net cash used in investing activities (61)",
+    "m": 2
+   },
+   {
+    "p": "Proceeds of share issue 60 (40 million shares x ₦1.50)",
+    "m": 1
+   },
+   {
+    "p": "Loan repaid (10) and new loan raised 40 (loan movement 120 to 150)",
+    "m": 2
+   },
+   {
+    "p": "Dividends paid (36): opening retained earnings 140 + profit 76 - closing 180; net cash from financing 54; net increase 97 agreed to cash 42 to 139",
+    "m": 2
+   },
+   {
+    "p": "Current ratio: 2025 389 / 110 = 3.54; 2024 247 / 92 = 2.68",
+    "m": 2
+   },
+   {
+    "p": "Gearing: 2025 150 / 730 = 20.5%; 2024 120 / 540 = 22.2%",
+    "m": 2
+   },
+   {
+    "p": "Interest cover 2025: 120 / 14 = 8.6 times",
+    "m": 1
+   },
+   {
+    "p": "Liquidity strong and improving: the current ratio rose and cash more than tripled; operating cash flow of 104 exceeded profit after tax of 76 and cash generated of 138 was about 115% of profit from operations",
+    "m": 1
+   },
+   {
+    "p": "Operating cash flow of 104 did not fully cover capital expenditure (85) plus dividends (36), so the investment was supported by new shares and loans",
+    "m": 1
+   },
+   {
+    "p": "Gearing fell slightly although debt rose, because equity grew through the share issue, retained profit and the non-cash revaluation surplus; interest cover is comfortable",
+    "m": 1
+   },
+   {
+    "p": "The large cash balance may indicate under-used funds or caution; growth in receivables and inventory is absorbing cash and needs monitoring",
+    "m": 1
+   },
+   {
+    "p": "Limitations: two year-end snapshots only, no industry benchmarks or forecasts, revaluation inflates equity and the figures are historical",
+    "m": 1
+   }
+  ],
+  "trap": "Tax paid should be based on the current tax charge only, not the total charge; the revaluation is non-cash and must be stripped out of the additions to plant.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-w003",
+  "type": "written",
+  "paper": "fr",
+  "topic": "B",
+  "title": "Ikoyi Freight Ltd: leases and revenue",
+  "marks": 20,
+  "q": "Ikoyi Freight Ltd has a 31 December year end. Two transactions need to be accounted for in the year ended 31 December 2025.\n\nTransaction 1 - lease. On 1 January 2025 Ikoyi Freight took a four-year lease of delivery trucks. The lease payments are ₦10,000,000 each year, paid in arrears on 31 December. The trucks have a useful life of six years and ownership does not pass to Ikoyi Freight at the end of the lease. The company incremental borrowing rate is 10% a year; the four-year annuity factor at 10% is 3.170. Ikoyi Freight paid ₦1,300,000 of initial direct costs to the lessor agent on 1 January 2025. Ignore tax.\n\nTransaction 2 - revenue. On 1 October 2025 Ikoyi Freight sold 50 GPS tracking devices to a customer together with a 12-month tracking subscription for a total price of ₦45,000,000, received in full on 1 October 2025. The devices were delivered on 1 October 2025 and the subscription started on that date. The stand-alone selling prices are ₦40,000,000 for the devices and ₦20,000,000 for the subscription. Ignore any discount for time value.\n\nRequired:\n(a) Calculate, for the year ended 31 December 2025, the initial lease liability and right-of-use asset, the depreciation and interest charges, and the lease liability at 31 December 2025 split into current and non-current portions. (9 marks)\n(b) Calculate the revenue to be recognised in 2025 and the contract liability at 31 December 2025 for Transaction 2. (6 marks)\n(c) Explain the principles of IFRS 15 that you applied in (b). (5 marks)",
+  "guide": [
+   {
+    "p": "Initial lease liability = 10,000,000 x 3.170 = 31,700,000",
+    "m": 2
+   },
+   {
+    "p": "Right-of-use asset = 31,700,000 + initial direct costs 1,300,000 = 33,000,000",
+    "m": 1
+   },
+   {
+    "p": "Depreciation = 33,000,000 / 4 = 8,250,000, over the shorter of lease term (4 years) and useful life (6 years) because ownership does not transfer",
+    "m": 2
+   },
+   {
+    "p": "Interest for 2025 = 10% x 31,700,000 = 3,170,000",
+    "m": 1
+   },
+   {
+    "p": "Lease liability at 31 December 2025 = 31,700,000 + 3,170,000 - 10,000,000 = 24,870,000",
+    "m": 1
+   },
+   {
+    "p": "Split: interest in 2026 = 2,487,000 so current portion = 10,000,000 - 2,487,000 = 7,513,000 and non-current = 17,357,000",
+    "m": 2
+   },
+   {
+    "p": "Allocation of the price using stand-alone selling prices: devices 45m x 40/60 = 30m; subscription 45m x 20/60 = 15m",
+    "m": 2
+   },
+   {
+    "p": "Revenue for the devices of 30m recognised at a point in time on delivery when control passes",
+    "m": 1
+   },
+   {
+    "p": "Subscription revenue recognised over time: 15m x 3/12 = 3.75m, so total 2025 revenue is 33.75m",
+    "m": 2
+   },
+   {
+    "p": "Contract liability at 31 December 2025 = 15m - 3.75m = 11.25m",
+    "m": 1
+   },
+   {
+    "p": "IFRS 15 five-step model: identify the contract, identify performance obligations, determine the transaction price, allocate it, recognise revenue as each obligation is satisfied",
+    "m": 1
+   },
+   {
+    "p": "The devices and subscription are distinct performance obligations because the customer can benefit from each separately",
+    "m": 1
+   },
+   {
+    "p": "The transaction price is allocated in proportion to relative stand-alone selling prices",
+    "m": 1
+   },
+   {
+    "p": "Revenue is recognised over time if the customer simultaneously receives and consumes the benefits (the subscription) and at a point in time when control passes (devices)",
+    "m": 1
+   },
+   {
+    "p": "Cash received before performance creates a contract liability (deferred income) until the obligation is satisfied",
+    "m": 1
+   }
+  ],
+  "trap": "Using the lease payments of 40,000,000 undiscounted, or depreciating over the 6-year useful life, are the typical errors.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-w004",
+  "type": "written",
+  "paper": "fr",
+  "topic": "E",
+  "title": "Sahel Retail Plc: analysis of financial performance",
+  "marks": 20,
+  "q": "Sahel Retail Plc runs supermarkets in northern Nigeria. It opened several new stores in 2025 and its directors have said that \"the expansion has been a success because sales grew by 20%\". Extracts from its financial statements are below (₦m).\n\nStatement of profit or loss, year ended 31 December      2025     2024\nRevenue                                                  1,800    1,500\nCost of sales                                           (1,296)  (1,050)\nGross profit                                               504      450\nOperating expenses                                        (324)    (270)\nProfit before interest and tax                             180      180\nFinance costs                                              (30)     (20)\nProfit before tax                                          150      160\nIncome tax (30%)                                           (45)     (48)\nProfit for the year                                        105      112\n\nStatement of financial position at 31 December             2025     2024\nNon-current assets                                         709      451\nInventory                                                  324      210\nTrade receivables                                          135       75\nCash                                                        12       60\nTotal assets                                             1,180      796\n\nEquity                                                     505      440\nLong-term loan                                             300      200\nTrade payables                                             240      108\nBank overdraft                                              90        -\nCurrent tax payable                                         45       48\nTotal equity and liabilities                             1,180      796\n\nTake 365 days in a year. Inventory and payables days are based on cost of sales; receivables days on revenue. Return on capital employed (ROCE) is profit before interest and tax divided by equity plus long-term loan. Gearing is borrowings (long-term loan plus overdraft) divided by equity. Round percentages to one decimal place, days to the nearest whole day and other ratios to two decimal places (interest cover to one).\n\nRequired:\n(a) Calculate for both years: gross profit margin, operating profit margin, ROCE, current ratio, quick ratio, inventory days, receivables days, payables days, gearing and interest cover. (9 marks)\n(b) Assess the performance and financial position of Sahel Retail Plc, and evaluate the directors statement. (8 marks)\n(c) Explain the limitations of the analysis you have carried out and identify further information that you would want. (3 marks)",
+  "guide": [
+   {
+    "p": "Gross margin 28.0% (2025) against 30.0% (2024); operating margin 10.0% against 12.0%",
+    "m": 2
+   },
+   {
+    "p": "ROCE: 180 / 805 = 22.4% against 180 / 640 = 28.1%",
+    "m": 1
+   },
+   {
+    "p": "Current ratio 1.26 against 2.21; quick ratio 0.39 against 0.87",
+    "m": 2
+   },
+   {
+    "p": "Inventory days 91 against 73; receivables days 27 against 18; payables days 68 against 38",
+    "m": 2
+   },
+   {
+    "p": "Gearing 390 / 505 = 77.2% against 200 / 440 = 45.5%; interest cover 6.0 times against 9.0 times",
+    "m": 2
+   },
+   {
+    "p": "Profitability: revenue grew 20% but gross margin fell by 2 points (discounting or higher costs) and operating expenses rose with the new stores, so profit before interest and tax is unchanged at 180 and profit after tax fell from 112 to 105",
+    "m": 2
+   },
+   {
+    "p": "ROCE has fallen because capital employed rose by about 165 (new stores) without any additional profit, so the expansion has not yet earned a return",
+    "m": 1
+   },
+   {
+    "p": "Liquidity has deteriorated sharply: the current ratio and quick ratio are lower, cash fell from 60 to 12 and the company now relies on an overdraft of 90",
+    "m": 2
+   },
+   {
+    "p": "Working capital: inventory days rose (possible overstocking at new stores) and receivables days rose, while payables days rose sharply from 38 to 68, showing heavy reliance on supplier credit that may not be sustainable",
+    "m": 2
+   },
+   {
+    "p": "Financing risk: gearing is much higher and interest cover has dropped, so profit is more exposed to interest and rate rises; the directors statement is only partly justified because growth in sales has not been matched by profit or cash",
+    "m": 1
+   },
+   {
+    "p": "Limitations: only two years and no industry benchmark or forecasts",
+    "m": 1
+   },
+   {
+    "p": "Year-end balances may not be representative (seasonality, new store build-up) and may be window dressed; historical cost and different policies affect comparability",
+    "m": 1
+   },
+   {
+    "p": "Further information: store-level performance, cash flow statement, budgets, covenants on the loan, sales mix and non-financial data such as footfall",
+    "m": 1
+   }
+  ],
+  "trap": "Candidates list ratios without interpretation; marks are for explaining what changed, why it may have happened and what it implies.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-w005",
+  "type": "written",
+  "paper": "fr",
+  "topic": "B",
+  "title": "Kano Plastics Ltd: impairment and deferred tax",
+  "marks": 20,
+  "q": "Kano Plastics Ltd makes plastic containers. At 31 December 2025 its moulding line is treated as a single cash-generating unit (CGU). The carrying amounts of the CGU before any impairment, after charging depreciation for 2025, were (₦m):\n\nGoodwill (from the purchase of a business)      12\nPlant                                           48\nVehicles                                        32\nTotal                                           92\n\nThe following information is available:\n1. The CGU fair value less costs of disposal is estimated at ₦68m. The directors expect net cash flows from continuing use of ₦20m, ₦30m and ₦40m at the end of 2026, 2027 and 2028 respectively, after which the CGU will be scrapped for nil proceeds. The pre-tax discount rate is 10%; the discount factors are 0.909, 0.826 and 0.751 for years 1, 2 and 3. No individual asset has a fair value less costs of disposal above its carrying amount.\n2. Any impairment loss is allocated first to goodwill and then to the other assets pro rata to their carrying amounts.\n3. Tax. The tax rate is 30%. Accounting profit before tax for 2025 is ₦80m, after charging the impairment loss and depreciation of ₦25m on the plant and vehicles. The goodwill impairment is not tax deductible and no deferred tax is recognised on goodwill. The impairment of plant and vehicles is not deductible; tax relief continues through capital allowances on the tax base. Capital allowances for 2025 were ₦30m.\n4. At 1 January 2025 the plant and vehicles had a carrying amount of ₦105m and a tax base of ₦85m. There were no additions or disposals in 2025.\n5. A warranty provision of ₦10m is held at 31 December 2025 (31 December 2024: ₦8m). Warranty costs are deductible for tax only when paid. Assume that sufficient future taxable profits will be available.\n\nRequired:\n(a) Calculate the recoverable amount of the CGU, the impairment loss, and the carrying amount of each asset in the CGU after the loss has been allocated. (9 marks)\n(b) Calculate the current tax charge for 2025, the deferred tax balances (liability on plant and vehicles, asset on the provision) at 31 December 2025, the deferred tax credit or charge for 2025, and the total tax expense. (8 marks)\n(c) Explain (i) when a deferred tax asset may be recognised and (ii) why no deferred tax is recognised on the goodwill, and (iii) why a deferred tax liability arises on the plant and vehicles. (3 marks)",
+  "guide": [
+   {
+    "p": "Value in use = 20 x 0.909 + 30 x 0.826 + 40 x 0.751 = 18.18 + 24.78 + 30.04 = 73.0",
+    "m": 2
+   },
+   {
+    "p": "Recoverable amount is the higher of value in use (73.0) and fair value less costs of disposal (68) = 73.0",
+    "m": 1
+   },
+   {
+    "p": "Impairment loss = 92 - 73 = 19",
+    "m": 1
+   },
+   {
+    "p": "Goodwill is reduced first: 12 to nil",
+    "m": 1
+   },
+   {
+    "p": "Remaining loss of 7 allocated pro rata: plant 7 x 48/80 = 4.2 and vehicles 7 x 32/80 = 2.8",
+    "m": 2
+   },
+   {
+    "p": "Carrying amounts after impairment: goodwill nil, plant 43.8, vehicles 29.2 (plant and vehicles together 73)",
+    "m": 2
+   },
+   {
+    "p": "Taxable profit = 80 + impairment 19 + depreciation 25 - capital allowances 30 + increase in provision 2 = 96",
+    "m": 2
+   },
+   {
+    "p": "Current tax = 30% x 96 = 28.8",
+    "m": 1
+   },
+   {
+    "p": "Plant and vehicles: carrying amount 73 and tax base 55 (105 - 20 = 85, less 30 allowances), temporary difference 18, deferred tax liability 5.4 (opening 6.0)",
+    "m": 2
+   },
+   {
+    "p": "Deferred tax asset on provision 10 x 30% = 3.0 (opening 2.4); net deferred tax liability 2.4 (opening 3.6)",
+    "m": 2
+   },
+   {
+    "p": "Deferred tax credit 1.2 (3.6 - 2.4) so total tax expense = 28.8 - 1.2 = 27.6 (check 30% x (80 + 12 non-deductible goodwill impairment) = 27.6)",
+    "m": 1
+   },
+   {
+    "p": "A deferred tax asset on a deductible temporary difference is recognised only to the extent that it is probable that future taxable profit will be available against which it can be used",
+    "m": 1
+   },
+   {
+    "p": "No deferred tax liability is recognised on goodwill arising in a business combination because it would increase the carrying amount of goodwill (IAS 12 exception); so the goodwill impairment has no tax effect",
+    "m": 1
+   },
+   {
+    "p": "A deferred tax liability arises because the carrying amount of the plant and vehicles exceeds the tax base: the future economic benefits will be taxable at more than the future deductions, so extra tax will become payable",
+    "m": 1
+   }
+  ],
+  "trap": "Allocate the impairment first to goodwill, and do not forget that the impairment of plant and vehicles reduces the deferred tax liability rather than being added to the tax base.",
+  "review": true
+ },
+ {
+  "id": "acca-fr-w006",
+  "type": "written",
+  "paper": "fr",
+  "topic": "F",
+  "title": "Jos Packaging Plc: creative accounting and ethics",
+  "marks": 20,
+  "q": "You are the chief accountant of Jos Packaging Plc, a listed manufacturer. The year end is 31 December 2025. The draft profit before interest and tax is ₦120m and finance costs are ₦32m. A bank loan agreement requires the company to maintain interest cover (profit before interest and tax divided by finance costs) of at least 4.0 times, otherwise the loan becomes repayable on demand. The finance director, whose bonus depends on the company meeting its loan covenants, has asked you to make the following changes before the financial statements are finalised:\n\n1. Recognise ₦18m of revenue for goods that the customer asked the company to hold in its warehouse and that will not be delivered until 12 January 2026. The cost of these goods is ₦11m and is currently included in inventory.\n2. Extend the remaining useful life of the main production line. It cost ₦240m, is depreciated straight line over 8 years with no residual value and is exactly four years old. The finance director wants the remaining life to be set at 8 years instead of 4. No engineering review supports this; the only reason given is to improve the profit.\n3. Not to write down obsolete packaging materials that have a cost of ₦9m and a net realisable value of ₦3m, because \"the materials may be used next year\".\n\nThe finance director has said, \"If you refuse, I will find another accountant who will, and you should think about your position here.\"\n\nRequired:\n(a) Calculate the effect of each of the three proposals on profit before interest and tax, and show the interest cover before the proposals and after all three. (6 marks)\n(b) Evaluate each proposal against the requirements of IFRS Accounting Standards. (6 marks)\n(c) Discuss the ethical issues, the threats to the fundamental principles and the actions that you should take. (6 marks)\n(d) Explain what is meant by creative accounting and why users of financial statements are harmed by it. (2 marks)",
+  "guide": [
+   {
+    "p": "Interest cover before the proposals = 120 / 32 = 3.75, below the covenant of 4.0; profit before interest and tax of 128 (4 x 32) is needed",
+    "m": 1
+   },
+   {
+    "p": "Proposal 1: revenue 18 less cost of sales 11 increases profit by 7",
+    "m": 1
+   },
+   {
+    "p": "Proposal 2: carrying amount 240 - 4 x 30 = 120; depreciation falls from 120 / 4 = 30 to 120 / 8 = 15, raising profit by 15",
+    "m": 2
+   },
+   {
+    "p": "Proposal 3: avoiding the write-down keeps profit higher by 9 - 3 = 6",
+    "m": 1
+   },
+   {
+    "p": "Adjusted profit before interest and tax = 120 + 7 + 15 + 6 = 148; interest cover 148 / 32 = 4.63 (the depreciation change alone would give 135 / 32 = 4.22)",
+    "m": 1
+   },
+   {
+    "p": "Revenue: under IFRS 15 revenue is recognised when control passes; for a bill-and-hold arrangement the customer must have obtained control (substantive reason, separately identified, ready for transfer and cannot be used by the entity). Delivery in January and the company retaining the goods suggest this is a cut-off error unless all criteria are met",
+    "m": 2
+   },
+   {
+    "p": "Useful life: a change in estimate (IAS 8, IAS 16) is applied prospectively and must be based on a genuine reassessment of expected usage; extending the life only to improve profit is not a valid estimate and would be an error or manipulation",
+    "m": 2
+   },
+   {
+    "p": "Inventory: IAS 2 requires inventory at the lower of cost and net realisable value; the obsolete material must be written down by 6 and possible future use does not justify the original cost",
+    "m": 2
+   },
+   {
+    "p": "Fundamental principles at risk: integrity (honest and straightforward), objectivity (no undue influence) and professional competence and due care (compliance with standards)",
+    "m": 2
+   },
+   {
+    "p": "Threats: self-interest (job security and the covenant, and the finance director bonus) and intimidation (threat of dismissal or replacement by the finance director)",
+    "m": 1
+   },
+   {
+    "p": "Actions: refuse to make the changes, document the matter, raise it with the finance director and then the audit committee or board, seek advice from the professional body or a lawyer, and consider the duty not to be associated with misleading information; resign as a last resort and keep confidentiality except where disclosure is required by law",
+    "m": 3
+   },
+   {
+    "p": "Creative accounting is the manipulation of reported figures within or outside the rules, to present a more favourable picture, for example to meet a covenant or a bonus target",
+    "m": 1
+   },
+   {
+    "p": "Harm: users such as banks and investors are misled, decisions are taken on unreliable information, the faithful representation of the statements is lost and trust in reporting is damaged",
+    "m": 1
+   }
+  ],
+  "trap": "Credit is for a clear decision and recommended action; simply describing the threats without saying what the chief accountant should do earns only part of the ethics marks.",
+  "review": true
+ }
+]

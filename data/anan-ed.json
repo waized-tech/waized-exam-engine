@@ -1,0 +1,907 @@
+[
+ {
+  "id": "anan-ed-m001",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "A",
+  "q": "An entrepreneur is best described as a person who:",
+  "o": [
+   "Organises resources, bears risk and starts a venture to meet a need and earn profit",
+   "Works for a fixed salary in a large company",
+   "Only lends money to businesses",
+   "Leaves all business decisions to the government"
+  ],
+  "a": 0,
+  "e": "An entrepreneur identifies an opportunity, brings resources together and accepts the risk of profit or loss.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m002",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "A",
+  "q": "A sharp fall in the value of the naira raises the cost of imported raw materials for a manufacturer. Which environmental factor is this?",
+  "o": [
+   "Social",
+   "Economic",
+   "Technological",
+   "Legal"
+  ],
+  "a": 1,
+  "e": "Exchange rates, inflation and interest rates are economic factors in the business environment (the E in PESTEL).",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m003",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "A",
+  "q": "In Nigeria, the agency set up to promote and develop micro, small and medium enterprises is:",
+  "o": [
+   "NAFDAC",
+   "NIMC",
+   "FRSC",
+   "SMEDAN"
+  ],
+  "a": 3,
+  "e": "SMEDAN is the Small and Medium Enterprises Development Agency of Nigeria. NAFDAC regulates food and drugs, NIMC handles national identity and FRSC handles road safety.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m004",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "A",
+  "q": "A baker in Ibadan buys a generator and diesel because grid power is unreliable. What is the main effect on the business?",
+  "o": [
+   "It lowers operating costs",
+   "It raises operating costs",
+   "It removes all competition",
+   "It increases customers' incomes"
+  ],
+  "a": 1,
+  "e": "Poor infrastructure such as unreliable power forces businesses to provide their own, which raises operating costs and reduces profit margins.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m005",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "A",
+  "q": "Which of the following is a typical characteristic of successful entrepreneurs?",
+  "o": [
+   "Avoiding every risk",
+   "Waiting for others to make all decisions",
+   "Initiative and willingness to take calculated risks",
+   "Refusing to learn from failure"
+  ],
+  "a": 2,
+  "e": "Entrepreneurs show initiative, creativity, persistence and a willingness to take calculated (not reckless) risks.",
+  "trap": "Entrepreneurs do not avoid risk entirely; they manage it.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m006",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "B",
+  "q": "Customers in a Lagos estate complain that they must travel 5 km to buy fresh bread. This is best described as:",
+  "o": [
+   "A business threat",
+   "A fixed cost",
+   "A legal requirement",
+   "A business opportunity based on an unmet need"
+  ],
+  "a": 3,
+  "e": "An unmet customer need is a source of a business idea. A bakery or bread delivery service could meet it.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m007",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "B",
+  "q": "In a SWOT analysis, a new competitor opening next to the shop is a:",
+  "o": [
+   "Strength",
+   "Weakness",
+   "Threat",
+   "Opportunity"
+  ],
+  "a": 2,
+  "e": "Threats and opportunities are external. Strengths and weaknesses are internal to the business.",
+  "trap": "A competitor is an outside factor, so it cannot be a weakness (internal).",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m008",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "B",
+  "q": "Which section of a business plan gives a short overview of the whole plan and is normally written last, although it appears first?",
+  "o": [
+   "Financial plan",
+   "Executive summary",
+   "Market analysis",
+   "Operations plan"
+  ],
+  "a": 1,
+  "e": "The executive summary condenses the key points of the plan, so it is written after the other sections are complete.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m009",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "B",
+  "q": "A trader in Onitsha interviews 30 customers to find out what price they would pay for a new product. The data collected is:",
+  "o": [
+   "Secondary data",
+   "Audited data",
+   "Historical cost data",
+   "Primary data"
+  ],
+  "a": 3,
+  "e": "Primary data is collected first-hand for the purpose at hand, for example by interviews and questionnaires. Secondary data already exists, such as published reports.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m010",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "B",
+  "q": "The main purpose of a feasibility study is to:",
+  "o": [
+   "Decide whether a business idea is workable before money is committed",
+   "Register the business name",
+   "Recruit employees",
+   "Calculate the owner's tax"
+  ],
+  "a": 0,
+  "e": "A feasibility study tests whether the idea is viable in terms of market, technical, financial and legal considerations.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m011",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "C",
+  "q": "The owner of a sole proprietorship:",
+  "o": [
+   "Has unlimited liability for business debts",
+   "Has limited liability for business debts",
+   "Must have at least two shareholders",
+   "Cannot take decisions alone"
+  ],
+  "a": 0,
+  "e": "A sole proprietor and the business are not separate in law, so personal assets can be used to pay business debts.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m012",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "C",
+  "q": "A person who wants to trade under a name other than their own should register the business name with the:",
+  "o": [
+   "Standards Organisation of Nigeria",
+   "Nigerian Ports Authority",
+   "Corporate Affairs Commission (CAC)",
+   "National Population Commission"
+  ],
+  "a": 2,
+  "e": "Business names are registered with the Corporate Affairs Commission under the Companies and Allied Matters Act 2020.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m013",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "C",
+  "q": "A trader has stock of ₦300,000, debtors of ₦120,000 and cash of ₦80,000. Creditors are ₦200,000. What is the working capital?",
+  "o": [
+   "₦500,000",
+   "₦300,000",
+   "₦700,000",
+   "₦200,000"
+  ],
+  "a": 1,
+  "e": "Working capital = current assets - current liabilities = (300,000 + 120,000 + 80,000) - 200,000 = 300,000.",
+  "trap": "₦500,000 is the current assets total; creditors must be deducted.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m014",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "C",
+  "q": "Which of the following is normally a source of short-term finance for a small trader?",
+  "o": [
+   "Issue of ordinary shares",
+   "A twenty-year mortgage",
+   "Retained profits accumulated over many years",
+   "Trade credit from suppliers"
+  ],
+  "a": 3,
+  "e": "Trade credit lets a trader take goods now and pay later, usually within weeks. The other options are long-term sources.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m015",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "C",
+  "q": "Ten market women each contribute ₦20,000 a week to an ajo (esusu) group, and the member whose turn it is collects all that week's contributions, including her own. How much does she collect?",
+  "o": [
+   "₦20,000",
+   "₦200,000",
+   "₦180,000",
+   "₦2,000,000"
+  ],
+  "a": 1,
+  "e": "10 members x 20,000 = 200,000 collected by the member whose turn it is. Ajo or esusu is an informal rotating savings arrangement.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m016",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "D",
+  "q": "Which of the following is NOT one of the four Ps of the marketing mix?",
+  "o": [
+   "Price",
+   "Product",
+   "Promotion",
+   "Profit"
+  ],
+  "a": 3,
+  "e": "The four Ps are product, price, place and promotion. Profit is a result of the mix, not one of its elements.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m017",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "D",
+  "q": "A product costs ₦4,000 to make. A trader adds a mark-up of 25% on cost. What is the selling price?",
+  "o": [
+   "₦4,250",
+   "₦5,333",
+   "₦5,000",
+   "₦1,000"
+  ],
+  "a": 2,
+  "e": "Selling price = 4,000 x 1.25 = 5,000. A mark-up is a percentage of cost.",
+  "trap": "₦5,333 results from treating 25% as a margin on the selling price (4,000 / 0.75).",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m018",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "D",
+  "q": "Fixed costs are ₦60,000 a month. Each unit sells for ₦500 and has a variable cost of ₦300. How many units must be sold to break even?",
+  "o": [
+   "120 units",
+   "200 units",
+   "300 units",
+   "600 units"
+  ],
+  "a": 2,
+  "e": "Contribution per unit = 500 - 300 = 200. Break-even units = 60,000 / 200 = 300.",
+  "trap": "Divide fixed costs by contribution per unit, not by the selling price (60,000 / 500 = 120).",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m019",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "D",
+  "q": "A provisions seller in a Lagos market sells older stock before newer stock. Which stock rule is this?",
+  "o": [
+   "First in, first out (FIFO)",
+   "Last in, first out (LIFO)",
+   "Just in case",
+   "Economic order quantity"
+  ],
+  "a": 0,
+  "e": "FIFO uses or sells the oldest stock first. It is especially important for perishable goods and goods with expiry dates.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m020",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "D",
+  "q": "Which of the following is a form of promotion?",
+  "o": [
+   "Setting the selling price",
+   "Choosing the shop location",
+   "Running an advert on radio or social media",
+   "Buying raw materials"
+  ],
+  "a": 2,
+  "e": "Promotion communicates with customers through advertising, personal selling, sales promotion and public relations.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m021",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "E",
+  "q": "The main reason a small business should keep proper records is to:",
+  "o": [
+   "Know its true profit and position, and support tax returns and loan applications",
+   "Make the business look busy",
+   "Delay payment to suppliers",
+   "Hide transactions from the owner"
+  ],
+  "a": 0,
+  "e": "Records show how the business is performing, help control cash and stock, and are needed for tax and for lenders.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m022",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "E",
+  "q": "A person specification describes:",
+  "o": [
+   "The qualities, skills and experience needed in the job holder",
+   "The duties of the job",
+   "The pay scale only",
+   "The history of the company"
+  ],
+  "a": 0,
+  "e": "A job description sets out the duties; a person specification sets out the type of person needed to carry them out.",
+  "trap": "Do not confuse the job (job description) with the person (person specification).",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m023",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "E",
+  "q": "A shop opens with ₦120,000 cash, receives sales of ₦850,000, pays suppliers ₦400,000 and wages ₦150,000, and the owner takes ₦100,000 for personal use. What is the closing cash?",
+  "o": [
+   "₦420,000",
+   "₦470,000",
+   "₦320,000",
+   "₦1,620,000"
+  ],
+  "a": 2,
+  "e": "Closing cash = 120,000 + 850,000 - 400,000 - 150,000 - 100,000 = 320,000. The owner's drawings reduce cash.",
+  "trap": "Forgetting to deduct the owner's drawings gives ₦420,000.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m024",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "E",
+  "q": "A bakery that starts selling its existing bread in a second city is pursuing which growth strategy?",
+  "o": [
+   "Product withdrawal",
+   "Downsizing",
+   "Liquidation",
+   "Market development"
+  ],
+  "a": 3,
+  "e": "Selling existing products in new markets is market development. New products in existing markets is product development.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m025",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "E",
+  "q": "Delegation means:",
+  "o": [
+   "Dismissing employees",
+   "Doing every task personally",
+   "Assigning authority and tasks to a subordinate while remaining accountable for results",
+   "Giving away ownership of the business"
+  ],
+  "a": 2,
+  "e": "Delegation frees the owner to focus on key tasks and develops staff, but the owner remains responsible for results.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m026",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "F",
+  "q": "Which form of intellectual property mainly protects the brand name and logo of a product?",
+  "o": [
+   "Patent",
+   "Trademark",
+   "Trade licence",
+   "Business loan"
+  ],
+  "a": 1,
+  "e": "Trademarks protect names, logos and signs that identify a business's goods. Patents protect new inventions.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m027",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "F",
+  "q": "A Lagos photographer takes photographs for a magazine. The photographs are mainly protected by:",
+  "o": [
+   "A patent",
+   "A trademark only",
+   "Copyright",
+   "Business name registration"
+  ],
+  "a": 2,
+  "e": "Copyright protects original creative works such as photographs, writing and music.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m028",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "F",
+  "q": "Which of the following is an ethical business practice?",
+  "o": [
+   "Hiding known defects in products",
+   "Misleading advertisements",
+   "Paying bribes to win contracts",
+   "Using correct scales and honest measures"
+  ],
+  "a": 3,
+  "e": "Honest dealing with customers builds trust and long-term business. The other options are unethical or illegal.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m029",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "F",
+  "q": "Which of the following is an essential element of a valid contract?",
+  "o": [
+   "A notarised photograph of the parties",
+   "Offer, acceptance and consideration",
+   "Payment in cash only",
+   "Witnesses from the Corporate Affairs Commission"
+  ],
+  "a": 1,
+  "e": "A valid contract needs offer, acceptance, consideration, intention to create legal relations and capacity of the parties.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m030",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "F",
+  "q": "Innovation means:",
+  "o": [
+   "Copying competitors exactly",
+   "Reducing quality to cut costs",
+   "Introducing new or improved products, processes or ways of doing business",
+   "Closing the business"
+  ],
+  "a": 2,
+  "e": "Innovation is introducing something new or better, whether a product, a process, a market or a business model.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-m031",
+  "type": "mcq",
+  "paper": "ed",
+  "topic": "F",
+  "q": "A Tax Identification Number (TIN) is:",
+  "o": [
+   "A unique number that identifies a taxpayer to the tax authority",
+   "A bank loan limit",
+   "A licence to import goods",
+   "A trademark number"
+  ],
+  "a": 0,
+  "e": "A TIN identifies a person or business for tax purposes and is used when filing returns and paying tax.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-w001",
+  "type": "written",
+  "paper": "ed",
+  "topic": "A",
+  "title": "Entrepreneurship and the business environment",
+  "marks": 20,
+  "q": "Chinedu runs a shoemaking workshop in Aba with six employees. He buys leather and soles locally and some glue and machine parts from abroad. He sells to traders from several states. He says that his business has survived because of hard work but is held back by high costs, unreliable power and changes in the exchange rate.\n\nRequired:\n(a) Define entrepreneurship and explain three contributions of small businesses like Chinedu's to the Nigerian economy. (8 marks)\n(b) Using the PESTEL headings, identify four factors in the Nigerian business environment that affect Chinedu's workshop and explain the effect of each. (8 marks)\n(c) State two ways in which SMEDAN or other government agencies can support small businesses. (4 marks)",
+  "guide": [
+   {
+    "p": "Entrepreneurship: identifying opportunities and organising resources and bearing risk to create a business",
+    "m": 2
+   },
+   {
+    "p": "Contribution: job creation",
+    "m": 2
+   },
+   {
+    "p": "Contribution: income and wealth for owners and communities, reduced poverty",
+    "m": 2
+   },
+   {
+    "p": "Contribution: innovation, local sourcing and supply to larger firms, or tax and export earnings",
+    "m": 2
+   },
+   {
+    "p": "Factor 1: economic, e.g. exchange rate",
+    "m": 1
+   },
+   {
+    "p": "Effect 1: raises the cost of imported inputs and lowers margins",
+    "m": 1
+   },
+   {
+    "p": "Factor 2: technological or infrastructure, e.g. unreliable power",
+    "m": 1
+   },
+   {
+    "p": "Effect 2: raises operating costs because a generator and fuel are needed",
+    "m": 1
+   },
+   {
+    "p": "Factor 3: political or legal, e.g. regulations, taxes or policy changes",
+    "m": 1
+   },
+   {
+    "p": "Effect 3: changes compliance costs and planning certainty",
+    "m": 1
+   },
+   {
+    "p": "Factor 4: social, e.g. consumer tastes or buying power",
+    "m": 1
+   },
+   {
+    "p": "Effect 4: affects demand for the products and prices customers accept",
+    "m": 1
+   },
+   {
+    "p": "Support 1: advice, training and information on starting and managing a business",
+    "m": 2
+   },
+   {
+    "p": "Support 2: help with access to finance, markets or business registration",
+    "m": 2
+   }
+  ],
+  "trap": "In part (b) give the EFFECT on the business of each factor, not only a list of PESTEL headings.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-w002",
+  "type": "written",
+  "paper": "ed",
+  "topic": "B",
+  "title": "Business plan for a bakery",
+  "marks": 20,
+  "q": "Mrs Bisi Ogundele wants to open a bakery in Ibadan. She plans to bake 120 loaves a day on 26 days a month and sell each loaf for ₦800. Ingredients cost 55% of sales. Her monthly fixed expenses are rent ₦150,000, wages ₦360,000, power and fuel ₦220,000 and other costs ₦80,000. She has not yet done any market research.\n\nRequired:\n(a) Name and briefly describe six sections that should appear in her business plan. (6 marks)\n(b) Give one example each of a strength, a weakness, an opportunity and a threat for her bakery. (4 marks)\n(c) Calculate the monthly sales, ingredient cost, gross profit and net profit and comment on whether the plan looks viable. (8 marks)\n(d) State two methods she can use to do market research. (2 marks)",
+  "guide": [
+   {
+    "p": "Executive summary and business description",
+    "m": 2
+   },
+   {
+    "p": "Market analysis and marketing plan",
+    "m": 2
+   },
+   {
+    "p": "Operations or management plan and financial plan",
+    "m": 2
+   },
+   {
+    "p": "Strength, e.g. owner's baking skill or good location",
+    "m": 1
+   },
+   {
+    "p": "Weakness, e.g. limited capital or no market research",
+    "m": 1
+   },
+   {
+    "p": "Opportunity, e.g. unmet demand in the area",
+    "m": 1
+   },
+   {
+    "p": "Threat, e.g. competing bakeries, rising flour prices",
+    "m": 1
+   },
+   {
+    "p": "Monthly sales ₦2,496,000 (120 x 26 x 800)",
+    "m": 2
+   },
+   {
+    "p": "Ingredient cost ₦1,372,800 (55%)",
+    "m": 1
+   },
+   {
+    "p": "Gross profit ₦1,123,200",
+    "m": 1
+   },
+   {
+    "p": "Fixed expenses ₦810,000",
+    "m": 1
+   },
+   {
+    "p": "Net profit ₦313,200",
+    "m": 2
+   },
+   {
+    "p": "Comment: profitable on these figures, but results depend on the assumed sales being achieved",
+    "m": 1
+   },
+   {
+    "p": "Market research method: survey or interview of potential customers",
+    "m": 1
+   },
+   {
+    "p": "Market research method: observing competitors or using published information",
+    "m": 1
+   }
+  ],
+  "trap": "Ingredients are 55% of SALES. Fixed expenses are deducted after gross profit, not before.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-w003",
+  "type": "written",
+  "paper": "ed",
+  "topic": "C",
+  "title": "Starting and financing a provisions store",
+  "marks": 20,
+  "q": "Zainab plans to open a provisions store in Sabon Gari, Kano. She needs about ₦3,000,000 and has savings of ₦1,500,000. After her first month of trading, her records show stock of ₦450,000, debtors of ₦150,000, cash of ₦100,000 and creditors of ₦280,000.\n\nRequired:\n(a) Explain two differences between operating as a sole proprietor with a registered business name and as a limited liability company registered with the CAC. (6 marks)\n(b) Calculate the shortfall in her start-up funds and discuss three possible sources of finance, stating an advantage or a disadvantage of each. (8 marks)\n(c) Calculate her working capital and current ratio after the first month and comment on her ability to pay creditors. (6 marks)",
+  "guide": [
+   {
+    "p": "Sole proprietor: business name registered with the CAC; owner and business are the same in law; unlimited liability",
+    "m": 2
+   },
+   {
+    "p": "Company: separate legal entity with limited liability and continuous existence",
+    "m": 2
+   },
+   {
+    "p": "Company needs more formalities, filing and cost; sole proprietorship is simple and the owner keeps control",
+    "m": 2
+   },
+   {
+    "p": "Shortfall ₦1,500,000 (3,000,000 - 1,500,000)",
+    "m": 1
+   },
+   {
+    "p": "Source 1: bank loan or Bank of Industry; needs security and interest is paid",
+    "m": 2
+   },
+   {
+    "p": "Source 2: family, friends or an ajo (esusu) group; cheaper but may be limited or affect relationships",
+    "m": 2
+   },
+   {
+    "p": "Source 3: supplier credit or a partner contributing equity; supplier credit is short-term, a partner shares control",
+    "m": 2
+   },
+   {
+    "p": "Consider cost, repayment period and security when choosing",
+    "m": 1
+   },
+   {
+    "p": "Current assets ₦700,000 (450,000 + 150,000 + 100,000)",
+    "m": 1
+   },
+   {
+    "p": "Working capital ₦420,000 (700,000 - 280,000)",
+    "m": 2
+   },
+   {
+    "p": "Current ratio 2.5 to 1 (700,000 / 280,000)",
+    "m": 2
+   },
+   {
+    "p": "Comment: current assets comfortably cover creditors, so she can pay on time",
+    "m": 1
+   }
+  ],
+  "trap": "Working capital uses current assets less current liabilities. Do not include the owner's savings or fixed assets.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-w004",
+  "type": "written",
+  "paper": "ed",
+  "topic": "D",
+  "title": "Pricing, break-even and the marketing mix of a juice business",
+  "marks": 20,
+  "q": "Tunde produces and sells bottled fruit juice in Lagos. Each bottle sells for ₦600 and has a variable cost of ₦350. His fixed costs are ₦500,000 a month. He expects to sell 2,600 bottles next month.\n\nRequired:\n(a) Calculate the contribution per bottle, the break-even point in bottles and the break-even sales revenue. (6 marks)\n(b) Calculate the expected profit and the margin of safety in bottles. (4 marks)\n(c) Explain how Tunde can use each of the four Ps of the marketing mix to grow his business. (8 marks)\n(d) State one way of reducing his break-even point. (2 marks)",
+  "guide": [
+   {
+    "p": "Contribution = selling price - variable cost",
+    "m": 1
+   },
+   {
+    "p": "Contribution per bottle ₦250",
+    "m": 1
+   },
+   {
+    "p": "Break-even bottles = fixed costs / contribution per bottle",
+    "m": 1
+   },
+   {
+    "p": "Break-even 2,000 bottles (500,000 / 250)",
+    "m": 1
+   },
+   {
+    "p": "Break-even revenue ₦1,200,000 (2,000 x 600)",
+    "m": 2
+   },
+   {
+    "p": "Profit ₦150,000 (2,600 x 250 - 500,000)",
+    "m": 2
+   },
+   {
+    "p": "Margin of safety 600 bottles (2,600 - 2,000)",
+    "m": 2
+   },
+   {
+    "p": "Product: quality, flavours, packaging and hygiene",
+    "m": 2
+   },
+   {
+    "p": "Price: competitive pricing, discounts for bulk buyers",
+    "m": 2
+   },
+   {
+    "p": "Place: distribution through shops, supermarkets, delivery or street vendors",
+    "m": 2
+   },
+   {
+    "p": "Promotion: social media, radio, samples and word of mouth",
+    "m": 2
+   },
+   {
+    "p": "Reduce fixed costs, or raise the price, or reduce variable cost per bottle",
+    "m": 2
+   }
+  ],
+  "trap": "Divide fixed costs by CONTRIBUTION per unit (₦250). Dividing by the selling price gives the wrong answer.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-w005",
+  "type": "written",
+  "paper": "ed",
+  "topic": "E",
+  "title": "Records, recruitment and growth in a spare-parts shop",
+  "marks": 20,
+  "q": "Chukwuma owns a motor spare-parts shop in Onitsha with three staff. He keeps no books and uses money from the till for personal spending. Last Monday the till opened with ₦120,000. Sales that day were ₦850,000, all received in cash. He paid suppliers ₦400,000 and wages of ₦150,000 and took ₦100,000 for personal use. He now wants to employ a store keeper and to open a second shop.\n\nRequired:\n(a) Explain three records the shop should keep and how each helps Chukwuma. (6 marks)\n(b) Prepare a summary of the cash for Monday and find the closing cash balance. (4 marks)\n(c) Outline the steps in recruiting a store keeper. (6 marks)\n(d) Describe two growth strategies open to Chukwuma. (4 marks)",
+  "guide": [
+   {
+    "p": "Cash book: records money in and out and shows the cash balance",
+    "m": 2
+   },
+   {
+    "p": "Stock records: control stock levels, losses and reorder points",
+    "m": 2
+   },
+   {
+    "p": "Sales, purchases, debtors and creditors records: show profit and amounts owed",
+    "m": 2
+   },
+   {
+    "p": "Cash receipts ₦970,000 (opening cash plus sales)",
+    "m": 1
+   },
+   {
+    "p": "Cash payments ₦650,000 (suppliers, wages and drawings)",
+    "m": 1
+   },
+   {
+    "p": "Closing cash ₦320,000",
+    "m": 2
+   },
+   {
+    "p": "Recruitment: decide the job needs and prepare a job description and person specification",
+    "m": 1
+   },
+   {
+    "p": "Advertise the vacancy",
+    "m": 1
+   },
+   {
+    "p": "Shortlist applicants",
+    "m": 1
+   },
+   {
+    "p": "Interview and test candidates",
+    "m": 1
+   },
+   {
+    "p": "Check references",
+    "m": 1
+   },
+   {
+    "p": "Appoint, give a contract and induct the new employee",
+    "m": 1
+   },
+   {
+    "p": "Growth strategy: market development, e.g. opening a second shop or new area",
+    "m": 2
+   },
+   {
+    "p": "Growth strategy: product development or diversification, e.g. adding new product lines",
+    "m": 2
+   }
+  ],
+  "trap": "The owner's personal withdrawals (drawings) are a cash payment and must be deducted, but they are not a business expense.",
+  "review": true
+ },
+ {
+  "id": "anan-ed-w006",
+  "type": "written",
+  "paper": "ed",
+  "topic": "F",
+  "title": "Intellectual property, contracts and ethics for a fashion designer",
+  "marks": 20,
+  "q": "Funmi designs ankara clothing in Lagos. She creates original prints and sells under the name Adire House. A competitor has started selling copies of her prints and using a very similar name. A school has asked her to make 100 uniforms for a fixed price and delivery date. Funmi has not registered for tax and does not keep records of her sales.\n\nRequired:\n(a) Explain three ways in which Funmi can protect her intellectual property. (6 marks)\n(b) State the essential elements of a valid contract and apply them to the school order. (4 marks)\n(c) Discuss three ethical responsibilities Funmi has to her customers, staff and community. (6 marks)\n(d) Explain why Funmi should obtain a Tax Identification Number (TIN) and keep records. (4 marks)",
+  "guide": [
+   {
+    "p": "Register the business name as a trademark to protect the name and logo",
+    "m": 2
+   },
+   {
+    "p": "Copyright: original prints and designs are protected as creative works",
+    "m": 2
+   },
+   {
+    "p": "Keep designs confidential and use contracts, or register industrial designs where available",
+    "m": 2
+   },
+   {
+    "p": "Offer: Funmi quotes the price and date",
+    "m": 1
+   },
+   {
+    "p": "Acceptance and consideration: school agrees and pays the price",
+    "m": 1
+   },
+   {
+    "p": "Intention to create legal relations and capacity of both parties",
+    "m": 1
+   },
+   {
+    "p": "Written agreement helps prove terms of the order",
+    "m": 1
+   },
+   {
+    "p": "Ethics: honest advertising and quality of goods delivered as promised",
+    "m": 2
+   },
+   {
+    "p": "Ethics: fair pay and safe working conditions for staff",
+    "m": 2
+   },
+   {
+    "p": "Ethics: respect for others' designs and responsible use of materials or waste",
+    "m": 2
+   },
+   {
+    "p": "TIN identifies her to the tax authority and is needed for filing tax returns",
+    "m": 1
+   },
+   {
+    "p": "Records allow her to calculate taxable profit correctly",
+    "m": 1
+   },
+   {
+    "p": "Non-compliance can lead to penalties",
+    "m": 1
+   },
+   {
+    "p": "Tax compliance and records support loans, contracts and credibility",
+    "m": 1
+   }
+  ],
+  "trap": "Copyright protects the original DESIGN or print; a trademark protects the NAME or logo. They protect different things.",
+  "review": true
+ }
+]

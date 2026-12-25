@@ -1,0 +1,1319 @@
+[
+ {
+  "id": "acca-fm-m001",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "A",
+  "q": "A state hospital negotiates a lower price for the same quality of drugs from its supplier. Which element of value for money is mainly improved?",
+  "o": [
+   "Economy",
+   "Efficiency",
+   "Effectiveness",
+   "Profitability"
+  ],
+  "a": 0,
+  "e": "Economy means obtaining inputs of the required quality at the lowest cost. Efficiency relates outputs to inputs, and effectiveness relates outputs to the organisation's objectives.",
+  "trap": "Efficiency is about the output obtained per unit of input, not the price paid for the input.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m002",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "A",
+  "q": "In Mendelow's power and interest matrix, a stakeholder with high power but low interest should normally be:",
+  "o": [
+   "Kept informed",
+   "Kept satisfied",
+   "Given minimal effort",
+   "Treated as a key player"
+  ],
+  "a": 1,
+  "e": "High power with low interest calls for a keep satisfied approach: such a group can influence the organisation if it becomes dissatisfied, but does not need constant involvement. Key players have both high power and high interest.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m003",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "A",
+  "q": "Which of the following is MOST likely to improve goal congruence between managers and shareholders?",
+  "o": [
+   "A fixed salary that rises each year",
+   "A bonus based only on this year's revenue",
+   "Share options that can be exercised only if the share price reaches a target over three years",
+   "Reducing the monitoring of managers by the board"
+  ],
+  "a": 2,
+  "e": "Rewards linked to long-term share price align managers' interests with shareholder wealth. A fixed salary or a short-term revenue bonus does not.",
+  "trap": "Short-term targets can encourage managers to damage long-term value.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m004",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "A",
+  "q": "A company reports operating profit of ₦45 million. Its equity is ₦150 million and its long-term debt is ₦50 million. What is the return on capital employed (ROCE)?",
+  "o": [
+   "30.0%",
+   "18.0%",
+   "90.0%",
+   "22.5%"
+  ],
+  "a": 3,
+  "e": "ROCE = operating profit / (equity + long-term debt) = 45 / 200 = 22.5%.",
+  "trap": "Dividing by equity alone gives 30.0%, which ignores the debt-financed capital.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m005",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "A",
+  "q": "A share was bought at ₦200 and is now worth ₦230. A dividend of ₦12 was received during the year. What is the total shareholder return for the year?",
+  "o": [
+   "21.0%",
+   "15.0%",
+   "6.0%",
+   "18.3%"
+  ],
+  "a": 0,
+  "e": "Total shareholder return = (price gain + dividend) / opening price = (30 + 12) / 200 = 21%.",
+  "trap": "Dividing by the closing price (42/230 = 18.3%) is a common slip: use the opening price.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m006",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "A",
+  "q": "The central bank sells government securities in the open market. What is the most likely effect?",
+  "o": [
+   "The money supply rises and interest rates tend to fall",
+   "The money supply falls and interest rates tend to rise",
+   "Government spending rises and the budget deficit falls",
+   "The exchange rate becomes fixed"
+  ],
+  "a": 1,
+  "e": "Selling securities takes cash out of the banking system. A lower money supply tends to push interest rates up. This is monetary policy.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m007",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "A",
+  "q": "Which of the following is an example of FISCAL policy?",
+  "o": [
+   "The central bank changes the cash reserve requirement for banks",
+   "The central bank intervenes to buy foreign currency",
+   "The government changes the rate of company income tax",
+   "The central bank changes its policy interest rate"
+  ],
+  "a": 2,
+  "e": "Fiscal policy concerns government spending, taxation and borrowing. The other options are monetary policy tools of the central bank.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m008",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "A",
+  "q": "Which of the following is a typical difficulty in setting financial objectives for a not-for-profit organisation?",
+  "o": [
+   "Shareholder wealth is too easy to measure",
+   "It is not allowed to hold any cash",
+   "It does not prepare budgets",
+   "Outputs are hard to measure in money terms and there are several stakeholders with conflicting aims"
+  ],
+  "a": 3,
+  "e": "Not-for-profit organisations have non-financial and often conflicting objectives (donors, beneficiaries, government). Value for money (economy, efficiency, effectiveness) is often used as the financial measure.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m009",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "B",
+  "q": "Annual demand for an item is 5,000 units, the cost of placing an order is ₦250 and the holding cost is ₦10 per unit per year. What is the economic order quantity?",
+  "o": [
+   "500 units",
+   "250 units",
+   "1,250 units",
+   "707 units"
+  ],
+  "a": 0,
+  "e": "EOQ = square root of (2 x 5,000 x 250 / 10) = square root of 250,000 = 500 units.",
+  "trap": "Do not forget the 2 in the numerator, and divide by the holding cost, not the ordering cost.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m010",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "B",
+  "q": "Credit sales for the year are ₦730 million and trade receivables at the year end are ₦100 million. Using 365 days, the average collection period is:",
+  "o": [
+   "73 days",
+   "50 days",
+   "7.3 days",
+   "20 days"
+  ],
+  "a": 1,
+  "e": "Receivable days = 100 / 730 x 365 = 50 days.",
+  "trap": "Remember to multiply by 365; 100/730 alone is a fraction of a year.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m011",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "B",
+  "q": "A company holds inventory for 48 days, takes 52 days to collect from customers and takes 35 days to pay suppliers. What is its cash operating (working capital) cycle?",
+  "o": [
+   "135 days",
+   "35 days",
+   "65 days",
+   "100 days"
+  ],
+  "a": 2,
+  "e": "Cycle = inventory days + receivable days - payable days = 48 + 52 - 35 = 65 days.",
+  "trap": "Payable days are deducted, not added (adding gives 135 days).",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m012",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "B",
+  "q": "A supplier offers a 1.5% discount for payment within 10 days instead of the normal 40 days. What is the approximate annualised cost of NOT taking the discount (365 days, simple basis)?",
+  "o": [
+   "1.5%",
+   "13.9%",
+   "55.6%",
+   "18.5%"
+  ],
+  "a": 3,
+  "e": "Cost = 1.5/98.5 x 365/30 = 18.5%. Not taking the discount buys 30 extra days of credit (40 - 10) on ₦98.5 per ₦100.",
+  "trap": "Using 10 days instead of the 30 extra days gives 55.6%; using 40 days gives 13.9%.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m013",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "B",
+  "q": "Under a NON-recourse factoring arrangement, who bears the loss if a customer fails to pay?",
+  "o": [
+   "The factor",
+   "The company selling the goods",
+   "The customer's bank",
+   "The company's credit insurer"
+  ],
+  "a": 0,
+  "e": "In a non-recourse arrangement the factor takes the bad debt risk, usually in return for a higher fee. Under a with-recourse arrangement the seller bears it.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m014",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "B",
+  "q": "A company's cash needs are ₦1,200,000 a year, spread evenly. The cost of each sale of securities to raise cash is ₦150 and the annual interest rate on securities is 10%. Using the Baumol model, what is the optimal amount to raise each time?",
+  "o": [
+   "₦30,000",
+   "₦60,000",
+   "₦120,000",
+   "₦6,000"
+  ],
+  "a": 1,
+  "e": "Q = square root of (2 x 150 x 1,200,000 / 0.10) = square root of 3,600,000,000 = ₦60,000.",
+  "trap": "Check the units: the interest rate must be entered as 0.10 (annual) to match annual demand.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m015",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "B",
+  "q": "Using the Miller-Orr model, a company sets a lower cash limit of ₦5,000. The cash flow variance is ₦4,000,000 per day, the transaction cost is ₦100 and the daily interest rate is 0.03%. The spread is ₦30,000. What is the return point?",
+  "o": [
+   "₦10,000",
+   "₦35,000",
+   "₦15,000",
+   "₦20,000"
+  ],
+  "a": 2,
+  "e": "Return point = lower limit + one third of the spread = 5,000 + 30,000/3 = ₦15,000. The upper limit is 5,000 + 30,000 = ₦35,000. (Spread = 3 x cube root of (0.75 x 100 x 4,000,000 / 0.0003) = 3 x 10,000.)",
+  "trap": "The return point is one third of the way up, not at the mid point of the range.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m016",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "B",
+  "q": "A company finances all of its fluctuating current assets, and part of its permanent current assets, with short-term borrowing. This is best described as:",
+  "o": [
+   "A conservative working capital financing policy",
+   "A matching working capital financing policy",
+   "Overcapitalisation",
+   "An aggressive working capital financing policy"
+  ],
+  "a": 3,
+  "e": "Using short-term finance for part of the permanent current assets is aggressive: it is cheaper but increases refinancing and liquidity risk.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m017",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "B",
+  "q": "A company has current assets of ₦180 million, including inventory of ₦90 million, and current liabilities of ₦120 million. What is the quick (acid test) ratio?",
+  "o": [
+   "0.75",
+   "1.50",
+   "0.50",
+   "2.00"
+  ],
+  "a": 0,
+  "e": "Quick ratio = (current assets - inventory) / current liabilities = 90 / 120 = 0.75.",
+  "trap": "1.50 is the current ratio, which does not remove inventory.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m018",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "C",
+  "q": "A project costs ₦80 million now and produces net cash inflows of ₦30 million at the end of each of years 1 to 4. The 4-year annuity factor at 12% is 3.037. What is the NPV?",
+  "o": [
+   "₦91.1 million",
+   "₦11.1 million",
+   "₦40.0 million",
+   "-₦11.1 million"
+  ],
+  "a": 1,
+  "e": "PV of inflows = 30 x 3.037 = 91.11. NPV = 91.11 - 80 = +₦11.1 million.",
+  "trap": "Do not stop at the present value of inflows; deduct the initial outlay.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m019",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "C",
+  "q": "A project costs ₦50 million. Net cash inflows are ₦20 million, ₦25 million and ₦30 million at the end of years 1 to 3. The 10% discount factors are 0.909, 0.826 and 0.751. What is the discounted payback period, to the nearest half year?",
+  "o": [
+   "2.0 years",
+   "2.2 years",
+   "2.5 years",
+   "3.0 years"
+  ],
+  "a": 2,
+  "e": "Present values: 18.18, 20.65 and 22.53. Cumulative PV after year 2 = 38.83, so 11.17 is still needed; 11.17 / 22.53 is about 0.5. Discounted payback is about 2.5 years.",
+  "trap": "The undiscounted payback is 2 + 5/30 = 2.2 years; discounted payback is longer.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m020",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "C",
+  "q": "A project costs ₦120 million, has a scrap value of ₦20 million after 5 years and produces total accounting profit (after depreciation) of ₦150 million over the 5 years. What is the ARR based on average investment?",
+  "o": [
+   "25.0%",
+   "21.4%",
+   "30.0%",
+   "42.9%"
+  ],
+  "a": 3,
+  "e": "Average annual profit = 150 / 5 = 30. Average investment = (120 + 20) / 2 = 70. ARR = 30 / 70 = 42.9%.",
+  "trap": "30/120 = 25.0% uses the initial investment, not the average investment the question asks for.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m021",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "C",
+  "q": "A company has ₦200 million to invest. Projects are divisible and cannot be repeated: A needs ₦100 million for an NPV of ₦30 million; B needs ₦150 million for an NPV of ₦36 million; C needs ₦50 million for an NPV of ₦20 million. What is the maximum total NPV?",
+  "o": [
+   "₦62 million",
+   "₦50 million",
+   "₦56 million",
+   "₦86 million"
+  ],
+  "a": 0,
+  "e": "Profitability indices: C 0.40, A 0.30, B 0.24. Take all of C (50) and A (100), then one third of B with the last 50: NPV = 20 + 30 + 36 x 50/150 = 62.",
+  "trap": "The best whole-project choice (B + C = 56) is lower, because the projects can be split. ₦86 million ignores the budget.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m022",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "C",
+  "q": "A machine costing ₦40 million qualifies for capital allowances of 25% on the reducing balance. The tax rate is 30% and tax is paid in the year the profit arises. What is the tax saving from the capital allowance in year 1?",
+  "o": [
+   "₦7.0 million",
+   "₦3.0 million",
+   "₦12.0 million",
+   "₦10.0 million"
+  ],
+  "a": 1,
+  "e": "Year 1 allowance = 40 x 25% = 10. Tax saving = 10 x 30% = ₦3.0 million.",
+  "trap": "The allowance itself (₦10 million) is not the cash saving; only the tax on it is saved.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m023",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "C",
+  "q": "A project's receipts are ₦50 million at current prices and are expected to rise by 8% a year. What is the money (nominal) receipt in year 3?",
+  "o": [
+   "₦62.0 million",
+   "₦54.0 million",
+   "₦63.0 million",
+   "₦58.3 million"
+  ],
+  "a": 2,
+  "e": "Money receipt = 50 x 1.08 cubed = 50 x 1.2597 = ₦63.0 million.",
+  "trap": "Adding 8% three times in a simple way (50 x 1.24 = 62.0) ignores compounding.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m024",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "C",
+  "q": "In a lease versus buy decision, which discount rate is normally used to compare the present values of the after-tax cash flows?",
+  "o": [
+   "The company's weighted average cost of capital",
+   "The cost of equity",
+   "The pre-tax accounting return on capital employed",
+   "The after-tax cost of borrowing"
+  ],
+  "a": 3,
+  "e": "A lease is a substitute for borrowing, so the financing decision is evaluated at the after-tax cost of debt. The investment decision itself is evaluated separately.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m025",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "C",
+  "q": "A project has an NPV of ₦18 million. The present value of its labour costs is ₦120 million. By what percentage could the labour costs rise before the NPV falls to zero?",
+  "o": [
+   "15.0%",
+   "6.7%",
+   "18.0%",
+   "12.0%"
+  ],
+  "a": 0,
+  "e": "Sensitivity = NPV / PV of the cash flow concerned = 18 / 120 = 15%.",
+  "trap": "Dividing 120 by 18 gives 6.7, the wrong way round.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m026",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "C",
+  "q": "A project has an NPV of +₦12 million at 15% and -₦8 million at 25%. Using linear interpolation, the IRR is approximately:",
+  "o": [
+   "19.0%",
+   "21.0%",
+   "20.0%",
+   "17.0%"
+  ],
+  "a": 1,
+  "e": "IRR = 15% + 12 / (12 + 8) x (25% - 15%) = 15% + 6% = 21%.",
+  "trap": "Use the NPV at the lower rate over the total gap between the NPVs.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m027",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "D",
+  "q": "Shares are quoted at ₦8.00. A company makes a 1 for 2 rights issue at ₦5.00. What is the theoretical ex-rights price?",
+  "o": [
+   "₦6.50",
+   "₦8.00",
+   "₦7.00",
+   "₦6.00"
+  ],
+  "a": 2,
+  "e": "Two shares at ₦8.00 = 16 plus one new share at ₦5.00 gives 21 for three shares = ₦7.00.",
+  "trap": "Averaging the two prices (₦6.50) ignores the 2 to 1 weighting.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m028",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "D",
+  "q": "A company has just paid a dividend of ₦12 per share. The share price is ₦159 ex-div and dividends are expected to grow at 6% a year. Using the dividend valuation model, the cost of equity is:",
+  "o": [
+   "13.5%",
+   "8.0%",
+   "6.0%",
+   "14.0%"
+  ],
+  "a": 3,
+  "e": "Ke = D0(1 + g)/P0 + g = 12 x 1.06 / 159 + 0.06 = 0.08 + 0.06 = 14%.",
+  "trap": "Using D0 alone (12/159 + 6%) gives 13.5%; the growth-adjusted next dividend must be used.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m029",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "D",
+  "q": "A company pays out 40% of its earnings as dividends and earns a return of 15% on new investment of retained earnings. Using the retention model, the expected annual growth rate is:",
+  "o": [
+   "9.0%",
+   "6.0%",
+   "15.0%",
+   "40.0%"
+  ],
+  "a": 0,
+  "e": "g = retention rate x return on retained funds = (1 - 0.40) x 15% = 9%.",
+  "trap": "Using the payout ratio (0.40 x 15% = 6%) instead of the retention ratio is a common slip.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m030",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "D",
+  "q": "A company has 10% preference shares with a nominal value of ₦1 each. They trade at ₦0.80 each. What is the cost of the preference shares?",
+  "o": [
+   "10.0%",
+   "12.5%",
+   "8.0%",
+   "14.3%"
+  ],
+  "a": 1,
+  "e": "Cost = preference dividend / market price = ₦0.10 / ₦0.80 = 12.5%. No tax adjustment applies, because preference dividends are not tax deductible.",
+  "trap": "The coupon rate (10%) is not the cost when the shares trade below nominal value.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m031",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "D",
+  "q": "The risk-free return is 8%, the market return is 14% and a company's equity beta is 1.5. It is financed 70% by equity and 30% by debt, and the after-tax cost of debt is 6%. What is its WACC?",
+  "o": [
+   "17.0%",
+   "11.9%",
+   "13.7%",
+   "11.5%"
+  ],
+  "a": 2,
+  "e": "Ke = 8 + 1.5 x (14 - 8) = 17%. WACC = 0.70 x 17% + 0.30 x 6% = 11.9% + 1.8% = 13.7%.",
+  "trap": "11.9% is only the equity part of the WACC; 11.5% is a simple average, ignoring the weights.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m032",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "D",
+  "q": "According to Modigliani and Miller (no taxes, perfect capital markets), as a company increases its gearing:",
+  "o": [
+   "The WACC falls because debt is cheaper than equity",
+   "The cost of equity falls because risk is reduced",
+   "The value of the company falls",
+   "The cost of equity rises so that the WACC stays unchanged"
+  ],
+  "a": 3,
+  "e": "Without taxes, cheaper debt is exactly offset by a rise in the cost of equity as financial risk increases, so the WACC and the company's value do not change. With corporate tax, the tax shield on interest makes gearing add value.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m033",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "D",
+  "q": "Which Islamic financing arrangement involves a bank buying an asset and selling it to the customer at an agreed mark-up, with payment deferred?",
+  "o": [
+   "Murabaha",
+   "Mudaraba",
+   "Musharaka",
+   "Takaful"
+  ],
+  "a": 0,
+  "e": "Murabaha is a cost-plus sale on deferred payment. Mudaraba and Musharaka are profit-sharing partnerships, and takaful is Islamic insurance.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m034",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "D",
+  "q": "Under the residual theory of dividend policy, a company pays dividends:",
+  "o": [
+   "At a constant amount per share regardless of earnings",
+   "Only from the earnings left after financing all positive-NPV projects",
+   "Equal to the dividend paid by competitors",
+   "At the highest rate that the tax law allows"
+  ],
+  "a": 1,
+  "e": "The residual approach treats dividends as the cash left over after all worthwhile investment has been funded from retained earnings.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m035",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "D",
+  "q": "A company has long-term debt of ₦90 million and equity (market value) of ₦360 million. Gearing measured as debt / (debt + equity) is:",
+  "o": [
+   "25.0%",
+   "80.0%",
+   "20.0%",
+   "75.0%"
+  ],
+  "a": 2,
+  "e": "Gearing = 90 / (90 + 360) = 20%. The debt to equity ratio would be 90 / 360 = 25%.",
+  "trap": "Check which definition the question gives: debt/equity is 25%, debt/(debt + equity) is 20%.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m036",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "E",
+  "q": "A company has annual earnings of ₦48 million. A similar quoted company has a P/E ratio of 7.5. Using the P/E method, the value of the company is:",
+  "o": [
+   "₦6.4 million",
+   "₦55.5 million",
+   "₦48 million",
+   "₦360 million"
+  ],
+  "a": 3,
+  "e": "Value = earnings x P/E = 48 x 7.5 = ₦360 million.",
+  "trap": "Dividing earnings by the P/E (48/7.5 = 6.4) is the wrong way round.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m037",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "E",
+  "q": "A company has just paid a dividend of ₦10 per share. Dividends are expected to grow at 5% a year and the required return is 15%. Using the dividend growth model, the value of a share is:",
+  "o": [
+   "₦105",
+   "₦100",
+   "₦70",
+   "₦66.7"
+  ],
+  "a": 0,
+  "e": "P0 = D0(1 + g) / (Ke - g) = 10 x 1.05 / 0.10 = ₦105.",
+  "trap": "Using D0 without growth gives ₦100; dividing by Ke alone gives ₦66.7 or ₦70.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m038",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "E",
+  "q": "A company has total assets of ₦500 million (book value) and total liabilities of ₦180 million, with 100 million shares. Property in the assets has a market value ₦40 million above book value and inventory is overstated by ₦10 million. What is the net asset value per share on a revalued basis?",
+  "o": [
+   "₦3.20",
+   "₦3.50",
+   "₦3.60",
+   "₦5.00"
+  ],
+  "a": 1,
+  "e": "Adjusted net assets = 500 + 40 - 10 - 180 = ₦350 million. Per share = 350 / 100 = ₦3.50.",
+  "trap": "₦3.20 is the unadjusted book value; ₦3.60 forgets the inventory write-down.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m039",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "E",
+  "q": "A fund manager studies published annual reports hoping to find undervalued shares. If the market is semi-strong form efficient, this strategy:",
+  "o": [
+   "Will earn abnormal returns consistently",
+   "Is illegal",
+   "Cannot be expected to earn abnormal returns consistently",
+   "Works only if the market is weak form efficient"
+  ],
+  "a": 2,
+  "e": "In the semi-strong form, prices already reflect all publicly available information, so analysis of published accounts will not give consistent abnormal returns.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m040",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "E",
+  "q": "A company expects free cash flow of ₦30 million next year, growing at 4% a year indefinitely. The discount rate is 12%. What is the value of the cash flows?",
+  "o": [
+   "₦250 million",
+   "₦390 million",
+   "₦750 million",
+   "₦375 million"
+  ],
+  "a": 3,
+  "e": "Value = FCF next year / (r - g) = 30 / (0.12 - 0.04) = ₦375 million.",
+  "trap": "₦390 million wrongly grows the already-next-year cash flow once more.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m041",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "E",
+  "q": "When the P/E ratio of a quoted company is used to value an unquoted company in the same industry, the P/E is usually:",
+  "o": [
+   "Reduced to reflect the poorer marketability and higher risk of the unquoted shares",
+   "Increased because private companies grow faster",
+   "Used without any adjustment",
+   "Replaced by the dividend yield of the unquoted company's bank"
+  ],
+  "a": 0,
+  "e": "Unquoted shares are harder to sell and information is less available, so a discount is typically applied to the quoted P/E.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m042",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "E",
+  "q": "A target has an enterprise value of ₦600 million and net debt of ₦150 million. What is the value of its equity?",
+  "o": [
+   "₦750 million",
+   "₦450 million",
+   "₦600 million",
+   "₦150 million"
+  ],
+  "a": 1,
+  "e": "Equity value = enterprise value - net debt = 600 - 150 = ₦450 million.",
+  "trap": "Adding net debt instead of deducting it gives ₦750 million.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m043",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "E",
+  "q": "Evidence that directors regularly earn abnormal returns by dealing in their own shares before results announcements would contradict which form of the efficient market hypothesis?",
+  "o": [
+   "Weak form",
+   "Semi-strong form",
+   "Strong form",
+   "All three forms equally"
+  ],
+  "a": 2,
+  "e": "The strong form says prices reflect all information, public and private. Abnormal returns from private (insider) information contradict it, although the semi-strong form can still hold.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m044",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "F",
+  "q": "A Nigerian importer must buy US$200,000 in three months. The bank quotes the forward rate as ₦1,618 to ₦1,630 per US$ (bank buys at the lower rate and sells at the higher rate). Spot is ₦1,600 to ₦1,610. What is the naira cost under a forward contract?",
+  "o": [
+   "₦323.6 million",
+   "₦322.0 million",
+   "₦320.0 million",
+   "₦326.0 million"
+  ],
+  "a": 3,
+  "e": "The importer buys dollars, so the bank sells them at the higher rate: 200,000 x 1,630 = ₦326.0 million.",
+  "trap": "The bank sells at the higher rate: using the lower forward rate gives ₦323.6 million.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m045",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "F",
+  "q": "A company will receive US$104,000 in six months. Spot is ₦1,500 per US$. It can borrow dollars at 4% for six months and deposit naira at 5% for six months. Using a money market hedge, the naira receipt in six months is:",
+  "o": [
+   "₦157.5 million",
+   "₦156.0 million",
+   "₦150.0 million",
+   "₦163.8 million"
+  ],
+  "a": 0,
+  "e": "Borrow 104,000 / 1.04 = US$100,000 now and convert at ₦1,500 = ₦150 million. Deposit at 5% for six months: 150 x 1.05 = ₦157.5 million. The dollar receipt repays the dollar loan.",
+  "trap": "₦156.0 million is simply the receipt at today's spot rate; it ignores the interest effects.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m046",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "F",
+  "q": "Inflation is expected to be 12% a year in Nigeria and 4% in the US. The spot rate is ₦1,300 per US$. According to purchasing power parity, the expected spot rate in one year is:",
+  "o": [
+   "₦1,300",
+   "₦1,400",
+   "₦1,456",
+   "₦1,207"
+  ],
+  "a": 1,
+  "e": "Expected spot = 1,300 x 1.12 / 1.04 = ₦1,400 per US$. The higher-inflation currency is expected to depreciate.",
+  "trap": "The inflation ratio is naira over dollar when the rate is naira per dollar: inverting it gives ₦1,207.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m047",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "F",
+  "q": "The spot rate is ₦1,260 per US$. One-year interest rates are 10% in naira and 5% in dollars. According to interest rate parity, the one-year forward rate is:",
+  "o": [
+   "₦1,203",
+   "₦1,386",
+   "₦1,320",
+   "₦1,260"
+  ],
+  "a": 2,
+  "e": "Forward = spot x (1 + naira rate) / (1 + dollar rate) = 1,260 x 1.10 / 1.05 = ₦1,320 per US$.",
+  "trap": "Dividing the other way gives a forward rate below spot, which would be wrong for the higher-interest currency.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m048",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "F",
+  "q": "A company has a ₦200 million floating-rate loan and buys a 6-month forward rate agreement fixed at 7%. At settlement the market rate is 9%. Ignoring discounting, how much does the company receive under the FRA?",
+  "o": [
+   "₦4.0 million",
+   "₦9.0 million",
+   "₦7.0 million",
+   "₦2.0 million"
+  ],
+  "a": 3,
+  "e": "Receipt = (9% - 7%) x ₦200 million x 6/12 = ₦2.0 million. This offsets the extra interest paid on the loan.",
+  "trap": "Forgetting the 6/12 time factor gives ₦4.0 million.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m049",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "F",
+  "q": "A company will borrow at a floating rate in three months and fears that rates will rise. Which interest rate futures action hedges this risk?",
+  "o": [
+   "Sell futures now and buy them back later",
+   "Buy futures now and sell them later",
+   "Do nothing and wait for the loan",
+   "Sell futures later and buy them back now"
+  ],
+  "a": 0,
+  "e": "Futures prices fall when interest rates rise, so selling futures gives a gain that offsets the higher borrowing cost. The position is closed out when the loan is taken.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m050",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "F",
+  "q": "A company has a floating-rate loan and wants certainty of interest cost. Which instrument allows it to pay fixed and receive floating?",
+  "o": [
+   "A currency forward",
+   "An interest rate swap",
+   "A money market deposit",
+   "A put option on shares"
+  ],
+  "a": 1,
+  "e": "In a plain vanilla swap the company pays a fixed rate to the counterparty and receives a floating rate, which offsets the floating interest on its loan.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m051",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "F",
+  "q": "A Nigerian importer will pay dollars in three months and fears the dollar will strengthen. Which currency option gives protection while letting it benefit if the dollar weakens?",
+  "o": [
+   "Sell a call option on dollars",
+   "Buy a put option on dollars",
+   "Buy a call option on dollars",
+   "Sell a put option on dollars"
+  ],
+  "a": 2,
+  "e": "A call option on dollars gives the right to buy dollars at a fixed rate. If the dollar weakens the option is simply not exercised, at the cost of the premium.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-m052",
+  "type": "mcq",
+  "paper": "fm",
+  "topic": "F",
+  "q": "A change in exchange rates alters the naira value of a US subsidiary's net assets when the group accounts are consolidated. This is:",
+  "o": [
+   "Transaction exposure",
+   "Economic exposure",
+   "Interest rate exposure",
+   "Translation exposure"
+  ],
+  "a": 3,
+  "e": "Translation exposure is the effect of exchange rate changes on the reported value of foreign assets and liabilities on consolidation. It is an accounting effect and does not by itself involve cash flows.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-w001",
+  "type": "written",
+  "paper": "fm",
+  "topic": "C",
+  "title": "Lekki Packaging: new line with tax and inflation",
+  "marks": 30,
+  "q": "Lekki Packaging Ltd is considering a new production line. All amounts are in ₦ million.\n\nProject data:\n- The line costs ₦240 million, paid at the start of the project (time 0). It will be used for 4 years and sold at the end of year 4 for ₦40 million.\n- Extra working capital of ₦30 million is needed at time 0 and is recovered at the end of year 4 (assume it stays fixed in money terms).\n- Contribution (sales less cash operating costs) is ₦100 million a year at current prices and is expected to rise with general inflation of 10% a year. Treat the first year's contribution as arising at the end of year 1, after one year of inflation.\n- Tax is 30% of taxable profit and is paid in the same year as the profit arises. Capital allowances are given on a straight-line basis over the 4 years on the cost less the final scrap value. Assume the scrap proceeds equal the tax written-down value, so there is no balancing charge or allowance.\n- The company's money (nominal) cost of capital is 21%.\n\nDiscount factors (use these exactly):\nYear:   1      2      3      4\n21%:   0.826  0.683  0.564  0.467\n30%:   0.769  0.592  0.455  0.350\n\nRequired:\n(a) Calculate the net present value of the project at 21% and advise whether it should go ahead. (14 marks)\n(b) Use the 30% factors to estimate the internal rate of return of the project and comment on the result. (6 marks)\n(c) Calculate by what percentage the annual contribution (in every year) could fall before the NPV reaches zero. (4 marks)\n(d) Discuss the limitations of NPV and IRR in this appraisal, and other factors management should consider before deciding. (6 marks)",
+  "guide": [
+   {
+    "p": "Money contribution: 100 x 1.1 to the power of t gives 110, 121, 133.1 and 146.41 for years 1 to 4 (money cash flows are used with the money cost of capital)",
+    "m": 2
+   },
+   {
+    "p": "Capital allowance of (240 - 40) / 4 = 50 a year, giving a tax saving of 15 a year",
+    "m": 1
+   },
+   {
+    "p": "Tax at 30% on contribution less allowance; after-tax operating cash flows of 92, 99.7, 108.17 and 117.487",
+    "m": 3
+   },
+   {
+    "p": "Year 4 adds scrap proceeds of 40 and working capital recovery of 30, giving 187.487",
+    "m": 2
+   },
+   {
+    "p": "Time 0 outflow of 240 + 30 = 270",
+    "m": 1
+   },
+   {
+    "p": "Discounting at 21% using the given factors (present value of inflows about 292.7)",
+    "m": 2
+   },
+   {
+    "p": "NPV of about +22.7 million; the project is acceptable on financial grounds",
+    "m": 2
+   },
+   {
+    "p": "Consistency stated: money flows discounted at a money rate (or equivalent treatment of inflation)",
+    "m": 1
+   },
+   {
+    "p": "NPV at 30% of about -25.4 million",
+    "m": 2
+   },
+   {
+    "p": "IRR by interpolation: 21% + 22.7 / (22.7 + 25.4) x 9 = about 25.2%",
+    "m": 2
+   },
+   {
+    "p": "IRR is above the 21% cost of capital so the project is acceptable; the interpolation is approximate because the rates are far apart",
+    "m": 2
+   },
+   {
+    "p": "PV of after-tax contribution = about 221.9 million (contribution x 0.7 discounted at 21%)",
+    "m": 2
+   },
+   {
+    "p": "Sensitivity = 22.7 / 221.9 = about 10.2%",
+    "m": 2
+   },
+   {
+    "p": "NPV gives the absolute increase in wealth; IRR is a relative measure that can mislead for mutually exclusive projects",
+    "m": 1
+   },
+   {
+    "p": "Estimates of inflation, contribution, the tax rate and the discount rate are uncertain; one-at-a-time sensitivity ignores correlations",
+    "m": 1
+   },
+   {
+    "p": "Scenario or probability analysis and risk-adjusted discount rates can supplement the base case",
+    "m": 1
+   },
+   {
+    "p": "Tax allowances and the scrap value assumption (no balancing adjustment) affect the cash flows and should be checked against actual tax rules",
+    "m": 1
+   },
+   {
+    "p": "Cash recovery of working capital and the project life are assumed; changes in either alter the NPV",
+    "m": 1
+   },
+   {
+    "p": "Non-financial factors: strategic fit, capacity, customer relationships, environmental and staff impact, and funding availability",
+    "m": 1
+   }
+  ],
+  "trap": "Mixing real cash flows with a money discount rate (or the reverse) is the classic error; so is forgetting that the allowance saves tax (30% x 50 = 15), not cash of 50.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-w002",
+  "type": "written",
+  "paper": "fm",
+  "topic": "D",
+  "title": "Kaduna Foods: cost of capital and acquisition valuation",
+  "marks": 30,
+  "q": "Kaduna Foods Plc is quoted on the Nigerian Exchange and wishes to acquire Zaria Mills Ltd, an unquoted company. Kaduna wants a discount rate for appraising the acquisition.\n\nKaduna Foods:\n- 400 million ordinary shares at ₦5.25 each (ex-dividend). A dividend of ₦0.40 per share has just been paid and dividends are expected to grow at 5% a year.\n- Risk-free return 5%, market return 11%, equity beta 1.2.\n- ₦1,000 million nominal of 9% irredeemable bonds, quoted at ₦75 per ₦100 nominal (ex-interest).\n- A bank loan of ₦250 million at 8% interest (book value is the same as market value).\n- Corporate tax rate 30%.\n\nZaria Mills:\n- Annual after-tax earnings of ₦90 million. A quoted company in the same industry has a P/E ratio of 8; an unquoted company is usually valued at a 25% discount to a quoted P/E.\n- Book net assets are ₦420 million. Its property has a market value ₦60 million above book value and its inventory is overstated by ₦15 million.\n- A dividend of ₦30 million has just been paid. Dividends are expected to grow at 5% a year and the shareholders' required return is 14%.\n\nRequired:\n(a) Calculate the cost of equity of Kaduna Foods using (i) the dividend valuation model and (ii) the capital asset pricing model, and take their average for use below. Comment briefly on the difference. (6 marks)\n(b) Calculate the after-tax cost of the bonds and of the bank loan. (4 marks)\n(c) Calculate the weighted average cost of capital of Kaduna Foods using market values. (7 marks)\n(d) Value the equity of Zaria Mills using (i) the P/E method, (ii) the net asset method and (iii) the dividend valuation model. (9 marks)\n(e) Discuss the limitations of using the WACC as the discount rate for the acquisition and comment on the range of values in (d), advising on a negotiating position. (4 marks)",
+  "guide": [
+   {
+    "p": "Ke (DVM) = 0.40 x 1.05 / 5.25 + 0.05 = 0.08 + 0.05 = 13%; Ke (CAPM) = 5% + 1.2 x (11% - 5%) = 12.2%",
+    "m": 4
+   },
+   {
+    "p": "Average Ke of 12.6%; the two differ because DVM relies on a growth estimate while CAPM relies on beta and market return assumptions",
+    "m": 2
+   },
+   {
+    "p": "Bond: 9 x (1 - 0.30) / 75 = 8.4%; bank loan: 8% x (1 - 0.30) = 5.6%",
+    "m": 3
+   },
+   {
+    "p": "Market values: bonds ₦750 million (1,000 x 75/100) and loan ₦250 million",
+    "m": 1
+   },
+   {
+    "p": "Equity market value 400 x 5.25 = ₦2,100 million; total capital ₦3,100 million",
+    "m": 2
+   },
+   {
+    "p": "Weighted costs: 2,100 x 12.6% + 750 x 8.4% + 250 x 5.6% = 34,160 (per 100)",
+    "m": 2
+   },
+   {
+    "p": "WACC = 34,160 / 3,100 = about 11.0%",
+    "m": 2
+   },
+   {
+    "p": "Market values rather than book values are used, as they reflect current investor requirements",
+    "m": 1
+   },
+   {
+    "p": "P/E value: 8 x 90 = 720, less 25% unquoted discount = ₦540 million",
+    "m": 3
+   },
+   {
+    "p": "Net asset value: 420 + 60 - 15 = ₦465 million",
+    "m": 3
+   },
+   {
+    "p": "DVM value: 30 x 1.05 / (0.14 - 0.05) = ₦350 million",
+    "m": 3
+   },
+   {
+    "p": "WACC is appropriate only if the acquisition has similar business risk to Kaduna and the capital structure is unchanged; otherwise a risk-adjusted rate is needed",
+    "m": 1
+   },
+   {
+    "p": "By Modigliani and Miller, changing gearing changes the cost of equity, so WACC may not stay constant after the financing mix changes",
+    "m": 1
+   },
+   {
+    "p": "Valuations range from ₦350 million to ₦540 million: P/E ignores asset base, net assets ignore earning power, DVM is very sensitive to g and Ke",
+    "m": 1
+   },
+   {
+    "p": "Advice: open near the lower end, be prepared to pay towards the P/E value only if synergies justify it, and commission more due diligence",
+    "m": 1
+   }
+  ],
+  "trap": "Use market values for the WACC weights and the after-tax cost of debt; using the bond coupon over nominal (9%) instead of market price is a typical error.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-w003",
+  "type": "written",
+  "paper": "fm",
+  "topic": "B",
+  "title": "Aba Footwear: working capital and cash cycle",
+  "marks": 20,
+  "q": "Aba Footwear Ltd manufactures shoes. Extracts from its latest year (365 days) are:\n\n- Sales (all on credit): ₦584 million\n- Cost of sales: ₦438 million\n- Purchases of materials (all on credit): ₦292 million\n- Average inventory: ₦72 million\n- Trade receivables: ₦80 million\n- Trade payables: ₦24 million\n\nThe company's overdraft costs 14% a year.\n\nThe finance manager proposes a 2% early settlement discount for customers who pay within 15 days. Customers currently take 50 days on average. Assume ALL customers will take the discount and pay at 30 days on average, and that all sales are subject to the discount.\n\nThe company also buys 9,000 units a year of a component evenly through the year. Each order costs ₦500 to place and holding one unit for a year costs ₦100.\n\nRequired:\n(a) Calculate the inventory, receivable and payable days and the working capital (cash operating) cycle. (6 marks)\n(b) Evaluate the discount proposal, including the annualised cost of the discount, and recommend whether to adopt it. (6 marks)\n(c) Calculate the economic order quantity for the component, the number of orders a year and the total annual ordering and holding cost. (4 marks)\n(d) Discuss how the company could reduce its working capital cycle and the risks of financing working capital with short-term borrowing. (4 marks)",
+  "guide": [
+   {
+    "p": "Inventory days = 72 / 438 x 365 = 60 days",
+    "m": 1
+   },
+   {
+    "p": "Receivable days = 80 / 584 x 365 = 50 days",
+    "m": 1
+   },
+   {
+    "p": "Payable days = 24 / 292 x 365 = 30 days",
+    "m": 1
+   },
+   {
+    "p": "Working capital cycle = 60 + 50 - 30 = 80 days",
+    "m": 1
+   },
+   {
+    "p": "Comment: 80 days of financing is needed; receivables and inventory days are the main drivers and the company is relying on suppliers for 30 days only",
+    "m": 2
+   },
+   {
+    "p": "New receivables = 584 x 30 / 365 = ₦48 million, a reduction of ₦32 million",
+    "m": 1
+   },
+   {
+    "p": "Financing saving at 14% = 32 x 14% = ₦4.48 million",
+    "m": 1
+   },
+   {
+    "p": "Discount cost = 2% x 584 = ₦11.68 million",
+    "m": 1
+   },
+   {
+    "p": "Net cost = 11.68 - 4.48 = ₦7.2 million a year",
+    "m": 1
+   },
+   {
+    "p": "Annualised cost of discount = 2/98 x 365/35 = about 21.3%, above the overdraft rate of 14%",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: reject the proposal as the cost exceeds the saving (and consider a smaller discount or credit control instead)",
+    "m": 1
+   },
+   {
+    "p": "EOQ = square root of (2 x 9,000 x 500 / 100) = 300 units",
+    "m": 2
+   },
+   {
+    "p": "Orders per year = 9,000 / 300 = 30",
+    "m": 1
+   },
+   {
+    "p": "Total cost = ordering 30 x 500 = ₦15,000 plus holding 150 x 100 = ₦15,000, a total of ₦30,000",
+    "m": 1
+   },
+   {
+    "p": "Reduce the cycle by stricter credit control, factoring or invoice discounting, just-in-time inventory and stretching payables within terms",
+    "m": 2
+   },
+   {
+    "p": "Short-term finance is cheaper but riskier (renewal, rate changes, overtrading and liquidity problems); a balance with long-term finance is needed for permanent current assets",
+    "m": 2
+   }
+  ],
+  "trap": "The discount is not free: compare its annualised cost (about 21.3%) with the cost of the overdraft (14%), and use credit sales and purchases (not cost of sales) for the right periods.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-w004",
+  "type": "written",
+  "paper": "fm",
+  "topic": "D",
+  "title": "Calabar Engineering: sources of finance and rights issue",
+  "marks": 20,
+  "q": "Calabar Engineering Plc has 300 million shares in issue, quoted at ₦8.00 each. It needs ₦600 million for a new plant. The board proposes a 1 for 3 rights issue at ₦6.00 per share. Ignore issue costs and tax.\n\nThe finance director has also asked for a short comparison with other sources of finance. A bank has suggested a term loan with fixed repayments, a private equity (venture capital) firm has offered to take a stake in the company, and one director would like to look at an Islamic financing option (such as a sukuk).\n\nRequired:\n(a) Calculate the theoretical ex-rights price and the theoretical value of a right, per new share and per existing share. (4 marks)\n(b) Show the effect on the wealth of a shareholder holding 3,000 shares who (i) takes up the rights, (ii) sells the rights, or (iii) does nothing. (6 marks)\n(c) Explain why the discount on the rights issue price does not by itself harm shareholders, and give one advantage and one disadvantage of a rights issue compared with other equity issues. (4 marks)\n(d) Evaluate the bank loan, the venture capital offer and the sukuk or other Islamic finance option as alternatives. (6 marks)",
+  "guide": [
+   {
+    "p": "Number of new shares = 300 million / 3 = 100 million, raising 100 x 6 = ₦600 million; workings for TERP: 3 x 8.00 + 1 x 6.00 = 30 for 4 shares",
+    "m": 1
+   },
+   {
+    "p": "TERP = 30 / 4 = ₦7.50",
+    "m": 1
+   },
+   {
+    "p": "Value of a right per new share = 7.50 - 6.00 = ₦1.50",
+    "m": 1
+   },
+   {
+    "p": "Value of a right per existing share = 1.50 / 3 = ₦0.50",
+    "m": 1
+   },
+   {
+    "p": "Take up: pay 1,000 x 6 = ₦6,000; hold 4,000 shares x 7.50 = ₦30,000; net wealth ₦24,000 (equal to the original 3,000 x 8)",
+    "m": 2
+   },
+   {
+    "p": "Sell the rights: 1,000 rights x 1.50 = ₦1,500 cash plus 3,000 shares x 7.50 = ₦22,500; total ₦24,000",
+    "m": 2
+   },
+   {
+    "p": "Do nothing: 3,000 shares x 7.50 = ₦22,500, a loss of ₦1,500 (unless the company or broker sells the rights for them)",
+    "m": 2
+   },
+   {
+    "p": "The fall in share price from 8.00 to 7.50 is offset by the value of the right, so wealth is unchanged if the right is used or sold",
+    "m": 2
+   },
+   {
+    "p": "Advantage: pre-emption rights protect control and issue costs are lower than a public offer; disadvantage: requires shareholders to find cash and takes time (or must be underwritten)",
+    "m": 2
+   },
+   {
+    "p": "Bank loan: tax relief on interest and no dilution, but fixed obligations, security and covenants and higher gearing",
+    "m": 2
+   },
+   {
+    "p": "Venture capital: brings capital and expertise but gives up equity and control and is more suited to unquoted, high-growth firms with a clear exit route",
+    "m": 2
+   },
+   {
+    "p": "Islamic finance (sukuk, murabaha or ijara): asset backed and Sharia compliant, with profit sharing or rental in place of interest; requires an eligible asset and specialist structuring",
+    "m": 2
+   }
+  ],
+  "trap": "The rights issue discount is not a loss: the TERP falls but the value of the rights offsets it (shareholder wealth stays at ₦24,000 in this case).",
+  "review": true
+ },
+ {
+  "id": "acca-fm-w005",
+  "type": "written",
+  "paper": "fm",
+  "topic": "F",
+  "title": "Badagry Marine: interest rate hedging",
+  "marks": 20,
+  "q": "Badagry Marine Services Ltd expects to borrow ₦2,000 million in three months' time for a period of six months, at a floating rate equal to a benchmark rate with no margin. The treasurer is worried that interest rates will rise before the borrowing starts. All rates below are illustrative assumptions for this question.\n\nThe treasurer has been quoted:\n- A 3v9 forward rate agreement (FRA) fixed at 10.0% a year.\n- An interest rate option (guarantee) at a strike rate of 10.0% with a premium of ₦8 million payable now. Ignore the time value of the premium.\n\nAt the time the borrowing starts, the benchmark rate may be either 12.5% or 8.0%. Ignore discounting of FRA settlements and all taxes.\n\nThe company also has an existing ₦1,000 million loan at the benchmark rate plus 1.0%. A bank offers a swap under which the company pays 9.0% fixed and receives the benchmark rate.\n\nRequired:\n(a) Explain what is meant by interest rate risk and why the company is exposed to it. (3 marks)\n(b) Calculate the net interest cost (in naira and as a rate) over the six months if the company uses the FRA, under each of the two benchmark rates. (6 marks)\n(c) Calculate the total cost over the six months, including the premium, if the company uses the option, under each of the two benchmark rates. (4 marks)\n(d) Calculate the company's effective annual interest cost on the existing loan after the swap, and explain how the swap works. (3 marks)\n(e) Compare the FRA, the option and interest rate futures, and advise the treasurer. (4 marks)",
+  "guide": [
+   {
+    "p": "Interest rate risk is the risk that changes in rates alter interest cost or income; the company has floating-rate borrowing and a future borrowing need, so higher rates would raise its costs",
+    "m": 2
+   },
+   {
+    "p": "The exposure is the uncertainty over the rate on the future borrowing; it can be hedged now by fixing or capping the rate",
+    "m": 1
+   },
+   {
+    "p": "FRA at 12.5%: receipt (12.5% - 10.0%) x 2,000 x 6/12 = ₦25 million",
+    "m": 1
+   },
+   {
+    "p": "FRA at 12.5%: loan interest 125 less FRA receipt 25 gives net cost ₦100 million, which is 10.0% a year",
+    "m": 2
+   },
+   {
+    "p": "FRA at 8.0%: payment (10.0% - 8.0%) x 2,000 x 6/12 = ₦20 million",
+    "m": 1
+   },
+   {
+    "p": "FRA at 8.0%: loan interest 80 plus FRA payment 20 gives net cost ₦100 million, again 10.0% a year",
+    "m": 2
+   },
+   {
+    "p": "Option at 12.5%: exercised; interest 125 less payoff 25 plus premium 8 = ₦108 million",
+    "m": 2
+   },
+   {
+    "p": "Option at 8.0%: not exercised; interest 80 plus premium 8 = ₦88 million",
+    "m": 2
+   },
+   {
+    "p": "Swap: the company pays 9.0% fixed and receives the benchmark, so its net cost is 9.0% + 1.0% margin = 10.0% a year (₦100 million on ₦1,000 million)",
+    "m": 2
+   },
+   {
+    "p": "The swap converts the floating loan to a fixed rate without changing the underlying loan; counterparty risk remains",
+    "m": 1
+   },
+   {
+    "p": "FRA: certain cost, no premium, but no benefit if rates fall",
+    "m": 1
+   },
+   {
+    "p": "Option: protects against a rise yet keeps the benefit of a fall, but costs a premium",
+    "m": 1
+   },
+   {
+    "p": "Futures: standardised contracts and margin; basis risk and imperfect matching of dates and amounts mean the hedge may not be exact",
+    "m": 1
+   },
+   {
+    "p": "Recommendation based on the treasurer's rate view and appetite for certainty, e.g. FRA for certainty or option to keep upside",
+    "m": 1
+   }
+  ],
+  "trap": "Remember the time factor: six months of interest is half a year (x 6/12), and the option premium must be added to the cost.",
+  "review": true
+ },
+ {
+  "id": "acca-fm-w006",
+  "type": "written",
+  "paper": "fm",
+  "topic": "F",
+  "title": "Rivers Agro Exports: foreign currency hedging",
+  "marks": 20,
+  "q": "Rivers Agro Exports Ltd has sold cocoa to a customer in the United States for US$520,000. The customer will pay in six months. The rates below are illustrative assumptions for this question.\n\n- Spot rate: ₦1,500 per US$.\n- Six-month forward rate: ₦1,510 per US$.\n- Six-month interest rates: dollar borrowing 4%; naira deposit 5%.\n- The spot rate in six months might be as low as ₦1,450 or as high as ₦1,600 per US$.\n\nRequired:\n(a) Explain the difference between transaction, translation and economic exposure. (3 marks)\n(b) Calculate the naira receipt in six months if the company uses a forward contract. (3 marks)\n(c) Calculate the naira receipt in six months if the company uses a money market hedge. (6 marks)\n(d) Calculate the naira receipt if the company does not hedge and the spot rate in six months is ₦1,600 or ₦1,450. Compare this with the hedges and recommend a course of action. (4 marks)\n(e) Explain interest rate parity and why the forward and money market results are usually close, and describe two other methods of reducing foreign exchange risk. (4 marks)",
+  "guide": [
+   {
+    "p": "Transaction exposure: cash flow effects of rate changes on settling foreign currency transactions",
+    "m": 1
+   },
+   {
+    "p": "Translation exposure: accounting effect of rate changes on the consolidated value of foreign assets and liabilities",
+    "m": 1
+   },
+   {
+    "p": "Economic exposure: long-term effect of rate changes on the company's competitive position and future cash flows",
+    "m": 1
+   },
+   {
+    "p": "Forward contract: the dollar receipt is sold at the forward rate of ₦1,510",
+    "m": 1
+   },
+   {
+    "p": "Naira receipt = 520,000 x 1,510 = ₦785.2 million",
+    "m": 2
+   },
+   {
+    "p": "Money market hedge: borrow US$520,000 / 1.04 = US$500,000 now, so that the dollar receipt repays the loan",
+    "m": 2
+   },
+   {
+    "p": "Convert US$500,000 at spot ₦1,500 = ₦750 million",
+    "m": 1
+   },
+   {
+    "p": "Deposit ₦750 million at 5% for six months to receive 750 x 1.05 = ₦787.5 million",
+    "m": 2
+   },
+   {
+    "p": "The dollar loan is repaid from the US$520,000 receipt, so the exposure is closed",
+    "m": 1
+   },
+   {
+    "p": "Unhedged: US$520,000 x 1,600 = ₦832 million, or x 1,450 = ₦754 million",
+    "m": 1
+   },
+   {
+    "p": "The money market hedge gives ₦787.5 million, which is ₦2.3 million more than the forward contract at ₦785.2 million",
+    "m": 1
+   },
+   {
+    "p": "Unhedged results are uncertain and could be above or below the hedged amounts; hedging gives certainty",
+    "m": 1
+   },
+   {
+    "p": "Recommendation: use the money market hedge (the higher certain receipt), subject to the cost and availability of the loan and deposit",
+    "m": 1
+   },
+   {
+    "p": "Interest rate parity: the forward rate reflects the interest rate differential, so hedging by forward or money market is expected to give similar results (about ₦1,514.4 here)",
+    "m": 1
+   },
+   {
+    "p": "Leading and lagging, netting or matching of receipts and payments with dollar liabilities, or invoicing in naira",
+    "m": 1
+   },
+   {
+    "p": "Currency options (keep upside for a premium) or invoicing in naira shift or reduce the exposure",
+    "m": 1
+   },
+   {
+    "p": "The choice of method depends on cost, risk appetite, size of exposure and the availability of counterparties",
+    "m": 1
+   }
+  ],
+  "trap": "Be careful to borrow the present value of the dollar receipt (520,000 / 1.04), not the full amount, in the money market hedge.",
+  "review": true
+ }
+]

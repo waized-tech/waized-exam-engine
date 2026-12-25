@@ -1,0 +1,850 @@
+[
+ {
+  "id": "anan-cr-m001",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "A",
+  "q": "Which body is responsible for developing, adopting and enforcing financial reporting standards for use in Nigeria?",
+  "o": [
+   "Central Bank of Nigeria",
+   "Financial Reporting Council of Nigeria",
+   "Federal Inland Revenue Service",
+   "Nigerian Exchange Group"
+  ],
+  "a": 1,
+  "e": "The Financial Reporting Council of Nigeria is the national body that adopts IFRS Accounting Standards (and now the ISSB standards in sustainability reporting) for Nigerian reporting entities and oversees compliance.",
+  "trap": "Regulators of banking, tax and the stock exchange have their own roles; they do not set the accounting standards.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m002",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "A",
+  "q": "Under the Conceptual Framework for Financial Reporting, which two qualitative characteristics are the fundamental ones?",
+  "o": [
+   "Comparability and timeliness",
+   "Verifiability and understandability",
+   "Relevance and faithful representation",
+   "Prudence and materiality"
+  ],
+  "a": 2,
+  "e": "The fundamental qualitative characteristics are relevance and faithful representation. Comparability, verifiability, timeliness and understandability only enhance usefulness once the fundamental ones are present.",
+  "trap": "Do not confuse the enhancing characteristics with the fundamental ones.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m003",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "A",
+  "q": "Under the Conceptual Framework, a liability is:",
+  "o": [
+   "A present obligation of the entity to transfer an economic resource as a result of past events",
+   "A possible obligation that will arise from future events",
+   "Any amount the entity expects to pay within twelve months",
+   "A cost that has been incurred but not yet paid in cash"
+  ],
+  "a": 0,
+  "e": "The definition has three parts: a present obligation, to transfer an economic resource, arising from past events. Future events and the payment timing do not define a liability.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m004",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "A",
+  "q": "An entity discovers a material error in the financial statements of the previous year. Under IAS 8 it should:",
+  "o": [
+   "Adjust the current year profit or loss by the full amount of the error",
+   "Ignore the error if the previous statements were audited",
+   "Disclose it only in the directors report",
+   "Restate the comparative amounts for the period in which the error occurred"
+  ],
+  "a": 3,
+  "e": "Material prior period errors are corrected retrospectively by restating the comparatives (or the opening balances of the earliest period presented), with disclosure of the nature and amount of the correction.",
+  "trap": "Putting the error through current year profit or loss misstates both years.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m005",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "B",
+  "q": "In the five-step model of IFRS 15, allocating the transaction price to the performance obligations is:",
+  "o": [
+   "Step 2",
+   "Step 4",
+   "Step 3",
+   "Step 5"
+  ],
+  "a": 1,
+  "e": "The steps are: (1) identify the contract, (2) identify the performance obligations, (3) determine the transaction price, (4) allocate the price to the obligations, (5) recognise revenue when or as each obligation is satisfied.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m006",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "B",
+  "q": "A telecom company sells a phone and a 12-month service plan together for ₦900,000. The stand-alone selling prices are ₦800,000 for the phone and ₦400,000 for the service. How much revenue is allocated to the phone?",
+  "o": [
+   "₦600,000",
+   "₦450,000",
+   "₦800,000",
+   "₦300,000"
+  ],
+  "a": 0,
+  "e": "IFRS 15 allocates the price in proportion to stand-alone selling prices: 900,000 x 800,000 / 1,200,000 = 600,000. The service gets 300,000.",
+  "trap": "Splitting the price equally (₦450,000 each) ignores the relative stand-alone selling prices.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m007",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "B",
+  "q": "An entity measures property using the revaluation model of IAS 16. An item with a carrying amount of ₦10,000,000 is revalued to ₦12,500,000. Assuming no earlier revaluation decrease, the ₦2,500,000 increase is:",
+  "o": [
+   "Recognised in profit or loss",
+   "Recognised in profit or loss and also added to revaluation surplus",
+   "Recognised in other comprehensive income and accumulated in equity as a revaluation surplus",
+   "Ignored until the asset is sold"
+  ],
+  "a": 2,
+  "e": "A revaluation increase is credited to other comprehensive income and accumulated in the revaluation surplus, unless it reverses an earlier decrease that went through profit or loss.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m008",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "B",
+  "q": "An asset has a carrying amount of ₦5,000,000, a fair value less costs of disposal of ₦4,200,000 and a value in use of ₦4,600,000. What impairment loss is recognised under IAS 36?",
+  "o": [
+   "₦800,000",
+   "₦600,000",
+   "₦0",
+   "₦400,000"
+  ],
+  "a": 3,
+  "e": "Recoverable amount is the higher of fair value less costs of disposal and value in use = 4,600,000. Impairment = 5,000,000 - 4,600,000 = 400,000.",
+  "trap": "Using the lower of the two amounts gives ₦800,000, which overstates the loss.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m009",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "B",
+  "q": "A non-current asset classified as held for sale has a carrying amount of ₦8,000,000, a fair value of ₦7,500,000 and expected selling costs of ₦300,000. By how much is it written down under IFRS 5?",
+  "o": [
+   "₦500,000",
+   "₦800,000",
+   "₦300,000",
+   "₦0"
+  ],
+  "a": 1,
+  "e": "IFRS 5 measures the asset at the lower of carrying amount and fair value less costs to sell: 7,500,000 - 300,000 = 7,200,000. Write-down = 8,000,000 - 7,200,000 = 800,000.",
+  "trap": "Forgetting to deduct the selling costs gives ₦500,000.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m010",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "C",
+  "q": "Alpha Plc buys 80% of Beta Ltd for ₦500m. The fair value of Beta net assets at acquisition is ₦550m, and the non-controlling interest (NCI) is measured at its proportionate share of net assets. What is goodwill?",
+  "o": [
+   "₦50m",
+   "₦110m",
+   "₦60m",
+   "₦160m"
+  ],
+  "a": 2,
+  "e": "Goodwill = consideration + NCI - net assets = 500 + (20% x 550 = 110) - 550 = 60. Equivalent check: 500 - 80% x 550 = 60.",
+  "trap": "Do not simply subtract net assets from the consideration (that gives -50) and forget the NCI.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m011",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "C",
+  "q": "Under IFRS 10, which of the following is NOT one of the elements of control?",
+  "o": [
+   "Power over the investee",
+   "Legal ownership of more than half of the equity shares",
+   "Exposure to variable returns from involvement with the investee",
+   "The ability to use power to affect the amount of those returns"
+  ],
+  "a": 1,
+  "e": "Control needs power, exposure to variable returns and the ability to use power to affect returns. Owning over half the shares is often how power arises but it is not itself an element.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m012",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "C",
+  "q": "Parent P sold goods to its subsidiary S for ₦1,000,000 at a mark-up of 25% on cost. At the year end 40% of these goods are still in S inventory. What unrealised profit is eliminated on consolidation?",
+  "o": [
+   "₦100,000",
+   "₦50,000",
+   "₦250,000",
+   "₦80,000"
+  ],
+  "a": 3,
+  "e": "Goods in inventory at transfer price = 40% x 1,000,000 = 400,000. Profit in them = 400,000 x 25/125 = 80,000.",
+  "trap": "A mark-up on cost is 25/125 of the selling price, not 25% of it (₦100,000).",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m013",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "C",
+  "q": "An investor buys 30% of an associate for ₦120m. The associate earns profit after tax of ₦50m and pays dividends of ₦20m. What is the carrying amount of the investment under the equity method at the year end?",
+  "o": [
+   "₦129m",
+   "₦135m",
+   "₦141m",
+   "₦114m"
+  ],
+  "a": 0,
+  "e": "Carrying amount = cost + share of profit - share of dividends = 120 + (30% x 50 = 15) - (30% x 20 = 6) = 129.",
+  "trap": "Dividends received reduce the investment; they are not income under the equity method.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m014",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "C",
+  "q": "A parent owns 80% of a subsidiary and measures the non-controlling interest (NCI) at fair value. The subsidiary reports profit after tax of ₦80m, and goodwill arising on its acquisition is impaired by ₦5m in the year. What is the NCI share of the profit for the year?",
+  "o": [
+   "₦16m",
+   "₦17m",
+   "₦15m",
+   "₦20m"
+  ],
+  "a": 2,
+  "e": "When NCI is measured at fair value it bears its share of goodwill impairment. NCI share = 20% x (80 - 5) = 15.",
+  "trap": "Taking 20% of the subsidiary profit alone (₦16m) ignores the NCI share of the impairment.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m015",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "D",
+  "q": "A lessee agrees to pay ₦2,000,000 at the end of each of three years. The discount factors at the lessee incremental borrowing rate are 0.909, 0.826 and 0.751. What is the initial lease liability under IFRS 16?",
+  "o": [
+   "₦4,972,000",
+   "₦6,000,000",
+   "₦1,818,000",
+   "₦3,470,000"
+  ],
+  "a": 0,
+  "e": "Lease liability = present value of the payments = 2,000,000 x (0.909 + 0.826 + 0.751) = 2,000,000 x 2.486 = 4,972,000.",
+  "trap": "₦6,000,000 is the undiscounted total of the payments.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m016",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "D",
+  "q": "A right-of-use asset of ₦6,000,000 relates to a five-year lease. The underlying asset has a useful life of eight years and ownership does not transfer to the lessee at the end of the lease. What is the annual depreciation charge?",
+  "o": [
+   "₦750,000",
+   "₦1,500,000",
+   "₦6,000,000",
+   "₦1,200,000"
+  ],
+  "a": 3,
+  "e": "Without transfer of ownership the right-of-use asset is depreciated over the shorter of the lease term and the useful life: 6,000,000 / 5 = 1,200,000.",
+  "trap": "Using the useful life of eight years (₦750,000) is the common error.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m017",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "D",
+  "q": "Which of the following leases may a lessee treat under the short-term lease exemption in IFRS 16 (payments recognised as an expense, no right-of-use asset)?",
+  "o": [
+   "A five-year lease of a building",
+   "A nine-month lease of a vehicle with no purchase option",
+   "A two-year lease with an option to buy the asset",
+   "A fifteen-month lease of equipment"
+  ],
+  "a": 1,
+  "e": "A short-term lease has a term of 12 months or less at commencement and contains no purchase option.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m018",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "D",
+  "q": "Under IAS 37, for which of the following should a provision be recognised?",
+  "o": [
+   "Operating losses expected next year",
+   "A claim that may succeed but where payment is considered remote",
+   "Free repairs on faulty products already sold, where past experience shows ₦3m will probably be needed",
+   "A planned reorganisation that has not been announced to anyone"
+  ],
+  "a": 2,
+  "e": "A provision needs a present obligation from a past event, a probable outflow and a reliable estimate. Sold faulty goods meet all three. Future losses and unannounced plans create no present obligation.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m019",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "D",
+  "q": "A provision measured at present value of ₦5,000,000 at the start of the year is discounted at 8%. What unwinding of discount is charged for the year?",
+  "o": [
+   "₦400,000",
+   "₦5,400,000",
+   "₦40,000",
+   "₦500,000"
+  ],
+  "a": 0,
+  "e": "Unwinding = 5,000,000 x 8% = 400,000, recognised as a finance cost and added to the provision.",
+  "trap": "The unwinding is the charge only, not the new balance (₦5,400,000).",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m020",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "D",
+  "q": "A bank holds a bond whose contractual cash flows are solely payments of principal and interest, and its business model is to hold the bond to collect those cash flows. Under IFRS 9 the bond is measured at:",
+  "o": [
+   "Fair value through profit or loss",
+   "Fair value through other comprehensive income",
+   "Cost with no interest income",
+   "Amortised cost"
+  ],
+  "a": 3,
+  "e": "A debt instrument that passes the SPPI test and is held to collect contractual cash flows is measured at amortised cost using the effective interest rate.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m021",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "D",
+  "q": "A company issues a ₦1,000,000 loan at 8% annual coupon and receives ₦950,000 net of fees. The effective interest rate is 12%. What is the amortised cost at the end of year 1 after the coupon is paid?",
+  "o": [
+   "₦1,000,000",
+   "₦984,000",
+   "₦1,064,000",
+   "₦1,030,000"
+  ],
+  "a": 1,
+  "e": "Opening 950,000 + effective interest (12% x 950,000 = 114,000) - coupon paid (8% x 1,000,000 = 80,000) = 984,000.",
+  "trap": "The effective rate is applied to the carrying amount, not the nominal value.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m022",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "D",
+  "q": "An asset has a carrying amount of ₦8,000,000 and a tax base of ₦5,000,000. The tax rate is 30%. What deferred tax balance arises under IAS 12?",
+  "o": [
+   "₦2,400,000 liability",
+   "₦1,500,000 asset",
+   "₦900,000 liability",
+   "₦0"
+  ],
+  "a": 2,
+  "e": "The taxable temporary difference is 8,000,000 - 5,000,000 = 3,000,000. Deferred tax liability = 30% x 3,000,000 = 900,000.",
+  "trap": "Apply the rate to the temporary difference, not to the carrying amount or tax base.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m023",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "E",
+  "q": "A company has profit before interest and tax of ₦12m, equity of ₦50m and non-current liabilities of ₦30m. What is the return on capital employed?",
+  "o": [
+   "24%",
+   "20%",
+   "8%",
+   "15%"
+  ],
+  "a": 3,
+  "e": "ROCE = PBIT / (equity + non-current liabilities) = 12 / 80 = 15%.",
+  "trap": "Using equity alone gives 24%.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m024",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "E",
+  "q": "Profit attributable to ordinary shareholders is ₦24m. There were 8,000,000 shares in issue all year. During the year a 1-for-4 bonus issue was made. What is the basic earnings per share?",
+  "o": [
+   "₦2.40",
+   "₦3.00",
+   "₦2.67",
+   "₦1.92"
+  ],
+  "a": 0,
+  "e": "A bonus issue is applied as if it happened at the start of the earliest period: 8m x 5/4 = 10m shares. EPS = 24m / 10m = 2.40.",
+  "trap": "Ignoring the bonus issue gives ₦3.00.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m025",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "E",
+  "q": "Revenue rose 25% but operating cash flow fell and receivable days increased sharply. What is the most useful interpretation?",
+  "o": [
+   "Costs are being controlled well",
+   "Profit growth may not be backed by cash collection, so credit control and revenue quality need review",
+   "The company is certainly insolvent",
+   "Receivables have been written off"
+  ],
+  "a": 1,
+  "e": "Falling cash flow with longer collection periods suggests sales are being made on generous credit or may be aggressively recognised. Quality of earnings is questionable.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m026",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "F",
+  "q": "IFRS S2 requires climate-related disclosures structured around which four areas?",
+  "o": [
+   "Revenue, costs, assets and liabilities",
+   "Planning, budgeting, forecasting and control",
+   "Governance, strategy, risk management, and metrics and targets",
+   "Scope 1, Scope 2, Scope 3 and offsets"
+  ],
+  "a": 2,
+  "e": "Following the TCFD structure, IFRS S2 organises disclosure around governance, strategy, risk management, and metrics and targets.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m027",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "F",
+  "q": "Which description fits Scope 2 greenhouse gas emissions?",
+  "o": [
+   "Indirect emissions from the generation of purchased electricity consumed by the entity",
+   "Direct emissions from fuel burned in the entity own generators",
+   "Emissions across the supply chain and from use of the products sold",
+   "Emissions avoided by planting trees"
+  ],
+  "a": 0,
+  "e": "Scope 1 is direct emissions, Scope 2 is indirect emissions from purchased energy and Scope 3 is all other value chain emissions.",
+  "trap": "Own diesel generators are Scope 1, not Scope 2.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-m028",
+  "type": "mcq",
+  "paper": "cr",
+  "topic": "F",
+  "q": "IFRS 18, which replaces IAS 1 for the presentation of financial statements, requires income and expenses in the statement of profit or loss to be classified mainly into which categories?",
+  "o": [
+   "Current, non-current and deferred",
+   "Realised and unrealised",
+   "Fixed and variable",
+   "Operating, investing and financing, plus income taxes and discontinued operations"
+  ],
+  "a": 3,
+  "e": "IFRS 18 introduces defined categories and subtotals (such as operating profit) to improve comparability. It applies to annual periods beginning on or after 1 January 2027.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-w001",
+  "type": "written",
+  "paper": "cr",
+  "topic": "A",
+  "title": "Correcting a prior period error and the reporting framework",
+  "marks": 20,
+  "q": "Kano Mills Plc has a 31 December year end. In preparing the 2025 financial statements the finance team found that closing inventory at 31 December 2024 was overstated by ₦6,000,000 because of a counting error. The 2024 statements have already been issued. The error is material. Assume income tax at 30% and that tax is adjusted for the error.\n\nReported figures: 2024 profit before tax ₦30,000,000; 2025 profit before tax ₦40,000,000 (the 2025 closing inventory is correct, but the opening inventory used was the overstated figure). Retained earnings at 31 December 2024 as reported were ₦120,000,000.\n\nRequired:\n(a) Explain the fundamental and the enhancing qualitative characteristics of useful financial information in the Conceptual Framework. (5 marks)\n(b) Explain the treatment of the error under IAS 8 and calculate: restated profit before tax for 2024 and 2025; restated profit after tax for 2024 and 2025; and restated retained earnings at 31 December 2024. (12 marks)\n(c) State the role of the Financial Reporting Council of Nigeria in relation to the standards applied. (3 marks)",
+  "guide": [
+   {
+    "p": "Fundamental characteristics: relevance and faithful representation",
+    "m": 2
+   },
+   {
+    "p": "Enhancing characteristics: comparability, verifiability, timeliness and understandability",
+    "m": 3
+   },
+   {
+    "p": "IAS 8: material prior period error corrected retrospectively by restating comparatives",
+    "m": 2
+   },
+   {
+    "p": "The correction is not taken through current year profit or loss",
+    "m": 2
+   },
+   {
+    "p": "2024 profit before tax restated to ₦24,000,000 (30,000,000 - 6,000,000)",
+    "m": 1
+   },
+   {
+    "p": "2024 profit after tax restated to ₦16,800,000 (24,000,000 x 70%)",
+    "m": 1
+   },
+   {
+    "p": "2025 profit before tax restated to ₦46,000,000 (40,000,000 + 6,000,000, as opening inventory was overstated)",
+    "m": 1
+   },
+   {
+    "p": "2025 profit after tax restated to ₦32,200,000 (46,000,000 x 70%)",
+    "m": 1
+   },
+   {
+    "p": "Retained earnings at 31 December 2024 restated to ₦115,800,000 (120,000,000 - 4,200,000 after tax)",
+    "m": 2
+   },
+   {
+    "p": "Disclose the nature of the error and the amount of the correction for each line item affected",
+    "m": 2
+   },
+   {
+    "p": "FRC Nigeria is the national body that adopts and issues the standards (IFRS Accounting Standards) used in Nigeria",
+    "m": 2
+   },
+   {
+    "p": "FRC Nigeria also monitors and enforces compliance with reporting requirements",
+    "m": 1
+   }
+  ],
+  "trap": "The error reverses itself: 2024 profit was overstated and 2025 profit understated by the same pre-tax amount. Closing retained earnings for 2025 are unaffected.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-w002",
+  "type": "written",
+  "paper": "cr",
+  "topic": "B",
+  "title": "IFRS 15: bundled sales and contract costs",
+  "marks": 20,
+  "q": "Harmattan Telecoms Ltd, a Nigerian mobile operator, has a 31 December year end. On 1 October 2025 it sold 5,000 bundles, each comprising a handset and 12 months of airtime, for ₦480,000 per bundle, paid in full on 1 October. The stand-alone selling prices are ₦360,000 for the handset and ₦240,000 for 12 months of airtime. The handset was delivered on 1 October and airtime is provided evenly over the 12 months from that date.\n\nAgents were paid a commission of ₦30,000 per bundle sold. Assume this is an incremental cost of obtaining the contract that the company expects to recover, and that it is amortised over the 12-month contract period.\n\nRequired:\n(a) List the five steps of the IFRS 15 revenue model. (3 marks)\n(b) Explain why the handset and the airtime are separate performance obligations and calculate the transaction price allocated to each (per bundle and in total). (9 marks)\n(c) Calculate the revenue for the year ended 31 December 2025 and the contract liability at that date. (5 marks)\n(d) Calculate the amount of commission capitalised, the amortisation for 2025 and the asset at 31 December 2025. (3 marks)",
+  "guide": [
+   {
+    "p": "Five steps: identify the contract; identify performance obligations; determine the transaction price; allocate the price; recognise revenue when or as obligations are satisfied",
+    "m": 3
+   },
+   {
+    "p": "Handset and airtime are distinct (the customer can benefit from each separately and they are separately identifiable)",
+    "m": 2
+   },
+   {
+    "p": "Transaction price ₦2,400,000,000 (5,000 x 480,000)",
+    "m": 1
+   },
+   {
+    "p": "Total stand-alone selling prices ₦600,000 per bundle",
+    "m": 1
+   },
+   {
+    "p": "Handset allocation ₦288,000 per bundle (₦1,440,000,000 in total)",
+    "m": 2
+   },
+   {
+    "p": "Airtime allocation ₦192,000 per bundle (₦960,000,000 in total)",
+    "m": 2
+   },
+   {
+    "p": "Handset revenue of ₦1,440,000,000 recognised at a point in time on delivery",
+    "m": 1
+   },
+   {
+    "p": "Airtime revenue ₦240,000,000 for 3 of 12 months, recognised over time",
+    "m": 2
+   },
+   {
+    "p": "Total 2025 revenue ₦1,680,000,000",
+    "m": 1
+   },
+   {
+    "p": "Contract liability at year end ₦720,000,000 (960,000,000 - 240,000,000)",
+    "m": 2
+   },
+   {
+    "p": "Commission capitalised ₦150,000,000 (5,000 x 30,000)",
+    "m": 1
+   },
+   {
+    "p": "Amortisation for 3 months ₦37,500,000",
+    "m": 1
+   },
+   {
+    "p": "Contract cost asset at year end ₦112,500,000",
+    "m": 1
+   }
+  ],
+  "trap": "Allocate the discount in proportion to stand-alone selling prices; the handset does not take the whole ₦480,000 just because it is delivered first.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-w003",
+  "type": "written",
+  "paper": "cr",
+  "topic": "C",
+  "title": "Consolidation with non-controlling interest and unrealised profit",
+  "marks": 20,
+  "q": "On 1 January 2025 Lagos Holdings Plc acquired 80% of the ordinary shares of Abuja Components Ltd for ₦640 million cash. At that date Abuja Components had share capital of ₦100 million and retained earnings of ₦400 million. The fair value of its land was ₦80 million above its carrying amount. The group measures the non-controlling interest (NCI) at fair value, which was ₦150 million at the acquisition date.\n\nAt 31 December 2025: retained earnings of Lagos Holdings were ₦900 million and of Abuja Components ₦520 million. Goodwill is to be impaired by ₦20 million at the year end. During 2025 Lagos Holdings sold goods to Abuja Components for ₦120 million at a mark-up of 25% on cost; goods that cost Abuja Components ₦60 million are still in its inventory at the year end. Abuja Components owed Lagos Holdings ₦30 million for these sales at the year end.\n\nRequired:\n(a) State the three elements of control in IFRS 10. (3 marks)\n(b) Calculate goodwill at the acquisition date. (4 marks)\n(c) Calculate the unrealised profit and the consolidated retained earnings at 31 December 2025. (8 marks)\n(d) Calculate the NCI at 31 December 2025 and state the treatment of the intragroup balance. (5 marks)",
+  "guide": [
+   {
+    "p": "Control element 1: power over the investee",
+    "m": 1
+   },
+   {
+    "p": "Control element 2: exposure or rights to variable returns",
+    "m": 1
+   },
+   {
+    "p": "Control element 3: ability to use the power to affect the amount of the returns",
+    "m": 1
+   },
+   {
+    "p": "Net assets at fair value ₦580 million (100 + 400 + 80)",
+    "m": 2
+   },
+   {
+    "p": "Goodwill ₦210 million (640 + 150 - 580)",
+    "m": 2
+   },
+   {
+    "p": "Goodwill impairment ₦20 million; carrying amount of goodwill ₦190 million",
+    "m": 1
+   },
+   {
+    "p": "Unrealised profit ₦12 million (60 x 25/125)",
+    "m": 2
+   },
+   {
+    "p": "Unrealised profit is deducted entirely from the retained earnings of the selling company, Lagos Holdings",
+    "m": 1
+   },
+   {
+    "p": "Group share of post-acquisition profit of the subsidiary ₦96 million (80% x 120)",
+    "m": 1
+   },
+   {
+    "p": "Group share of goodwill impairment ₦16 million (80% x 20)",
+    "m": 1
+   },
+   {
+    "p": "Consolidated retained earnings ₦968 million (900 + 96 - 16 - 12)",
+    "m": 2
+   },
+   {
+    "p": "NCI at year end ₦170 million (150 + 20% x 120 - 20% x 20)",
+    "m": 3
+   },
+   {
+    "p": "Intragroup receivable and payable of ₦30 million are eliminated in full (and the unrealised profit is also removed from group inventory)",
+    "m": 2
+   }
+  ],
+  "trap": "The URP is on goods sold by the PARENT, so it is charged to the parent retained earnings only, not shared with the NCI. The NCI shares the impairment because it is measured at fair value.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-w004",
+  "type": "written",
+  "paper": "cr",
+  "topic": "D",
+  "title": "IFRS 16 lease accounting and an IAS 37 provision",
+  "marks": 20,
+  "q": "Eko Distribution Ltd has a 31 December year end. On 1 January 2025 it entered a four-year lease of a generator. Payments of ₦5,000,000 are due at the end of each year. The lessee incremental borrowing rate is 10% and the discount factors for years 1 to 4 are 0.909, 0.826, 0.751 and 0.683. The generator has a useful life of six years and ownership does not transfer at the end of the lease. There are no other lease costs.\n\nSeparately, at 1 January 2026 the company recognises a provision for a legal claim from faulty products sold in 2025. It is probable that ₦12,000,000 will be paid at the end of two years. Use a discount rate of 10% and a discount factor of 0.826 for year 2.\n\nRequired:\n(a) Calculate the initial lease liability and the right-of-use asset, and the depreciation charge for 2025. (5 marks)\n(b) Show the finance cost and closing liability for 2025 and 2026. (5 marks)\n(c) Show how the lease liability is split between current and non-current at 31 December 2025. (3 marks)\n(d) State the conditions for recognising a provision under IAS 37, and calculate the initial provision, the unwinding for the first year and the provision at the end of that year. (7 marks)",
+  "guide": [
+   {
+    "p": "Lease liability ₦15,845,000 (5,000,000 x 3.169, the sum of the four factors)",
+    "m": 3
+   },
+   {
+    "p": "Right-of-use asset equals the lease liability at the start (₦15,845,000)",
+    "m": 1
+   },
+   {
+    "p": "Depreciation ₦3,961,250 a year (over the four-year lease term, the shorter of term and useful life)",
+    "m": 2
+   },
+   {
+    "p": "2025 finance cost ₦1,584,500 (10% x 15,845,000)",
+    "m": 1
+   },
+   {
+    "p": "Closing liability 2025 ₦12,429,500 (15,845,000 + 1,584,500 - 5,000,000)",
+    "m": 1
+   },
+   {
+    "p": "2026 finance cost ₦1,242,950 and closing liability ₦8,672,450",
+    "m": 2
+   },
+   {
+    "p": "Current liability at 31 December 2025 ₦3,757,050 (5,000,000 less 2026 interest of 1,242,950)",
+    "m": 2
+   },
+   {
+    "p": "Non-current liability at 31 December 2025 ₦8,672,450",
+    "m": 1
+   },
+   {
+    "p": "Provision criteria: present obligation from a past event, probable outflow, reliable estimate",
+    "m": 2
+   },
+   {
+    "p": "Initial provision ₦9,912,000 (12,000,000 x 0.826)",
+    "m": 2
+   },
+   {
+    "p": "Unwinding for the first year ₦991,200 (10%), charged as a finance cost",
+    "m": 2
+   },
+   {
+    "p": "Provision at the end of year 1 ₦10,903,200",
+    "m": 1
+   }
+  ],
+  "trap": "The current portion is the principal that will be repaid next year (payment less next year interest), not the whole ₦5,000,000 payment.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-w005",
+  "type": "written",
+  "paper": "cr",
+  "topic": "E",
+  "title": "Ratio analysis and interpretation",
+  "marks": 20,
+  "q": "Quarry Foods Plc, a Nigerian food manufacturer, reports (all amounts in ₦ million):\n\nStatement of profit or loss: 2025 / 2024\nRevenue 1,200 / 1,000\nCost of sales 900 / 700\nOperating expenses 180 / 150\nOperating profit 120 / 150\nFinance costs 40 / 20\n\nStatement of financial position at 31 December: 2025 / 2024\nInventory 250 / 140\nTrade receivables 200 / 120\nCash 10 / 40\nTrade payables 180 / 120\nShort-term borrowings 240 / 80\nLong-term borrowings 300 / 150\nEquity 500 / 450\n\nUse closing balances and 365 days. Give percentages and days to one decimal place, and ratios to two decimal places.\n\nRequired:\n(a) Calculate for each year: gross margin, operating margin, return on capital employed (operating profit over equity plus long-term borrowings), current ratio, inventory days, receivable days, payable days, gearing (long-term borrowings over equity) and interest cover. (10 marks)\n(b) Comment on the performance, liquidity and financing of the company and state two limitations of ratio analysis. (10 marks)",
+  "guide": [
+   {
+    "p": "Gross margin 25.0% (2025) and 30.0% (2024)",
+    "m": 1
+   },
+   {
+    "p": "Operating margin 10.0% and 15.0%",
+    "m": 1
+   },
+   {
+    "p": "ROCE 15.0% (120 / 800) and 25.0% (150 / 600)",
+    "m": 2
+   },
+   {
+    "p": "Current ratio 1.10 (460 / 420) and 1.50 (300 / 200)",
+    "m": 1
+   },
+   {
+    "p": "Inventory days 101.4 and 73.0 (on cost of sales)",
+    "m": 1
+   },
+   {
+    "p": "Receivable days 60.8 and 43.8 (on revenue)",
+    "m": 1
+   },
+   {
+    "p": "Payable days 73.0 and 62.6 (on cost of sales)",
+    "m": 1
+   },
+   {
+    "p": "Gearing 60.0% and 33.3%",
+    "m": 1
+   },
+   {
+    "p": "Interest cover 3.00 times and 7.50 times",
+    "m": 1
+   },
+   {
+    "p": "Profitability: sales grew 20% but the gross margin fell by 5 points, so cost of sales rose faster than revenue; ROCE fell sharply",
+    "m": 2
+   },
+   {
+    "p": "Working capital: stock and receivable days lengthened and cash fell, so liquidity is under strain; the company relies on short-term borrowing",
+    "m": 2
+   },
+   {
+    "p": "Financing: borrowing has risen and interest cover has halved, so financial risk is higher",
+    "m": 2
+   },
+   {
+    "p": "Possible actions: review pricing and input costs, speed up collection, reduce stock levels",
+    "m": 2
+   },
+   {
+    "p": "Limitations: depends on historical, year-end figures; accounting policy differences; no industry comparison; ratios ignore non-financial factors (any two)",
+    "m": 2
+   }
+  ],
+  "trap": "Payable days and inventory days use cost of sales; receivable days use revenue. Mixing the base is the usual mistake.",
+  "review": true
+ },
+ {
+  "id": "anan-cr-w006",
+  "type": "written",
+  "paper": "cr",
+  "topic": "F",
+  "title": "Sustainability reporting under IFRS S1 and S2",
+  "marks": 20,
+  "q": "Ogun Packaging Ltd has revenue of ₦45,000 million for 2025. During the year it burned 2,000,000 litres of diesel in its own generators and bought 3,000,000 kWh of grid electricity. Assume an emission factor of 2.7 kg CO2e per litre of diesel and 0.45 kg CO2e per kWh of electricity. The board uses an internal carbon price of ₦20,000 per tonne of CO2e for planning. One tonne equals 1,000 kg.\n\nRequired:\n(a) Calculate the Scope 1 and Scope 2 emissions in tonnes CO2e, the total, the emissions intensity per ₦ million of revenue, and the internal carbon cost of Scope 1 and 2 emissions. (8 marks)\n(b) Explain the objective of IFRS S1 and the structure of IFRS S2, and distinguish physical risks from transition risks. (7 marks)\n(c) Explain Scope 3 emissions and why assurance and connected information matter. (2 marks)\n(d) Describe the role of the Financial Reporting Council of Nigeria in the adoption of sustainability disclosure standards. (3 marks)",
+  "guide": [
+   {
+    "p": "Scope 1 emissions 5,400 tonnes CO2e (2,000,000 x 2.7 / 1,000)",
+    "m": 2
+   },
+   {
+    "p": "Scope 2 emissions 1,350 tonnes CO2e (3,000,000 x 0.45 / 1,000)",
+    "m": 2
+   },
+   {
+    "p": "Total Scope 1 and 2 emissions 6,750 tonnes CO2e",
+    "m": 1
+   },
+   {
+    "p": "Intensity 0.15 tonnes per ₦ million of revenue (6,750 / 45,000)",
+    "m": 1
+   },
+   {
+    "p": "Internal carbon cost ₦135,000,000 (6,750 x 20,000)",
+    "m": 2
+   },
+   {
+    "p": "IFRS S1: requires disclosure of sustainability-related risks and opportunities that could reasonably be expected to affect the entity cash flows, access to finance or cost of capital",
+    "m": 2
+   },
+   {
+    "p": "IFRS S2 climate disclosures are structured around governance, strategy, risk management, and metrics and targets",
+    "m": 3
+   },
+   {
+    "p": "Physical risks (acute events such as floods, or chronic changes) versus transition risks (policy, technology, market and reputation changes in moving to a low-carbon economy)",
+    "m": 2
+   },
+   {
+    "p": "Scope 3: all other indirect value-chain emissions (suppliers, product use, distribution)",
+    "m": 1
+   },
+   {
+    "p": "Assurance and connected information: sustainability information must be reliable and consistent with the financial statements",
+    "m": 1
+   },
+   {
+    "p": "FRC Nigeria sets the roadmap for and oversees adoption of the ISSB standards (IFRS S1 and S2) in Nigeria",
+    "m": 2
+   },
+   {
+    "p": "It also monitors compliance and the timing for different classes of reporting entities",
+    "m": 1
+   }
+  ],
+  "trap": "Scope 1 covers the entity own diesel generators; only the purchased grid electricity is Scope 2.",
+  "review": true
+ }
+]
